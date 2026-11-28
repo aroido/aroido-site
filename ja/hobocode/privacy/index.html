@@ -97,7 +97,7 @@
         <p class="hero-description" data-i18n="hobocode_privacy_intro">HobocodeがこのiPhoneに保存する記録、地図検索、自動ライブアクティビティで処理する情報、任意のログインと公開メモ・リンク共有、そして利用者の選択について説明します。</p>
         <p data-i18n="hobocode_app_scope">このページはHobocodeに適用されます。Ramgnoteは別のアプリとして維持され、既存の記録がHobocodeに自動移行されることはありません。</p>
         <p><a href="/ja/ramgnote/privacy/" data-i18n="hobocode_legacy_privacy">Ramgnoteのプライバシーポリシー</a></p>
-        <p data-i18n="hobocode_privacy_updated">施行日：2026年11月28日</p>
+        <p data-i18n="hobocode_privacy_updated">施行日：2026年12月1日</p>
         <p data-i18n="hobocode_operator">運営者・個人情報のお問い合わせ担当：송희섭（Song Hui-seop）</p>
         <div class="hero-actions">
           <a class="btn btn-ghost" href="/ja/hobocode/" data-i18n="hobocode_public_landing_link">ホーボーコードを見る</a>
@@ -136,13 +136,20 @@
       <section class="section reveal" data-reveal>
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_account_title">アカウント・公開メモ・リンク共有</h2>
-          <p data-i18n="hobocode_privacy_account_body">ログインは任意で、0.1.9以降、韓国のApp Store版で提供します。ログインしても個人メモはサーバーに送られません。Apple・Google・カカオ・NAVERでログインすると、提供元の名前と提供元がHobocodeに渡す会員番号だけを受け取り、メールアドレス・名前・プロフィール写真は要求も保存もしません。アカウントサーバーには、ニックネームと変更日時、登録日時、同意した項目（種類・バージョン・日時）、ログインセッション（トークンはハッシュで保存）、ブロックリストを保管します。提供元のログイントークンはアカウントに保管せず、退会時にのみ、提供元との連携を解除するまで（最大25時間）サーバーのバックアップとは分けて保管します。登録できるのは満14歳以上の方のみで、満14歳未満と確認されたアカウントは削除します。カカオのアカウント設定でHobocodeとの連携を解除すると、アカウントはすぐに閉じられ、1日後に削除されます。</p>
+          <p data-i18n="hobocode_privacy_account_body">ログインは任意で、0.1.9以降、韓国のApp Store版で提供します。ログインしても個人メモはサーバーに送られません。Apple・Google・カカオ・NAVERでログインすると、提供元の名前と提供元がHobocodeに渡す会員番号だけを受け取り、メールアドレス・名前・プロフィール写真は要求も保存もしません。アカウントサーバーには、ニックネームと変更日時、登録日時、同意した項目（種類・バージョン・日時）、ログインセッション（トークンはハッシュで保存）、ブロックリストを保管します。提供元のログイントークンはアカウントに保管せず、退会時にのみ、提供元との連携を解除するまで（最大25時間）サーバーのバックアップとは分けて保管します。韓国のApp Storeでは満14歳以上、それ以外の国では満16歳以上の方のみ登録できます。該当する最低年齢に達していないことが確認されたアカウントは削除します.カカオのアカウント設定でHobocodeとの連携を解除すると、アカウントはすぐに閉じられ、1日後に削除されます。</p>
           <p data-i18n="hobocode_privacy_public_body">メモを公開すると、サーバーは本文、マーク、場所の名前と住所、場所の代表座標、屋内の位置、写真（メタデータを削除）を受け取り、投稿日時と修正日時を記録します。メモを書いたときの現在地とメモの作成日時は別途送信しません。ただし「現在地」で作成した場所は、最初にメモを保存した地点のGPS座標が場所の代表座標になるため、その場所のメモを公開するとその座標も公開されます。ログインした他のユーザーには、ニックネーム、ランク、投稿日、メモの内容・写真・場所が表示されます。ログインしていない人にも、ニックネーム、ランク、投稿日、最初の1行（最大40文字）、マーク、場所の名前・住所・座標が表示されます。地図に公開メモを読み込むときは、ログインしていなくても表示中の地図範囲がサーバーに送られ、サーバーはこのリクエストのIPアドレスをリクエスト回数の制限に使います。サーバーは、いいね・スクラップ（誰がどのメモにしたか）、ランクのスコア、通報（通報者・理由・対象メモ）と通報により非表示にした記録も保管し、これらの記録は関連するアカウントが削除されるまで残ります。公開をオフにするかメモを削除すると公開版は削除され、オフラインまたはログアウト中に削除したメモの公開版は、次にログインした状態で接続したときに削除されます。公開メモの前に表示する全画面広告のリクエストには、メモの内容、座標、アカウント識別子を含めません。</p>
           <p data-i18n="hobocode_privacy_share_body">メモや場所をリンクで共有すると、サーバーはそのリンクの内容（場所の名前・住所・座標、メモの本文・マーク・屋内の位置、写真）、作成日時と更新日時、リンクを開いたログインアカウントと日時を保管します。リンクは現在のメモに追従し、内容全体を見られるのはアプリでログインした人だけです。リンクのウェブプレビュー（ウェブページとメッセンジャーのプレビュー）には、ログインしなくても送信者のニックネームと場所の名前が表示されます。リンクをオフにすると開けなくなり、写真も削除されます。誰がいつリンクを開いたかは、リンクの利用状況の確認と不正利用への対応に使い、リンクをオフにしても残り、送信者または開いた人が退会すると削除されます。</p>
           <p data-i18n="hobocode_privacy_server_body">これらの記録は Contabo GmbH（ドイツ・ミュンヘン Aschauer Straße 32a, 81549、info@contabo.com）が提供する欧州連合内のデータセンターのサーバーに保存され、これは個人情報の国外移転にあたります。この項目に記載した記録は、ログイン・公開・共有・閲覧のたびに HTTPS で送信され、これらの機能を運営するために下記の期間保管します。国外移転を望まない場合は、ログインせず、地図の「公開メモを表示」をオフにしてください。その場合、端末に保存するメモ機能はすべて使えますが、公開・リンク共有・いいね・スクラップと公開メモの表示は使えません。リンクのウェブプレビューを開いたときも、開いた人のIPアドレスがこのサーバーに送られます。ログイン自体は Apple・Google・カカオ・NAVER のページで、各社のプライバシーポリシーに従って行われます。アプリで退会すると、アカウントとそれに付随する公開メモ・リンク・写真・いいね・スクラップ・通報・ブロック・同意・リンク閲覧の記録がすぐに削除されます。退会したアカウントの提供元会員番号は、提供元との連携解除が完了するまで（最大1日程度）だけ残ります。サーバーのバックアップは14日、運営者が運営者のMacに別途保管するバックアップのコピーは最大30日で削除されます。他のユーザーがスクラップしたコピーは、その人の端末に残ります。これらの記録に関するお問い合わせや権利の行使は admin@aroido.com までご連絡ください。</p>
+          <h3 data-i18n="hobocode_privacy_eea_title">EEA・英国・スイスにお住まいの方</h3>
+          <p data-i18n="hobocode_privacy_eea_rights">アカウント・ログイン情報、公開メモ、リンク共有は、ご希望の機能を提供し利用契約を履行するために処理します。通報の審査、ルールの適用、サービスと利用者の保護には正当な利益を根拠として処理します。分析と広告測定は同意を得た場合に限り処理します。法的義務を果たすため必要な情報は法令に基づき保管します。開示・訂正・削除・処理制限・データの移転可能な形式での提供を請求でき、正当な利益に基づく処理に異議を申し立て、同意をいつでも撤回できます。admin@aroido.com へご連絡ください。1か月以内に回答します。お住まいの国のデータ保護監督機関へ苦情を申し立てることもできます。情報はドイツに保存され、韓国の運営者がアクセスします。欧州委員会は韓国について十分な保護水準を認めています。PostHog・Cloudflare、Google・Metaのサービスなど米国の受領者への移転には、適用される標準契約条項を用い、受領者が認証を受けている場合はEU・米国データプライバシーフレームワークを適用します。公開メモは他の利用者がコピーまたは保存でき、元のメモを削除した後も相手の端末に残る場合があり、運営者が管理できません。</p>
+          <h3 data-i18n="hobocode_privacy_transfer_title">外部送信される情報</h3>
+          <p data-i18n="hobocode_privacy_transfer_intro">日本の電気通信事業法における外部送信規律を考慮し、アプリから外部サービスへ送信・処理される情報、送信先と目的を以下にまとめます。詳しい説明と現在の選択状態は上記各項目をご覧ください。</p>
+          <div style="max-width:100%; overflow-x:auto"><table><thead><tr><th data-i18n="hobocode_privacy_transfer_col_service">サービス</th><th data-i18n="hobocode_privacy_transfer_col_information">送信・処理される情報</th><th data-i18n="hobocode_privacy_transfer_col_purpose">目的</th></tr></thead><tbody><tr><td>Firebase Analytics (Google)</td><td data-i18n="hobocode_privacy_transfer_firebase_data">アプリイベント、アプリ・端末情報、インストール識別子、通信時のIPアドレス。同意とATT許可がある場合に限りIDFA</td><td data-i18n="hobocode_privacy_transfer_firebase_purpose">利用状況分析・広告測定</td></tr><tr><td>Meta SDK</td><td data-i18n="hobocode_privacy_transfer_meta_data">アプリイベント、アプリ・端末情報、インストール識別子、通信時のIPアドレス。同意とATT許可がある場合に限りIDFA</td><td data-i18n="hobocode_privacy_transfer_meta_purpose">広告測定・広告配信の改善</td></tr><tr><td>PostHog</td><td data-i18n="hobocode_privacy_transfer_posthog_data">利用イベント、アプリ・ビルド情報、統計モードに応じたイベント/インストール識別子、通信時のIPアドレス</td><td data-i18n="hobocode_privacy_transfer_posthog_purpose">アプリ利用状況分析</td></tr><tr><td>Google AdMob / UMP</td><td data-i18n="hobocode_privacy_transfer_admob_data">上記の広告リクエスト・表示情報、IPアドレス、端末・アプリ識別子、診断情報</td><td data-i18n="hobocode_privacy_transfer_admob_purpose">広告の表示・測定、同意管理</td></tr><tr><td>Cloudflare</td><td data-i18n="hobocode_privacy_transfer_cloudflare_data">場所検索リレー：検索語、IPアドレス、基本的なアプリ・端末情報。Live Activityリレー：認証・セッション・配信制御情報、暗号化されたAPNsトークン</td><td data-i18n="hobocode_privacy_transfer_cloudflare_purpose">検索・Live Activityリクエストの中継</td></tr><tr><td>NAVER</td><td data-i18n="hobocode_privacy_transfer_naver_data">韓国地図での検索語。地図表示範囲、IPアドレス、端末・アプリ情報</td><td data-i18n="hobocode_privacy_transfer_naver_purpose">NAVER検索・地図の提供</td></tr></tbody></table></div>
+          <p data-i18n="hobocode_privacy_transfer_final">日本の利用者の個人データは、サービス提供のため韓国・ドイツ・米国の事業者へ提供され、各国で処理される場合があります。本ポリシーでは受領国と関連制度を案内します。韓国の個人情報保護法、ドイツに適用されるGDPR、米国の関連する連邦・州のプライバシー制度を含みます。安全管理措置として適用される標準契約条項を用い、受領者が認証を受けている場合はEU・米国データプライバシーフレームワークを適用します。Cloudflare、Google、Meta、PostHogへの送信内容は機能や同意の状態により異なり、機能または同意がオフでもすべてのイベントが送信されるという意味ではありません。</p>
           <p><a href="/ja/hobocode/terms/" data-i18n="hobocode_terms_title">利用規約とコミュニティルール</a></p>
         </div>
       </section>
+
       <section class="section reveal" data-reveal>
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_legal_title">委託先・保護責任者・安全管理措置</h2>
@@ -208,6 +215,7 @@
           <h2 data-i18n="hobocode_privacy_rights_title">お問い合わせ・選択・変更</h2>
           <p data-i18n="hobocode_privacy_rights_body">開示・訂正・削除・処理停止については、송희섭（admin@aroido.com）までお問い合わせください。Apple IDのパスワードを求めずに、端末内の記録と、以前のテスト版がiCloudへ送ったデータの操作方法を案内します。端末内に保存された記録を当方が閲覧することはできず、失われた記録の復元を保証することもできません。メールを送る場合、送信元アドレス・お問い合わせ内容・任意に送った添付を回答と問題解決に利用します。重要な変更はこのページと施行日の更新でお知らせします。</p>
           <p data-i18n="hobocode_support_retention">お問い合わせメールと添付資料は、対応に必要な期間だけ保存します。目的を達成した後は不要になった情報を遅滞なく削除し、法令で保存が必要な場合に限り例外として保持します。</p>
+                  <p data-i18n="hobocode_privacy_eu_rights_link">EEA・英国・スイスにお住まいの方は、「EEA・英国・スイスにお住まいの方」の項目で法的根拠、国外移転、権利と連絡先をご確認ください。</p>
         </div>
       </section>
       <section class="section reveal" data-reveal>
