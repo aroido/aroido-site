@@ -71,6 +71,7 @@ export const STATIC_I18N_ROUTES = [
   { sourcePath: "ramgnote/support/index.html", routePath: "/ramgnote/support/" },
   { sourcePath: "team/index.html", routePath: "/team/" },
   { sourcePath: "contact/index.html", routePath: "/contact/" },
+  { sourcePath: "privacy/index.html", routePath: "/privacy/" },
 ];
 
 // Independently authored locales: sitemap discovery only, never translation inputs.
