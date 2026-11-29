@@ -1,7 +1,7 @@
 ---
 title: "Counting Only Real Players: Analytics Rules for a Small Multiplayer Game"
 date: "2026-11-29T18:00:00+09:00"
-excerpt: "A small game is tempting to pad with bots and inflated counters. We wrote down rules that keep every number in Kkochi Pocha tied to a real person, and the analytics that follow from them."
+excerpt: "A small game is tempting to pad with bots and inflated counters. Here is how Kkochi Pocha keeps fake players out of its rankings and measures visits separately."
 slug: "counting-only-real-players"
 coverImage: "/assets/kkochi-pocha/og-en.png"
 tags:
@@ -13,13 +13,13 @@ draft: false
 
 When a multiplayer game is new, the lobby is often empty. Many games handle this by filling rooms with bots, showing a large "players online" number, or ranking imaginary players on the leaderboard. Those tricks make a game look alive for a day and make every later decision harder, because you no longer know which numbers describe people.
 
-For [Kkochi Pocha](https://kkochi.aroido.com/) we wrote the opposite rule into the project instructions: **the game never shows a number that is not a real count of people.**
+For [Kkochi Pocha](https://kkochi.aroido.com/) we wrote the opposite rule into the project instructions: **the game never pads player counts or rankings with bots or made-up entries.**
 
 ## Quick takeaways
 
 - The game shows no fake player counts and adds no hidden bots.
 - The only bot is a practice opponent that is clearly labeled and never reaches the server.
-- First-party statistics count real connections in a small SQLite database.
+- First-party visit statistics use a browser ID, not a headcount.
 - Testers and operators can exclude their own browsers, and only from the dashboard.
 - Each piece of data has a written purpose and a matching line in the privacy policy.
 
@@ -31,7 +31,7 @@ There is one bot in the game. While you wait for friends to join, you can practi
 
 ## First-party statistics
 
-Most of the numbers we use come from our own server and a small SQLite database. A visitor is identified only by a random ID stored in their browser. There is no login, no free chat, and the only social feature is a fixed list of emotes. Player names are limited to ten characters, and we store a name only when it appears on a leaderboard record.
+Most of the numbers we use come from our own server and a small SQLite database. First-party visit statistics use a random ID stored in the browser and do not include player names. One person using two browsers can be counted under two IDs. You can play without signing in, or choose to sign in to keep your game records across devices. When you link an account, we save the name you enter, up to ten characters, so it carries over to other devices. Separately, leaderboard records include the names shown in the rankings. There is no free-text chat; players can use a fixed set of emotes.
 
 The browser can report a short, fixed list of events, such as reaching the first screen, starting a game, finishing a round, playing a second round, and sharing a result. The server rejects any event name that is not on the list, ignores requests from known crawler user agents, and limits how many events one address can send per minute. That keeps the data small and makes it hard to pollute.
 

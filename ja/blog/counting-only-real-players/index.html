@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Counting Only Real Players: Analytics Rules for a Small Multiplayer Game | Aroido Blog</title>
-    <meta id="metaDescription" name="description" content="A small game is tempting to pad with bots and inflated counters. We wrote down rules that keep every number in Kkochi Pocha tied to a real person, and the analytics that follow from them." />
+    <meta id="metaDescription" name="description" content="A small game is tempting to pad with bots and inflated counters. Here is how Kkochi Pocha keeps fake players out of its rankings and measures visits separately." />
     <link rel="canonical" href="https://aroido.com/ja/blog/counting-only-real-players/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/blog/counting-only-real-players/" />
     <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/counting-only-real-players/" />
@@ -15,12 +15,12 @@
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="ja_JP" />
     <meta property="og:title" content="Counting Only Real Players: Analytics Rules for a Small Multiplayer Game | Aroido Blog" />
-    <meta property="og:description" content="A small game is tempting to pad with bots and inflated counters. We wrote down rules that keep every number in Kkochi Pocha tied to a real person, and the analytics that follow from them." />
+    <meta property="og:description" content="A small game is tempting to pad with bots and inflated counters. Here is how Kkochi Pocha keeps fake players out of its rankings and measures visits separately." />
     <meta property="og:url" content="https://aroido.com/ja/blog/counting-only-real-players/" />
     <meta property="og:image" content="https://aroido.com/assets/kkochi-pocha/og-en.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Counting Only Real Players: Analytics Rules for a Small Multiplayer Game | Aroido Blog" />
-    <meta name="twitter:description" content="A small game is tempting to pad with bots and inflated counters. We wrote down rules that keep every number in Kkochi Pocha tied to a real person, and the analytics that follow from them." />
+    <meta name="twitter:description" content="A small game is tempting to pad with bots and inflated counters. Here is how Kkochi Pocha keeps fake players out of its rankings and measures visits separately." />
     <meta name="twitter:image" content="https://aroido.com/assets/kkochi-pocha/og-en.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
@@ -30,9 +30,9 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Counting Only Real Players: Analytics Rules for a Small Multiplayer Game",
-  "description": "A small game is tempting to pad with bots and inflated counters. We wrote down rules that keep every number in Kkochi Pocha tied to a real person, and the analytics that follow from them.",
+  "description": "A small game is tempting to pad with bots and inflated counters. Here is how Kkochi Pocha keeps fake players out of its rankings and measures visits separately.",
   "datePublished": "2026-11-29T09:00:00.000Z",
-  "dateModified": "2026-11-29T09:20:00.000Z",
+  "dateModified": "2026-11-29T11:50:27.000Z",
   "inLanguage": "ja-JP",
   "mainEntityOfPage": "https://aroido.com/ja/blog/counting-only-real-players/",
   "url": "https://aroido.com/ja/blog/counting-only-real-players/",
@@ -124,11 +124,11 @@
           <p class="kicker" data-i18n="blog_post_label">ブログ投稿</p>
           <a class="inline-link article-back-link" href="/ja/blog/" data-i18n="blog_back_to_blog">ブログに戻る</a>
           <h1>Counting Only Real Players: Analytics Rules for a Small Multiplayer Game</h1>
-          <p class="article-excerpt">A small game is tempting to pad with bots and inflated counters. We wrote down rules that keep every number in Kkochi Pocha tied to a real person, and the analytics that follow from them.</p>
+          <p class="article-excerpt">A small game is tempting to pad with bots and inflated counters. Here is how Kkochi Pocha keeps fake players out of its rankings and measures visits separately.</p>
           <div class="article-meta">
             <span>2026年11月29日</span>
             <span>4 分読み取り</span>
-            <span>771 ワード</span>
+            <span>813 ワード</span>
           </div>
           <ul class="tag-list" aria-label="Post tags"><li>kkochi-pocha</li><li>analytics</li><li>privacy</li></ul>
         </section>
@@ -137,14 +137,14 @@
           <section class="article-body">
             <div class="article-prose">
 <p>When a multiplayer game is new, the lobby is often empty. Many games handle this by filling rooms with bots, showing a large &quot;players online&quot; number, or ranking imaginary players on the leaderboard. Those tricks make a game look alive for a day and make every later decision harder, because you no longer know which numbers describe people.</p>
-<p>For <a href="https://kkochi.aroido.com/" rel="noreferrer" target="_blank">Kkochi Pocha</a> we wrote the opposite rule into the project instructions: <strong>the game never shows a number that is not a real count of people.</strong></p>
+<p>For <a href="https://kkochi.aroido.com/" rel="noreferrer" target="_blank">Kkochi Pocha</a> we wrote the opposite rule into the project instructions: <strong>the game never pads player counts or rankings with bots or made-up entries.</strong></p>
 <h2>Quick takeaways</h2>
-<ul><li>The game shows no fake player counts and adds no hidden bots.</li><li>The only bot is a practice opponent that is clearly labeled and never reaches the server.</li><li>First-party statistics count real connections in a small SQLite database.</li><li>Testers and operators can exclude their own browsers, and only from the dashboard.</li><li>Each piece of data has a written purpose and a matching line in the privacy policy.</li></ul>
+<ul><li>The game shows no fake player counts and adds no hidden bots.</li><li>The only bot is a practice opponent that is clearly labeled and never reaches the server.</li><li>First-party visit statistics use a browser ID, not a headcount.</li><li>Testers and operators can exclude their own browsers, and only from the dashboard.</li><li>Each piece of data has a written purpose and a matching line in the privacy policy.</li></ul>
 <h2>Honest numbers on screen</h2>
 <p>Rooms only contain people who joined with the room code. Leaderboards only list players who played every round of a game and served at least one correct skewer.</p>
 <p>There is one bot in the game. While you wait for friends to join, you can practice against a practice opponent that runs entirely on your phone. It is labeled as a practice opponent on screen, it never talks to the server, and its rounds never count toward any ranking or statistic.</p>
 <h2>First-party statistics</h2>
-<p>Most of the numbers we use come from our own server and a small SQLite database. A visitor is identified only by a random ID stored in their browser. There is no login, no free chat, and the only social feature is a fixed list of emotes. Player names are limited to ten characters, and we store a name only when it appears on a leaderboard record.</p>
+<p>Most of the numbers we use come from our own server and a small SQLite database. First-party visit statistics use a random ID stored in the browser and do not include player names. One person using two browsers can be counted under two IDs. You can play without signing in, or choose to sign in to keep your game records across devices. When you link an account, we save the name you enter, up to ten characters, so it carries over to other devices. Separately, leaderboard records include the names shown in the rankings. There is no free-text chat; players can use a fixed set of emotes.</p>
 <p>The browser can report a short, fixed list of events, such as reaching the first screen, starting a game, finishing a round, playing a second round, and sharing a result. The server rejects any event name that is not on the list, ignores requests from known crawler user agents, and limits how many events one address can send per minute. That keeps the data small and makes it hard to pollute.</p>
 <p>From those events the dashboard draws a simple funnel from first screen to game start, first finished round, a second round, and sharing. Automated insights on the dashboard are marked as reference only when they rest on fewer than thirty data points. Small samples are easy to over-read.</p>
 <h2>Excluding ourselves without breaking the data</h2>
