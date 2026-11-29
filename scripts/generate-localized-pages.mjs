@@ -265,7 +265,7 @@ function localizeStaticPage(sourceHtml, messages, localeCode, routePath) {
   // Match the existing Hobocode landing's default storefront, never a campaign CPP.
   const hobocodeStorefront = { en: "us", ko: "kr", ja: "jp", "zh-Hans": "cn" }[localeCode];
   html = html.replace(/(<a\b(?=[^>]*\bdata-hobocode-store)[^>]*\bhref=")[^"]*(")/g,
-    `$1https://apps.apple.com/${hobocodeStorefront}/app/id6820969894$2`);
+    `$1https://apps.apple.com/${hobocodeStorefront}/app/apple-store/id6820969894?pt=128325300&ct=aroido_home&mt=8$2`);
   html = replaceAriaLabels(html, messages, localeCode);
 
   if (localeCode !== DEFAULT_LOCALE) {
