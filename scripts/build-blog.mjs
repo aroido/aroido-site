@@ -648,6 +648,7 @@ ${jsonLd}
       gtag("js", new Date());
       gtag("config", "${GA_MEASUREMENT_ID}");
     </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="${escapeHtml(cssHref)}" />
   </head>
   <body>
