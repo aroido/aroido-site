@@ -6,6 +6,13 @@
     <description>Product notes, release thinking, and operating decisions from Aroido.</description>
     <language>en-us</language>
     <item>
+      <title>What Our AI Agents Could Verify on a Map</title>
+      <link>https://aroido.com/blog/what-our-agents-could-verify-on-a-map/</link>
+      <guid>https://aroido.com/blog/what-our-agents-could-verify-on-a-map/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:56:56 GMT</pubDate>
+      <description>A Hobocode map test exposed large-text layout problems and showed us how to tell where an agent’s test evidence ends.</description>
+    </item>
+    <item>
       <title>The Small Limits That Keep a Shared 40-Person Snow Park Tidy</title>
       <link>https://aroido.com/blog/limits-that-keep-a-shared-snow-park-tidy/</link>
       <guid>https://aroido.com/blog/limits-that-keep-a-shared-snow-park-tidy/</guid>
