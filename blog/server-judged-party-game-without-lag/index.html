@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en-US" data-static-meta="true" data-locale="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Letting the Server Judge a Phone Party Game Without Making It Feel Slow | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="In Kkochi Pocha, friends race to build skewers on their phones. The server decides every score, yet each swipe lands instantly. Here is how the client and server split that work." />
+    <link rel="canonical" href="https://aroido.com/blog/server-judged-party-game-without-lag/" />
+    <link rel="alternate" hreflang="en" href="https://aroido.com/blog/server-judged-party-game-without-lag/" />
+    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/server-judged-party-game-without-lag/" />
+    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/server-judged-party-game-without-lag/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/server-judged-party-game-without-lag/" />
+    <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/server-judged-party-game-without-lag/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aroido" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Letting the Server Judge a Phone Party Game Without Making It Feel Slow | Aroido Blog" />
+    <meta property="og:description" content="In Kkochi Pocha, friends race to build skewers on their phones. The server decides every score, yet each swipe lands instantly. Here is how the client and server split that work." />
+    <meta property="og:url" content="https://aroido.com/blog/server-judged-party-game-without-lag/" />
+    <meta property="og:image" content="https://aroido.com/assets/kkochi-pocha/og-en.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Letting the Server Judge a Phone Party Game Without Making It Feel Slow | Aroido Blog" />
+    <meta name="twitter:description" content="In Kkochi Pocha, friends race to build skewers on their phones. The server decides every score, yet each swipe lands instantly. Here is how the client and server split that work." />
+    <meta name="twitter:image" content="https://aroido.com/assets/kkochi-pocha/og-en.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Letting the Server Judge a Phone Party Game Without Making It Feel Slow",
+  "description": "In Kkochi Pocha, friends race to build skewers on their phones. The server decides every score, yet each swipe lands instantly. Here is how the client and server split that work.",
+  "datePublished": "2026-11-29T08:00:00.000Z",
+  "dateModified": "2026-11-29T09:20:00.000Z",
+  "inLanguage": "en-US",
+  "mainEntityOfPage": "https://aroido.com/blog/server-judged-party-game-without-lag/",
+  "url": "https://aroido.com/blog/server-judged-party-game-without-lag/",
+  "keywords": [
+    "kkochi-pocha",
+    "game-development",
+    "websockets"
+  ],
+  "image": [
+    "https://aroido.com/assets/kkochi-pocha/og-en.png"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "url": "https://aroido.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-app-icon-dark-512.png"
+    }
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap"
+    />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      window.gtag = window.gtag || gtag;
+      gtag("js", new Date());
+      gtag("config", "G-WWH8VEQSRM");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../../styles.css" />
+  </head>
+  <body>
+    <!-- Generated by scripts/build-blog.mjs. Do not edit directly. -->
+    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">Skip to content</a>
+    <main id="main-content" class="site-shell">
+
+
+      <header class="topbar reveal" data-reveal>
+        <a class="brand brand-link brand-with-mark" href="/">
+          <img
+            class="brand-mark"
+            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
+            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
+            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
+            alt="Aroido"
+            width="140"
+            height="56"
+            decoding="async"
+          />
+        </a>
+        <nav class="main-nav" aria-label="Main navigation" data-i18n-aria-label="aria_main_nav">
+          <a href="/" data-i18n="nav_home">Home</a>
+          <a href="/projects/" data-i18n="nav_projects">Products</a>
+          <a href="/blog/" data-i18n="nav_blog" aria-current="page">Blog</a>
+          <a href="/team/" data-i18n="nav_team">Team</a>
+          <a href="/contact/" data-i18n="nav_contact">Contact</a>
+        </nav>
+        <div class="header-controls">
+
+          <nav class="lang-switch" aria-label="Language switch" data-i18n-aria-label="aria_language_switch">
+            <a class="lang-btn" href="/blog/server-judged-party-game-without-lag/" data-lang="en" hreflang="en" lang="en-US" aria-current="true" aria-pressed="true">EN</a>
+            <a class="lang-btn" href="/ko/blog/server-judged-party-game-without-lag/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
+            <a class="lang-btn" href="/ja/blog/server-judged-party-game-without-lag/" data-lang="ja" hreflang="ja" lang="ja-JP">JA</a>
+            <a class="lang-btn" href="/zh-hans/blog/server-judged-party-game-without-lag/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+          </nav>
+          <div class="theme-switch" role="group" aria-label="Theme switch" data-i18n-aria-label="aria_theme_switch">
+            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">Auto</button>
+            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">Light</button>
+            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">Dark</button>
+          </div>
+        </div>
+      </header>
+      <article class="article-shell">
+        <section class="article-hero reveal" data-reveal>
+          <p class="kicker" data-i18n="blog_post_label">Blog post</p>
+          <a class="inline-link article-back-link" href="/blog/" data-i18n="blog_back_to_blog">Back to blog</a>
+          <h1>Letting the Server Judge a Phone Party Game Without Making It Feel Slow</h1>
+          <p class="article-excerpt">In Kkochi Pocha, friends race to build skewers on their phones. The server decides every score, yet each swipe lands instantly. Here is how the client and server split that work.</p>
+          <div class="article-meta">
+            <span>Nov 29, 2026</span>
+            <span>5 min read</span>
+            <span>893 words</span>
+          </div>
+          <ul class="tag-list" aria-label="Post tags"><li>kkochi-pocha</li><li>game-development</li><li>websockets</li></ul>
+        </section>
+
+        <div class="article-layout">
+          <section class="article-body">
+            <div class="article-prose">
+<p><a href="https://kkochi.aroido.com/" rel="noreferrer" target="_blank">Kkochi Pocha</a> is a real-time party game we built for phones. Two to eight friends join a room with one code, everyone gets the same order sheet, and the first person to skewer the ingredients in the right order wins the round. You play by swiping ingredients from four bowls toward a skewer, holding the grill to cook a piece, and rubbing left and right to add sauce.</p>
+<p>A race like this has two requirements that pull against each other. Every swipe has to feel instant, because a quarter-second delay is the difference between first and second place. The result also has to be trustworthy, because the whole point is beating your friends. If each phone decided its own score, the fastest player would simply be whoever edited their client.</p>
+<p>We settled on one rule early and kept it: <strong>the server decides judgments, rankings, and scores. The screen shows the result first and then lines up with the server&#39;s answer.</strong></p>
+<h2>Quick takeaways</h2>
+<ul><li>The client applies every action immediately and sends it to the server with a sequence number.</li><li>The server is the only place where a serve is judged, ranked, and scored.</li><li>When the server acknowledges an action, the client only corrects itself once nothing else is in flight.</li><li>Round rules travel with the round, so both sides compute the same twists from the same code.</li></ul>
+<h2>What the phone does on its own</h2>
+<p>When you swipe an ingredient onto the skewer, the phone does not wait. It runs the same rule functions the server uses, updates the skewer you see, plays the sound, and only then sends the action over the WebSocket. Each action carries an increasing sequence number, and the client keeps a small set of sequence numbers that the server has not confirmed yet.</p>
+<p>This keeps the feel local. On a slow mobile connection the network round trip can be several hundred milliseconds, and nobody wants to watch a piece of chicken hang in the air for that long.</p>
+<h2>What only the server decides</h2>
+<p>The server receives the same actions and applies them to its own copy of each player&#39;s skewer. When a player pushes the skewer up to serve, the server is the one that compares it with the order, assigns first, second, or third place by serving order, and gives out points.</p>
+<p>A few rules only make sense when one authority owns them:</p>
+<ul><li>In the default mode, a wrong skewer is not revealed while you build it. You find out at the end of the round, after the server has judged the serve.</li><li>A round ends eight seconds after the first serve or when everyone has served. One clock has to decide that moment for all players.</li><li>Leaderboards rank players by average serving time per round, and a rejected or timed-out round counts as thirty seconds. Those numbers come from server timestamps only.</li></ul>
+<p>Practice mode is the exception that proves the rule. While you wait for friends, you can practice against a clearly labeled practice opponent. Those rounds never reach the server or the leaderboard, so the phone is allowed to run them entirely on its own.</p>
+<h2>Reconciling without flicker</h2>
+<p>The tricky part is what happens when the server&#39;s answer arrives. A naive client would replace its state with every acknowledgment. If you swiped three pieces quickly, the acknowledgment for the first piece would arrive while the second and third were still in flight, and the skewer on screen would briefly jump backward.</p>
+<p>Our client handles an acknowledgment in two steps. First it removes that sequence number from the pending set. Then, only if the pending set is empty, it compares the server&#39;s version of your skewer with its own. If they match, nothing happens. If they differ, the server&#39;s version wins and the screen redraws.</p>
+<p>In practice they almost always match, because both sides run the same rule code from a shared module. The correction path exists for the rare cases where they do not, such as a dropped message or an action that arrived after the round closed.</p>
+<h2>Shipping the rules with the round</h2>
+<p>Later rounds add twists. Bowls can reshuffle after every piece, the order sheet can fold away after a few seconds, and in harder modes a fickle customer changes one ingredient partway through. If the client had to ask the server about each twist, every one of them would cost a round trip.</p>
+<p>Instead, the server sends the full rule set for a round when the round starts. The client applies the twists the moment they trigger, and the server judges the serve with exactly the same rules. When we change a rule, we change the shared rule module and its tests together, so the two sides cannot drift apart without a failing test.</p>
+<h2>What we would tell another small team</h2>
+<p>You do not need a heavy netcode framework to get this right for a casual game. The pattern that worked for us is small:</p>
+<ol><li>Put rules in a module both client and server import.</li><li>Apply actions locally and tag them with a sequence number.</li><li>Let the server own every outcome that affects scores or rankings.</li><li>Correct the client only when nothing is pending.</li></ol>
+<p>That combination gave us a game that feels like it runs on your phone and still produces a leaderboard friends are willing to argue about.</p>
+            </div>
+
+          <nav class="article-nav" aria-label="Article navigation">
+            <a class="article-nav-card" href="/blog/shipping-a-browser-game-in-seven-languages/">
+                    <span class="mini-label" data-i18n="blog_article_nav_prev">Previous article</span>
+                    <strong>Shipping a Small Browser Game in Seven Languages Without Leaking Korean</strong>
+                  </a>
+            <a class="article-nav-card" href="/blog/why-teams-should-prune-unused-ai-components/">
+                    <span class="mini-label" data-i18n="blog_article_nav_next">Next article</span>
+                    <strong>Why Teams Should Prune Unused AI Components Before They Pollute Context</strong>
+                  </a>
+          </nav>
+          </section>
+
+          <aside class="article-aside">
+            <div class="article-aside-card">
+              <p class="section-eyebrow" data-i18n="blog_related_reads">Related reads</p>
+              <ul class="article-recent-list">
+                
+                      <li>
+                        <a href="/blog/shipping-a-browser-game-in-seven-languages/">Shipping a Small Browser Game in Seven Languages Without Leaking Korean</a>
+                        <span>Kkochi Pocha started as a Korean game and now runs in seven languages. A typed source catalog, one blunt test, and a few rules about links and fonts kept untranslated text out of other players&#39; screens.</span>
+                      </li>
+                      <li>
+                        <a href="/blog/fair-surprises-in-a-real-time-race/">Making a Surprise Fair in a Real-Time Race</a>
+                        <span>Kkochi Pocha has a fickle customer who changes an order partway through. Triggering that change on a timer felt unfair. Triggering it on each player&#39;s own progress fixed it.</span>
+                      </li>
+                      <li>
+                        <a href="/blog/counting-only-real-players/">Counting Only Real Players: Analytics Rules for a Small Multiplayer Game</a>
+                        <span>A small game is tempting to pad with bots and inflated counters. Here is how Kkochi Pocha keeps fake players out of its rankings and measures visits separately.</span>
+                      </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </main>
+    <script src="../../script.js"></script>
+  </body>
+</html>

@@ -4,13 +4,16 @@ import {paintPath, silhouette, townSvg, wearSvg} from './art.mjs';
 
 // Builds /hobocode/ (4 locales) as static HTML plus generated SVG art. --check compares instead of writing.
 const root = '../..', m = '/hobocode/media/';
-// Match the web storefront to the landing/browser language.
-const APP_STORE = {
-  en: 'https://apps.apple.com/us/app/id6820969894',
-  ko: 'https://apps.apple.com/kr/app/id6820969894',
-  ja: 'https://apps.apple.com/jp/app/id6820969894',
-  'zh-Hans': 'https://apps.apple.com/cn/app/id6820969894',
+// Match the web storefront to the landing/browser language. pt (provider ID) and ct let App Store
+// Connect's campaign report count downloads that came through these pages (2026-11-29).
+const STORE_PAGE = {
+  en: 'https://apps.apple.com/us/app/apple-store/id6820969894',
+  ko: 'https://apps.apple.com/kr/app/apple-store/id6820969894',
+  ja: 'https://apps.apple.com/jp/app/apple-store/id6820969894',
+  'zh-Hans': 'https://apps.apple.com/cn/app/apple-store/id6820969894',
 };
+const CAMPAIGN = ct => '?pt=128325300&ct=' + ct + '&mt=8';
+const APP_STORE = Object.fromEntries(Object.entries(STORE_PAGE).map(([lang, url]) => [lang, url + CAMPAIGN('hobocode_web')]));
 const VIEW = '20 170 380 400', PIN = [262, 236], ROUTE = 'M120 556L120 300L262 300L262 268';
 const files = new Map();
 const tilt = [-1, 0.8, -0.6, 1.1, -1.2, 0.5];
@@ -55,12 +58,14 @@ for (const c of Object.values(copy)) {
 }
 // /hobocode/get: one share link (QR, ads, profile). Sends phones to their store once the
 // store URLs exist; until then everyone lands on the landing page in their language.
-// Query strings (utm_*) are kept for the landing page.
-const STORE_URLS = {ios: APP_STORE, android: ''};
+// Query strings (utm_*) are kept for the landing page. A ct in the link (?ct=ig_bio) becomes the
+// App Store campaign; without one the download counts as hobocode_get.
+const STORE_URLS = {ios: STORE_PAGE, android: ''};
 files.set(root + '/hobocode/get/index.html', '<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hobocode</title><meta name="robots" content="noindex"><meta name="theme-color" content="#0e0e0e"><link rel="canonical" href="https://aroido.com/hobocode/"><link rel="icon" href="' + m + 'app-icon-web.png">' +
   '<script>(function(){var S=' + JSON.stringify(STORE_URLS) + ',u=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1),and=/Android/i.test(u),ls=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]),p="",lang="en";' +
   'for(var i=0;i<ls.length;i++){var l=String(ls[i]).toLowerCase();if(l.indexOf("ko")===0){p="/ko";lang="ko";break}if(l.indexOf("ja")===0){p="/ja";lang="ja";break}if(l.indexOf("zh")===0){p="/zh-hans";lang="zh-Hans";break}if(l.indexOf("en")===0)break}' +
-  'location.replace((ios&&S.ios[lang])||(and&&S.android)||(p+"/hobocode/"+location.search))})()</script>' +
+  'var c=(/[?&]ct=([A-Za-z0-9_]{1,40})(&|$)/.exec(location.search)||[])[1]||"hobocode_get";' +
+  'location.replace((ios&&S.ios[lang]+"?pt=128325300&ct="+c+"&mt=8")||(and&&S.android)||(p+"/hobocode/"+location.search))})()</script>' +
   '<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0e0e0e;color:#f2f2f2;font:15px/1.6 -apple-system,system-ui,sans-serif;text-align:center}img{width:64px;height:64px;background:#111;border:1px solid #2c2c2c;border-radius:8px;padding:10px}a{color:inherit}nav{display:flex;gap:18px;justify-content:center;margin-top:8px}nav a{min-height:44px;display:inline-flex;align-items:center}</style></head>' +
   '<body><main><img src="' + m + 'chalk-mark-web.webp" alt="" width="64" height="64"><h1 style="font-size:20px;margin:16px 0 4px"><a href="/hobocode/">hobo code</a></h1><nav aria-label="Language"><a href="/hobocode/" lang="en">EN</a><a href="/ko/hobocode/" lang="ko">한국어</a><a href="/ja/hobocode/" lang="ja">日本語</a><a href="/zh-hans/hobocode/" lang="zh-Hans">中文</a></nav></main></body></html>\n');
 files.set(root + '/hobocode/media/town.svg', townSvg(VIEW));

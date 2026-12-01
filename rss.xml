@@ -6,6 +6,55 @@
     <description>Product notes, release thinking, and operating decisions from Aroido.</description>
     <language>en-us</language>
     <item>
+      <title>What Our AI Agents Could Verify on a Map</title>
+      <link>https://aroido.com/blog/what-our-agents-could-verify-on-a-map/</link>
+      <guid>https://aroido.com/blog/what-our-agents-could-verify-on-a-map/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:56:56 GMT</pubDate>
+      <description>A Hobocode map test exposed large-text layout problems and showed us how to tell where an agent’s test evidence ends.</description>
+    </item>
+    <item>
+      <title>The Small Limits That Keep a Shared 40-Person Snow Park Tidy</title>
+      <link>https://aroido.com/blog/limits-that-keep-a-shared-snow-park-tidy/</link>
+      <guid>https://aroido.com/blog/limits-that-keep-a-shared-snow-park-tidy/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:30:00 GMT</pubDate>
+      <description>In Snow Village, up to forty people share one park, and everyone can build snowmen and hang ornaments. Without limits the park would fill with clutter in an hour. Here are the caps, timers, and melt rules we use.</description>
+    </item>
+    <item>
+      <title>Building Free Promotion Booths for Indie Apps Inside a Multiplayer Christmas Park</title>
+      <link>https://aroido.com/blog/honest-promotion-booths-in-a-multiplayer-park/</link>
+      <guid>https://aroido.com/blog/honest-promotion-booths-in-a-multiplayer-park/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+      <description>Snow Village is a shared winter park where visitors can browse booths for small apps and web services. We wanted promotion that makers could trust, so every booth is approved by hand and every click is a real one.</description>
+    </item>
+    <item>
+      <title>Making a Surprise Fair in a Real-Time Race</title>
+      <link>https://aroido.com/blog/fair-surprises-in-a-real-time-race/</link>
+      <guid>https://aroido.com/blog/fair-surprises-in-a-real-time-race/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:30:00 GMT</pubDate>
+      <description>Kkochi Pocha has a fickle customer who changes an order partway through. Triggering that change on a timer felt unfair. Triggering it on each player&#39;s own progress fixed it.</description>
+    </item>
+    <item>
+      <title>Counting Only Real Players: Analytics Rules for a Small Multiplayer Game</title>
+      <link>https://aroido.com/blog/counting-only-real-players/</link>
+      <guid>https://aroido.com/blog/counting-only-real-players/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 GMT</pubDate>
+      <description>A small game is tempting to pad with bots and inflated counters. Here is how Kkochi Pocha keeps fake players out of its rankings and measures visits separately.</description>
+    </item>
+    <item>
+      <title>Shipping a Small Browser Game in Seven Languages Without Leaking Korean</title>
+      <link>https://aroido.com/blog/shipping-a-browser-game-in-seven-languages/</link>
+      <guid>https://aroido.com/blog/shipping-a-browser-game-in-seven-languages/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:30:00 GMT</pubDate>
+      <description>Kkochi Pocha started as a Korean game and now runs in seven languages. A typed source catalog, one blunt test, and a few rules about links and fonts kept untranslated text out of other players&#39; screens.</description>
+    </item>
+    <item>
+      <title>Letting the Server Judge a Phone Party Game Without Making It Feel Slow</title>
+      <link>https://aroido.com/blog/server-judged-party-game-without-lag/</link>
+      <guid>https://aroido.com/blog/server-judged-party-game-without-lag/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
+      <description>In Kkochi Pocha, friends race to build skewers on their phones. The server decides every score, yet each swipe lands instantly. Here is how the client and server split that work.</description>
+    </item>
+    <item>
       <title>Why Teams Should Prune Unused AI Components Before They Pollute Context</title>
       <link>https://aroido.com/blog/why-teams-should-prune-unused-ai-components/</link>
       <guid>https://aroido.com/blog/why-teams-should-prune-unused-ai-components/</guid>

@@ -24,7 +24,7 @@ for (const route of paths) {
   assert(html.includes(`<link rel="canonical" href="https://aroido.com${route}">`), `Canonical: ${route}`);
   assert.equal((html.match(/<h1\b/g) || []).length, 1);
   assert(!/<meta[^>]+content="[^"]*noindex/i.test(html));
-  const storeUrl = `https://apps.apple.com/${storefronts[route]}/app/id6820969894`;
+  const storeUrl = `https://apps.apple.com/${storefronts[route]}/app/apple-store/id6820969894?pt=128325300&ct=hobocode_web&mt=8`;
   const storeLinks = [...html.matchAll(/<a\b[^>]*href="(https:\/\/apps\.apple\.com\/[^"]+)"/g)].map(m => m[1]);
   assert.deepEqual(storeLinks, [storeUrl, storeUrl], `Header and closing App Store links: ${route}`);
   assert(html.includes(`<a class="badge" href="${storeUrl}">`), `Semantic header download link: ${route}`);
@@ -36,7 +36,7 @@ for (const route of paths) {
 
 // Execute the generated share-page script with browser inputs, without making network requests.
 const redirectScript = read('hobocode/get/index.html').match(/<script>([\s\S]*?)<\/script>/)[1];
-const appStore = country => `https://apps.apple.com/${country}/app/id6820969894`;
+const appStore = (country, ct = 'hobocode_get') => `https://apps.apple.com/${country}/app/apple-store/id6820969894?pt=128325300&ct=${ct}&mt=8`;
 const redirectCases = [
   {ua: 'iPhone', languages: ['ko-KR', 'en-US'], expected: appStore('kr')},
   {ua: 'iPhone', languages: ['ja-JP'], expected: appStore('jp')},
@@ -49,12 +49,14 @@ const redirectCases = [
   {ua: 'Android', languages: ['ja-JP'], expected: '/ja/hobocode/?utm_source=test'},
   {ua: 'Macintosh', touch: 0, languages: ['ko-KR'], expected: '/ko/hobocode/?utm_source=test'},
   {ua: 'desktop', languages: ['fr-FR'], expected: '/hobocode/?utm_source=test'},
+  {ua: 'iPhone', languages: ['ko-KR'], search: '?ct=ig_bio&utm_source=test', expected: appStore('kr', 'ig_bio')},
+  {ua: 'iPhone', languages: ['ko-KR'], search: '?ct=bad%22value', expected: appStore('kr')},
 ];
 for (const test of redirectCases) {
   const destinations = [];
   runInNewContext(redirectScript, {
     navigator: {userAgent: test.ua, maxTouchPoints: test.touch || 0, languages: test.languages, language: test.language || ''},
-    location: {search: '?utm_source=test', replace: url => destinations.push(url)},
+    location: {search: test.search || '?utm_source=test', replace: url => destinations.push(url)},
   });
   assert.deepEqual(destinations, [test.expected], `Shared App Store routing: ${JSON.stringify(test)}`);
 }

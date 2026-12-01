@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-Hans" data-static-meta="true" data-locale="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shipping a Small Browser Game in Seven Languages Without Leaking Korean | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="Kkochi Pocha started as a Korean game and now runs in seven languages. A typed source catalog, one blunt test, and a few rules about links and fonts kept untranslated text out of other players&#39; screens." />
+    <link rel="canonical" href="https://aroido.com/zh-hans/blog/shipping-a-browser-game-in-seven-languages/" />
+    <link rel="alternate" hreflang="en" href="https://aroido.com/blog/shipping-a-browser-game-in-seven-languages/" />
+    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/shipping-a-browser-game-in-seven-languages/" />
+    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/shipping-a-browser-game-in-seven-languages/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/shipping-a-browser-game-in-seven-languages/" />
+    <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/shipping-a-browser-game-in-seven-languages/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aroido" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="Shipping a Small Browser Game in Seven Languages Without Leaking Korean | Aroido Blog" />
+    <meta property="og:description" content="Kkochi Pocha started as a Korean game and now runs in seven languages. A typed source catalog, one blunt test, and a few rules about links and fonts kept untranslated text out of other players&#39; screens." />
+    <meta property="og:url" content="https://aroido.com/zh-hans/blog/shipping-a-browser-game-in-seven-languages/" />
+    <meta property="og:image" content="https://aroido.com/assets/kkochi-pocha/og-en.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Shipping a Small Browser Game in Seven Languages Without Leaking Korean | Aroido Blog" />
+    <meta name="twitter:description" content="Kkochi Pocha started as a Korean game and now runs in seven languages. A typed source catalog, one blunt test, and a few rules about links and fonts kept untranslated text out of other players&#39; screens." />
+    <meta name="twitter:image" content="https://aroido.com/assets/kkochi-pocha/og-en.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Shipping a Small Browser Game in Seven Languages Without Leaking Korean",
+  "description": "Kkochi Pocha started as a Korean game and now runs in seven languages. A typed source catalog, one blunt test, and a few rules about links and fonts kept untranslated text out of other players' screens.",
+  "datePublished": "2026-11-29T08:30:00.000Z",
+  "dateModified": "2026-11-29T09:20:00.000Z",
+  "inLanguage": "zh-Hans",
+  "mainEntityOfPage": "https://aroido.com/zh-hans/blog/shipping-a-browser-game-in-seven-languages/",
+  "url": "https://aroido.com/zh-hans/blog/shipping-a-browser-game-in-seven-languages/",
+  "keywords": [
+    "kkochi-pocha",
+    "i18n",
+    "game-development"
+  ],
+  "image": [
+    "https://aroido.com/assets/kkochi-pocha/og-en.png"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "url": "https://aroido.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-app-icon-dark-512.png"
+    }
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap"
+    />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      window.gtag = window.gtag || gtag;
+      gtag("js", new Date());
+      gtag("config", "G-WWH8VEQSRM");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../../../styles.css" />
+  </head>
+  <body>
+    <!-- Generated by scripts/build-blog.mjs. Do not edit directly. -->
+    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">跳至内容</a>
+    <main id="main-content" class="site-shell">
+
+
+      <header class="topbar reveal" data-reveal>
+        <a class="brand brand-link brand-with-mark" href="/zh-hans/">
+          <img
+            class="brand-mark"
+            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
+            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
+            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
+            alt="Aroido"
+            width="140"
+            height="56"
+            decoding="async"
+          />
+        </a>
+        <nav class="main-nav" aria-label="Main navigation" data-i18n-aria-label="aria_main_nav">
+          <a href="/zh-hans/" data-i18n="nav_home">家</a>
+          <a href="/zh-hans/projects/" data-i18n="nav_projects">产品</a>
+          <a href="/zh-hans/blog/" data-i18n="nav_blog" aria-current="page">博客</a>
+          <a href="/zh-hans/team/" data-i18n="nav_team">团队</a>
+          <a href="/zh-hans/contact/" data-i18n="nav_contact">接触</a>
+        </nav>
+        <div class="header-controls">
+
+          <nav class="lang-switch" aria-label="语言切换" data-i18n-aria-label="aria_language_switch">
+            <a class="lang-btn" href="/blog/shipping-a-browser-game-in-seven-languages/" data-lang="en" hreflang="en" lang="en-US">EN</a>
+            <a class="lang-btn" href="/ko/blog/shipping-a-browser-game-in-seven-languages/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
+            <a class="lang-btn" href="/ja/blog/shipping-a-browser-game-in-seven-languages/" data-lang="ja" hreflang="ja" lang="ja-JP">JA</a>
+            <a class="lang-btn" href="/zh-hans/blog/shipping-a-browser-game-in-seven-languages/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans" aria-current="true" aria-pressed="true">中文</a>
+          </nav>
+          <div class="theme-switch" role="group" aria-label="Theme switch" data-i18n-aria-label="aria_theme_switch">
+            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">汽车</button>
+            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">光</button>
+            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">黑暗的</button>
+          </div>
+        </div>
+      </header>
+      <article class="article-shell">
+        <section class="article-hero reveal" data-reveal>
+          <p class="kicker" data-i18n="blog_post_label">博客文章</p>
+          <a class="inline-link article-back-link" href="/zh-hans/blog/" data-i18n="blog_back_to_blog">返回博客</a>
+          <h1>Shipping a Small Browser Game in Seven Languages Without Leaking Korean</h1>
+          <p class="article-excerpt">Kkochi Pocha started as a Korean game and now runs in seven languages. A typed source catalog, one blunt test, and a few rules about links and fonts kept untranslated text out of other players&#39; screens.</p>
+          <div class="article-meta">
+            <span>2026年11月29日</span>
+            <span>4 最小读取值</span>
+            <span>878 字</span>
+          </div>
+          <ul class="tag-list" aria-label="Post tags"><li>kkochi-pocha</li><li>i18n</li><li>game-development</li></ul>
+        </section>
+
+        <div class="article-layout">
+          <section class="article-body">
+            <div class="article-prose">
+<p><a href="https://kkochi.aroido.com/" rel="noreferrer" target="_blank">Kkochi Pocha</a> began as a Korean party game. Players soon arrived from other countries through shared links, so we translated it. It now supports Korean, English, Japanese, Simplified Chinese, Traditional Chinese, Indonesian, and Brazilian Portuguese.</p>
+<p>Translating the first time was the easy part. The hard part was keeping it translated while we kept shipping features almost every day. A single hardcoded Korean string in a new button is invisible to a Korean developer and confusing to everyone else. These are the rules that kept that from happening.</p>
+<h2>Quick takeaways</h2>
+<ul><li>Korean is the single source catalog, and every other catalog is typed from it.</li><li>A test fails the build if any screen code contains Korean outside the catalogs.</li><li>Sentences with variables are whole functions, so each language controls its own word order.</li><li>The server sends reason codes and never sends display text.</li><li>Language choice, link previews, and fonts each follow one written rule.</li></ul>
+<h2>One source catalog, typed</h2>
+<p>All screen text lives in a Korean catalog. Each other language has a catalog with the same keys, and its type is derived from the Korean one. If someone adds a key in Korean and forgets Japanese, or changes the variables a message takes, the type check fails before anything ships.</p>
+<p>Messages that include values are written as whole-sentence functions. Instead of gluing &quot;Round&quot;, a number, and &quot;start&quot; together, each language gets a function that receives the number and returns a complete sentence. Korean particles, Japanese word order, and English plurals stay inside that function, where a translator can see the whole sentence.</p>
+<p>A second catalog test checks that these functions are safe to render. Values must not contain characters such as angle brackets or ampersands, so a translated sentence can never inject markup into the page.</p>
+<h2>A blunt test for hardcoded text</h2>
+<p>Types only protect text that goes through the catalog. The common failure is text that never enters it. A developer writes a quick label directly in screen code, it looks fine in Korean, and it ships.</p>
+<p>So we added a test that reads every screen source file outside the catalog folder, strips comments, and fails if any line still contains Hangul. Korean comments are allowed, and Korean text in code is not. The failure message tells you which file and line to move into the catalog.</p>
+<p>It is a crude check, and it has caught real mistakes more often than any review.</p>
+<h2>Keep display text off the server</h2>
+<p>The server never sends a sentence to a player. When something goes wrong, it sends a reason code from a fixed list, and the client turns that code into a message in the player&#39;s language. Even the default name the server assigns to a new guest is shown in the viewer&#39;s language on their own screen.</p>
+<p>Numbers, sales totals, and dates go through the browser&#39;s built-in Intl formatting in one shared module, so a Brazilian player sees Brazilian number formatting without any special cases in game code.</p>
+<h2>Which language opens</h2>
+<p>The game picks a language in this order: a <code>lang</code> parameter in the address, then a language the player chose before, then the browser language. If none of those is supported, it opens in English. Chinese browser codes are mapped carefully, so <code>zh-TW</code>, <code>zh-HK</code>, and <code>zh-Hant</code> open Traditional Chinese while <code>zh-CN</code>, <code>zh-SG</code>, and <code>zh-Hans</code> open Simplified Chinese.</p>
+<p>Only a choice made in the game&#39;s own language menu is saved on the device. A <code>lang</code> parameter in a link applies to that tab only. Without that rule, one shared link could quietly change someone&#39;s language for every future visit.</p>
+<h2>Link previews are their own problem</h2>
+<p>Most of our players arrive through a link in a chat app or social feed, and the preview card is the first thing they see. Preview crawlers usually do not say which language the reader speaks.</p>
+<p>We handle this with a separate <code>hl</code> parameter. Promotional links carry <code>hl</code>, which sets only the preview language and does not change the game language. Links without <code>hl</code> or <code>lang</code> get a Korean preview, because that is where most shares still come from. Each language also has its own preview image.</p>
+<h2>Fonts are part of the translation</h2>
+<p>A rounded, playful display font sets the mood of a casual game, and one font cannot cover every script well. Fonts are chosen in one place per language. Korean, English, Indonesian, and Portuguese share one display face, Japanese uses another, and Simplified and Traditional Chinese each get a face designed for their characters. The result images players share after a game use the same settings, so a Japanese player&#39;s share card looks Japanese.</p>
+<h2>Checking the real screens</h2>
+<p>Our end-to-end tests run full games on simulated phone screens, and one pass renders the game in other languages. It looks for leftover Korean, text that overflows its container, and missing fonts. Overflow is the most common real bug, because a two-character Korean label can become a twelve-character Portuguese one.</p>
+<h2>What this cost</h2>
+<p>The rules add a small amount of friction to every feature. Each new message needs seven entries, and one long translation can still break a layout. In exchange, we can ship daily without asking someone to click through seven languages by hand, and players in Jakarta or São Paulo see a game that was made for them.</p>
+            </div>
+
+          <nav class="article-nav" aria-label="Article navigation">
+            <a class="article-nav-card" href="/zh-hans/blog/counting-only-real-players/">
+                    <span class="mini-label" data-i18n="blog_article_nav_prev">上一篇文章</span>
+                    <strong>Counting Only Real Players: Analytics Rules for a Small Multiplayer Game</strong>
+                  </a>
+            <a class="article-nav-card" href="/zh-hans/blog/server-judged-party-game-without-lag/">
+                    <span class="mini-label" data-i18n="blog_article_nav_next">下一篇</span>
+                    <strong>Letting the Server Judge a Phone Party Game Without Making It Feel Slow</strong>
+                  </a>
+          </nav>
+          </section>
+
+          <aside class="article-aside">
+            <div class="article-aside-card">
+              <p class="section-eyebrow" data-i18n="blog_related_reads">相关阅读</p>
+              <ul class="article-recent-list">
+                
+                      <li>
+                        <a href="/zh-hans/blog/server-judged-party-game-without-lag/">Letting the Server Judge a Phone Party Game Without Making It Feel Slow</a>
+                        <span>In Kkochi Pocha, friends race to build skewers on their phones. The server decides every score, yet each swipe lands instantly. Here is how the client and server split that work.</span>
+                      </li>
+                      <li>
+                        <a href="/zh-hans/blog/fair-surprises-in-a-real-time-race/">Making a Surprise Fair in a Real-Time Race</a>
+                        <span>Kkochi Pocha has a fickle customer who changes an order partway through. Triggering that change on a timer felt unfair. Triggering it on each player&#39;s own progress fixed it.</span>
+                      </li>
+                      <li>
+                        <a href="/zh-hans/blog/counting-only-real-players/">Counting Only Real Players: Analytics Rules for a Small Multiplayer Game</a>
+                        <span>A small game is tempting to pad with bots and inflated counters. Here is how Kkochi Pocha keeps fake players out of its rankings and measures visits separately.</span>
+                      </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </main>
+    <script src="../../../script.js"></script>
+  </body>
+</html>
