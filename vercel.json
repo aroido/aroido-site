@@ -1,1 +1,35 @@
-{"headers":[{"source":"/.well-known/apple-app-site-association","headers":[{"key":"Content-Type","value":"application/json"}]}]}
+{
+  "headers": [
+    {
+      "source": "/.well-known/apple-app-site-association",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/join",
+      "has": [
+        {
+          "type": "host",
+          "value": "photoarrival.aroido.com"
+        }
+      ],
+      "destination": "/arrival/join/index.html"
+    },
+    {
+      "source": "/join/",
+      "has": [
+        {
+          "type": "host",
+          "value": "photoarrival.aroido.com"
+        }
+      ],
+      "destination": "/arrival/join/index.html"
+    }
+  ]
+}
