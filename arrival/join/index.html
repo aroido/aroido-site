@@ -32,15 +32,25 @@
     .install p, .error { color: #c8c0b2; font-size: 14px; line-height: 1.7; word-break: keep-all; }
     .install a { color: #f7f4ec; text-underline-offset: 4px; font-size: 14px; }
     [hidden] { display: none !important; }
+    .copy { width: 100%; margin-top: 12px; padding: 15px; border: 1px solid #383733; border-radius: 9px; background: transparent; color: #f7f4ec; font: inherit; font-weight: 700; cursor: pointer; }
+    .copy:focus-visible { outline: 3px solid #d9b982; outline-offset: 4px; }
+    .hint { color: #c8c0b2; font-size: 14px; line-height: 1.7; word-break: keep-all; margin: 14px 0 0; }
   </style>
 </head>
 <body>
   <main>
     <p class="brand">사진도착</p>
     <img class="photo" src="/arrival/join/family.jpg" width="1000" height="720" alt="가족이 함께 걷는 모습">
-    <h1>사진도착에<br>초대받았어요</h1>
-    <p class="intro">가족이 보낸 사진이 내 화면에 바로 도착해요.</p>
+    <h1 id="title">사진도착에<br>초대받았어요</h1>
+    <p class="intro" id="intro">가족이 보낸 사진이 내 화면에 바로 도착해요.</p>
     <a class="button" id="open-app" hidden>사진도착에서 열기</a>
+    <section id="request-invite" hidden>
+      <a class="button" id="open-request-app">앱에서 열기</a>
+      <button class="copy" id="copy-invite" type="button">초대 복사</button>
+      <p class="hint" id="copy-done" role="status" hidden>복사했어요</p>
+      <p class="hint">앱이 없으면 설치한 뒤 이 링크를 다시 누르거나, 앱 첫 화면의 '초대 붙여넣기'를 눌러 주세요.</p>
+      <p class="hint">앱이 열렸는데 초대를 읽지 못하면 사진도착을 최신 버전으로 업데이트해 주세요.</p>
+    </section>
     <p class="error" id="invalid-link" hidden>링크가 올바르지 않아요. 보낸 사람에게 다시 받아 주세요</p>
     <section class="install" aria-labelledby="install-title">
       <h2 id="install-title">아직 앱이 없으신가요?</h2>
@@ -51,7 +61,26 @@
   </main>
   <script>
     const hash = window.location.hash;
-    if (hash.length > 1) {
+    const requestInvite = /^#i\.([A-Za-z0-9_-]{22})$/.exec(hash);
+    if (requestInvite) {
+      const appLink = 'photoarrival://join' + hash;
+      document.title = '사진도착 가족 초대';
+      document.getElementById('title').textContent = '사진도착 가족 초대';
+      document.getElementById('intro').textContent = '앱에서 열어 참여를 요청해 주세요. 보낸 사람이 수락하면 함께 사진을 봐요.';
+      document.getElementById('open-request-app').href = appLink;
+      document.getElementById('request-invite').hidden = false;
+      document.getElementById('copy-invite').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(window.location.href);
+          document.getElementById('copy-done').hidden = false;
+        } catch {
+          window.prompt('이 초대 링크를 복사해 주세요', window.location.href);
+        }
+      });
+      if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+        window.location.href = appLink;
+      }
+    } else if (hash.length > 1 && !hash.startsWith('#i.')) {
       const openApp = document.getElementById('open-app');
       openApp.href = 'photoarrival://join' + hash;
       openApp.hidden = false;
