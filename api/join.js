@@ -7,8 +7,10 @@ function escapeHTML(value) {
 }
 function render(requestURL) {
   const url = new URL(requestURL, 'https://photoarrival.aroido.com');
-  url.searchParams.delete('t');
   const name = Array.from((url.searchParams.get('n') || '').replace(/[\u0000-\u001f\u007f-\u009f]/g, '').trim()).slice(0, 8).join('');
+  // og:url에는 보낸 사람 이름만 남긴다. Vercel rewrite가 붙이는 host나 앱 열기 재시도 표시(t)는 뺀다.
+  url.search = '';
+  if (name) url.searchParams.set('n', name);
   const title = name ? `${name}님이 사진도착에 초대했어요` : '사진도착 초대가 왔어요';
   return template.replaceAll('{{TITLE}}', escapeHTML(title)).replaceAll('{{URL}}', escapeHTML(url.href));
 }
