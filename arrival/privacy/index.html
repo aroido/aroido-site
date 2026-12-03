@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="사진도착이 사진, 알림, 기기 정보를 어떻게 다루는지 설명합니다.">
+  <link rel="canonical" href="https://aroido.com/arrival/privacy/">
+  <title>사진도착 개인정보 처리방침</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #111110; color: #f7f4ec; font-family: -apple-system, BlinkMacSystemFont, sans-serif; -webkit-font-smoothing: antialiased; }
+    main { width: min(100% - 40px, 680px); margin: 0 auto; padding: 28px 0 64px; }
+    .brand { color: #c8c0b2; font-size: 14px; font-weight: 600; letter-spacing: .04em; margin: 0 0 20px; }
+    h1 { font-size: clamp(27px, 7vw, 34px); line-height: 1.3; letter-spacing: -.04em; margin: 12px 0 12px; }
+    h2 { font-size: 18px; margin: 36px 0 10px; }
+    p, li, td, th { color: #d8d1c4; line-height: 1.75; word-break: keep-all; }
+    .meta { color: #a9a294; font-size: 14px; margin: 0 0 4px; }
+    ul { padding-left: 20px; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+    th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-top: 1px solid #383733; }
+    th { color: #f7f4ec; font-weight: 600; width: 38%; }
+    a { color: #f7f4ec; text-underline-offset: 4px; }
+    a:focus-visible { outline: 3px solid #d9b982; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="brand">사진도착</p>
+    <h1>개인정보 처리방침</h1>
+    <p class="meta">시행일: 2026년 12월 3일</p>
+    <p class="meta">운영자·개인정보 보호책임자: 송희섭 (<a href="mailto:admin@aroido.com?subject=%EC%82%AC%EC%A7%84%EB%8F%84%EC%B0%A9%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4">admin@aroido.com</a>)</p>
+
+    <p>사진도착은 가족이 보낸 사진을 받는 사람의 화면과 위젯에 바로 띄워 주는 앱입니다. 사진, 영상, 댓글, 닉네임은 가족의 iCloud에 저장되고 운영자 서버에는 올라가지 않습니다. 운영자 서버는 알림을 보내는 데 필요한 기기 정보만 다룹니다.</p>
+
+    <h2>iCloud에 저장되는 정보</h2>
+    <p>보낸 사진·영상·라이브 포토, 댓글, 하트, 닉네임, 가족 공간 설정은 가족 공간을 만든 사람의 iCloud(CloudKit)에 저장되고, iCloud 공유로 들어온 가족만 읽고 씁니다. 이 정보에는 Apple의 iCloud 약관과 개인정보 처리방침이 적용되며 운영자는 내용을 볼 수 없습니다.</p>
+    <p>앱에서 사진을 지우거나 가족 공간을 나가거나 닫으면 해당 정보가 iCloud에서 지워지거나 더는 보이지 않습니다. iPhone 설정의 Apple 계정 &gt; iCloud &gt; 저장 공간 관리에서 사진도착 데이터를 지울 수도 있습니다.</p>
+
+    <h2>알림 서버가 다루는 정보</h2>
+    <p>가족에게 알림을 보내려고 Cloudflare에서 운영하는 알림 서버에 아래 정보를 저장합니다.</p>
+    <table>
+      <tr><th>알림 기기 토큰</th><td>Apple이 발급한 값으로, 알림을 받을 기기를 정합니다.</td></tr>
+      <tr><th>가족 공간 값, 멤버 값</th><td>가족 공간의 알림 키와 iCloud 사용자 ID를 SHA-256으로 바꾼 값입니다. 같은 가족 중 보낸 사람을 뺀 기기에만 알림을 보내는 데 씁니다. 운영자는 이 값으로 실제 Apple 계정을 알 수 없습니다.</td></tr>
+      <tr><th>기기 키 해시</th><td>등록을 바꾸거나 지우는 요청이 같은 기기에서 왔는지 확인합니다.</td></tr>
+      <tr><th>기기 종류, 알림 설정</th><td>iPhone·iPad인지 Mac인지, 사진 알림과 댓글 알림을 켰는지, 차단한 멤버의 값입니다.</td></tr>
+      <tr><th>마지막 등록 시각</th><td>오래 쓰지 않은 기기를 정리하는 데 씁니다.</td></tr>
+      <tr><th>요청 수 기록</th><td>가족 공간과 접속 IP 주소마다 10분 동안의 요청 수입니다. 남용을 막는 데만 씁니다.</td></tr>
+    </table>
+    <p>사진이나 댓글을 보내면 보낸 사람 닉네임과 사진·댓글의 식별 번호가 알림 서버를 거쳐 Apple 푸시 알림 서비스(APNs)로 전달됩니다. 알림 서버는 이 내용을 저장하지 않습니다. 사진 자체는 알림 서버로 가지 않고, 받는 기기가 iCloud에서 직접 받아 알림에 붙입니다.</p>
+    <ul>
+      <li>앱은 사흘마다 기기 정보를 새로 등록합니다. 60일 동안 새로 등록하지 않은 기기는 매일 정리할 때 지웁니다.</li>
+      <li>Apple이 더는 쓸 수 없다고 알린 토큰과 가족 공간에서 나간 기기의 정보는 바로 지웁니다.</li>
+      <li>요청 수 기록(IP 주소 포함)은 하루 안에 지웁니다.</li>
+    </ul>
+
+    <h2>사진 보관함 접근</h2>
+    <p>사진 앱에서 공유한 라이브 포토를 움직이는 그대로 보내려고 보관함에서 같은 사진을 찾고, 받은 사진을 사진 앱에 저장할 때 보관함에 추가합니다. 보관함은 기기 안에서만 다루며, 직접 고른 사진만 가족 공간에 올라갑니다.</p>
+
+    <h2>하지 않는 것</h2>
+    <p>광고, 분석 도구, 앱 간 추적을 쓰지 않고 위치 정보를 수집하지 않습니다. 개인정보를 판매하거나 제3자에게 제공하지 않습니다.</p>
+
+    <h2>처리를 맡기는 곳과 국외 이전</h2>
+    <ul>
+      <li>Apple Inc.(미국): iCloud 저장, 푸시 알림 전달, TestFlight 충돌 보고(사용자가 동의해 보낸 경우)</li>
+      <li>Cloudflare, Inc.(미국): 알림 서버 운영. 위 알림 서버 정보가 앱을 쓰는 동안 네트워크로 전송되어 Cloudflare 데이터센터에 저장되며, 보관 기간은 위와 같습니다.</li>
+    </ul>
+
+    <h2>권리와 문의</h2>
+    <p>개인정보 열람, 정정, 삭제, 처리 정지는 <a href="mailto:admin@aroido.com?subject=%EC%82%AC%EC%A7%84%EB%8F%84%EC%B0%A9%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4">admin@aroido.com</a>으로 요청해 주세요. 앱에서 가족 공간을 나가면 그 기기의 알림 서버 정보가 지워집니다. 만 14세 미만 아동은 보호자가 함께 설치하고 설정해 주세요.</p>
+    <p>이 방침이 바뀌면 이 페이지와 시행일을 고칩니다.</p>
+  </main>
+</body>
+</html>
