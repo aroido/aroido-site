@@ -19,7 +19,7 @@
           "value": "photoarrival.aroido.com"
         }
       ],
-      "destination": "/arrival/join/index.html"
+      "destination": "/api/join"
     },
     {
       "source": "/join/",
@@ -29,7 +29,20 @@
           "value": "photoarrival.aroido.com"
         }
       ],
-      "destination": "/arrival/join/index.html"
+      "destination": "/api/join"
+    },
+    {
+      "source": "/arrival/join",
+      "destination": "/api/join"
+    },
+    {
+      "source": "/arrival/join/",
+      "destination": "/api/join"
     }
-  ]
+  ],
+  "functions": {
+    "api/join.js": {
+      "includeFiles": "api/join-template.html"
+    }
+  }
 }
