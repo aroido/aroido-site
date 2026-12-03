@@ -28,18 +28,21 @@
  if(name){$('title').textContent = name+'님이 초대했어요';$('intro').textContent = '앱에서 함께 보기를 요청하면 '+name+'님이 수락해요';}
  if(!valid){$('invalid').textContent = '링크가 올바르지 않아요. '+(name ? name+'님' : '보낸 사람')+'에게 다시 받아 주세요';$('invalid').hidden=false;return;}
  const apple = /iPhone|iPad|iPod|Macintosh|Mac OS X/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
- if(!apple){$('unsupported').hidden=false;}else{$('initial').hidden=false;}
+ if(!apple){$('unsupported').hidden=false;}else if(new URLSearchParams(location.search).get('t') === '1'){showInstall();}else{$('initial').hidden=false;}
  function showInstall(){$('initial').hidden=true;$('install').hidden=false;}
  function openApp(){
-   const external = 'https://aroido.com/arrival/join'+location.search+hash;
-   const target = /KAKAOTALK/i.test(navigator.userAgent) ? 'kakaotalk://web/openExternal?url='+encodeURIComponent(external) : external;
+   const external = new URL(location.hostname === 'aroido.com' ? 'https://photoarrival.aroido.com/join' : 'https://aroido.com/arrival/join');
+   external.search = location.search;
+   external.searchParams.set('t', '1');
+   external.hash = hash;
+   const target = /KAKAOTALK/i.test(navigator.userAgent) ? 'kakaotalk://web/openExternal?url='+encodeURIComponent(external.href) : external.href;
    location.href=target;
    setTimeout(()=>{if(document.visibilityState==='visible')showInstall();},1500);
  }
  $('open').addEventListener('click',openApp);
  $('retry').addEventListener('click',()=>{location.href='photoarrival://join'+hash;setTimeout(()=>{if(document.visibilityState==='visible')showInstall();},1500);});
  $('no-app').addEventListener('click',showInstall);
- async function copy(){try{await navigator.clipboard.writeText(location.href);return true;}catch(e){prompt('이 초대 링크를 복사해 주세요',location.href);return false;}}
+ async function copy(){const url = new URL(location.href);url.searchParams.delete('t');try{await navigator.clipboard.writeText(url.href);return true;}catch(e){prompt('이 초대 링크를 복사해 주세요',url.href);return false;}}
  $('copy').addEventListener('click',async()=>{if(await copy()){ $('toast').textContent='초대 링크를 복사했어요';$('toast').hidden=false;setTimeout(()=>$('toast').hidden=true,3000);}});
  $('testflight').addEventListener('click',async()=>{await copy();$('toast').hidden=false;setTimeout(()=>{location.href='https://apps.apple.com/app/testflight/id899247664';},1200);});
 })();

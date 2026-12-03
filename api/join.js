@@ -7,6 +7,7 @@ function escapeHTML(value) {
 }
 function render(requestURL) {
   const url = new URL(requestURL, 'https://photoarrival.aroido.com');
+  url.searchParams.delete('t');
   const name = Array.from((url.searchParams.get('n') || '').replace(/[\u0000-\u001f\u007f-\u009f]/g, '').trim()).slice(0, 8).join('');
   const title = name ? `${name}님이 사진도착에 초대했어요` : '사진도착 초대가 왔어요';
   return template.replaceAll('{{TITLE}}', escapeHTML(title)).replaceAll('{{URL}}', escapeHTML(url.href));
