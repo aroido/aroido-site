@@ -5,45 +5,113 @@
 <meta name="description" content="눌러서 함께 보기를 요청해 주세요">
 <meta property="og:type" content="website"><meta property="og:url" content="{{URL}}">
 <meta property="og:title" content="{{TITLE}}"><meta property="og:description" content="눌러서 함께 보기를 요청해 주세요">
-<meta property="og:image" content="https://aroido.com/arrival/join/og-v2.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{TITLE}}"><meta name="twitter:description" content="눌러서 함께 보기를 요청해 주세요"><meta name="twitter:image" content="https://aroido.com/arrival/join/og-v2.jpg">
+<meta property="og:image" content="https://aroido.com/arrival/join/og-v3.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{TITLE}}"><meta name="twitter:description" content="눌러서 함께 보기를 요청해 주세요"><meta name="twitter:image" content="https://aroido.com/arrival/join/og-v3.jpg">
 <title>{{TITLE}}</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#F3EEE4;color:#221F1B;font-family:Pretendard,-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased;word-break:keep-all}main{min-height:100svh;max-width:480px;margin:auto;padding:24px 24px 28px;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600}.brand img{width:36px;height:36px;border-radius:9px}.scene{position:relative;height:300px;max-width:350px;width:100%;margin:30px auto 0}.print{position:absolute;width:150px;padding:9px 9px 0;background:#FBF8F2;border-radius:6px;box-shadow:0 8px 24px rgba(92,60,30,.14),0 1px 2px rgba(92,60,30,.12)}.print img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}.print span{display:flex;align-items:center;height:34px;font-size:12px;font-weight:600;color:#5A5146}.back1{left:9%;top:35px;transform:rotate(-9deg)}.back2{right:9%;top:38px;transform:rotate(7deg)}.front{width:170px;left:50%;top:12px;transform:translateX(-50%) rotate(-3deg);animation:land .5s cubic-bezier(.22,1,.36,1) both}.front span:before{content:'';width:7px;height:7px;background:#C4532F;border-radius:50%;margin-right:6px}@keyframes land{from{opacity:0;transform:translate(-40%,-40px) rotate(-10deg)}to{opacity:1;transform:translateX(-50%) rotate(-3deg)}}@media(prefers-reduced-motion:reduce){.front{animation:none}}h1{font-size:30px;line-height:1.3;letter-spacing:-.4px;margin:0;font-weight:600}.intro{font-size:17px;line-height:26px;color:#6A6258;margin:10px 0 0}.actions{margin-top:auto;padding-top:32px}.button{display:block;width:100%;border:0;border-radius:12px;background:#221F1B;color:#F3EEE4;padding:17px;text-align:center;font:600 17px inherit;font-family:inherit;font-size:17px;text-decoration:none;cursor:pointer}.minor{display:block;margin:8px auto 0;padding:12px;border:0;background:none;color:#6A6258;font:500 15px inherit;font-family:inherit;font-size:15px;cursor:pointer}.steps{display:flex;gap:8px;margin:22px 0}.step{flex:1;background:#E8E1D5;border-radius:12px;padding:12px 8px;font-size:13px;line-height:1.5;text-align:center}.step b{display:block;font-size:17px;margin-bottom:5px}.note,.error{font-size:14px;line-height:1.6;color:#6A6258}.toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);width:max-content;max-width:90%;padding:14px 18px;background:#221F1B;color:#fff;border-radius:12px;font-size:14px;text-align:center;z-index:3}.error{margin-top:24px}button:focus-visible,a:focus-visible{outline:3px solid #C4532F;outline-offset:3px}[hidden]{display:none!important}@media(max-height:700px){.scene{height:260px;margin-top:15px}.actions{padding-top:20px}}
+*{box-sizing:border-box}body{margin:0;background:#F3EEE4;color:#221F1B;font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased;word-break:keep-all}main{min-height:100svh;max-width:480px;margin:auto;padding:24px 24px 28px;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600}.brand img{width:36px;height:36px;border-radius:9px}.scene{position:relative;height:300px;max-width:350px;width:100%;margin:30px auto 0}.print{position:absolute;width:150px;padding:9px 9px 0;background:#FBF8F2;border-radius:6px;box-shadow:0 8px 24px rgba(92,60,30,.14),0 1px 2px rgba(92,60,30,.12)}.print img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}.print span{display:flex;align-items:center;height:34px;font-size:12px;font-weight:600;color:#5A5146}.back1{left:9%;top:35px;transform:rotate(-9deg)}.back2{right:9%;top:38px;transform:rotate(7deg)}.front{width:170px;left:50%;top:12px;transform:translateX(-50%) rotate(-3deg);animation:land .5s cubic-bezier(.22,1,.36,1) both}.front span:before{content:'';width:7px;height:7px;background:#C4532F;border-radius:50%;margin-right:6px}@keyframes land{from{opacity:0;transform:translate(-40%,-40px) rotate(-10deg)}to{opacity:1;transform:translateX(-50%) rotate(-3deg)}}@media(prefers-reduced-motion:reduce){.front{animation:none}}h1{font-size:30px;line-height:1.3;letter-spacing:-.4px;margin:0;font-weight:600}h2{font-size:22px;line-height:1.35;letter-spacing:-.3px;margin:0 0 14px;font-weight:600}.intro{font-size:17px;line-height:26px;color:#6A6258;margin:10px 0 0}.actions{margin-top:auto;padding-top:32px}.button{display:block;width:100%;border:0;border-radius:12px;background:#221F1B;color:#F3EEE4;padding:17px;text-align:center;font-family:inherit;font-weight:600;font-size:17px;line-height:1.2;text-decoration:none;cursor:pointer}.button.line{background:transparent;color:#221F1B;box-shadow:inset 0 0 0 1.5px rgba(34,31,27,.2)}.minor{display:block;width:max-content;max-width:100%;margin:8px auto 0;padding:12px;border:0;background:none;color:#6A6258;font-family:inherit;font-weight:500;font-size:15px;line-height:1.2;text-align:center;text-decoration:none;cursor:pointer}.steps{display:flex;gap:8px;margin:22px 0}.step{flex:1;background:#E8E1D5;border-radius:12px;padding:12px 8px;font-size:13px;line-height:1.5;text-align:center}.step b{display:block;font-size:17px;margin-bottom:5px}.note,.error{font-size:14px;line-height:1.6;color:#6A6258}.note{margin:12px 0 0}.toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);width:max-content;max-width:90%;padding:14px 18px;background:#221F1B;color:#fff;border-radius:12px;font-size:14px;line-height:1.5;text-align:center;z-index:3}.error{margin-top:24px}button:focus-visible,a:focus-visible{outline:3px solid #C4532F;outline-offset:3px}.installing .scene{zoom:.6;margin-top:30px}.installing .steps{margin:14px 0}[hidden]{display:none!important}@media(max-height:700px){.scene{height:260px;margin-top:15px}.actions{padding-top:20px}}
 </style></head><body><main>
 <div class="brand"><img src="/arrival/join/photos/icon.png" alt="">사진도착</div>
 <div class="scene" aria-hidden="true"><div class="print back1"><img src="/arrival/join/photos/f07-topdown-first-food.jpg" alt=""><span></span></div><div class="print back2"><img src="/arrival/join/photos/f03-park-walk-outdoor.jpg" alt=""><span></span></div><div class="print front"><img src="/arrival/join/photos/f01-portrait-window-morning.jpg" alt=""><span>방금 도착</span></div></div>
 <h1 id="title">사진도착에 초대받았어요</h1><p class="intro" id="intro">앱에서 함께 보기를 요청해 주세요</p>
-<div class="actions"><div id="initial" hidden><button class="button" id="open" type="button">사진도착에서 열기</button><button class="minor" id="no-app" type="button">앱이 없어요</button></div>
-<section id="install" hidden><h2>아직 앱이 없나 봐요</h2><div class="steps"><div class="step"><b>①</b>앱 받기</div><div class="step"><b>②</b>설치하고 열기</div><div class="step"><b>③</b>붙여넣기 한 번</div></div><button class="button" id="testflight" type="button">TestFlight에서 받기</button><p class="note">지금은 시험판이라 TestFlight 앱으로 설치해요. 초대받은 이메일에서 TestFlight 초대도 수락해 주세요.</p><button class="minor" id="retry" type="button">이미 설치했어요 · 열기</button></section>
+<div class="actions"><div id="initial" hidden><a class="button" id="open" href="#">사진도착에서 열기</a><button class="minor" id="no-app" type="button">앱이 없어요</button></div>
+<section id="install" hidden><h2 id="install-title">앱을 먼저 받아 주세요</h2><a class="button line" id="retry" href="#">이미 설치했어요 · 열기</a><div class="steps"><div class="step"><b>①</b>앱 받기</div><div class="step"><b>②</b>설치하고 열기</div><div class="step"><b>③</b>붙여넣기 한 번</div></div><a class="button" id="download" href="#"></a><p class="note" id="download-note"></p></section>
 <section id="unsupported" hidden><p>사진도착은 아이폰, 아이패드, Mac에서 써요</p><button class="button" id="copy" type="button">초대 복사</button></section>
-<p class="error" id="invalid" hidden></p><noscript><p class="error">초대 링크를 열려면 JavaScript를 켜 주세요.</p></noscript></div></main><div class="toast" id="toast" role="status" hidden>초대를 챙겨 뒀어요 · 설치한 뒤 앱을 열면 이어져요</div>
+<p class="error" id="invalid" hidden></p><noscript><p class="error">초대 링크를 열려면 JavaScript를 켜 주세요.</p></noscript></div></main><div class="toast" id="toast" role="status" hidden></div>
 <script>
 (() => {
+ // 앱을 받는 곳은 여기 한 곳에서 관리한다.
+ // 정식 출시 뒤에는 APP_STORE_URL을, 외부 테스트가 열리면 TESTFLIGHT_PUBLIC_URL(testflight.apple.com/join/…)을 채운다.
+ const APP_STORE_URL = '';
+ const TESTFLIGHT_PUBLIC_URL = '';
+ const TESTFLIGHT_APP_URL = 'https://apps.apple.com/app/testflight/id899247664';
+
  const hash = window.location.hash;
+ const query = new URLSearchParams(location.search);
  const requestInvite = /^#i\.([A-Za-z0-9_-]{22})$/.exec(hash);
  const valid = requestInvite || (hash.length > 1 && !hash.startsWith('#i.'));
- const name = Array.from((new URLSearchParams(location.search).get('n') || '').replace(/[\u0000-\u001f\u007f-\u009f]/g, '').trim()).slice(0,8).join('');
+ const name = Array.from((query.get('n') || '').replace(/[\u0000-\u001f\u007f-\u009f]/g, '').trim()).slice(0,8).join('');
+ const inviter = name ? name+'님' : '초대한 분';
+ const inKakao = /KAKAOTALK/i.test(navigator.userAgent);
  const $ = id => document.getElementById(id);
  if(name){$('title').textContent = name+'님이 초대했어요';$('intro').textContent = '앱에서 함께 보기를 요청하면 '+name+'님이 수락해요';}
  if(!valid){$('invalid').textContent = '링크가 올바르지 않아요. '+(name ? name+'님' : '보낸 사람')+'에게 다시 받아 주세요';$('invalid').hidden=false;return;}
- const apple = /iPhone|iPad|iPod|Macintosh|Mac OS X/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
- if(!apple){$('unsupported').hidden=false;}else if(new URLSearchParams(location.search).get('t') === '1'){showInstall();}else{$('initial').hidden=false;}
- function showInstall(){$('initial').hidden=true;$('install').hidden=false;}
- function openApp(){
-   const external = new URL(location.hostname === 'aroido.com' ? 'https://photoarrival.aroido.com/join' : 'https://aroido.com/arrival/join');
-   external.search = location.search;
-   external.searchParams.set('t', '1');
-   external.hash = hash;
-   const target = /KAKAOTALK/i.test(navigator.userAgent) ? 'kakaotalk://web/openExternal?url='+encodeURIComponent(external.href) : external.href;
-   location.href=target;
-   setTimeout(()=>{if(document.visibilityState==='visible')showInstall();},1500);
+
+ let download;
+ if(APP_STORE_URL){
+   download = {url: APP_STORE_URL, label: 'App Store에서 받기', note: ''};
+ }else if(TESTFLIGHT_PUBLIC_URL){
+   download = {url: TESTFLIGHT_PUBLIC_URL, label: 'TestFlight에서 받기', note: '지금은 시험판이라 TestFlight 앱으로 설치해요.'};
+ }else{
+   download = {url: TESTFLIGHT_APP_URL, label: 'TestFlight에서 받기', note: '지금은 시험판이라 TestFlight 앱으로 설치해요. TestFlight 초대를 아직 못 받았다면 '+inviter+'에게 부탁해 주세요.'};
  }
- $('open').addEventListener('click',openApp);
- $('retry').addEventListener('click',()=>{location.href='photoarrival://join'+hash;setTimeout(()=>{if(document.visibilityState==='visible')showInstall();},1500);});
- $('no-app').addEventListener('click',showInstall);
- async function copy(){const url = new URL(location.href);url.searchParams.delete('t');try{await navigator.clipboard.writeText(url.href);return true;}catch(e){prompt('이 초대 링크를 복사해 주세요',url.href);return false;}}
- $('copy').addEventListener('click',async()=>{if(await copy()){ $('toast').textContent='초대 링크를 복사했어요';$('toast').hidden=false;setTimeout(()=>$('toast').hidden=true,3000);}});
- $('testflight').addEventListener('click',async()=>{await copy();$('toast').hidden=false;setTimeout(()=>{location.href='https://apps.apple.com/app/testflight/id899247664';},1200);});
+ $('download').href = download.url;
+ $('download').textContent = download.label;
+ $('download-note').textContent = download.note;
+ $('download-note').hidden = !download.note;
+
+ // 유니버설 링크는 다른 도메인으로 가는 실제 링크를 눌러야 앱으로 넘어간다.
+ const external = new URL(location.hostname === 'aroido.com' ? 'https://photoarrival.aroido.com/join' : 'https://aroido.com/arrival/join');
+ external.search = location.search;
+ external.searchParams.set('t', '1');
+ external.hash = hash;
+ $('open').href = inKakao ? 'kakaotalk://web/openExternal?url='+encodeURIComponent(external.href) : external.href;
+ $('retry').href = 'photoarrival://join'+hash;
+
+ const apple = /iPhone|iPad|iPod|Macintosh|Mac OS X/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+ if(!apple){$('unsupported').hidden=false;}else if(query.get('t') === '1'){showInstall(false);}else{$('initial').hidden=false;}
+
+ // 스스로 "앱이 없어요"를 누른 사람에게는 받는 방법을 먼저, 앱 열기를 시도하다 온 사람에게는 다시 열기를 먼저 보인다.
+ function showInstall(saidNoApp){
+   if($('initial').hidden && !$('install').hidden) return;
+   const retry = $('retry');
+   if(saidNoApp){
+     $('install-title').textContent = '앱을 먼저 받아 주세요';
+     retry.className = 'minor';
+     $('install').append(retry);
+   }else{
+     $('install-title').textContent = '앱이 열리지 않았나요?';
+   }
+   $('initial').hidden=true;$('install').hidden=false;
+   document.querySelector('main').classList.add('installing');
+ }
+ function showInstallIfStillHere(){setTimeout(()=>{if(document.visibilityState==='visible')showInstall(false);},1500);}
+ $('open').addEventListener('click',showInstallIfStillHere);
+ $('no-app').addEventListener('click',()=>showInstall(true));
+
+ function inviteURL(){const url = new URL(location.href);url.searchParams.delete('t');return url.href;}
+ function copyWithSelection(text){
+   const area = document.createElement('textarea');
+   area.value = text;
+   area.readOnly = true;
+   area.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+   document.body.append(area);
+   area.select();
+   area.setSelectionRange(0, text.length);
+   let copied = false;
+   try{copied = document.execCommand('copy');}catch(e){}
+   area.remove();
+   return copied;
+ }
+ async function copyInvite(){
+   const text = inviteURL();
+   try{await navigator.clipboard.writeText(text);return true;}catch(e){return copyWithSelection(text);}
+ }
+ function showToast(message, duration){$('toast').textContent=message;$('toast').hidden=false;setTimeout(()=>$('toast').hidden=true,duration);}
+ $('copy').addEventListener('click',async()=>{
+   if(await copyInvite()){showToast('초대 링크를 복사했어요',3000);}else{prompt('이 초대 링크를 복사해 주세요',inviteURL());}
+ });
+ $('download').addEventListener('click',async event=>{
+   event.preventDefault();
+   const copied = await copyInvite();
+   if(copied){
+     showToast('초대를 챙겨 뒀어요 · 설치한 뒤 앱을 열면 이어져요',4000);
+   }else{
+     showToast('초대를 챙기지 못했어요 · 설치한 뒤 '+(inKakao ? '카카오톡에서 ' : '초대 ')+'링크를 다시 눌러 주세요',6000);
+   }
+   setTimeout(()=>{location.href=download.url;},copied ? 1200 : 3000);
+ });
 })();
 </script></body></html>
