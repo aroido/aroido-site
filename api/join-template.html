@@ -17,7 +17,7 @@
 <div class="scene" aria-hidden="true"><div class="print back1"><img src="/arrival/join/photos/f07-topdown-first-food.jpg" alt=""><span></span></div><div class="print back2"><img src="/arrival/join/photos/f03-park-walk-outdoor.jpg" alt=""><span></span></div><div class="print front"><img src="/arrival/join/photos/f01-portrait-window-morning.jpg" alt=""><span>방금 도착</span></div></div>
 <h1 id="title">사진도착에 초대받았어요</h1><p class="intro" id="intro">앱에서 함께 보기를 요청해 주세요</p>
 <div class="actions"><div id="initial" hidden><a class="button" id="open" href="#">사진도착에서 열기</a><button class="minor" id="no-app" type="button">앱이 없어요</button></div>
-<section id="install" hidden><h2 id="install-title">앱을 먼저 받아 주세요</h2><a class="button line" id="retry" href="#">이미 설치했어요 · 열기</a><div class="steps"><div class="step"><b>①</b>앱 받기</div><div class="step"><b>②</b>설치하고 열기</div><div class="step"><b>③</b>붙여넣기 한 번</div></div><a class="button" id="download" href="#"></a><p class="note" id="download-note"></p></section>
+<section id="install" hidden><h2 id="install-title">앱을 먼저 받아 주세요</h2><a class="button line" id="retry" href="#">이미 설치했어요 · 열기</a><div class="steps"><div class="step"><b>①</b>앱 받기</div><div class="step"><b>②</b>설치하고 열기</div><div class="step"><b>③</b><span id="step-reopen">초대 한 번 더 누르기</span></div></div><a class="button" id="download" href="#"></a><p class="note" id="download-note"></p></section>
 <section id="unsupported" hidden><p>사진도착은 아이폰, 아이패드, Mac에서 써요</p><button class="button" id="copy" type="button">초대 복사</button></section>
 <p class="error" id="invalid" hidden></p><noscript><p class="error">초대 링크를 열려면 JavaScript를 켜 주세요.</p></noscript></div></main><div class="toast" id="toast" role="status" hidden></div>
 <script>
@@ -36,6 +36,9 @@
  const inviter = name ? name+'님' : '초대한 분';
  const inKakao = /KAKAOTALK/i.test(navigator.userAgent);
  const $ = id => document.getElementById(id);
+ // 앱을 받은 뒤에는 받은 초대를 한 번 더 누르면 앱에서 바로 열린다. 초대 복사는 앱 첫 화면의 붙여넣기 보조용이다.
+ const reopenGuide = inKakao ? '카카오톡에서 초대를 한 번 더 눌러요' : '초대 링크를 한 번 더 눌러요';
+ $('step-reopen').textContent = inKakao ? '카카오톡에서 초대 한 번 더' : '초대 링크 한 번 더';
  if(name){$('title').textContent = name+'님이 초대했어요';$('intro').textContent = '앱에서 함께 보기를 요청하면 '+name+'님이 수락해요';}
  if(!valid){$('invalid').textContent = '링크가 올바르지 않아요. '+(name ? name+'님' : '보낸 사람')+'에게 다시 받아 주세요';$('invalid').hidden=false;return;}
 
@@ -105,13 +108,9 @@
  });
  $('download').addEventListener('click',async event=>{
    event.preventDefault();
-   const copied = await copyInvite();
-   if(copied){
-     showToast('초대를 챙겨 뒀어요 · 설치한 뒤 앱을 열면 이어져요',4000);
-   }else{
-     showToast('초대를 챙기지 못했어요 · 설치한 뒤 '+(inKakao ? '카카오톡에서 ' : '초대 ')+'링크를 다시 눌러 주세요',6000);
-   }
-   setTimeout(()=>{location.href=download.url;},copied ? 1200 : 3000);
+   await copyInvite();
+   showToast('받은 뒤 '+reopenGuide,4000);
+   setTimeout(()=>{location.href=download.url;},1800);
  });
 })();
 </script></body></html>
