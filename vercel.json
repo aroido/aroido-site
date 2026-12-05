@@ -44,5 +44,18 @@
     "api/join.js": {
       "includeFiles": "api/join-template.html"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "photoarrival.aroido.com"
+        }
+      ],
+      "destination": "/arrival/",
+      "permanent": false
+    }
+  ]
 }
