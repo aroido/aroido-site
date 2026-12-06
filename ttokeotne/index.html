@@ -54,8 +54,8 @@ h1 em{font-style:normal;color:var(--m700)}
 .tag{font-size:15px;color:var(--ink3);margin:14px 0 0}
 .polaroid{position:relative;background:#fff;padding:18px 18px 12px;border-radius:28px;box-shadow:var(--shadow);transform:rotate(2deg);max-width:420px;margin:0 auto;width:100%}
 .stage{position:relative;aspect-ratio:1;border-radius:18px;overflow:hidden;background:var(--m100)}
-.fs{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:grow 10.8s infinite;animation-delay:calc(var(--i) * 1.2s)}
-@keyframes grow{0%{opacity:1}11.1%{opacity:1}11.2%,100%{opacity:0}}
+.fs{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:grow 12s infinite;animation-delay:calc(var(--i) * 1.2s)}
+@keyframes grow{0%{opacity:1}10%{opacity:1}10.1%,100%{opacity:0}}
 .counter{position:relative;height:48px;margin-top:6px;text-align:center;font-size:32px;line-height:48px}
 .counter .fs{height:48px;color:var(--m700)}
 .sticker{position:absolute;width:76px;height:auto;pointer-events:none}
@@ -123,7 +123,7 @@ details p{margin:0;padding:0 24px 22px;color:var(--ink2)}
 footer{border-top:1px solid var(--m300);padding:32px 0 48px;font-size:15px;color:var(--ink3)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:var(--ink2)}
-@media (prefers-reduced-motion:reduce){.fs{animation:none}.fs[style*="--i:8"]{opacity:1}}
+@media (prefers-reduced-motion:reduce){.fs{animation:none}.fs[style*="--i:9"]{opacity:1}}
 @media (max-width:900px){
 .hero{grid-template-columns:1fr;gap:40px;padding:16px 0 56px}.polaroid{max-width:340px}.polaroid .sticker{right:-8px!important;left:auto}.polaroid .sticker:last-child{left:-8px!important}
 .grid{grid-template-columns:minmax(0,1fr)}.card,.card.wide,.card.full{grid-column:auto}
@@ -151,8 +151,8 @@ section{padding:48px 0}.cta{padding:56px 0 64px}
       <p class="tag hand" style="font-size:24px">어제보다 또 컸네</p>
     </div>
     <div class="polaroid" role="img" aria-label="서아의 얼굴이 태어난 날부터 4살까지 자라는 영상">
-      <div class="stage" aria-hidden="true"><img class="fs" style="--i:0" src="./img/f0.jpg" width="520" height="520" alt="" ><img class="fs" style="--i:1" src="./img/f1.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:2" src="./img/f2.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:3" src="./img/f3.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:4" src="./img/f4.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:5" src="./img/f5.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:6" src="./img/f6.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:7" src="./img/f7.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:8" src="./img/f8.jpg" width="520" height="520" alt="" loading="lazy"></div>
-      <div class="counter hand" aria-hidden="true"><span class="fs" style="--i:0">1일째</span><span class="fs" style="--i:1">30일째</span><span class="fs" style="--i:2">60일째</span><span class="fs" style="--i:3">100일째</span><span class="fs" style="--i:4">180일째</span><span class="fs" style="--i:5">300일째</span><span class="fs" style="--i:6">365일째</span><span class="fs" style="--i:7">500일째</span><span class="fs" style="--i:8">1,736일째</span></div>
+      <div class="stage" aria-hidden="true"><img class="fs" style="--i:0" src="./img/f0.jpg" width="520" height="520" alt="" ><img class="fs" style="--i:1" src="./img/f1.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:2" src="./img/f2.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:3" src="./img/f3.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:4" src="./img/f4.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:5" src="./img/f5.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:6" src="./img/f6.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:7" src="./img/f7.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:8" src="./img/f8.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:9" src="./img/s-now.jpg" width="520" height="520" alt="" loading="lazy"></div>
+      <div class="counter hand" aria-hidden="true"><span class="fs" style="--i:0">1일째</span><span class="fs" style="--i:1">30일째</span><span class="fs" style="--i:2">60일째</span><span class="fs" style="--i:3">100일째</span><span class="fs" style="--i:4">150일째</span><span class="fs" style="--i:5">200일째</span><span class="fs" style="--i:6">250일째</span><span class="fs" style="--i:7">300일째</span><span class="fs" style="--i:8">365일째</span><span class="fs" style="--i:9">1,736일째</span></div>
       <img class="sticker" style="right:-26px;top:-30px;transform:rotate(12deg)" src="./img/st-crown.png" width="76" height="76" alt="">
       <img class="sticker" style="left:-30px;bottom:30px;transform:rotate(-10deg)" src="./img/st-sprout.png" width="76" height="76" alt="">
     </div>
@@ -164,7 +164,7 @@ section{padding:48px 0}.cta{padding:56px 0 64px}
       <p class="sub">얼굴과 매일 찍은 현관 앞 사진을 날짜순으로 모아 일곱 가지로 만들어 줘요. 예시는 가상의 아이 서아(2022년 3월 8일생)예요.</p>
       <div class="grid">
         <article class="card wide">
-          <div class="art mint"><div class="strip"><figure><img src="./img/f0.jpg" width="520" height="520" alt="서아 1일째" loading="lazy"><figcaption class="hand">1일째</figcaption></figure><figure><img src="./img/f3.jpg" width="520" height="520" alt="서아 100일째" loading="lazy"><figcaption class="hand">100일째</figcaption></figure><figure><img src="./img/f6.jpg" width="520" height="520" alt="서아 365일째" loading="lazy"><figcaption class="hand">365일째</figcaption></figure><figure><img src="./img/f8.jpg" width="520" height="520" alt="서아 1,736일째" loading="lazy"><figcaption class="hand">1,736일째</figcaption></figure></div></div>
+          <div class="art mint"><div class="strip"><figure><img src="./img/f0.jpg" width="520" height="520" alt="서아 1일째" loading="lazy"><figcaption class="hand">1일째</figcaption></figure><figure><img src="./img/f3.jpg" width="520" height="520" alt="서아 100일째" loading="lazy"><figcaption class="hand">100일째</figcaption></figure><figure><img src="./img/f8.jpg" width="520" height="520" alt="서아 365일째" loading="lazy"><figcaption class="hand">365일째</figcaption></figure><figure><img src="./img/s-now.jpg" width="520" height="520" alt="서아 1,736일째" loading="lazy"><figcaption class="hand">1,736일째</figcaption></figure></div></div>
           <h3>자라는 얼굴</h3>
           <p>태어난 날부터 오늘까지, 얼굴이 이어지는 영상</p>
         </article>
@@ -174,7 +174,7 @@ section{padding:48px 0}.cta{padding:56px 0 64px}
           <p>처음 만난 날과 오늘을 나란히</p>
         </article>
         <article class="card wide">
-          <div class="art butter"><div class="months"><figure><img src="./img/f0.jpg" width="520" height="520" alt="서아 1일째" loading="lazy"><figcaption class="hand">1일째</figcaption></figure><figure><img src="./img/f1.jpg" width="520" height="520" alt="서아 1개월" loading="lazy"><figcaption class="hand">1개월</figcaption></figure><figure><img src="./img/f2.jpg" width="520" height="520" alt="서아 2개월" loading="lazy"><figcaption class="hand">2개월</figcaption></figure><figure><img src="./img/f3.jpg" width="520" height="520" alt="서아 3개월" loading="lazy"><figcaption class="hand">3개월</figcaption></figure><figure><img src="./img/f4.jpg" width="520" height="520" alt="서아 6개월" loading="lazy"><figcaption class="hand">6개월</figcaption></figure><figure><img src="./img/f5.jpg" width="520" height="520" alt="서아 10개월" loading="lazy"><figcaption class="hand">10개월</figcaption></figure><figure><img src="./img/f6.jpg" width="520" height="520" alt="서아 12개월" loading="lazy"><figcaption class="hand">12개월</figcaption></figure><figure><img src="./img/f7.jpg" width="520" height="520" alt="서아 17개월" loading="lazy"><figcaption class="hand">17개월</figcaption></figure><figure><img src="./img/f8.jpg" width="520" height="520" alt="서아 4살" loading="lazy"><figcaption class="hand">4살</figcaption></figure></div></div>
+          <div class="art butter"><div class="months"><figure><img src="./img/f0.jpg" width="520" height="520" alt="서아 1일째" loading="lazy"><figcaption class="hand">1일째</figcaption></figure><figure><img src="./img/f1.jpg" width="520" height="520" alt="서아 1개월" loading="lazy"><figcaption class="hand">1개월</figcaption></figure><figure><img src="./img/f2.jpg" width="520" height="520" alt="서아 2개월" loading="lazy"><figcaption class="hand">2개월</figcaption></figure><figure><img src="./img/f3.jpg" width="520" height="520" alt="서아 100일" loading="lazy"><figcaption class="hand">100일</figcaption></figure><figure><img src="./img/f4.jpg" width="520" height="520" alt="서아 5개월" loading="lazy"><figcaption class="hand">5개월</figcaption></figure><figure><img src="./img/f5.jpg" width="520" height="520" alt="서아 200일" loading="lazy"><figcaption class="hand">200일</figcaption></figure><figure><img src="./img/f6.jpg" width="520" height="520" alt="서아 8개월" loading="lazy"><figcaption class="hand">8개월</figcaption></figure><figure><img src="./img/f7.jpg" width="520" height="520" alt="서아 10개월" loading="lazy"><figcaption class="hand">10개월</figcaption></figure><figure><img src="./img/f8.jpg" width="520" height="520" alt="서아 첫돌" loading="lazy"><figcaption class="hand">첫돌</figcaption></figure></div></div>
           <h3>달마다 얼굴</h3>
           <p>한 달에 한 장씩, 한 판에</p>
         </article>
@@ -192,7 +192,7 @@ section{padding:48px 0}.cta{padding:56px 0 64px}
           </div>
         </article>
         <article class="card wide">
-          <div class="art berry"><div class="pair"><figure><img src="./img/f3.jpg" width="520" height="520" alt="서아 100일" loading="lazy"><figcaption class="hand">100일</figcaption></figure><figure><img src="./img/f6.jpg" width="520" height="520" alt="서아 첫돌" loading="lazy"><figcaption class="hand">첫돌</figcaption></figure></div></div>
+          <div class="art berry"><div class="pair"><figure><img src="./img/f3.jpg" width="520" height="520" alt="서아 100일" loading="lazy"><figcaption class="hand">100일</figcaption></figure><figure><img src="./img/f8.jpg" width="520" height="520" alt="서아 첫돌" loading="lazy"><figcaption class="hand">첫돌</figcaption></figure></div></div>
           <h3>기념일 카드</h3>
           <p>100일, 200일, 첫돌을 카드 한 장으로</p>
         </article>
@@ -210,12 +210,12 @@ section{padding:48px 0}.cta{padding:56px 0 64px}
       <div class="panel">
         <h3>둘째도</h3>
         <p>아이마다 얼굴을 따로 모아요. 첫째 사진 사이에서도 둘째 얼굴을 찾아요.</p>
-        <div class="kids"><span class="kid on"><img src="./img/f8.jpg" width="36" height="36" alt="">서아</span><span class="kid"><img src="./img/f3.jpg" width="36" height="36" alt="">둘째</span></div>
+        <div class="kids"><span class="kid on"><img src="./img/s-now.jpg" width="36" height="36" alt="">서아</span><span class="kid"><img src="./img/f3.jpg" width="36" height="36" alt="">둘째</span></div>
       </div>
       <div class="panel" style="background:var(--butter-l)">
         <h3>사진이 많아도</h3>
         <p>최근 1년부터 먼저 찾고 하루 한 장을 골라요. 단체 사진에서는 우리 아이 얼굴만 잘라 써요.</p>
-        <div class="faces-found"><img src="./img/f5.jpg" width="120" height="120" alt="" loading="lazy"><img src="./img/f6.jpg" width="120" height="120" alt="" loading="lazy"><img src="./img/f7.jpg" width="120" height="120" alt="" loading="lazy"><img src="./img/s-now.jpg" width="120" height="120" alt="" loading="lazy"><img src="./img/f8.jpg" width="120" height="120" alt="" loading="lazy"></div>
+        <div class="faces-found"><img src="./img/f5.jpg" width="120" height="120" alt="" loading="lazy"><img src="./img/f6.jpg" width="120" height="120" alt="" loading="lazy"><img src="./img/f7.jpg" width="120" height="120" alt="" loading="lazy"><img src="./img/f8.jpg" width="120" height="120" alt="" loading="lazy"><img src="./img/s-now.jpg" width="120" height="120" alt="" loading="lazy"></div>
       </div>
     </div>
   </section>
