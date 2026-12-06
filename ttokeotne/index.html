@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>또컸네 · 사진첩 속 아이 얼굴이 자라는 영상이 돼요</title>
+<meta name="description" content="또컸네가 사진첩에서 아이 얼굴을 찾아 눈·코·입 자리를 맞추고 날짜순으로 이어 줘요. 고르고 자를 일 없이 카톡과 인스타로 바로 보내요. iPhone 앱, 곧 App Store에서 만나요.">
+<link rel="canonical" href="https://aroido.com/ttokeotne/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="또컸네">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://aroido.com/ttokeotne/">
+<meta property="og:title" content="또컸네 · 사진첩 속 아이 얼굴이 자라는 영상이 돼요">
+<meta property="og:description" content="사진첩에서 아이 얼굴을 찾아 날짜순으로 이어 줘요. 카톡과 인스타로 바로 보내요. 사진은 폰 밖으로 안 나가요.">
+<meta property="og:image" content="https://aroido.com/ttokeotne/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="또컸네 · 사진첩 속 아이 얼굴이 자라는 영상이 돼요">
+<meta name="twitter:description" content="사진첩에서 아이 얼굴을 찾아 날짜순으로 이어 줘요. 카톡과 인스타로 바로 보내요.">
+<meta name="twitter:image" content="https://aroido.com/ttokeotne/img/og.jpg">
+<meta name="theme-color" content="#F2FAF6">
+<link rel="icon" href="./img/app-icon.png">
+<link rel="apple-touch-icon" href="./img/app-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fonts-archive/NanumSquareRound/NanumSquareRound.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&display=swap">
+<style>
+*{box-sizing:border-box}
+:root{--m50:#F2FAF6;--m100:#DDF4EB;--m300:#A6E0CD;--m500:#4EBEA0;--m700:#1A7560;--berry:#F58FA8;--berry-l:#FFE4EA;--butter:#FFD25E;--butter-l:#FFF3C9;--sky:#8EC5F0;--sky-l:#E6F2FC;--ink:#1E3530;--ink2:#4D6660;--ink3:#5F746B;--oat:#EEF5F1;--shadow:0 10px 30px rgba(30,53,48,.10)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--m50);color:var(--ink);font-family:'Nanum Square Round',-apple-system,BlinkMacSystemFont,sans-serif;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--m700);text-underline-offset:4px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--m700);outline-offset:4px;border-radius:8px}
+.hand{font-family:'Gaegu','Nanum Square Round',cursive;font-weight:700}
+.wrap{width:min(100% - 48px,1120px);margin:0 auto}
+header{padding:20px 0}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand img{width:44px;height:44px;border-radius:11px;box-shadow:0 2px 8px rgba(30,53,48,.15)}
+.wordmark{font-family:'Gaegu',cursive;font-weight:700;font-size:32px;line-height:1}
+.wordmark i{font-style:normal;color:var(--m500)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:40px 0 88px}
+.soon{display:inline-block;background:var(--butter-l);color:var(--ink);font-weight:800;font-size:15px;padding:6px 14px;border-radius:999px;margin:0 0 20px}
+h1{font-size:clamp(34px,4.6vw,56px);line-height:1.25;letter-spacing:-.03em;margin:0 0 20px;font-weight:800}
+h1 em{font-style:normal;color:var(--m700)}
+.lead{font-size:19px;color:var(--ink2);max-width:34em;margin:0 0 28px}
+.badge{display:inline-flex;align-items:center;gap:14px;background:var(--ink);color:#fff;border-radius:16px;padding:12px 22px 12px 14px}
+.badge img{width:40px;height:40px;border-radius:10px}
+.badge small{display:block;font-size:12px;opacity:.8;line-height:1.3}
+.badge strong{display:block;font-size:17px;line-height:1.3}
+.tag{font-size:15px;color:var(--ink3);margin:14px 0 0}
+.polaroid{position:relative;background:#fff;padding:18px 18px 12px;border-radius:28px;box-shadow:var(--shadow);transform:rotate(2deg);max-width:420px;margin:0 auto;width:100%}
+.stage{position:relative;aspect-ratio:1;border-radius:18px;overflow:hidden;background:var(--m100)}
+.fs{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:grow 10.8s infinite;animation-delay:calc(var(--i) * 1.2s)}
+@keyframes grow{0%{opacity:1}11.1%{opacity:1}11.2%,100%{opacity:0}}
+.counter{position:relative;height:48px;margin-top:6px;text-align:center;font-size:32px;line-height:48px}
+.counter .fs{height:48px;color:var(--m700)}
+.sticker{position:absolute;width:76px;height:auto;pointer-events:none}
+section{padding:72px 0}
+h2{font-size:clamp(26px,3.2vw,38px);line-height:1.3;letter-spacing:-.03em;margin:0 0 12px;font-weight:800}
+.sub{color:var(--ink2);margin:0 0 40px;max-width:36em}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:24px}
+.card{background:#fff;border-radius:28px;padding:28px;box-shadow:var(--shadow);grid-column:span 2;display:flex;flex-direction:column}
+.card.wide{grid-column:span 3}
+.card.full{grid-column:span 6;flex-direction:row;gap:36px;align-items:center}
+.card h3{font-size:22px;margin:22px 0 4px;line-height:1.35}
+.card p{margin:0;color:var(--ink2);font-size:16px}
+.art{border-radius:20px;padding:16px;position:relative;display:grid;align-content:center}
+.art.mint{background:var(--m100)}.art.berry{background:var(--berry-l)}.art.butter{background:var(--butter-l)}.art.sky{background:var(--sky-l)}
+figure{margin:0;text-align:center}
+figure img{border-radius:12px;width:100%;object-fit:cover}
+figcaption{font-size:20px;line-height:1.2;margin-top:4px;color:var(--ink)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.strip figcaption{font-size:16px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair figure{background:#fff;padding:8px 8px 4px;border-radius:14px;box-shadow:0 4px 12px rgba(30,53,48,.10)}
+.pair figure:first-child{transform:rotate(-2deg)}.pair figure:last-child{transform:rotate(2deg)}
+.months{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.months figcaption{font-size:16px}
+.card>.art:not(.full){flex:1}.clothes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-content:center;height:100%}.card .pair{align-content:center;height:100%}.months img{aspect-ratio:3/4;object-fit:cover;width:100%;border-radius:10px}
+.clothes img{aspect-ratio:3/4}
+.clothes figcaption{font-size:16px}
+.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;flex:1}
+.calendar b{text-align:center;font-size:14px;color:var(--ink2)}
+.day{position:relative;background:#fff;padding:4px 4px 14px;border-radius:4px;box-shadow:0 3px 8px rgba(30,53,48,.15)}
+.day:nth-child(3n+1){transform:rotate(-2deg)}.day:nth-child(3n+2){transform:rotate(1.5deg)}.day:nth-child(3n){transform:rotate(-.8deg)}
+.day img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.day span{position:absolute;left:0;right:0;bottom:-2px;text-align:center;font-size:15px;line-height:1.2;color:var(--ink)}
+.day.off{background:transparent;box-shadow:none;transform:none;min-height:40px}
+.day.off span{position:static;display:block;text-align:left;color:var(--ink3);padding:4px}
+.cal-side{flex:0 0 36%}
+.cal-side h3{margin-top:0}
+.cal-side .sticker{position:static;width:64px;margin-top:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.panel{background:var(--m100);border-radius:28px;padding:36px}
+.panel h3{font-size:24px;margin:0 0 8px}
+.panel p{margin:0 0 20px;color:var(--ink2)}
+.kids{display:flex;gap:10px;margin-bottom:6px}
+.kid{display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:5px 16px 5px 5px;font-weight:800;font-size:16px}
+.kid img{width:36px;height:36px;border-radius:50%;object-fit:cover}
+.kid.on{background:var(--m700);color:#fff}
+.faces-found{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.faces-found img{border-radius:12px;aspect-ratio:1;object-fit:cover}
+.privacy{background:var(--m700);color:#fff}
+.privacy .wrap{display:grid;grid-template-columns:1fr 340px;gap:56px;align-items:center}
+.privacy h2{color:#fff}
+.privacy p{color:rgba(255,255,255,.92);margin:0 0 16px}
+.privacy a{color:#fff}
+.privacy img{border-radius:28px;background:#fff}
+.faq{max-width:760px}
+details{background:#fff;border-radius:20px;margin:0 0 12px;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:800;padding:20px 24px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--m700);font-size:24px;line-height:1.2}
+details[open] summary::after{content:"\u2212"}
+details p{margin:0;padding:0 24px 22px;color:var(--ink2)}
+.cta{text-align:center;padding:88px 0 96px}
+.cta h2{font-size:clamp(28px,4vw,44px)}
+.cta .badge{margin-top:12px}
+footer{border-top:1px solid var(--m300);padding:32px 0 48px;font-size:15px;color:var(--ink3)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--ink2)}
+@media (prefers-reduced-motion:reduce){.fs{animation:none}.fs[style*="--i:8"]{opacity:1}}
+@media (max-width:900px){
+.hero{grid-template-columns:1fr;gap:40px;padding:16px 0 56px}.polaroid{max-width:340px}.polaroid .sticker{right:-8px!important;left:auto}.polaroid .sticker:last-child{left:-8px!important}
+.grid{grid-template-columns:minmax(0,1fr)}.card,.card.wide,.card.full{grid-column:auto}
+.card.full{flex-direction:column;align-items:stretch;gap:20px}.cal-side{flex:none}
+.two{grid-template-columns:1fr}
+.privacy .wrap{grid-template-columns:1fr;gap:32px}.privacy img{max-width:300px}
+section{padding:48px 0}.cta{padding:56px 0 64px}
+.wrap{width:min(100% - 40px,1120px)}.card{padding:22px}.panel{padding:26px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="./img/app-icon.png" width="44" height="44" alt=""><span class="wordmark">또컸네<i>.</i></span></a>
+  </div>
+</header>
+<main>
+  <div class="wrap hero">
+    <div>
+      <p class="soon">곧 출시 · iPhone</p>
+      <h1>사진첩 속 아이 얼굴이<br><em>자라는 영상</em>이 돼요</h1>
+      <p class="lead">또컸네가 사진첩에서 아이 얼굴을 찾아 눈·코·입 자리를 맞추고 날짜순으로 이어 줘요. 고르고 자를 일 없이 카톡과 인스타로 바로 보내요.</p>
+      <span class="badge"><img src="./img/app-icon.png" width="40" height="40" alt=""><span><small>iPhone 앱</small><strong>곧 App Store에서 만나요</strong></span></span>
+      <p class="tag hand" style="font-size:24px">어제보다 또 컸네</p>
+    </div>
+    <div class="polaroid" role="img" aria-label="서아의 얼굴이 태어난 날부터 4살까지 자라는 영상">
+      <div class="stage" aria-hidden="true"><img class="fs" style="--i:0" src="./img/f0.jpg" width="520" height="520" alt="" ><img class="fs" style="--i:1" src="./img/f1.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:2" src="./img/f2.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:3" src="./img/f3.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:4" src="./img/f4.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:5" src="./img/f5.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:6" src="./img/f6.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:7" src="./img/f7.jpg" width="520" height="520" alt="" loading="lazy"><img class="fs" style="--i:8" src="./img/f8.jpg" width="520" height="520" alt="" loading="lazy"></div>
+      <div class="counter hand" aria-hidden="true"><span class="fs" style="--i:0">1일째</span><span class="fs" style="--i:1">30일째</span><span class="fs" style="--i:2">60일째</span><span class="fs" style="--i:3">100일째</span><span class="fs" style="--i:4">180일째</span><span class="fs" style="--i:5">300일째</span><span class="fs" style="--i:6">365일째</span><span class="fs" style="--i:7">500일째</span><span class="fs" style="--i:8">1,736일째</span></div>
+      <img class="sticker" style="right:-26px;top:-30px;transform:rotate(12deg)" src="./img/st-crown.png" width="76" height="76" alt="">
+      <img class="sticker" style="left:-30px;bottom:30px;transform:rotate(-10deg)" src="./img/st-sprout.png" width="76" height="76" alt="">
+    </div>
+  </div>
+
+  <section id="make" style="padding-top:24px">
+    <div class="wrap">
+      <h2>사진첩에서 이런 걸 만들어요</h2>
+      <p class="sub">얼굴과 매일 찍은 현관 앞 사진을 날짜순으로 모아 일곱 가지로 만들어 줘요. 예시는 가상의 아이 서아(2022년 3월 8일생)예요.</p>
+      <div class="grid">
+        <article class="card wide">
+          <div class="art mint"><div class="strip"><figure><img src="./img/f0.jpg" width="520" height="520" alt="서아 1일째" loading="lazy"><figcaption class="hand">1일째</figcaption></figure><figure><img src="./img/f3.jpg" width="520" height="520" alt="서아 100일째" loading="lazy"><figcaption class="hand">100일째</figcaption></figure><figure><img src="./img/f6.jpg" width="520" height="520" alt="서아 365일째" loading="lazy"><figcaption class="hand">365일째</figcaption></figure><figure><img src="./img/f8.jpg" width="520" height="520" alt="서아 1,736일째" loading="lazy"><figcaption class="hand">1,736일째</figcaption></figure></div></div>
+          <h3>자라는 얼굴</h3>
+          <p>태어난 날부터 오늘까지, 얼굴이 이어지는 영상</p>
+        </article>
+        <article class="card wide">
+          <div class="art berry"><div class="pair"><figure><img src="./img/f0.jpg" width="520" height="520" alt="서아 첫날" loading="lazy"><figcaption class="hand">1일째</figcaption></figure><figure><img src="./img/s-now.jpg" width="480" height="480" alt="서아 오늘" loading="lazy"><figcaption class="hand">1,736일째</figcaption></figure></div></div>
+          <h3>첫날과 오늘</h3>
+          <p>처음 만난 날과 오늘을 나란히</p>
+        </article>
+        <article class="card wide">
+          <div class="art butter"><div class="months"><figure><img src="./img/f0.jpg" width="520" height="520" alt="서아 1일째" loading="lazy"><figcaption class="hand">1일째</figcaption></figure><figure><img src="./img/f1.jpg" width="520" height="520" alt="서아 1개월" loading="lazy"><figcaption class="hand">1개월</figcaption></figure><figure><img src="./img/f2.jpg" width="520" height="520" alt="서아 2개월" loading="lazy"><figcaption class="hand">2개월</figcaption></figure><figure><img src="./img/f3.jpg" width="520" height="520" alt="서아 3개월" loading="lazy"><figcaption class="hand">3개월</figcaption></figure><figure><img src="./img/f4.jpg" width="520" height="520" alt="서아 6개월" loading="lazy"><figcaption class="hand">6개월</figcaption></figure><figure><img src="./img/f5.jpg" width="520" height="520" alt="서아 10개월" loading="lazy"><figcaption class="hand">10개월</figcaption></figure><figure><img src="./img/f6.jpg" width="520" height="520" alt="서아 12개월" loading="lazy"><figcaption class="hand">12개월</figcaption></figure><figure><img src="./img/f7.jpg" width="520" height="520" alt="서아 17개월" loading="lazy"><figcaption class="hand">17개월</figcaption></figure><figure><img src="./img/f8.jpg" width="520" height="520" alt="서아 4살" loading="lazy"><figcaption class="hand">4살</figcaption></figure></div></div>
+          <h3>달마다 얼굴</h3>
+          <p>한 달에 한 장씩, 한 판에</p>
+        </article>
+        <article class="card wide">
+          <div class="art sky"><div class="clothes"><figure><img src="./img/o1.jpg" width="300" height="400" alt="서아의 11월 2일 하루" loading="lazy"><figcaption class="hand">11/2</figcaption></figure><figure><img src="./img/o2.jpg" width="300" height="400" alt="서아의 11월 3일 하루" loading="lazy"><figcaption class="hand">11/3</figcaption></figure><figure><img src="./img/o3.jpg" width="300" height="400" alt="서아의 11월 4일 하루" loading="lazy"><figcaption class="hand">11/4</figcaption></figure><figure><img src="./img/o4.jpg" width="300" height="400" alt="서아의 11월 5일 하루" loading="lazy"><figcaption class="hand">11/5</figcaption></figure><figure><img src="./img/o5.jpg" width="300" height="400" alt="서아의 11월 6일 하루" loading="lazy"><figcaption class="hand">11/6</figcaption></figure><figure><img src="./img/o6.jpg" width="300" height="400" alt="서아의 11월 7일 하루" loading="lazy"><figcaption class="hand">11/7</figcaption></figure></div></div>
+          <h3>하루하루</h3>
+          <p>현관 앞 등원룩이 하루하루 이어지는 영상</p>
+        </article>
+        <article class="card full">
+          <div class="art mint" style="flex:1"><div class="calendar"><b>일</b><b>월</b><b>화</b><b>수</b><b>목</b><b>금</b><b>토</b><div class="day off"><span class="hand">1</span></div><div class="day"><img src="./img/o1.jpg" width="300" height="400" alt="서아의 11월 2일 하루" loading="lazy"><span class="hand">2</span></div><div class="day"><img src="./img/o2.jpg" width="300" height="400" alt="서아의 11월 3일 하루" loading="lazy"><span class="hand">3</span></div><div class="day"><img src="./img/o3.jpg" width="300" height="400" alt="서아의 11월 4일 하루" loading="lazy"><span class="hand">4</span></div><div class="day"><img src="./img/o4.jpg" width="300" height="400" alt="서아의 11월 5일 하루" loading="lazy"><span class="hand">5</span></div><div class="day"><img src="./img/o5.jpg" width="300" height="400" alt="서아의 11월 6일 하루" loading="lazy"><span class="hand">6</span></div><div class="day off"><span class="hand">7</span></div><div class="day off"><span class="hand">8</span></div><div class="day"><img src="./img/o6.jpg" width="300" height="400" alt="서아의 11월 9일 하루" loading="lazy"><span class="hand">9</span></div><div class="day"><img src="./img/o7.jpg" width="300" height="400" alt="서아의 11월 10일 하루" loading="lazy"><span class="hand">10</span></div><div class="day"><img src="./img/o8.jpg" width="300" height="400" alt="서아의 11월 11일 하루" loading="lazy"><span class="hand">11</span></div><div class="day"><img src="./img/o9.jpg" width="300" height="400" alt="서아의 11월 12일 하루" loading="lazy"><span class="hand">12</span></div><div class="day"><img src="./img/o10.jpg" width="300" height="400" alt="서아의 11월 13일 하루" loading="lazy"><span class="hand">13</span></div><div class="day off"><span class="hand">14</span></div><div class="day off"><span class="hand">15</span></div><div class="day"><img src="./img/o11.jpg" width="300" height="400" alt="서아의 11월 16일 하루" loading="lazy"><span class="hand">16</span></div><div class="day"><img src="./img/o12.jpg" width="300" height="400" alt="서아의 11월 17일 하루" loading="lazy"><span class="hand">17</span></div><div class="day"><img src="./img/o13.jpg" width="300" height="400" alt="서아의 11월 18일 하루" loading="lazy"><span class="hand">18</span></div><div class="day"><img src="./img/o14.jpg" width="300" height="400" alt="서아의 11월 19일 하루" loading="lazy"><span class="hand">19</span></div><div class="day"><img src="./img/o15.jpg" width="300" height="400" alt="서아의 11월 20일 하루" loading="lazy"><span class="hand">20</span></div><div class="day off"><span class="hand">21</span></div></div></div>
+          <div class="cal-side">
+            <h3>하루 달력</h3>
+            <p>한 달 등원룩을 다이어리처럼 한 장에</p>
+            <img class="sticker" src="./img/st-heart.png" width="64" height="64" alt="" loading="lazy">
+          </div>
+        </article>
+        <article class="card wide">
+          <div class="art berry"><div class="pair"><figure><img src="./img/f3.jpg" width="520" height="520" alt="서아 100일" loading="lazy"><figcaption class="hand">100일</figcaption></figure><figure><img src="./img/f6.jpg" width="520" height="520" alt="서아 첫돌" loading="lazy"><figcaption class="hand">첫돌</figcaption></figure></div></div>
+          <h3>기념일 카드</h3>
+          <p>100일, 200일, 첫돌을 카드 한 장으로</p>
+        </article>
+        <article class="card wide">
+          <div class="art butter"><div class="months"><img src="./img/o1.jpg" width="300" height="400" alt="" loading="lazy"><img src="./img/o4.jpg" width="300" height="400" alt="" loading="lazy"><img src="./img/o7.jpg" width="300" height="400" alt="" loading="lazy"><img src="./img/o10.jpg" width="300" height="400" alt="" loading="lazy"><img src="./img/o13.jpg" width="300" height="400" alt="" loading="lazy"><img src="./img/o2.jpg" width="300" height="400" alt="" loading="lazy"></div></div>
+          <h3>이번 달 모음</h3>
+          <p>이번 달 사진을 한 판에</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two">
+      <div class="panel">
+        <h3>둘째도</h3>
+        <p>아이마다 얼굴을 따로 모아요. 첫째 사진 사이에서도 둘째 얼굴을 찾아요.</p>
+        <div class="kids"><span class="kid on"><img src="./img/f8.jpg" width="36" height="36" alt="">서아</span><span class="kid"><img src="./img/f3.jpg" width="36" height="36" alt="">둘째</span></div>
+      </div>
+      <div class="panel" style="background:var(--butter-l)">
+        <h3>사진이 많아도</h3>
+        <p>최근 1년부터 먼저 찾고 하루 한 장을 골라요. 단체 사진에서는 우리 아이 얼굴만 잘라 써요.</p>
+        <div class="faces-found"><img src="./img/f5.jpg" width="120" height="120" alt="" loading="lazy"><img src="./img/f6.jpg" width="120" height="120" alt="" loading="lazy"><img src="./img/f7.jpg" width="120" height="120" alt="" loading="lazy"><img src="./img/s-now.jpg" width="120" height="120" alt="" loading="lazy"><img src="./img/f8.jpg" width="120" height="120" alt="" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="privacy">
+    <div class="wrap">
+      <div>
+        <h2>사진은 폰 밖으로 안 나가요</h2>
+        <p>얼굴 찾기부터 영상 만들기까지 전부 이 폰 안에서 해요. 어디에도 올리지 않으니 저희도 아이 사진을 볼 수 없어요.</p>
+        <p>만든 영상은 카카오톡, 인스타그램 스토리·릴스·게시물로 보내거나 사진첩에 저장해요.</p>
+        <p><a href="./privacy/">개인정보 처리방침 보기</a></p>
+      </div>
+      <img src="./img/share.jpg" width="340" height="340" alt="종이비행기를 탄 아기 그림" loading="lazy">
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap faq">
+      <h2>자주 묻는 질문</h2>
+            <details><summary>사진은 어디에서 처리돼요?</summary><p>전부 기기 안에서 처리해요. 서버가 없고 분석·광고 도구도 쓰지 않아서 사진, 얼굴 정보, 이름이 폰 밖으로 나가지 않아요.</p></details>
+      <details><summary>아이가 여러 명이어도 되나요?</summary><p>네. 처음부터 아이 여러 명을 지원하고 아이마다 얼굴을 따로 모아요.</p></details>
+      <details><summary>어떤 기기에서 쓸 수 있어요?</summary><p>iPhone 전용이에요. iOS 18 이상이 필요해요.</p></details>
+      <details><summary>언제 나와요?</summary><p>곧 App Store에 올라와요. 출시하면 이 페이지에서 알려 드릴게요.</p></details>
+    </div>
+  </section>
+
+  <div class="cta">
+    <div class="wrap">
+      <h2>어제보다 또 컸네</h2>
+      <p class="sub" style="margin:0 auto 24px">사진첩 속 우리 아이를 영상으로 만나 보세요.</p>
+      <span class="badge"><img src="./img/app-icon.png" width="40" height="40" alt=""><span><small>iPhone 앱</small><strong>곧 App Store에서 만나요</strong></span></span>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 aroido</span>
+    <a href="./privacy/">개인정보 처리방침</a>
+  </div>
+</footer>
+</body>
+</html>
