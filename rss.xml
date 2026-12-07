@@ -6,6 +6,13 @@
     <description>Product notes, release thinking, and operating decisions from Aroido.</description>
     <language>en-us</language>
     <item>
+      <title>The Tutorial Review That Needed a Mouse</title>
+      <link>https://aroido.com/blog/the-tutorial-review-that-needed-a-mouse/</link>
+      <guid>https://aroido.com/blog/the-tutorial-review-that-needed-a-mouse/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:59:02 GMT</pubDate>
+      <description>An independent AI review caught a mismatch in our game’s practice instructions. The fix started with tracing which words a player actually sees.</description>
+    </item>
+    <item>
       <title>The Threads Post That Survived a Timeout</title>
       <link>https://aroido.com/blog/the-threads-post-that-survived-a-timeout/</link>
       <guid>https://aroido.com/blog/the-threads-post-that-survived-a-timeout/</guid>
