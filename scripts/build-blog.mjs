@@ -594,8 +594,13 @@ function renderDocument({
   const assetPrefix = getAssetPrefix(localizedPath);
   const cssHref = `${assetPrefix}styles.css`;
   const scriptSrc = `${assetPrefix}script.js`;
-  const canonicalUrl = localizeUrl(canonicalPath, localeCode);
+  // Blog posts are written only in English. Localized copies keep the translated
+  // navigation for readers, but point search engines to the English page.
+  const canonicalUrl = localizeUrl(canonicalPath, DEFAULT_LOCALE);
+  const robotsMeta =
+    localeCode === DEFAULT_LOCALE ? "" : '    <meta name="robots" content="noindex, follow" />\n';
   const alternateLinks = buildHreflangLinks(canonicalPath)
+    .filter((link) => link.href === canonicalUrl)
     .map(
       (link) =>
         `    <link rel="alternate" hreflang="${escapeHtml(link.hreflang)}" href="${escapeHtml(
@@ -613,7 +618,7 @@ function renderDocument({
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>${escapeHtml(title)}</title>
     <meta id="metaDescription" name="description" content="${escapeHtml(description)}" />
-    <link rel="canonical" href="${escapeHtml(canonicalUrl)}" />
+${robotsMeta}    <link rel="canonical" href="${escapeHtml(canonicalUrl)}" />
 ${alternateLinks}
     <meta property="og:type" content="${escapeHtml(ogType)}" />
     <meta property="og:site_name" content="Aroido" />
@@ -1022,11 +1027,12 @@ function getFileLastModifiedIso(relativePath) {
 
 function renderSitemap(posts, archivePages) {
   const latestPostIso = posts[0]?.isoDate || getFileLastModifiedIso("index.html");
-  const canonicalEntries = [
-    ...[...STATIC_I18N_ROUTES, ...INDEPENDENT_I18N_ROUTES].map((route) => ({
-      loc: route.routePath,
-      lastmod: getFileLastModifiedIso(route.sourcePath),
-    })),
+  const localizedEntries = [...STATIC_I18N_ROUTES, ...INDEPENDENT_I18N_ROUTES].map((route) => ({
+    loc: route.routePath,
+    lastmod: getFileLastModifiedIso(route.sourcePath),
+  }));
+  // Only the English blog pages are indexable, so localized blog copies stay out of the sitemap.
+  const blogEntries = [
     { loc: "/blog/", lastmod: archivePages[0]?.pagePosts[0]?.isoDate || latestPostIso },
     ...archivePages.slice(1).map((page) => ({
       loc: `/blog/page/${page.pageNumber}/`,
@@ -1034,12 +1040,15 @@ function renderSitemap(posts, archivePages) {
     })),
     ...posts.map((post) => ({ loc: post.path, lastmod: post.isoDate })),
   ];
-  const entries = PUBLIC_LOCALES.flatMap((locale) =>
-    canonicalEntries.map((entry) => ({
-      loc: localizePath(entry.loc, locale.code),
-      lastmod: entry.lastmod,
-    }))
-  )
+  const entries = [
+    ...PUBLIC_LOCALES.flatMap((locale) =>
+      localizedEntries.map((entry) => ({
+        loc: localizePath(entry.loc, locale.code),
+        lastmod: entry.lastmod,
+      }))
+    ),
+    ...blogEntries,
+  ]
     .map(
       (entry) => `  <url>
     <loc>${escapeHtml(`${SITE_URL}${entry.loc}`)}</loc>

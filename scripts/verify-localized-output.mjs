@@ -74,6 +74,10 @@ function assertContains(label, haystack, needle) {
   }
 }
 
+function isBlogRoute(routePath) {
+  return routePath.startsWith("/blog/");
+}
+
 function verifyPage(routePath, locale) {
   const relativePath = relativeIndexPath(routePath, locale.code);
   const absolutePath = path.join(ROOT_DIR, relativePath);
@@ -84,7 +88,10 @@ function verifyPage(routePath, locale) {
 
   const html = fs.readFileSync(absolutePath, "utf8");
   const label = `${relativePath}`;
-  const canonicalUrl = localizeUrl(routePath, locale.code);
+  // Blog posts are English-only, so every locale points to the English page.
+  const isBlog = isBlogRoute(routePath);
+  const canonicalUrl = localizeUrl(routePath, isBlog ? DEFAULT_LOCALE : locale.code);
+  const expectsNoindex = isBlog && locale.code !== DEFAULT_LOCALE;
 
   assertContains(label, html, `<html lang="${locale.htmlLang}`);
   assertContains(label, html, `<link rel="canonical" href="${canonicalUrl}"`);
@@ -92,18 +99,21 @@ function verifyPage(routePath, locale) {
   assertContains(label, html, `"inLanguage": "${locale.jsonLdLanguage}"`);
 
   for (const link of buildHreflangLinks(routePath)) {
-    assertContains(
-      label,
-      html,
-      `<link rel="alternate" hreflang="${link.hreflang}" href="${link.href}" />`
-    );
+    const alternateTag = `<link rel="alternate" hreflang="${link.hreflang}" href="${link.href}" />`;
+    if (!isBlog || link.href === canonicalUrl) {
+      assertContains(label, html, alternateTag);
+    } else if (html.includes(alternateTag)) {
+      errors.push(`${label} must not list hreflang ${link.hreflang} for an English-only blog page`);
+    }
   }
 
   if (/\?lang=/.test(html)) {
     errors.push(`${label} contains stale ?lang= hreflang or link artifact`);
   }
 
-  if (/noindex/i.test(html)) {
+  if (expectsNoindex) {
+    assertContains(label, html, '<meta name="robots" content="noindex, follow" />');
+  } else if (/noindex/i.test(html)) {
     errors.push(`${label} must not be noindex`);
   }
 
@@ -135,7 +145,12 @@ function verifySitemap(routePaths) {
   for (const routePath of routePaths) {
     for (const locale of PUBLIC_LOCALES) {
       const expectedUrl = localizeUrl(routePath, locale.code);
-      assertContains("sitemap.xml", sitemap, `<loc>${expectedUrl}</loc>`);
+      const expectedTag = `<loc>${expectedUrl}</loc>`;
+      if (!isBlogRoute(routePath) || locale.code === DEFAULT_LOCALE) {
+        assertContains("sitemap.xml", sitemap, expectedTag);
+      } else if (sitemap.includes(expectedTag)) {
+        errors.push(`sitemap.xml must not list noindex blog copy ${expectedUrl}`);
+      }
     }
   }
 }
