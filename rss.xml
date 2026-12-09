@@ -6,6 +6,13 @@
     <description>Product notes, release thinking, and operating decisions from Aroido.</description>
     <language>en-us</language>
     <item>
+      <title>The Permission Button in a Help Screen</title>
+      <link>https://aroido.com/blog/permission-button-in-a-help-screen/</link>
+      <guid>https://aroido.com/blog/permission-button-in-a-help-screen/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:57:32 GMT</pubDate>
+      <description>A Siri permission button inherited the styling and accessibility behavior of a help illustration. We changed the help step and added a simulator check for the action itself.</description>
+    </item>
+    <item>
       <title>The Tutorial Review That Needed a Mouse</title>
       <link>https://aroido.com/blog/the-tutorial-review-that-needed-a-mouse/</link>
       <guid>https://aroido.com/blog/the-tutorial-review-that-needed-a-mouse/</guid>
