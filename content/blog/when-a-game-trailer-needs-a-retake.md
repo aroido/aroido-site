@@ -1,6 +1,6 @@
 ---
 title: "When a Game Trailer Needs a Retake"
-date: "2026-12-09T19:01:01+09:00"
+date: "2026-12-11T19:01:09+09:00"
 excerpt: "A second-round order sent a localized Kkochi Pocha trailer back to capture. Here is what we learned to check before exporting the same edit in four languages."
 slug: "when-a-game-trailer-needs-a-retake"
 coverImage: "/assets/kkochi-pocha/og-en.png"
