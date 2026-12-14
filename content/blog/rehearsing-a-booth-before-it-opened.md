@@ -1,6 +1,6 @@
 ---
 title: "Rehearsing a Booth That Wasn’t Open Yet"
-date: "2026-12-11T19:01:09+09:00"
+date: "2026-12-14T19:02:00+09:00"
 excerpt: "An approved booth would first appear in the middle of the night. We used the game’s own schedule to rehearse the visit locally and gave the coding agent a concrete scene to verify."
 slug: "rehearsing-a-booth-before-it-opened"
 coverImage: "/assets/blog/rehearsing-a-booth-before-it-opened/later-scene.webp"
