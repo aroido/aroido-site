@@ -1,6 +1,6 @@
 ---
 title: "Giving the Game HUD a Background"
-date: "2026-12-14T19:02:00+09:00"
+date: 2026-12-16T18:55:52+09:00
 excerpt: "A dark backing made the controls easier to read in Kkochi Pocha. A clipped label taught us to give the background its own room."
 slug: "giving-the-game-hud-a-background"
 coverImage: "/assets/blog/giving-the-game-hud-a-background/after.webp"
