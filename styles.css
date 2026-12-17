@@ -3295,3 +3295,25 @@ html:not(:lang(en)) :where(.page-hero-proof-caption, .home-hero-proof-caption, .
   font-family: var(--font-sans);
   letter-spacing: 0.01em;
 }
+
+/* Japanese headings: break at phrase boundaries where supported, and never leave closing punctuation alone. */
+html:lang(ja) :where(h1, h2, h3),
+html:lang(ja) .hero h1,
+html:lang(ja) .page-hero h1 {
+  word-break: auto-phrase;
+}
+
+html:lang(zh-Hans) .hero h1,
+html:lang(zh-Hans) .page-hero h1 {
+  word-break: normal;
+}
+
+html:not(:lang(en)) :where(.status-pill, .header-context, .hype-item) {
+  text-transform: none;
+}
+
+@media (max-width: 700px) {
+  html:lang(ja) .main-nav a {
+    font-size: 0.76rem;
+  }
+}
