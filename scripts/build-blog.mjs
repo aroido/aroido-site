@@ -643,6 +643,7 @@ ${jsonLd}
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap"
     />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -1031,6 +1032,13 @@ function renderSitemap(posts, archivePages) {
     loc: route.routePath,
     lastmod: getFileLastModifiedIso(route.sourcePath),
   }));
+  // Korean-only product pages that are not part of the localized route set.
+  const singleLocaleEntries = ["ttokeotne/index.html", "ttokeotne/privacy/index.html", "arrival/privacy/index.html"]
+    .filter((sourcePath) => fs.existsSync(path.join(ROOT_DIR, sourcePath)))
+    .map((sourcePath) => ({
+      loc: `/${sourcePath.replace(/index\.html$/, "")}`,
+      lastmod: getFileLastModifiedIso(sourcePath),
+    }));
   // Only the English blog pages are indexable, so localized blog copies stay out of the sitemap.
   const blogEntries = [
     { loc: "/blog/", lastmod: archivePages[0]?.pagePosts[0]?.isoDate || latestPostIso },
@@ -1047,6 +1055,7 @@ function renderSitemap(posts, archivePages) {
         lastmod: entry.lastmod,
       }))
     ),
+    ...singleLocaleEntries,
     ...blogEntries,
   ]
     .map(

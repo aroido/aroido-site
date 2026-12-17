@@ -1,0 +1,32 @@
+# Aroido
+
+> Aroido is a two-person software studio in Seoul, South Korea (builders: Bigcat and Kkachi). We design, build, and run our own iPhone apps, Mac and AI coding tools, and browser games. The site is available in English, Korean (/ko/), Japanese (/ja/), and Simplified Chinese (/zh-hans/).
+
+Product availability and language support differ by product. Some iPhone apps are currently on the Korean App Store only.
+
+## iPhone apps
+
+- [Hobocode](https://aroido.com/hobocode/): Location notes app for iPhone. Save notes and photos at a place and find them on the map when you return. App Store, iOS 18+, Korean, English, Japanese.
+- [Photo Arrival (사진도착)](https://photoarrival.aroido.com/): Send a photo with a short note and it appears on the other person's iPhone, iPad, or Mac widget, even with notifications off. Korean App Store.
+- [Mongle Picture Diary (몽글그림일기)](https://apps.apple.com/kr/app/id6795733917): Turns photos from a day, week, or month into a picture-diary draft. Processed on device, no account. Korean App Store. Support: https://aroido.com/mongle/support/
+- [Ttokeotne (또컸네)](https://aroido.com/ttokeotne/): Finds a child's face across the photo library, aligns it, and plays the photos in date order as a growing-up video. Coming soon to the App Store (Korea).
+
+## Mac and AI coding tools
+
+- [VibeSmith](https://aroido.com/projects/vibesmith/): Open-source macOS app that shows drift between repos, hidden dependencies, and overgrown AI context files for teams using Cursor, Claude Code, and similar tools.
+- [LayoutRecall](https://aroido.com/projects/layoutrecall/): Open-source macOS menu bar utility that restores your monitor arrangement after sleep, wake, or reconnecting a dock.
+- [Tokenmon](https://aroido.com/projects/tokenmon/): macOS menu bar app that turns Claude Code and Codex usage into creature encounters. Runs locally, no account.
+
+## Web games and experiments
+
+- [Kkochi Pocha (꼬치 포차)](https://kkochi.aroido.com/): Browser party game for 2–8 players on phones. Skewer ingredients to match the order, grill, season, and serve first. One room link, no sign-up.
+- [Snow Village (눈 오는 마을)](https://snow.aroido.com/): Shared winter village with a Christmas market. Walk with other visitors, find gifts, browse stalls. No login. Korean.
+- [Gyebo (유행계보)](https://gyebo.aroido.com/): Traces a trend spreading on Threads from the original post to its spin-offs on one page.
+
+## Company pages
+
+- [All products](https://aroido.com/projects/)
+- [Team](https://aroido.com/team/)
+- [Contact](https://aroido.com/contact/)
+- [Blog](https://aroido.com/blog/): Build notes from shipping these products. RSS: https://aroido.com/rss.xml
+- [Website privacy policy](https://aroido.com/privacy/)

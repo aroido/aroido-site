@@ -15,7 +15,19 @@
   --card-gap: 1.3rem;
   --card-pad: 1.24rem;
   --anchor-offset: 7.2rem;
+  --font-sans: "Space Grotesk", "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
   color-scheme: light;
+}
+
+html:lang(ja) {
+  --font-sans: "Space Grotesk", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic",
+    Meiryo, "Noto Sans JP", sans-serif;
+}
+
+html:lang(zh-Hans) {
+  --font-sans: "Space Grotesk", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC",
+    "Noto Sans CJK SC", sans-serif;
 }
 
 html[data-theme="dark"] {
@@ -51,7 +63,7 @@ html {
 }
 
 body {
-  font-family: "Space Grotesk", "IBM Plex Sans KR", "Noto Sans KR", sans-serif;
+  font-family: var(--font-sans);
   color: var(--ink);
   background:
     radial-gradient(48rem 28rem at 12% 8%, rgba(255, 91, 31, 0.2), transparent 65%),
@@ -383,9 +395,13 @@ body::before {
 }
 
 html:lang(ko) .hero h1,
-html:lang(ko) .page-hero h1 {
+html:lang(ko) .page-hero h1,
+html:lang(ja) .hero h1,
+html:lang(ja) .page-hero h1,
+html:lang(zh-Hans) .hero h1,
+html:lang(zh-Hans) .page-hero h1 {
   max-width: 14ch;
-  font-family: "Space Grotesk", "Noto Sans KR", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(2.6rem, 8.8vw, 5.2rem);
   font-weight: 700;
   line-height: 1;
@@ -1209,7 +1225,7 @@ html:lang(ko) .page-hero h1 {
   background: linear-gradient(145deg, rgba(8, 14, 25, 0.88), rgba(17, 38, 67, 0.8));
   border: 1px solid rgba(210, 231, 250, 0.28);
   line-height: 1.4;
-  font-family: "Space Grotesk", "IBM Plex Sans KR", "Noto Sans KR", sans-serif;
+  font-family: var(--font-sans);
   font-size: 0.83rem;
   padding: 0.5rem 0.62rem;
 }
@@ -2970,4 +2986,312 @@ html[data-theme="dark"] .product-app-icon {
     font-size: 0.88rem;
     line-height: 1.44;
   }
+}
+
+/* CJK line breaking: keep Korean words whole, use strict line rules for Japanese and Chinese,
+   and still let long URLs or product names wrap instead of overflowing. */
+html:lang(ko) body {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+html:lang(ja) body,
+html:lang(zh-Hans) body {
+  line-break: strict;
+  overflow-wrap: break-word;
+}
+
+:where(h1, h2, h3) {
+  overflow-wrap: break-word;
+}
+
+html:not(:lang(en)) :where(h2, h3) {
+  text-wrap: balance;
+}
+
+html:not(:lang(en)) :where(.kicker, .mini-label, .section-eyebrow, .media-tag, .status-pill, .hype-item, .proof-chip,
+  .header-context, .crumbs, .video-embed-cta) {
+  letter-spacing: 0.02em;
+}
+
+/* Product catalog (home + projects) */
+.products-section .section-head {
+  margin-bottom: 0.6rem;
+}
+
+.product-group + .product-group {
+  margin-top: 2.2rem;
+}
+
+.product-group-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 1rem;
+  margin: 1.4rem 0 0.9rem;
+}
+
+.product-group-head h3 {
+  margin: 0;
+  font-size: clamp(1.2rem, 2.4vw, 1.5rem);
+}
+
+.product-group-head p {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.product-grid {
+  display: grid;
+  gap: var(--card-gap);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 2px solid var(--line);
+  border-radius: 17px;
+  background: rgba(255, 255, 255, 0.82);
+  transition: transform 170ms ease, box-shadow 170ms ease;
+}
+
+.product-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-card-media {
+  display: block;
+  aspect-ratio: 1200 / 630;
+  overflow: hidden;
+  border-bottom: 2px solid var(--line);
+  background: #f6efe0;
+}
+
+.product-card-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-card-image.is-icon {
+  object-fit: contain;
+  padding: 0.6rem;
+  background: #eef6ff;
+}
+
+#product-vibesmith .product-card-image {
+  object-position: top;
+}
+
+.product-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1rem 1.05rem 1.1rem;
+}
+
+.product-card-meta {
+  margin: 0;
+}
+
+.product-status {
+  display: inline-flex;
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  padding: 0.16rem 0.55rem;
+  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+  background: var(--accent-lime);
+  color: #101010;
+}
+
+.product-status.is-soon {
+  background: #fff;
+}
+
+.product-status.is-oss {
+  background: var(--accent-cyan);
+}
+
+.product-status.is-web {
+  background: #ffd6b8;
+}
+
+.product-card-title {
+  margin: 0.6rem 0 0.15rem;
+  font-size: 1.22rem;
+  line-height: 1.25;
+}
+
+.product-card-platform {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.86rem;
+}
+
+.product-card-desc {
+  margin: 0.6rem 0 0;
+  line-height: 1.6;
+}
+
+.product-card-link {
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 0.9rem;
+}
+
+html[data-theme="dark"] .product-card,
+html[data-theme="dark"] .home-faq-item {
+  border-color: rgba(141, 160, 199, 0.54);
+  background: linear-gradient(155deg, rgba(19, 29, 52, 0.9), rgba(11, 18, 34, 0.92));
+}
+
+html[data-theme="dark"] .product-card-media {
+  border-bottom-color: rgba(141, 160, 199, 0.54);
+}
+
+html[data-theme="dark"] .product-card-platform {
+  color: var(--ink-soft);
+}
+
+/* Hero product mosaic */
+.home-hero-mosaic {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.home-hero-mosaic a {
+  display: block;
+  overflow: hidden;
+  border-radius: 12px;
+  aspect-ratio: 1200 / 630;
+}
+
+.home-hero-mosaic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* FAQ */
+.home-faq-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.7rem;
+  max-width: 860px;
+}
+
+.home-faq-item {
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.78);
+  padding: 0.85rem 1.05rem;
+}
+
+.home-faq-item summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1.04rem;
+}
+
+.home-faq-item p {
+  margin: 0.6rem 0 0;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
+/* Mono labels fall back to a fixed-width CJK face with very wide spaces; use the sans stack instead. */
+html:not(:lang(en)) :where(.kicker, .mini-label, .section-eyebrow, .media-tag, .status-pill, .hype-item, .proof-chip,
+  .header-context, .crumbs, .product-status, .theme-btn, .lang-btn, .video-embed-cta, .blog-pill, .article-meta) {
+  font-family: var(--font-sans);
+}
+
+@media (max-width: 700px) {
+  .main-nav {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.25rem;
+  }
+
+  .main-nav a {
+    padding: 0.42rem 0.1rem;
+    font-size: 0.86rem;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  html:lang(en) .main-nav a {
+    font-size: 0.74rem;
+  }
+
+  .header-controls {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .header-controls .header-context {
+    flex: 1 1 100%;
+  }
+
+  .lang-switch {
+    flex: 1.15 1 0;
+  }
+
+  .theme-switch {
+    flex: 1 1 0;
+  }
+
+  .lang-btn,
+  .theme-btn {
+    min-width: 0;
+    padding-inline: 0.2rem;
+    font-size: 0.72rem;
+    white-space: nowrap;
+  }
+
+  html:lang(ja) .hero h1,
+  html:lang(ja) .page-hero h1,
+  html:lang(zh-Hans) .hero h1,
+  html:lang(zh-Hans) .page-hero h1 {
+    max-width: 12ch;
+    font-size: clamp(1.9rem, 10.4vw, 3.3rem);
+    line-height: 1.08;
+  }
+}
+
+/* On narrow screens the demo copy no longer fits over a 16:9 poster, so stack it below the image. */
+@media (max-width: 700px) {
+  .media-video {
+    aspect-ratio: auto;
+  }
+
+  .media-video .video-embed-poster {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .media-video .video-embed-scrim {
+    display: none;
+  }
+
+  .media-video .video-embed-content {
+    position: static;
+    max-width: none;
+    padding: 1rem;
+    background: linear-gradient(180deg, rgba(8, 14, 24, 0.96), rgba(13, 26, 46, 0.94));
+  }
+}
+
+html:not(:lang(en)) :where(.page-hero-proof-caption, .home-hero-proof-caption, .media-card figcaption) {
+  font-family: var(--font-sans);
+  letter-spacing: 0.01em;
 }
