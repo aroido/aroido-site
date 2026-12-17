@@ -59,24 +59,24 @@
 
   const fallbackTranslations = {
     en: {
-      page_title: "Aroido | AI-Native Software Across Work, Desktop, and Play",
+      page_title: "Aroido | iPhone Apps, Mac Tools, and Web Games from Seoul",
       meta_description:
-        "Aroido is an AI-native product studio shipping focused software across developer workflows, desktop utilities, and experimental play. Public now: VibeSmith, LayoutRecall, and Tokenmon.",
-      home_seo_title: "Aroido | AI-Native Software Across Work, Desktop, and Play",
+        "Aroido is a two-person product studio in Seoul. We make Hobocode, Photo Arrival, and Mongle Picture Diary for iPhone, VibeSmith, LayoutRecall, and Tokenmon for Mac, and browser games like Kkochi Pocha.",
+      home_seo_title: "Aroido | iPhone Apps, Mac Tools, and Web Games from Seoul",
       home_meta_description:
-        "Aroido is an AI-native product studio shipping focused software across developer workflows, desktop utilities, and experimental play. Public now: VibeSmith, LayoutRecall, and Tokenmon.",
-      projects_seo_title: "Aroido Products | Public Software and Labs in Motion",
+        "Aroido is a two-person product studio in Seoul. We make Hobocode, Photo Arrival, and Mongle Picture Diary for iPhone, VibeSmith, LayoutRecall, and Tokenmon for Mac, and browser games like Kkochi Pocha.",
+      projects_seo_title: "Aroido Products | iPhone Apps, Mac Tools, and Web Games",
       projects_meta_description:
-        "Browse Aroido's public products and labs. Public now: VibeSmith for AI coding repo drift, LayoutRecall for scrambled macOS monitor desks, and Tokenmon for quiet AI coding collection loops.",
+        "All Aroido products in one place: Hobocode, Photo Arrival, Mongle Picture Diary, and Ttokeotne for iPhone; VibeSmith, LayoutRecall, and Tokenmon for Mac; Kkochi Pocha, Snow Village, and Gyebo on the web.",
       vibe_seo_title: "VibeSmith | Audit AI Coding Repo Drift Before It Spreads",
       vibe_meta_description:
         "VibeSmith helps multi-repo AI teams audit active components, hidden dependencies, context waste, and setup drift across Cursor and Claude Code workflows.",
-      team_seo_title: "Aroido Team | Beliefs, Builders, and Product Direction",
+      team_seo_title: "Aroido Team | Two Builders in Seoul",
       team_meta_description:
-        "Meet the team behind Aroido: why we build this way, what we believe, and how we ship products across multiple categories.",
-      contact_seo_title: "Contact Aroido | Products, Labs, and Collaboration",
+        "Meet Kkachi and Bigcat, the two builders behind Aroido in Seoul, and how we make iPhone apps, Mac tools, and web games.",
+      contact_seo_title: "Contact Aroido | Product Questions, Bug Reports, and Collaboration",
       contact_meta_description:
-        "Use Aroido's shared inquiry form for product questions, lab discussions, and collaboration requests, with direct builder inboxes as fallback.",
+        "Contact Aroido about our iPhone apps, Mac tools, web games, or collaboration. Use the shared form, or email a builder directly if the form does not work for you.",
       layout_seo_title: "LayoutRecall | Restore Scrambled macOS Monitor Layouts",
       layout_meta_description:
         "LayoutRecall is the macOS menu bar app for restoring saved monitor layouts after sleep, wake, or dock reconnect sends them back wrong.",
@@ -121,24 +121,24 @@
       hobocode_discovery_download: "Download on the App Store",
     },
     ko: {
-      page_title: "Aroido | 일, 데스크톱, 놀이를 가로지르는 AI-네이티브 소프트웨어",
+      page_title: "Aroido | 서울의 2인 스튜디오가 만드는 iPhone 앱, Mac 도구, 웹 게임",
       meta_description:
-        "Aroido는 개발 워크플로우, 데스크톱 유틸리티, 실험적 놀이를 가로질러 집중도 높은 소프트웨어를 만드는 AI-네이티브 프로덕트 스튜디오입니다. 현재 공개 제품은 VibeSmith, LayoutRecall, Tokenmon입니다.",
-      home_seo_title: "Aroido | 일, 데스크톱, 놀이를 가로지르는 AI-네이티브 소프트웨어",
+        "Aroido는 서울의 2인 제품 스튜디오입니다. iPhone 앱 호보코드·사진도착·몽글그림일기, Mac 도구 VibeSmith·LayoutRecall·Tokenmon, 브라우저 게임 꼬치 포차 등을 만듭니다.",
+      home_seo_title: "Aroido | 서울의 2인 스튜디오가 만드는 iPhone 앱, Mac 도구, 웹 게임",
       home_meta_description:
-        "Aroido는 개발 워크플로우, 데스크톱 유틸리티, 실험적 놀이를 가로질러 집중도 높은 소프트웨어를 만드는 AI-네이티브 프로덕트 스튜디오입니다. 현재 공개 제품은 VibeSmith, LayoutRecall, Tokenmon입니다.",
-      projects_seo_title: "Aroido 제품 | 공개 소프트웨어와 움직이는 Labs",
+        "Aroido는 서울의 2인 제품 스튜디오입니다. iPhone 앱 호보코드·사진도착·몽글그림일기, Mac 도구 VibeSmith·LayoutRecall·Tokenmon, 브라우저 게임 꼬치 포차 등을 만듭니다.",
+      projects_seo_title: "Aroido 제품 | iPhone 앱, Mac 도구, 웹 게임",
       projects_meta_description:
-        "Aroido의 공개 제품과 Labs를 둘러보세요. 현재 공개 제품은 AI 코딩 레포 드리프트용 VibeSmith, macOS 모니터 데스크 복구용 LayoutRecall, 조용한 AI 코딩 수집 루프용 Tokenmon입니다.",
+        "Aroido의 모든 제품을 한곳에서 봅니다. iPhone 앱 호보코드·사진도착·몽글그림일기·또컸네, Mac 도구 VibeSmith·LayoutRecall·Tokenmon, 웹 게임 꼬치 포차·눈 오는 마을·유행계보.",
       vibe_seo_title: "VibeSmith | AI 코딩 레포 드리프트를 번지기 전에 진단",
       vibe_meta_description:
         "VibeSmith는 멀티 레포 AI 팀이 Cursor·Claude Code 워크플로우에서 활성 컴포넌트, 숨은 종속성, 컨텍스트 낭비, 세팅 드리프트를 진단하도록 돕습니다.",
-      team_seo_title: "Aroido 팀 | 믿음, 빌더, 제품 방향",
+      team_seo_title: "Aroido 팀 | 서울의 두 빌더",
       team_meta_description:
-        "Aroido 팀을 소개합니다. 왜 이런 방식으로 만드는지, 무엇을 믿는지, 여러 카테고리의 제품을 어떻게 출하하는지 확인할 수 있습니다.",
-      contact_seo_title: "Aroido 문의 | 제품, Labs, 협업",
+        "서울에서 Aroido를 만드는 두 빌더 Kkachi와 Bigcat, 그리고 iPhone 앱·Mac 도구·웹 게임을 만드는 방식을 소개합니다.",
+      contact_seo_title: "Aroido 문의 | 제품 질문, 버그 제보, 협업",
       contact_meta_description:
-        "제품 질문, Labs 논의, 협업 요청은 Aroido 공용 폼으로 받고, 필요할 때만 빌더 개인 메일을 fallback으로 사용합니다.",
+        "Aroido의 iPhone 앱, Mac 도구, 웹 게임, 협업에 대해 문의하세요. 공용 폼을 쓰고, 폼이 어려우면 메일로 직접 보내면 됩니다.",
       layout_seo_title: "LayoutRecall | 흐트러진 macOS 모니터 레이아웃 복구",
       layout_meta_description:
         "LayoutRecall은 슬립, 웨이크, 도크 재연결 뒤에 잘못 돌아온 저장된 모니터 레이아웃을 복구하는 macOS 메뉴바 앱입니다.",

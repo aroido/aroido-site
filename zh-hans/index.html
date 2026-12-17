@@ -3,11 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aroido | 跨工作、桌面与娱乐的 AI 原生软件</title>
+    <title>Aroido | 来自首尔的 iPhone 应用、Mac 工具与网页游戏</title>
     <meta
       id="metaDescription"
       name="description"
-      content="Aroido 是 AI 原生 产品工作室，在开发人员工作流程、桌面实用程序和实验性游戏中提供专注的软件。现已公开：VibeSmith、LayoutRecall 和 Tokenmon。"
+      content="Aroido 是首尔的一家两人产品工作室，开发 iPhone 应用 Hobocode、照片到达、Mongle 图画日记，Mac 工具 VibeSmith、LayoutRecall、Tokenmon，以及串串小摊等网页游戏。"
     />
     <link rel="canonical" href="https://aroido.com/zh-hans/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/" />
@@ -18,20 +18,20 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="zh_CN" />
-    <meta property="og:title" content="Aroido | 跨工作、桌面与娱乐的 AI 原生软件" />
+    <meta property="og:title" content="Aroido | 来自首尔的 iPhone 应用、Mac 工具与网页游戏" />
     <meta
       property="og:description"
-      content="Aroido 是 AI 原生 产品工作室，在开发人员工作流程、桌面实用程序和实验性游戏中提供专注的软件。现已公开：VibeSmith、LayoutRecall 和 Tokenmon。"
+      content="Aroido 是首尔的一家两人产品工作室，开发 iPhone 应用 Hobocode、照片到达、Mongle 图画日记，Mac 工具 VibeSmith、LayoutRecall、Tokenmon，以及串串小摊等网页游戏。"
     />
     <meta property="og:url" content="https://aroido.com/zh-hans/" />
     <meta property="og:image" content="https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-social-og-dark-1200x630.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Aroido | 跨工作、桌面与娱乐的 AI 原生软件" />
+    <meta name="twitter:title" content="Aroido | 来自首尔的 iPhone 应用、Mac 工具与网页游戏" />
     <meta
       name="twitter:description"
-      content="Aroido 是 AI 原生 产品工作室，在开发人员工作流程、桌面实用程序和实验性游戏中提供专注的软件。现已公开：VibeSmith、LayoutRecall 和 Tokenmon。"
+      content="Aroido 是首尔的一家两人产品工作室，开发 iPhone 应用 Hobocode、照片到达、Mongle 图画日记，Mac 工具 VibeSmith、LayoutRecall、Tokenmon，以及串串小摊等网页游戏。"
     />
     <meta name="twitter:image" content="https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-social-og-dark-1200x630.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
@@ -43,16 +43,173 @@
         "@graph": [
                 {
                         "@type": "Organization",
+                        "@id": "https://aroido.com/zh-hans/#organization",
                         "name": "Aroido",
                         "url": "https://aroido.com/zh-hans/",
                         "logo": "https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-app-icon-dark-512.png",
-                        "description": "Aroido is an AI-native product studio shipping focused software across developer workflows, desktop utilities, and experimental play."
+                        "description": "Aroido is a two-person product studio in Seoul. We make Hobocode, Photo Arrival, and Mongle Picture Diary for iPhone, VibeSmith, LayoutRecall, and Tokenmon for Mac, and browser games like Kkochi Pocha.",
+                        "foundingLocation": {
+                                "@type": "Place",
+                                "name": "Seoul, South Korea"
+                        },
+                        "numberOfEmployees": {
+                                "@type": "QuantitativeValue",
+                                "value": 2
+                        },
+                        "sameAs": [
+                                "https://github.com/aroido",
+                                "https://apps.apple.com/kr/developer/id1856053435"
+                        ]
                 },
                 {
                         "@type": "WebSite",
                         "name": "Aroido",
                         "url": "https://aroido.com/zh-hans/",
-                        "inLanguage": "zh-Hans"
+                        "inLanguage": "zh-Hans",
+                        "publisher": {
+                                "@id": "https://aroido.com/zh-hans/#organization"
+                        }
+                },
+                {
+                        "@type": "ItemList",
+                        "name": "Aroido products",
+                        "itemListElement": [
+                                {
+                                        "@type": "ListItem",
+                                        "position": 1,
+                                        "item": {
+                                                "@type": "MobileApplication",
+                                                "name": "Hobocode",
+                                                "url": "https://aroido.com/zh-hans/hobocode/",
+                                                "applicationCategory": "ProductivityApplication",
+                                                "operatingSystem": "iOS 18+",
+                                                "description": "A location notes app. Leave notes and photos at a place, then find them on the map when you come back.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/zh-hans/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 2,
+                                        "item": {
+                                                "@type": "MobileApplication",
+                                                "name": "Photo Arrival (사진도착)",
+                                                "url": "https://photoarrival.aroido.com/",
+                                                "applicationCategory": "PhotographyApplication",
+                                                "operatingSystem": "iOS 18+, iPadOS, macOS",
+                                                "description": "Send a photo with a short note and it lands on the other person's iPhone, iPad, or Mac widget, even with notifications off. Works with family, friends, or just your own devices.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/zh-hans/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 3,
+                                        "item": {
+                                                "@type": "MobileApplication",
+                                                "name": "Mongle Picture Diary",
+                                                "url": "https://apps.apple.com/kr/app/id6795733917",
+                                                "applicationCategory": "LifestyleApplication",
+                                                "operatingSystem": "iOS 18+",
+                                                "description": "Gathers photos from the past day, week, or month into a picture-diary draft. Photos and entries stay on your iPhone, with no account or server.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/zh-hans/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 4,
+                                        "item": {
+                                                "@type": "SoftwareApplication",
+                                                "name": "VibeSmith",
+                                                "url": "https://aroido.com/zh-hans/projects/vibesmith/",
+                                                "applicationCategory": "DeveloperApplication",
+                                                "operatingSystem": "macOS",
+                                                "description": "Shows drift between repos, hidden dependencies, and overgrown AI context files for teams using Cursor, Claude Code, and similar tools.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/zh-hans/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 5,
+                                        "item": {
+                                                "@type": "SoftwareApplication",
+                                                "name": "LayoutRecall",
+                                                "url": "https://aroido.com/zh-hans/projects/layoutrecall/",
+                                                "applicationCategory": "UtilitiesApplication",
+                                                "operatingSystem": "macOS",
+                                                "description": "Restores your monitor arrangement when macOS scrambles it after sleep, wake, or reconnecting a dock.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/zh-hans/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 6,
+                                        "item": {
+                                                "@type": "SoftwareApplication",
+                                                "name": "Tokenmon",
+                                                "url": "https://aroido.com/zh-hans/projects/tokenmon/",
+                                                "applicationCategory": "GameApplication",
+                                                "operatingSystem": "macOS",
+                                                "description": "Turns your Claude Code and Codex usage into creature encounters in the menu bar. No account needed.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/zh-hans/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 7,
+                                        "item": {
+                                                "@type": "VideoGame",
+                                                "name": "Kkochi Pocha",
+                                                "url": "https://kkochi.aroido.com/",
+                                                "applicationCategory": "GameApplication",
+                                                "operatingSystem": "Web browser",
+                                                "description": "A party game: skewer ingredients to match the order, grill, season, and serve first to win. Share one room link, no sign-up.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/zh-hans/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 8,
+                                        "item": {
+                                                "@type": "VideoGame",
+                                                "name": "Snow Village",
+                                                "url": "https://snow.aroido.com/",
+                                                "applicationCategory": "GameApplication",
+                                                "operatingSystem": "Web browser",
+                                                "description": "A shared winter village with a Christmas market. Walk around with other visitors, find gifts, and browse the stalls without logging in.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/zh-hans/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 9,
+                                        "item": {
+                                                "@type": "WebApplication",
+                                                "name": "Gyebo: Threads trend tracker",
+                                                "url": "https://gyebo.aroido.com/",
+                                                "applicationCategory": "ReferenceApplication",
+                                                "operatingSystem": "Web browser",
+                                                "description": "Traces a trend spreading on Threads from the original post to its spin-offs, all on one page.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/zh-hans/#organization"
+                                                }
+                                        }
+                                }
+                        ]
                 }
         ]
 }
@@ -63,6 +220,7 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap"
     />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -78,7 +236,7 @@
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">跳至内容</a>
+    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">跳到正文</a>
     <main id="main-content" class="site-shell">
       <header class="topbar reveal" data-reveal>
         <a class="brand brand-link brand-with-mark" href="/zh-hans/">
@@ -94,11 +252,11 @@
           />
         </a>
         <nav class="main-nav" aria-label="主导航" data-i18n-aria-label="aria_main_nav">
-          <a href="/zh-hans/" aria-current="page" data-i18n="nav_home">家</a>
+          <a href="/zh-hans/" aria-current="page" data-i18n="nav_home">首页</a>
           <a href="/zh-hans/projects/" data-i18n="nav_projects">产品</a>
           <a href="/zh-hans/blog/" data-i18n="nav_blog">博客</a>
           <a href="/zh-hans/team/" data-i18n="nav_team">团队</a>
-          <a href="/zh-hans/contact/" data-i18n="nav_contact" data-track-event="contact_cta_click" data-track-label="nav_open_contact_hub">接触</a>
+          <a href="/zh-hans/contact/" data-i18n="nav_contact" data-track-event="contact_cta_click" data-track-label="nav_open_contact_hub">联系</a>
         </nav>
         <div class="header-controls">
                     <nav class="lang-switch" aria-label="语言切换" data-i18n-aria-label="aria_language_switch">
@@ -108,9 +266,9 @@
             <a class="lang-btn" href="/zh-hans/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans" aria-current="true" aria-pressed="true">中文</a>
           </nav>
           <div class="theme-switch" role="group" aria-label="主题切换" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">汽车</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">光</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">黑暗的</button>
+            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">自动</button>
+            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">浅色</button>
+            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">深色</button>
           </div>
         </div>
       </header>
@@ -118,50 +276,40 @@
       <section class="hero hero-hype reveal" data-reveal>
         <div class="home-hero-grid">
           <div class="home-hero-copy">
-            <p class="kicker" data-i18n="hero_kicker">Aroido • 首尔</p>
-            <h1 data-i18n="hero_title">跨工作、桌面与娱乐的 AI 原生软件。</h1>
-            <p class="hero-description" data-i18n="hero_description">Aroido 是一家小型产品工作室，专注于构建跨开发人员工作流程、Mac 桌面实用程序和实验的软件，这些软件稍后可能会发展成产品。现已公开：VibeSmith、LayoutRecall 和 Tokenmon。</p>
+            <p class="kicker" data-i18n="hero_kicker">Aroido · 首尔</p>
+            <h1 data-i18n="hero_title">我们做 iPhone 应用、Mac 工具和网页游戏。</h1>
+            <p class="hero-description" data-i18n="hero_description">Aroido 是首尔的一家两人工作室。从记住地点的笔记应用，到 AI 编程用的菜单栏工具，再到和朋友一起玩的网页游戏，每个产品都专注解决一个明确的问题，并且今天就能试用。</p>
             <ul class="hero-punch">
-              <li data-i18n="home_hero_punch_1">公共产品和实验室位于不同的车道上。</li>
-              <li data-i18n="home_hero_punch_2">AI 原生 构建速度仍然符合真正的发布标准。</li>
-              <li data-i18n="home_hero_punch_3">开源路径、产品页面和安装流程在准备就绪时保持可见。</li>
+              <li data-i18n="home_hero_punch_1">横跨 iPhone、Mac 和网页的 10 款产品</li>
+              <li data-i18n="home_hero_punch_2">每个产品都标明平台、语言和获取方式</li>
+              <li data-i18n="home_hero_punch_3">开发中的心得都记录在博客里</li>
             </ul>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="/zh-hans/projects/" data-i18n="home_hero_cta_primary" data-track-event="hero_cta_click" data-track-label="home_open_products">浏览产品</a>
-              <a class="btn btn-ghost" href="/zh-hans/projects/tokenmon/" data-i18n="home_hero_cta_secondary" data-track-event="hero_cta_click" data-track-label="home_open_tokenmon">参见 Tokenmon</a>
-              <a class="btn btn-ghost" href="/zh-hans/team/" data-i18n="home_hero_cta_tertiary" data-track-event="hero_cta_click" data-track-label="home_open_team">看看我们如何构建</a>
+              <a class="btn btn-primary" href="#products" data-i18n="home_hero_cta_primary" data-track-event="hero_cta_click" data-track-label="home_jump_products">查看全部产品</a>
+              <a class="btn btn-ghost" href="/zh-hans/hobocode/" data-i18n="home_hero_cta_secondary" data-track-event="hero_cta_click" data-track-label="home_open_hobocode_hero">了解 Hobocode</a>
+              <a class="btn btn-ghost" href="/zh-hans/blog/" data-i18n="home_hero_cta_tertiary" data-track-event="hero_cta_click" data-track-label="home_open_blog">阅读博客</a>
             </div>
-            <div class="hype-strip" aria-label="快速价值信号" data-i18n-aria-label="aria_quick_signals">
-              <span class="hype-item" data-i18n="home_hype_1">三大公共产品</span>
-              <span class="hype-item" data-i18n="home_hype_2">AI 原生产品工作室</span>
-              <span class="hype-item" data-i18n="home_hype_3">运动中的 Labs</span>
+            <div class="hype-strip" aria-label="概览" data-i18n-aria-label="aria_quick_signals">
+              <span class="hype-item" data-i18n="home_hype_1">iPhone 应用</span>
+              <span class="hype-item" data-i18n="home_hype_2">Mac 工具</span>
+              <span class="hype-item" data-i18n="home_hype_3">网页游戏</span>
             </div>
           </div>
-          <aside class="home-hero-proof" aria-label="主页作品集预览" data-i18n-aria-label="aria_home_hero_visual">
-            <p class="mini-label" data-i18n="home_hero_visual_eyebrow">现在公开</p>
-            <h2 data-i18n="home_hero_visual_title">首先是公共产品，其次是实验室。</h2>
-            <p data-i18n="home_hero_visual_desc">该网站保持明确的路线：只有在发布路径真实之后才公开产品，而在想法仍在改变形状时才进行实验室。</p>
-            <div class="home-hero-proof-media">
-              <img
-                class="home-hero-proof-image"
-                src="/assets/vibesmith-community/01-dashboard-en-light.png"
-                alt=""
-                data-media-src-en-light="/assets/vibesmith-community/01-dashboard-en-light.png"
-                data-media-src-en-dark="/assets/vibesmith-community/01-dashboard-en-dark.png"
-                data-media-src-ko-light="/assets/vibesmith-community/01-dashboard-ko-light.png"
-                data-media-src-ko-dark="/assets/vibesmith-community/01-dashboard-ko-dark.png"
-                width="1400"
-                height="1555"
-                loading="lazy"
-                decoding="async"
-              />
+          <aside class="home-hero-proof" aria-label="产品预览" data-i18n-aria-label="aria_home_hero_visual">
+            <p class="mini-label" data-i18n="home_hero_visual_eyebrow">现在就能用</p>
+            <h2 data-i18n="home_hero_visual_title">今天就能试用</h2>
+            <p data-i18n="home_hero_visual_desc">应用在 App Store 下载，Mac 工具从 GitHub 安装，游戏直接在浏览器打开。</p>
+            <div class="home-hero-mosaic">
+              <a href="#product-hobocode" tabindex="-1" aria-hidden="true"><img src="/assets/products/hobocode.jpg" alt="" width="720" height="378" decoding="async" /></a>
+              <a href="#product-arrival" tabindex="-1" aria-hidden="true"><img src="/assets/products/arrival.jpg" alt="" width="720" height="378" decoding="async" /></a>
+              <a href="#product-kkochi" tabindex="-1" aria-hidden="true"><img src="/assets/products/kkochi.jpg" alt="" width="720" height="378" decoding="async" /></a>
+              <a href="#product-tokenmon" tabindex="-1" aria-hidden="true"><img src="/assets/products/tokenmon.jpg" alt="" width="720" height="378" decoding="async" /></a>
             </div>
             <ul class="home-hero-proof-list">
-              <li data-i18n="home_hero_visual_point_1">VibeSmith：仓库漂移 对 AI 编码 团队的可见性</li>
-              <li data-i18n="home_hero_visual_point_2">LayoutRecall：更安全地恢复混乱的 macOS 桌面</li>
-              <li data-i18n="home_hero_visual_point_3">Tokenmon：AI 编码 会话的 本地优先 收集循环</li>
+              <li data-i18n="home_hero_visual_point_1">iPhone：Hobocode、照片到达、Mongle 图画日记</li>
+              <li data-i18n="home_hero_visual_point_2">Mac：VibeSmith、LayoutRecall、Tokenmon</li>
+              <li data-i18n="home_hero_visual_point_3">网页：串串小摊、下雪的小镇、流行谱系</li>
             </ul>
-            <p class="home-hero-proof-caption" data-i18n="home_hero_visual_caption">当前公开产品快照：VibeSmith 仪表板视图。</p>
           </aside>
         </div>
       </section>
@@ -187,236 +335,211 @@
         </div>
       </section>
 
-      <section id="proof-strip" class="section proof-strip-section reveal" data-reveal>
+      <section id="products" class="section products-section" aria-labelledby="products-title">
         <div class="section-head">
-          <p class="section-eyebrow" data-i18n="home_artifact_proof_eyebrow">投资组合信号</p>
-          <h2 data-i18n="home_artifact_proof_title">广泛主张之前的可见证据</h2>
-          <p data-i18n="home_artifact_proof_desc">这些是当前工作室的信号，而不是跨类别的承诺。</p>
+          <p class="section-eyebrow" data-i18n="products_eyebrow">产品</p>
+          <h2 id="products-title" data-i18n="products_title">我们做过的产品</h2>
+          <p data-i18n="products_desc">每张卡片都写明了产品做什么、在哪里用、怎么获取。</p>
         </div>
-        <div class="metric-grid proof-strip-grid">
-          <article class="metric-card proof-strip-card">
-            <p class="mini-label" data-i18n="home_artifact_proof_1_label">现在公开</p>
-            <strong class="proof-kpi" data-i18n="home_artifact_proof_1_kpi">3 个产品</strong>
-            <h3 data-i18n="home_artifact_proof_1_title">VibeSmith、LayoutRecall 和 Tokenmon 已上线</h3>
-            <p data-i18n="home_artifact_proof_1_body">三个不同的问题空间已经通过专用页面和 安装路径 公开。</p>
-          </article>
-          <article class="metric-card proof-strip-card proof-strip-card-accent">
-            <p class="mini-label" data-i18n="home_artifact_proof_2_label">安装路径</p>
-            <strong class="proof-kpi" data-i18n="home_artifact_proof_2_kpi">GitHub + 酿造</strong>
-            <h3 data-i18n="home_artifact_proof_2_title">产品准备就绪后，发布路径保持可见</h3>
-            <p data-i18n="home_artifact_proof_2_body">公共产品将其存储库、发行说明和安装流程公开。</p>
-          </article>
-          <article class="metric-card proof-strip-card">
-            <p class="mini-label" data-i18n="home_artifact_proof_3_label">实验室</p>
-            <strong class="proof-kpi" data-i18n="home_artifact_proof_3_kpi">积极的</strong>
-            <h3 data-i18n="home_artifact_proof_3_title">游戏和实验无需虚假修饰即可移动</h3>
-            <p data-i18n="home_artifact_proof_3_body">实验室通道为新想法在借用完整的产品语言之前提供了发展的空间。</p>
-          </article>
-          <article class="metric-card proof-strip-card proof-strip-card-accent">
-            <p class="mini-label" data-i18n="home_artifact_proof_4_label">团队</p>
-            <strong class="proof-kpi" data-i18n="home_artifact_proof_4_kpi">2 建筑商</strong>
-            <h3 data-i18n="home_artifact_proof_4_title">一个小型工作室涵盖产品、设计和发布</h3>
-            <p data-i18n="home_artifact_proof_4_body">相同的循环承载跨类别的方向、实施和交付质量。</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section section-media reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="home_media_eyebrow">目前的公开证明</p>
-          <h2 data-i18n="media_home_title">从最深入的工作流程演练开始</h2>
-          <p data-i18n="media_home_desc">VibeSmith 仍然是 Aroido 发布栏最清晰的长格式演示：真实的 UI、可见的工作流程和直接的 安装路径。</p>
-          <ul class="proof-chip-row" aria-label="视觉证明信号" data-i18n-aria-label="aria_visual_proof">
-            <li class="proof-chip" data-i18n="home_media_chip_1">当前公开演练</li>
-            <li class="proof-chip" data-i18n="home_media_chip_2">开源产品页面</li>
-            <li class="proof-chip" data-i18n="home_media_chip_3">下面更广泛的投资组合</li>
-          </ul>
-        </div>
-        <div class="media-layout home-media-layout">
-          <div class="media-card media-card-hero media-live media-video" data-video-embed data-video-id="Nt6I_bM_gx8">
-            <button
-              class="video-embed-trigger"
-              type="button"
-              data-video-trigger
-              aria-label="在此页面上播放 VibeSmith 演示"
-              data-i18n-aria-label="aria_video_home_play"
-              data-track-event="video_demo_play"
-              data-track-label="home_vibesmith_demo_inline"
-            >
-              <img
-                class="video-embed-poster"
-                src="/assets/vibesmith-community/01-dashboard-en-light.png"
-                alt=""
-                data-media-src-en-light="/assets/vibesmith-community/01-dashboard-en-light.png"
-                data-media-src-en-dark="/assets/vibesmith-community/01-dashboard-en-dark.png"
-                data-media-src-ko-light="/assets/vibesmith-community/01-dashboard-ko-light.png"
-                data-media-src-ko-dark="/assets/vibesmith-community/01-dashboard-ko-dark.png"
-                width="1400"
-                height="1555"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="video-embed-scrim" aria-hidden="true"></span>
-              <span class="video-embed-content">
-                <span class="media-tag" data-i18n="video_demo_tag">现场产品演练</span>
-                <strong data-i18n="home_video_title">无需离开主页即可观看 VibeSmith 审核流程</strong>
-                <span class="video-embed-copy" data-i18n="home_video_desc">内联播放当前的公开演示，然后打开产品页面以了解适配、安装和工作流程详细信息。</span>
-                <span class="video-embed-cta" data-i18n="video_demo_cta">播放演示</span>
-              </span>
-            </button>
-            <noscript>
-              <iframe
-                class="video-embed-frame"
-                src="https://www.youtube-nocookie.com/embed/Nt6I_bM_gx8?rel=0"
-                title="VibeSmith product walkthrough video"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen
-              ></iframe>
-            </noscript>
+        <div class="product-group" id="ios-products" aria-labelledby="products-group-ios">
+          <div class="product-group-head">
+            <h3 id="products-group-ios" data-i18n="products_group_ios_title">iPhone 应用</h3>
+            <p data-i18n="products_group_ios_desc">在 App Store 上架的日常应用。</p>
           </div>
-          <div class="media-stack home-media-stack">
-            <article class="media-card home-side-card">
-              <p class="mini-label" data-i18n="home_demo_panel_eyebrow">为什么它很重要</p>
-              <h3 data-i18n="home_demo_panel_title">一项公开演练使工作室的发布栏可见</h3>
-              <ul class="stack-list compact home-side-list">
-                <li data-i18n="home_demo_panel_item_1">该产品足够真实，可以展示其工作用户界面，而不仅仅是宣传材料</li>
-                <li data-i18n="home_demo_panel_item_2">适合的故事足够狭窄，可以一次性理解</li>
-                <li data-i18n="home_demo_panel_item_3">存储库、发布路径和文档接近产品故事</li>
-              </ul>
+          <div class="product-grid">
+            <article class="product-card" id="product-hobocode">
+              <a class="product-card-media" href="/zh-hans/hobocode/" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/hobocode.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-live" data-i18n="product_status_live">已上线</span></p>
+                <h4 class="product-card-title" data-i18n="product_hobocode_name">Hobocode</h4>
+                <p class="product-card-platform" data-i18n="product_hobocode_platform">iPhone · App Store · 韩语、英语、日语</p>
+                <p class="product-card-desc" data-i18n="product_hobocode_desc">一款基于地点的笔记应用。把笔记和照片留在某个地点，再次到访时在地图上就能找到。</p>
+                <a class="inline-link product-card-link" href="/zh-hans/hobocode/" data-i18n="product_hobocode_cta" data-track-event="product_card_click" data-track-label="product_hobocode">了解 Hobocode</a>
+              </div>
             </article>
-            <article class="media-card home-side-card home-side-card-accent">
-              <p class="mini-label" data-i18n="home_demo_cta_eyebrow">下一步</p>
-              <h3 data-i18n="home_demo_cta_title">使用演练，然后分支到右侧车道</h3>
-              <p data-i18n="home_demo_cta_desc">更深入地了解 VibeSmith，跳转到 Tokenmon，或者如果您想要首先获得更广泛的 Aroido 地图，请浏览完整的产品组合。</p>
-              <div class="card-action-stack">
-                <a class="btn btn-primary" href="/zh-hans/projects/" data-i18n="home_demo_cta_primary" data-track-event="hero_cta_click" data-track-label="home_demo_open_products">打开产品概览</a>
-                <a class="btn btn-ghost" href="/zh-hans/projects/tokenmon/" data-i18n="home_demo_cta_secondary" data-track-event="hero_cta_click" data-track-label="home_demo_open_tokenmon">打开Tokenmon</a>
+            <article class="product-card" id="product-arrival">
+              <a class="product-card-media" href="https://photoarrival.aroido.com/" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/arrival.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-live" data-i18n="product_status_live">已上线</span></p>
+                <h4 class="product-card-title" data-i18n="product_arrival_name">照片到达（사진도착）</h4>
+                <p class="product-card-platform" data-i18n="product_arrival_platform">iPhone · iPad · Mac · 韩国 App Store</p>
+                <p class="product-card-desc" data-i18n="product_arrival_desc">给照片配一句话发出去，就会出现在对方 iPhone、iPad 或 Mac 的小组件上。即使关闭通知照片也会送达，也可以只在自己的设备之间使用。</p>
+                <a class="inline-link product-card-link" href="https://photoarrival.aroido.com/" rel="noopener" data-i18n="product_arrival_cta" data-track-event="product_card_click" data-track-label="product_arrival">查看照片到达</a>
+              </div>
+            </article>
+            <article class="product-card" id="product-mongle">
+              <a class="product-card-media" href="https://apps.apple.com/kr/app/id6795733917" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image is-icon" src="/assets/products/mongle.jpg" alt="" width="720" height="360" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-live" data-i18n="product_status_live">已上线</span></p>
+                <h4 class="product-card-title" data-i18n="product_mongle_name">Mongle 图画日记</h4>
+                <p class="product-card-platform" data-i18n="product_mongle_platform">iPhone · 韩国 App Store</p>
+                <p class="product-card-desc" data-i18n="product_mongle_desc">把过去一天、一周或一个月的照片整理成图画日记草稿。照片和日记只在 iPhone 本机处理，不需要账号或服务器。</p>
+                <a class="inline-link product-card-link" href="https://apps.apple.com/kr/app/id6795733917" rel="noopener" data-i18n="product_mongle_cta" data-track-event="product_card_click" data-track-label="product_mongle">在 App Store 查看</a>
+              </div>
+            </article>
+            <article class="product-card" id="product-ttokeotne">
+              <a class="product-card-media" href="https://aroido.com/ttokeotne/" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/ttokeotne.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-soon" data-i18n="product_status_soon">即将上线</span></p>
+                <h4 class="product-card-title" data-i18n="product_ttokeotne_name">又长大了（또컸네）</h4>
+                <p class="product-card-platform" data-i18n="product_ttokeotne_platform">iPhone · 即将在韩国上架</p>
+                <p class="product-card-desc" data-i18n="product_ttokeotne_desc">从相册里找到孩子的脸，对齐眼睛、鼻子和嘴的位置，按日期串成一段成长视频。</p>
+                <a class="inline-link product-card-link" href="https://aroido.com/ttokeotne/" rel="noopener" data-i18n="product_ttokeotne_cta" data-track-event="product_card_click" data-track-label="product_ttokeotne">查看预览</a>
               </div>
             </article>
           </div>
         </div>
-        <p class="video-note" data-i18n="home_video_note">播放器仅在您按下播放后加载，因此主页保持明亮，同时仍显示真实的演示。</p>
-        <div class="media-inline-actions">
-          <a
-            class="inline-link"
-            href="https://youtu.be/Nt6I_bM_gx8?si=QA0Ib9a6SlO2pVTS"
-            target="_blank"
-            rel="noreferrer"
-            data-i18n="video_demo_watch_youtube"
-            data-track-event="video_demo_open_external"
-            data-track-label="home_vibesmith_demo_youtube"
-          >在 YouTube 上观看</a>
-          <a class="inline-link" href="/zh-hans/projects/vibesmith/#demo" data-i18n="home_media_cta" data-track-event="hero_cta_click" data-track-label="home_media_open_vibesmith_demo">打开完整的 VibeSmith 演示细分</a>
+        <div class="product-group" id="mac-products" aria-labelledby="products-group-mac">
+          <div class="product-group-head">
+            <h3 id="products-group-mac" data-i18n="products_group_mac_title">Mac 与 AI 编程工具</h3>
+            <p data-i18n="products_group_mac_desc">macOS 工具，以及给用 AI 写代码的团队准备的工具。</p>
+          </div>
+          <div class="product-grid">
+            <article class="product-card" id="product-vibesmith">
+              <a class="product-card-media" href="/zh-hans/projects/vibesmith/" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/vibesmith.jpg" alt="" width="720" height="720" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-oss" data-i18n="product_status_oss">开源</span></p>
+                <h4 class="product-card-title" data-i18n="product_vibesmith_name">VibeSmith</h4>
+                <p class="product-card-platform" data-i18n="product_vibesmith_platform">macOS · DMG 与 Homebrew</p>
+                <p class="product-card-desc" data-i18n="product_vibesmith_desc">面向在多个仓库中使用 Cursor、Claude Code 等工具的团队，展示仓库之间的配置偏差、隐藏依赖和过大的上下文文件。</p>
+                <a class="inline-link product-card-link" href="/zh-hans/projects/vibesmith/" data-i18n="product_vibesmith_cta" data-track-event="product_card_click" data-track-label="product_vibesmith">查看 VibeSmith</a>
+              </div>
+            </article>
+            <article class="product-card" id="product-layoutrecall">
+              <a class="product-card-media" href="/zh-hans/projects/layoutrecall/" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/layoutrecall.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-oss" data-i18n="product_status_oss">开源</span></p>
+                <h4 class="product-card-title" data-i18n="product_layoutrecall_name">LayoutRecall</h4>
+                <p class="product-card-platform" data-i18n="product_layoutrecall_platform">macOS 菜单栏</p>
+                <p class="product-card-desc" data-i18n="product_layoutrecall_desc">在睡眠、唤醒或重新连接扩展坞后，macOS 打乱显示器排列时，帮你恢复原来的布局。</p>
+                <a class="inline-link product-card-link" href="/zh-hans/projects/layoutrecall/" data-i18n="product_layoutrecall_cta" data-track-event="product_card_click" data-track-label="product_layoutrecall">查看 LayoutRecall</a>
+              </div>
+            </article>
+            <article class="product-card" id="product-tokenmon">
+              <a class="product-card-media" href="/zh-hans/projects/tokenmon/" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/tokenmon.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-live" data-i18n="product_status_live">已上线</span></p>
+                <h4 class="product-card-title" data-i18n="product_tokenmon_name">Tokenmon</h4>
+                <p class="product-card-platform" data-i18n="product_tokenmon_platform">macOS 菜单栏 · 本地运行</p>
+                <p class="product-card-desc" data-i18n="product_tokenmon_desc">把 Claude Code 和 Codex 的使用量变成菜单栏里的怪物收集，无需账号。</p>
+                <a class="inline-link product-card-link" href="/zh-hans/projects/tokenmon/" data-i18n="product_tokenmon_cta" data-track-event="product_card_click" data-track-label="product_tokenmon">查看 Tokenmon</a>
+              </div>
+            </article>
+          </div>
         </div>
-      </section>
-
-      <section id="portfolio" class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="home_portfolio_eyebrow">文件夹</p>
-          <h2 data-i18n="home_portfolio_title">公共产品和实验室明确分开</h2>
-          <p data-i18n="home_portfolio_desc">不同的类别就好了。重要的是每件事是否是明确公开的、明确实验性的、明确解释的。</p>
-        </div>
-        <div class="route-grid">
-          <article class="route-card highlight">
-            <h3 data-i18n="home_portfolio_vibesmith_title">VibeSmith</h3>
-            <p data-i18n="home_portfolio_vibesmith_desc">面向需要 仓库漂移、隐藏依赖项和上下文密集型设置才能变得可见的团队的公共产品。</p>
-            <a class="inline-link" href="/zh-hans/projects/vibesmith/" data-i18n="home_portfolio_vibesmith_cta">打开VibeSmith</a>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="home_portfolio_layout_title">LayoutRecall</h3>
-            <p data-i18n="home_portfolio_layout_desc">一个公共 macOS 实用程序，用于在睡眠、唤醒或重新连接后恢复您信任的桌面布局，从而扰乱桌面布局。</p>
-            <a class="inline-link" href="/zh-hans/projects/layoutrecall/" data-i18n="home_portfolio_layout_cta">打开LayoutRecall</a>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="home_portfolio_tokenmon_title">Tokenmon</h3>
-            <p data-i18n="home_portfolio_tokenmon_desc">一个公共 macOS 菜单栏应用程序，可将 Claude Code 和 Codex 的使用转化为被动遭遇和本地 Dex 进度。</p>
-            <a class="inline-link" href="/zh-hans/projects/tokenmon/" data-i18n="home_portfolio_tokenmon_cta">打开Tokenmon</a>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="home_portfolio_labs_title">Labs</h3>
-            <p data-i18n="home_portfolio_labs_desc">游戏、原型和狭隘的实验都会留在这里，直到它们获得更适合的故事和公开发布路径。</p>
-            <a class="inline-link" href="/zh-hans/projects/#labs" data-i18n="home_portfolio_labs_cta">查看实验室车道</a>
-          </article>
-        </div>
-      </section>
-
-      <section class="section proof-section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="home_proof_eyebrow">我们如何运送</p>
-          <h2 data-i18n="home_proof_title">品类范围广泛，发布纪律明确。</h2>
-          <p data-i18n="home_proof_desc">仅当释放栏保持可见时，Aroido 才能跨类别构建，而不会听起来含糊不清。</p>
-          <p data-i18n="home_proof_measure_note">这意味着公共产品、实验室和证据都处于不同的通道。</p>
-        </div>
-        <div class="metric-grid proof-grid">
-          <article class="metric-card">
-            <p class="mini-label" data-i18n="home_proof_1_label">民众</p>
-            <h3 data-i18n="home_proof_1_title">安装和产品故事准备就绪后发货</h3>
-            <p data-i18n="home_proof_1_body">公开发布需要产品页面、存储库路径以及该工具的用途的明确说明。</p>
-          </article>
-          <article class="metric-card">
-            <p class="mini-label" data-i18n="home_proof_2_label">实验室</p>
-            <h3 data-i18n="home_proof_2_title">在快速进展的同时保持实验诚实</h3>
-            <p data-i18n="home_proof_2_body">游戏和更粗糙的实验可以不断发展，而无需假装它们已经是成品。</p>
-          </article>
-          <article class="metric-card">
-            <p class="mini-label" data-i18n="home_proof_3_label">证明</p>
-            <h3 data-i18n="home_proof_3_title">在作品后面留下明显的痕迹</h3>
-            <p data-i18n="home_proof_3_body">演示、发行说明、存储库和产品页面清楚地表明什么是当今真实的以及什么仍在发展。</p>
-          </article>
+        <div class="product-group" id="web-products" aria-labelledby="products-group-web">
+          <div class="product-group-head">
+            <h3 id="products-group-web" data-i18n="products_group_web_title">网页游戏与实验</h3>
+            <p data-i18n="products_group_web_desc">打开链接就能玩，无需安装或注册。</p>
+          </div>
+          <div class="product-grid">
+            <article class="product-card" id="product-kkochi">
+              <a class="product-card-media" href="https://kkochi.aroido.com/" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/kkochi.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-web" data-i18n="product_status_web">浏览器直接玩</span></p>
+                <h4 class="product-card-title" data-i18n="product_kkochi_name">串串小摊（꼬치 포차）</h4>
+                <p class="product-card-platform" data-i18n="product_kkochi_platform">手机浏览器 · 2–8 人</p>
+                <p class="product-card-desc" data-i18n="product_kkochi_desc">一款派对游戏：按订单把食材串好、烤好、调味，先上菜的人获胜。分享一个房间链接就能一起玩，无需注册。</p>
+                <a class="inline-link product-card-link" href="https://kkochi.aroido.com/" rel="noopener" data-i18n="product_kkochi_cta" data-track-event="product_card_click" data-track-label="product_kkochi">开始玩</a>
+              </div>
+            </article>
+            <article class="product-card" id="product-snow">
+              <a class="product-card-media" href="https://snow.aroido.com/" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/snow.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-web" data-i18n="product_status_web">浏览器直接玩</span></p>
+                <h4 class="product-card-title" data-i18n="product_snow_name">下雪的小镇（눈 오는 마을）</h4>
+                <p class="product-card-platform" data-i18n="product_snow_platform">网页 · 韩语</p>
+                <p class="product-card-desc" data-i18n="product_snow_desc">一个开着圣诞市集的雪中小镇，可以和其他访客一起散步、找礼物、逛摊位，无需登录。</p>
+                <a class="inline-link product-card-link" href="https://snow.aroido.com/" rel="noopener" data-i18n="product_snow_cta" data-track-event="product_card_click" data-track-label="product_snow">进入小镇</a>
+              </div>
+            </article>
+            <article class="product-card" id="product-gyebo">
+              <a class="product-card-media" href="https://gyebo.aroido.com/" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/gyebo.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-web" data-i18n="product_status_web">浏览器直接玩</span></p>
+                <h4 class="product-card-title" data-i18n="product_gyebo_name">流行谱系（유행계보）</h4>
+                <p class="product-card-platform" data-i18n="product_gyebo_platform">网页 · 韩语、英语</p>
+                <p class="product-card-desc" data-i18n="product_gyebo_desc">把 Threads 上流行起来的话题，从最初的帖子到衍生内容整理在一个页面里。</p>
+                <a class="inline-link product-card-link" href="https://gyebo.aroido.com/" rel="noopener" data-i18n="product_gyebo_cta" data-track-event="product_card_click" data-track-label="product_gyebo">查看流行谱系</a>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
       <section class="section reveal" data-reveal>
         <div class="section-head">
-          <p class="section-eyebrow" data-i18n="home_why_eyebrow">是什么将它们联系在一起</p>
-          <h2 data-i18n="why_title">不同的类别，相同的产品标准。</h2>
+          <p class="section-eyebrow" data-i18n="home_why_eyebrow">我们怎么做</p>
+          <h2 data-i18n="why_title">两个人做，一个产品解决一个问题。</h2>
         </div>
         <div class="split-grid">
           <article class="story-card">
-            <h3 data-i18n="why_card1_title">减少人们已经感受到的工作流程摩擦</h3>
-            <p data-i18n="why_card1_body">最好的起点是真正的烦恼：仓库漂移、混乱的显示或其他需要集中工具的重复问题。</p>
+            <h3 data-i18n="why_card1_title">从我们自己遇到的问题出发</h3>
+            <p data-i18n="why_card1_body">在某个地方忘了要做的事、睡眠后显示器布局被打乱、上班时想看看孩子的照片——我们的大多数产品都源于自己日常中的真实不便。</p>
           </article>
           <article class="story-card">
-            <h3 data-i18n="why_card2_title">保持控制可见，而不是将其隐藏在魔法后面</h3>
-            <p data-i18n="why_card2_body">我们更喜欢能够显示诊断、拟合边界和用户控制的产品，而不是过度承诺隐形自动化。</p>
+            <h3 data-i18n="why_card2_title">用 AI 快速开发，谨慎发布</h3>
+            <p data-i18n="why_card2_body">我们每天都用 AI 编程工具开发。只有在真机上测试过、安装流程确实可用后才会公开发布。</p>
           </article>
           <article class="story-card">
-            <h3 data-i18n="why_card3_title">交付真正的软件，而不仅仅是人工智能风格的声明</h3>
-            <p data-i18n="why_card3_body">仅当最终结果仍然感觉像是具有清晰发布故事的有意软件时，AI 原生 速度才重要。</p>
+            <h3 data-i18n="why_card3_title">数据尽量留在本地</h3>
+            <p data-i18n="why_card3_body">能留在设备里的数据就留在设备里。Mongle 图画日记和 Tokenmon 无需账号，每个应用都单独公开隐私政策。</p>
           </article>
         </div>
       </section>
 
-      <section class="section reveal" data-reveal>
+      <section id="faq" class="section faq-section" aria-labelledby="faq-title">
         <div class="section-head">
-          <p class="section-eyebrow" data-i18n="home_outcome_eyebrow">我们运送到哪里</p>
-          <h2 data-i18n="impact_title">整个工作室有三个清晰的产品通道。</h2>
+          <p class="section-eyebrow" data-i18n="home_faq_eyebrow">常见问题</p>
+          <h2 id="faq-title" data-i18n="home_faq_title">关于 Aroido</h2>
         </div>
-        <div class="route-grid">
-          <article class="route-card">
-            <h3 data-i18n="impact_card1_title">开发人员工作流程工具</h3>
-            <p data-i18n="impact_card1_body">VibeSmith 等 Pro 管道可帮助团队使 AI 编码 系统更清晰、更安全且更易于跨存储库重用。</p>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="impact_card2_title">桌面实用程序</h3>
-            <p data-i18n="impact_card2_body">Pro 像 LayoutRecall 这样的管道可以修复高摩擦的 Mac 工作流程，而无需假装解决每个相邻问题。</p>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="impact_card3_title">好玩的开发伙伴</h3>
-            <p data-i18n="impact_card3_body">Pro 像 Tokenmon 这样的管道让有趣的循环与真正的开发人员工作一起生活，而无需假装是生产力仪表板。</p>
-          </article>
+        <div class="home-faq-list">
+          <details class="home-faq-item" open>
+            <summary data-i18n="home_faq_q1">Aroido 是什么？</summary>
+            <p data-i18n="home_faq_a1">Aroido 是位于韩国首尔的两人软件工作室，自主策划、开发并运营 iPhone、Mac 和网页产品。</p>
+          </details>
+          <details class="home-faq-item">
+            <summary data-i18n="home_faq_q2">现在能用哪些产品？</summary>
+            <p data-i18n="home_faq_a2">iPhone 上有 Hobocode、照片到达、Mongle 图画日记；Mac 上有 VibeSmith、LayoutRecall、Tokenmon；浏览器里有串串小摊、下雪的小镇、流行谱系。“又长大了”即将上架 App Store。</p>
+          </details>
+          <details class="home-faq-item">
+            <summary data-i18n="home_faq_q3">支持哪些语言？</summary>
+            <p data-i18n="home_faq_a3">本网站提供英语、韩语、日语和简体中文版本。各产品支持的语言写在对应卡片上，部分应用目前仅支持韩语。</p>
+          </details>
+          <details class="home-faq-item">
+            <summary data-i18n="home_faq_q4">如何联系 Aroido？</summary>
+            <p data-i18n="home_faq_a4">产品问题、错误反馈或合作事宜，请使用联系页面。每个应用也有单独的支持页面。</p>
+          </details>
         </div>
       </section>
 
       <section id="contact" class="contact-panel reveal" data-reveal>
-        <h2 data-i18n="home_contact_title">从与您的摩擦力相匹配的车道开始。</h2>
-        <p data-i18n="home_contact_description">首先浏览公共产品。如果您想询问实验室、协作或未来版本，请使用共享的 Aroido 联系路径。</p>
+        <h2 data-i18n="home_contact_title">有问题或建议吗？</h2>
+        <p data-i18n="home_contact_description">产品问题、错误反馈或合作提议，请通过联系页面发送。</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="/zh-hans/projects/" data-i18n="home_contact_primary" data-track-event="hero_cta_click" data-track-label="home_contact_open_products">浏览产品</a>
-          <a class="btn btn-ghost" href="/zh-hans/projects/tokenmon/" data-i18n="home_contact_secondary" data-track-event="hero_cta_click" data-track-label="home_contact_open_tokenmon">参见 Tokenmon</a>
-          <a class="btn btn-ghost" href="/zh-hans/contact/" data-i18n="home_contact_tertiary" data-track-event="contact_cta_click" data-track-label="home_contact_open_form">联系 Aroido</a>
+          <a class="btn btn-primary" href="/zh-hans/contact/" data-i18n="home_contact_primary" data-track-event="contact_cta_click" data-track-label="home_contact_open_form">联系 Aroido</a>
+          <a class="btn btn-ghost" href="/zh-hans/projects/" data-i18n="home_contact_secondary" data-track-event="hero_cta_click" data-track-label="home_contact_open_products">查看全部产品</a>
+          <a class="btn btn-ghost" href="/zh-hans/blog/" data-i18n="home_contact_tertiary" data-track-event="hero_cta_click" data-track-label="home_contact_open_blog">阅读博客</a>
         </div>
       </section>
     </main>

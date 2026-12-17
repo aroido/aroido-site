@@ -3,11 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aroido | 仕事、デスクトップ、遊びを横断するAIネイティブソフトウェア</title>
+    <title>Aroido | ソウル発のiPhoneアプリ、Macツール、Webゲーム</title>
     <meta
       id="metaDescription"
       name="description"
-      content="Aroido は、開発者のワークフロー、デスクトップ ユーティリティ、および実験的なプレイ全体に焦点を当てたソフトウェアを出荷する AIネイティブ 製品スタジオです。現在公開中: VibeSmith、LayoutRecall、および Tokenmon。"
+      content="Aroidoはソウルの2人のプロダクトスタジオです。iPhoneアプリのHobocode・写真到着・モングル絵日記、MacツールのVibeSmith・LayoutRecall・Tokenmon、ブラウザゲームの串ポチャなどを作っています。"
     />
     <link rel="canonical" href="https://aroido.com/ja/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/" />
@@ -18,20 +18,20 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="ja_JP" />
-    <meta property="og:title" content="Aroido | 仕事、デスクトップ、遊びを横断するAIネイティブソフトウェア" />
+    <meta property="og:title" content="Aroido | ソウル発のiPhoneアプリ、Macツール、Webゲーム" />
     <meta
       property="og:description"
-      content="Aroido は、開発者のワークフロー、デスクトップ ユーティリティ、および実験的なプレイ全体に焦点を当てたソフトウェアを出荷する AIネイティブ 製品スタジオです。現在公開中: VibeSmith、LayoutRecall、および Tokenmon。"
+      content="Aroidoはソウルの2人のプロダクトスタジオです。iPhoneアプリのHobocode・写真到着・モングル絵日記、MacツールのVibeSmith・LayoutRecall・Tokenmon、ブラウザゲームの串ポチャなどを作っています。"
     />
     <meta property="og:url" content="https://aroido.com/ja/" />
     <meta property="og:image" content="https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-social-og-dark-1200x630.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Aroido | 仕事、デスクトップ、遊びを横断するAIネイティブソフトウェア" />
+    <meta name="twitter:title" content="Aroido | ソウル発のiPhoneアプリ、Macツール、Webゲーム" />
     <meta
       name="twitter:description"
-      content="Aroido は、開発者のワークフロー、デスクトップ ユーティリティ、および実験的なプレイ全体に焦点を当てたソフトウェアを出荷する AIネイティブ 製品スタジオです。現在公開中: VibeSmith、LayoutRecall、および Tokenmon。"
+      content="Aroidoはソウルの2人のプロダクトスタジオです。iPhoneアプリのHobocode・写真到着・モングル絵日記、MacツールのVibeSmith・LayoutRecall・Tokenmon、ブラウザゲームの串ポチャなどを作っています。"
     />
     <meta name="twitter:image" content="https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-social-og-dark-1200x630.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
@@ -43,16 +43,173 @@
         "@graph": [
                 {
                         "@type": "Organization",
+                        "@id": "https://aroido.com/ja/#organization",
                         "name": "Aroido",
                         "url": "https://aroido.com/ja/",
                         "logo": "https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-app-icon-dark-512.png",
-                        "description": "Aroido is an AI-native product studio shipping focused software across developer workflows, desktop utilities, and experimental play."
+                        "description": "Aroido is a two-person product studio in Seoul. We make Hobocode, Photo Arrival, and Mongle Picture Diary for iPhone, VibeSmith, LayoutRecall, and Tokenmon for Mac, and browser games like Kkochi Pocha.",
+                        "foundingLocation": {
+                                "@type": "Place",
+                                "name": "Seoul, South Korea"
+                        },
+                        "numberOfEmployees": {
+                                "@type": "QuantitativeValue",
+                                "value": 2
+                        },
+                        "sameAs": [
+                                "https://github.com/aroido",
+                                "https://apps.apple.com/kr/developer/id1856053435"
+                        ]
                 },
                 {
                         "@type": "WebSite",
                         "name": "Aroido",
                         "url": "https://aroido.com/ja/",
-                        "inLanguage": "ja-JP"
+                        "inLanguage": "ja-JP",
+                        "publisher": {
+                                "@id": "https://aroido.com/ja/#organization"
+                        }
+                },
+                {
+                        "@type": "ItemList",
+                        "name": "Aroido products",
+                        "itemListElement": [
+                                {
+                                        "@type": "ListItem",
+                                        "position": 1,
+                                        "item": {
+                                                "@type": "MobileApplication",
+                                                "name": "Hobocode",
+                                                "url": "https://aroido.com/ja/hobocode/",
+                                                "applicationCategory": "ProductivityApplication",
+                                                "operatingSystem": "iOS 18+",
+                                                "description": "A location notes app. Leave notes and photos at a place, then find them on the map when you come back.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/ja/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 2,
+                                        "item": {
+                                                "@type": "MobileApplication",
+                                                "name": "Photo Arrival (사진도착)",
+                                                "url": "https://photoarrival.aroido.com/",
+                                                "applicationCategory": "PhotographyApplication",
+                                                "operatingSystem": "iOS 18+, iPadOS, macOS",
+                                                "description": "Send a photo with a short note and it lands on the other person's iPhone, iPad, or Mac widget, even with notifications off. Works with family, friends, or just your own devices.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/ja/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 3,
+                                        "item": {
+                                                "@type": "MobileApplication",
+                                                "name": "Mongle Picture Diary",
+                                                "url": "https://apps.apple.com/kr/app/id6795733917",
+                                                "applicationCategory": "LifestyleApplication",
+                                                "operatingSystem": "iOS 18+",
+                                                "description": "Gathers photos from the past day, week, or month into a picture-diary draft. Photos and entries stay on your iPhone, with no account or server.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/ja/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 4,
+                                        "item": {
+                                                "@type": "SoftwareApplication",
+                                                "name": "VibeSmith",
+                                                "url": "https://aroido.com/ja/projects/vibesmith/",
+                                                "applicationCategory": "DeveloperApplication",
+                                                "operatingSystem": "macOS",
+                                                "description": "Shows drift between repos, hidden dependencies, and overgrown AI context files for teams using Cursor, Claude Code, and similar tools.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/ja/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 5,
+                                        "item": {
+                                                "@type": "SoftwareApplication",
+                                                "name": "LayoutRecall",
+                                                "url": "https://aroido.com/ja/projects/layoutrecall/",
+                                                "applicationCategory": "UtilitiesApplication",
+                                                "operatingSystem": "macOS",
+                                                "description": "Restores your monitor arrangement when macOS scrambles it after sleep, wake, or reconnecting a dock.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/ja/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 6,
+                                        "item": {
+                                                "@type": "SoftwareApplication",
+                                                "name": "Tokenmon",
+                                                "url": "https://aroido.com/ja/projects/tokenmon/",
+                                                "applicationCategory": "GameApplication",
+                                                "operatingSystem": "macOS",
+                                                "description": "Turns your Claude Code and Codex usage into creature encounters in the menu bar. No account needed.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/ja/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 7,
+                                        "item": {
+                                                "@type": "VideoGame",
+                                                "name": "Kkochi Pocha",
+                                                "url": "https://kkochi.aroido.com/",
+                                                "applicationCategory": "GameApplication",
+                                                "operatingSystem": "Web browser",
+                                                "description": "A party game: skewer ingredients to match the order, grill, season, and serve first to win. Share one room link, no sign-up.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/ja/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 8,
+                                        "item": {
+                                                "@type": "VideoGame",
+                                                "name": "Snow Village",
+                                                "url": "https://snow.aroido.com/",
+                                                "applicationCategory": "GameApplication",
+                                                "operatingSystem": "Web browser",
+                                                "description": "A shared winter village with a Christmas market. Walk around with other visitors, find gifts, and browse the stalls without logging in.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/ja/#organization"
+                                                }
+                                        }
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 9,
+                                        "item": {
+                                                "@type": "WebApplication",
+                                                "name": "Gyebo: Threads trend tracker",
+                                                "url": "https://gyebo.aroido.com/",
+                                                "applicationCategory": "ReferenceApplication",
+                                                "operatingSystem": "Web browser",
+                                                "description": "Traces a trend spreading on Threads from the original post to its spin-offs, all on one page.",
+                                                "publisher": {
+                                                        "@id": "https://aroido.com/ja/#organization"
+                                                }
+                                        }
+                                }
+                        ]
                 }
         ]
 }
@@ -63,6 +220,7 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap"
     />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -78,7 +236,7 @@
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">コンテンツにスキップ</a>
+    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">本文へスキップ</a>
     <main id="main-content" class="site-shell">
       <header class="topbar reveal" data-reveal>
         <a class="brand brand-link brand-with-mark" href="/ja/">
@@ -94,11 +252,11 @@
           />
         </a>
         <nav class="main-nav" aria-label="メインナビゲーション" data-i18n-aria-label="aria_main_nav">
-          <a href="/ja/" aria-current="page" data-i18n="nav_home">家</a>
-          <a href="/ja/projects/" data-i18n="nav_projects">プロダクト</a>
+          <a href="/ja/" aria-current="page" data-i18n="nav_home">ホーム</a>
+          <a href="/ja/projects/" data-i18n="nav_projects">製品</a>
           <a href="/ja/blog/" data-i18n="nav_blog">ブログ</a>
           <a href="/ja/team/" data-i18n="nav_team">チーム</a>
-          <a href="/ja/contact/" data-i18n="nav_contact" data-track-event="contact_cta_click" data-track-label="nav_open_contact_hub">接触</a>
+          <a href="/ja/contact/" data-i18n="nav_contact" data-track-event="contact_cta_click" data-track-label="nav_open_contact_hub">お問い合わせ</a>
         </nav>
         <div class="header-controls">
                     <nav class="lang-switch" aria-label="言語切り替え" data-i18n-aria-label="aria_language_switch">
@@ -110,7 +268,7 @@
           <div class="theme-switch" role="group" aria-label="テーマスイッチ" data-i18n-aria-label="aria_theme_switch">
             <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">自動</button>
             <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">ライト</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">暗い</button>
+            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">ダーク</button>
           </div>
         </div>
       </header>
@@ -118,50 +276,40 @@
       <section class="hero hero-hype reveal" data-reveal>
         <div class="home-hero-grid">
           <div class="home-hero-copy">
-            <p class="kicker" data-i18n="hero_kicker">Aroido • ソウル</p>
-            <h1 data-i18n="hero_title">仕事、デスクトップ、遊びを横断するAIネイティブソフトウェア。</h1>
-            <p class="hero-description" data-i18n="hero_description">Aroido は、開発者のワークフロー、Mac デスクトップ ユーティリティ、および後に製品に成長する可能性のある実験にわたるソフトウェアを構築する小規模な製品スタジオです。現在公開中: VibeSmith、LayoutRecall、および Tokenmon。</p>
+            <p class="kicker" data-i18n="hero_kicker">Aroido · ソウル</p>
+            <h1 data-i18n="hero_title">iPhoneアプリ、Macツール、Webゲームを作っています。</h1>
+            <p class="hero-description" data-i18n="hero_description">Aroidoはソウルの2人のスタジオです。場所を覚えておくメモアプリから、AIコーディング用のメニューバーツール、友だちと遊ぶブラウザゲームまで、ひとつの課題をはっきり解く製品を作り、すぐ試せる形で公開しています。</p>
             <ul class="hero-punch">
-              <li data-i18n="home_hero_punch_1">公開製品とラボは別のレーンにあります。</li>
-              <li data-i18n="home_hero_punch_2">AIネイティブ のビルド速度は依然として実際のリリース バーに応じています。</li>
-              <li data-i18n="home_hero_punch_3">オープンソースのパス、製品ページ、インストール フローは、準備ができている場合には常に表示されます。</li>
+              <li data-i18n="home_hero_punch_1">iPhone・Mac・Webで合わせて10の製品</li>
+              <li data-i18n="home_hero_punch_2">各製品に対応プラットフォーム・言語・入手先を記載しています</li>
+              <li data-i18n="home_hero_punch_3">開発で学んだことはブログに書いています</li>
             </ul>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="/ja/projects/" data-i18n="home_hero_cta_primary" data-track-event="hero_cta_click" data-track-label="home_open_products">製品を閲覧する</a>
-              <a class="btn btn-ghost" href="/ja/projects/tokenmon/" data-i18n="home_hero_cta_secondary" data-track-event="hero_cta_click" data-track-label="home_open_tokenmon">「Tokenmon」を参照</a>
-              <a class="btn btn-ghost" href="/ja/team/" data-i18n="home_hero_cta_tertiary" data-track-event="hero_cta_click" data-track-label="home_open_team">私たちがどのように構築するかをご覧ください</a>
+              <a class="btn btn-primary" href="#products" data-i18n="home_hero_cta_primary" data-track-event="hero_cta_click" data-track-label="home_jump_products">すべての製品を見る</a>
+              <a class="btn btn-ghost" href="/ja/hobocode/" data-i18n="home_hero_cta_secondary" data-track-event="hero_cta_click" data-track-label="home_open_hobocode_hero">Hobocodeを見る</a>
+              <a class="btn btn-ghost" href="/ja/blog/" data-i18n="home_hero_cta_tertiary" data-track-event="hero_cta_click" data-track-label="home_open_blog">ブログを読む</a>
             </div>
-            <div class="hype-strip" aria-label="クイックバリューシグナル" data-i18n-aria-label="aria_quick_signals">
-              <span class="hype-item" data-i18n="home_hype_1">3つの公共製品</span>
-              <span class="hype-item" data-i18n="home_hype_2">AIネイティブ 製品スタジオ</span>
-              <span class="hype-item" data-i18n="home_hype_3">Labs が動いています</span>
+            <div class="hype-strip" aria-label="概要" data-i18n-aria-label="aria_quick_signals">
+              <span class="hype-item" data-i18n="home_hype_1">iPhoneアプリ</span>
+              <span class="hype-item" data-i18n="home_hype_2">Macツール</span>
+              <span class="hype-item" data-i18n="home_hype_3">Webゲーム</span>
             </div>
           </div>
-          <aside class="home-hero-proof" aria-label="ホームページのポートフォリオのプレビュー" data-i18n-aria-label="aria_home_hero_visual">
-            <p class="mini-label" data-i18n="home_hero_visual_eyebrow">今すぐ公開</p>
-            <h2 data-i18n="home_hero_visual_title">第一に公開製品、第二にラボ。</h2>
-            <p data-i18n="home_hero_visual_desc">このサイトでは、公開製品はリリース パスが現実になった後でのみ、ラボはアイデアがまだ形を変えている間というように、レーンを明確にしています。</p>
-            <div class="home-hero-proof-media">
-              <img
-                class="home-hero-proof-image"
-                src="/assets/vibesmith-community/01-dashboard-en-light.png"
-                alt=""
-                data-media-src-en-light="/assets/vibesmith-community/01-dashboard-en-light.png"
-                data-media-src-en-dark="/assets/vibesmith-community/01-dashboard-en-dark.png"
-                data-media-src-ko-light="/assets/vibesmith-community/01-dashboard-ko-light.png"
-                data-media-src-ko-dark="/assets/vibesmith-community/01-dashboard-ko-dark.png"
-                width="1400"
-                height="1555"
-                loading="lazy"
-                decoding="async"
-              />
+          <aside class="home-hero-proof" aria-label="製品プレビュー" data-i18n-aria-label="aria_home_hero_visual">
+            <p class="mini-label" data-i18n="home_hero_visual_eyebrow">いま使えるもの</p>
+            <h2 data-i18n="home_hero_visual_title">今日からすぐ試せます</h2>
+            <p data-i18n="home_hero_visual_desc">アプリはApp Storeで、MacツールはGitHubから入手でき、ゲームはブラウザですぐ開けます。</p>
+            <div class="home-hero-mosaic">
+              <a href="#product-hobocode" tabindex="-1" aria-hidden="true"><img src="/assets/products/hobocode.jpg" alt="" width="720" height="378" decoding="async" /></a>
+              <a href="#product-arrival" tabindex="-1" aria-hidden="true"><img src="/assets/products/arrival.jpg" alt="" width="720" height="378" decoding="async" /></a>
+              <a href="#product-kkochi" tabindex="-1" aria-hidden="true"><img src="/assets/products/kkochi.jpg" alt="" width="720" height="378" decoding="async" /></a>
+              <a href="#product-tokenmon" tabindex="-1" aria-hidden="true"><img src="/assets/products/tokenmon.jpg" alt="" width="720" height="378" decoding="async" /></a>
             </div>
             <ul class="home-hero-proof-list">
-              <li data-i18n="home_hero_visual_point_1">VibeSmith: AIコーディング チームに対する リポジトリドリフト の可視性</li>
-              <li data-i18n="home_hero_visual_point_2">LayoutRecall: スクランブルされた macOS デスクのより安全なリカバリ</li>
-              <li data-i18n="home_hero_visual_point_3">Tokenmon: AIコーディング セッションの ローカルファースト 収集ループ</li>
+              <li data-i18n="home_hero_visual_point_1">iPhone: Hobocode、写真到着、モングル絵日記</li>
+              <li data-i18n="home_hero_visual_point_2">Mac: VibeSmith、LayoutRecall、Tokenmon</li>
+              <li data-i18n="home_hero_visual_point_3">Web: 串ポチャ、雪の降る村、流行系譜</li>
             </ul>
-            <p class="home-hero-proof-caption" data-i18n="home_hero_visual_caption">現在公開されている製品スナップショット: VibeSmith ダッシュボード ビュー。</p>
           </aside>
         </div>
       </section>
@@ -187,236 +335,211 @@
         </div>
       </section>
 
-      <section id="proof-strip" class="section proof-strip-section reveal" data-reveal>
+      <section id="products" class="section products-section" aria-labelledby="products-title">
         <div class="section-head">
-          <p class="section-eyebrow" data-i18n="home_artifact_proof_eyebrow">ポートフォリオのシグナル</p>
-          <h2 data-i18n="home_artifact_proof_title">広範な主張の前に目に見える証拠</h2>
-          <p data-i18n="home_artifact_proof_desc">これらは現在のスタジオのシグナルであり、カテゴリー全体にわたる約束ではありません。</p>
+          <p class="section-eyebrow" data-i18n="products_eyebrow">製品</p>
+          <h2 id="products-title" data-i18n="products_title">これまでに作った製品</h2>
+          <p data-i18n="products_desc">それぞれ何ができるか、どこで使えるか、どう入手するかをまとめました。</p>
         </div>
-        <div class="metric-grid proof-strip-grid">
-          <article class="metric-card proof-strip-card">
-            <p class="mini-label" data-i18n="home_artifact_proof_1_label">今すぐ公開</p>
-            <strong class="proof-kpi" data-i18n="home_artifact_proof_1_kpi">3製品</strong>
-            <h3 data-i18n="home_artifact_proof_1_title">VibeSmith、LayoutRecall、および Tokenmon はライブです</h3>
-            <p data-i18n="home_artifact_proof_1_body">3 つの異なる問題スペースが専用ページと インストール経路 ですでに公開されています。</p>
-          </article>
-          <article class="metric-card proof-strip-card proof-strip-card-accent">
-            <p class="mini-label" data-i18n="home_artifact_proof_2_label">インストールパス</p>
-            <strong class="proof-kpi" data-i18n="home_artifact_proof_2_kpi">GitHub + 醸造</strong>
-            <h3 data-i18n="home_artifact_proof_2_title">製品の準備ができてもリリース パスが表示されたままになる</h3>
-            <p data-i18n="home_artifact_proof_2_body">パブリック製品は、リポジトリ、リリースノート、インストールフローをオープンに保ちます。</p>
-          </article>
-          <article class="metric-card proof-strip-card">
-            <p class="mini-label" data-i18n="home_artifact_proof_3_label">ラボ</p>
-            <strong class="proof-kpi" data-i18n="home_artifact_proof_3_kpi">アクティブ</strong>
-            <h3 data-i18n="home_artifact_proof_3_title">ゲームや実験は、偽りの磨きをかけなくても実行可能</h3>
-            <p data-i18n="home_artifact_proof_3_body">ラボレーンでは、製品言語を完全に借用する前に、新しいアイデアを進化させる余地が与えられます。</p>
-          </article>
-          <article class="metric-card proof-strip-card proof-strip-card-accent">
-            <p class="mini-label" data-i18n="home_artifact_proof_4_label">チーム</p>
-            <strong class="proof-kpi" data-i18n="home_artifact_proof_4_kpi">2 ビルダー</strong>
-            <h3 data-i18n="home_artifact_proof_4_title">1 つの小さなスタジオが製品、デザイン、リリースにまたがります</h3>
-            <p data-i18n="home_artifact_proof_4_body">同じループで、カテゴリ全体の方向性、実装、出荷品質が伝達されます。</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section section-media reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="home_media_eyebrow">現在の公的証拠</p>
-          <h2 data-i18n="media_home_title">最も深いワークフローのチュートリアルから始める</h2>
-          <p data-i18n="media_home_desc">VibeSmith は、Aroido のリリース バーの最も明確な長い形式のデモであり、実際の UI、目に見えるワークフロー、および直接の インストール経路 です。</p>
-          <ul class="proof-chip-row" aria-label="視覚的証拠信号" data-i18n-aria-label="aria_visual_proof">
-            <li class="proof-chip" data-i18n="home_media_chip_1">現在の公開ウォークスルー</li>
-            <li class="proof-chip" data-i18n="home_media_chip_2">オープンソースの製品ページ</li>
-            <li class="proof-chip" data-i18n="home_media_chip_3">以下の幅広いポートフォリオ</li>
-          </ul>
-        </div>
-        <div class="media-layout home-media-layout">
-          <div class="media-card media-card-hero media-live media-video" data-video-embed data-video-id="Nt6I_bM_gx8">
-            <button
-              class="video-embed-trigger"
-              type="button"
-              data-video-trigger
-              aria-label="このページで VibeSmith デモを再生します"
-              data-i18n-aria-label="aria_video_home_play"
-              data-track-event="video_demo_play"
-              data-track-label="home_vibesmith_demo_inline"
-            >
-              <img
-                class="video-embed-poster"
-                src="/assets/vibesmith-community/01-dashboard-en-light.png"
-                alt=""
-                data-media-src-en-light="/assets/vibesmith-community/01-dashboard-en-light.png"
-                data-media-src-en-dark="/assets/vibesmith-community/01-dashboard-en-dark.png"
-                data-media-src-ko-light="/assets/vibesmith-community/01-dashboard-ko-light.png"
-                data-media-src-ko-dark="/assets/vibesmith-community/01-dashboard-ko-dark.png"
-                width="1400"
-                height="1555"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="video-embed-scrim" aria-hidden="true"></span>
-              <span class="video-embed-content">
-                <span class="media-tag" data-i18n="video_demo_tag">製品のライブウォークスルー</span>
-                <strong data-i18n="home_video_title">ホームページから離れずに VibeSmith 監査フローをご覧ください</strong>
-                <span class="video-embed-copy" data-i18n="home_video_desc">現在の公開デモをインラインで再生し、製品ページを開いて適合、インストール、ワークフローの詳細を確認します。</span>
-                <span class="video-embed-cta" data-i18n="video_demo_cta">デモをプレイする</span>
-              </span>
-            </button>
-            <noscript>
-              <iframe
-                class="video-embed-frame"
-                src="https://www.youtube-nocookie.com/embed/Nt6I_bM_gx8?rel=0"
-                title="VibeSmith product walkthrough video"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen
-              ></iframe>
-            </noscript>
+        <div class="product-group" id="ios-products" aria-labelledby="products-group-ios">
+          <div class="product-group-head">
+            <h3 id="products-group-ios" data-i18n="products_group_ios_title">iPhoneアプリ</h3>
+            <p data-i18n="products_group_ios_desc">App Storeで配信している日常のアプリです。</p>
           </div>
-          <div class="media-stack home-media-stack">
-            <article class="media-card home-side-card">
-              <p class="mini-label" data-i18n="home_demo_panel_eyebrow">なぜ重要なのか</p>
-              <h3 data-i18n="home_demo_panel_title">1 つの公開ウォークスルーでは、スタジオのリリース バーが表示されます</h3>
-              <ul class="stack-list compact home-side-list">
-                <li data-i18n="home_demo_panel_item_1">この製品は、単なる提案資料ではなく、実際に動作する UI を示すのに十分な本物です。</li>
-                <li data-i18n="home_demo_panel_item_2">フィットのストーリーは 1 回で理解できるほど狭い</li>
-                <li data-i18n="home_demo_panel_item_3">リポジトリ、リリース パス、ドキュメントは製品ストーリーに近いものです</li>
-              </ul>
+          <div class="product-grid">
+            <article class="product-card" id="product-hobocode">
+              <a class="product-card-media" href="/ja/hobocode/" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/hobocode.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-live" data-i18n="product_status_live">配信中</span></p>
+                <h4 class="product-card-title" data-i18n="product_hobocode_name">Hobocode</h4>
+                <p class="product-card-platform" data-i18n="product_hobocode_platform">iPhone · App Store · 韓国語・英語・日本語</p>
+                <p class="product-card-desc" data-i18n="product_hobocode_desc">場所にメモと写真を残しておき、またそこへ行ったときに地図ですぐ見返せる位置情報メモアプリです。</p>
+                <a class="inline-link product-card-link" href="/ja/hobocode/" data-i18n="product_hobocode_cta" data-track-event="product_card_click" data-track-label="product_hobocode">Hobocodeを見る</a>
+              </div>
             </article>
-            <article class="media-card home-side-card home-side-card-accent">
-              <p class="mini-label" data-i18n="home_demo_cta_eyebrow">次のステップ</p>
-              <h3 data-i18n="home_demo_cta_title">ウォークスルーを使用し、右の車線に分岐します</h3>
-              <p data-i18n="home_demo_cta_desc">VibeSmith をさらに詳しく調べるか、Tokenmon にジャンプするか、最初に Aroido のより広いマップが必要な場合はポートフォリオ全体を参照してください。</p>
-              <div class="card-action-stack">
-                <a class="btn btn-primary" href="/ja/projects/" data-i18n="home_demo_cta_primary" data-track-event="hero_cta_click" data-track-label="home_demo_open_products">製品概要を開く</a>
-                <a class="btn btn-ghost" href="/ja/projects/tokenmon/" data-i18n="home_demo_cta_secondary" data-track-event="hero_cta_click" data-track-label="home_demo_open_tokenmon">Tokenmonを開く</a>
+            <article class="product-card" id="product-arrival">
+              <a class="product-card-media" href="https://photoarrival.aroido.com/" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/arrival.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-live" data-i18n="product_status_live">配信中</span></p>
+                <h4 class="product-card-title" data-i18n="product_arrival_name">写真到着（사진도착）</h4>
+                <p class="product-card-platform" data-i18n="product_arrival_platform">iPhone · iPad · Mac · 韓国App Store</p>
+                <p class="product-card-desc" data-i18n="product_arrival_desc">写真にひとことを添えて送ると、相手のiPhone・iPad・Macのウィジェットに届きます。通知をオフにしていても写真は届き、自分の端末どうしでも使えます。</p>
+                <a class="inline-link product-card-link" href="https://photoarrival.aroido.com/" rel="noopener" data-i18n="product_arrival_cta" data-track-event="product_card_click" data-track-label="product_arrival">写真到着を見る</a>
+              </div>
+            </article>
+            <article class="product-card" id="product-mongle">
+              <a class="product-card-media" href="https://apps.apple.com/kr/app/id6795733917" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image is-icon" src="/assets/products/mongle.jpg" alt="" width="720" height="360" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-live" data-i18n="product_status_live">配信中</span></p>
+                <h4 class="product-card-title" data-i18n="product_mongle_name">モングル絵日記</h4>
+                <p class="product-card-platform" data-i18n="product_mongle_platform">iPhone · 韓国App Store</p>
+                <p class="product-card-desc" data-i18n="product_mongle_desc">過去1日・1週間・1か月の写真を集めて、絵日記の下書きを作る写真日記です。写真と日記はアカウントやサーバーを使わずiPhoneの中だけで処理します。</p>
+                <a class="inline-link product-card-link" href="https://apps.apple.com/kr/app/id6795733917" rel="noopener" data-i18n="product_mongle_cta" data-track-event="product_card_click" data-track-label="product_mongle">App Storeで見る</a>
+              </div>
+            </article>
+            <article class="product-card" id="product-ttokeotne">
+              <a class="product-card-media" href="https://aroido.com/ttokeotne/" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/ttokeotne.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-soon" data-i18n="product_status_soon">近日公開</span></p>
+                <h4 class="product-card-title" data-i18n="product_ttokeotne_name">トコンネ（또컸네）</h4>
+                <p class="product-card-platform" data-i18n="product_ttokeotne_platform">iPhone · 韓国で公開予定</p>
+                <p class="product-card-desc" data-i18n="product_ttokeotne_desc">写真ライブラリから子どもの顔を見つけ、目・鼻・口の位置をそろえて日付順につなぎ、成長していく動画にするアプリです。</p>
+                <a class="inline-link product-card-link" href="https://aroido.com/ttokeotne/" rel="noopener" data-i18n="product_ttokeotne_cta" data-track-event="product_card_click" data-track-label="product_ttokeotne">プレビューを見る</a>
               </div>
             </article>
           </div>
         </div>
-        <p class="video-note" data-i18n="home_video_note">プレーヤーは再生を押した後にのみロードされるため、実際のデモが表示されている間、ホームページは明るいままです。</p>
-        <div class="media-inline-actions">
-          <a
-            class="inline-link"
-            href="https://youtu.be/Nt6I_bM_gx8?si=QA0Ib9a6SlO2pVTS"
-            target="_blank"
-            rel="noreferrer"
-            data-i18n="video_demo_watch_youtube"
-            data-track-event="video_demo_open_external"
-            data-track-label="home_vibesmith_demo_youtube"
-          >YouTubeで見る</a>
-          <a class="inline-link" href="/ja/projects/vibesmith/#demo" data-i18n="home_media_cta" data-track-event="hero_cta_click" data-track-label="home_media_open_vibesmith_demo">VibeSmith デモの詳細を開く</a>
+        <div class="product-group" id="mac-products" aria-labelledby="products-group-mac">
+          <div class="product-group-head">
+            <h3 id="products-group-mac" data-i18n="products_group_mac_title">Mac・AIコーディングツール</h3>
+            <p data-i18n="products_group_mac_desc">macOSユーティリティと、AIでコードを書くチーム向けのツールです。</p>
+          </div>
+          <div class="product-grid">
+            <article class="product-card" id="product-vibesmith">
+              <a class="product-card-media" href="/ja/projects/vibesmith/" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/vibesmith.jpg" alt="" width="720" height="720" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-oss" data-i18n="product_status_oss">オープンソース</span></p>
+                <h4 class="product-card-title" data-i18n="product_vibesmith_name">VibeSmith</h4>
+                <p class="product-card-platform" data-i18n="product_vibesmith_platform">macOS · DMG・Homebrew</p>
+                <p class="product-card-desc" data-i18n="product_vibesmith_desc">Cursor や Claude Code などを複数のリポジトリで使うチーム向けに、リポジトリ間の設定のずれ、隠れた依存関係、肥大化したコンテキストファイルを可視化します。</p>
+                <a class="inline-link product-card-link" href="/ja/projects/vibesmith/" data-i18n="product_vibesmith_cta" data-track-event="product_card_click" data-track-label="product_vibesmith">VibeSmithを見る</a>
+              </div>
+            </article>
+            <article class="product-card" id="product-layoutrecall">
+              <a class="product-card-media" href="/ja/projects/layoutrecall/" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/layoutrecall.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-oss" data-i18n="product_status_oss">オープンソース</span></p>
+                <h4 class="product-card-title" data-i18n="product_layoutrecall_name">LayoutRecall</h4>
+                <p class="product-card-platform" data-i18n="product_layoutrecall_platform">macOSメニューバー</p>
+                <p class="product-card-desc" data-i18n="product_layoutrecall_desc">スリープ復帰やドック再接続のあとにmacOSが崩してしまうディスプレイ配置を元に戻します。</p>
+                <a class="inline-link product-card-link" href="/ja/projects/layoutrecall/" data-i18n="product_layoutrecall_cta" data-track-event="product_card_click" data-track-label="product_layoutrecall">LayoutRecallを見る</a>
+              </div>
+            </article>
+            <article class="product-card" id="product-tokenmon">
+              <a class="product-card-media" href="/ja/projects/tokenmon/" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/tokenmon.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-live" data-i18n="product_status_live">配信中</span></p>
+                <h4 class="product-card-title" data-i18n="product_tokenmon_name">Tokenmon</h4>
+                <p class="product-card-platform" data-i18n="product_tokenmon_platform">macOSメニューバー · ローカル動作</p>
+                <p class="product-card-desc" data-i18n="product_tokenmon_desc">Claude CodeとCodexの利用量を、メニューバーでのモンスター収集に変えます。アカウントは不要です。</p>
+                <a class="inline-link product-card-link" href="/ja/projects/tokenmon/" data-i18n="product_tokenmon_cta" data-track-event="product_card_click" data-track-label="product_tokenmon">Tokenmonを見る</a>
+              </div>
+            </article>
+          </div>
         </div>
-      </section>
-
-      <section id="portfolio" class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="home_portfolio_eyebrow">ポートフォリオ</p>
-          <h2 data-i18n="home_portfolio_title">公開製品とラボは明確に分離されたまま</h2>
-          <p data-i18n="home_portfolio_desc">カテゴリが違っても大丈夫です。重要なのは、それぞれのことが明確に公開されているか、明確に実験的であるか、明確に説明されているかどうかです。</p>
-        </div>
-        <div class="route-grid">
-          <article class="route-card highlight">
-            <h3 data-i18n="home_portfolio_vibesmith_title">VibeSmith</h3>
-            <p data-i18n="home_portfolio_vibesmith_desc">リポジトリドリフト、非表示の依存関係、およびコンテキストを重視したセットアップを表示する必要があるチーム向けの公開製品。</p>
-            <a class="inline-link" href="/ja/projects/vibesmith/" data-i18n="home_portfolio_vibesmith_cta">VibeSmithを開く</a>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="home_portfolio_layout_title">LayoutRecall</h3>
-            <p data-i18n="home_portfolio_layout_desc">スリープ、スリープ解除、または再接続後にデスク レイアウトがスクランブルされた後、信頼できるデスク レイアウトに戻すためのパブリック macOS ユーティリティ。</p>
-            <a class="inline-link" href="/ja/projects/layoutrecall/" data-i18n="home_portfolio_layout_cta">LayoutRecallを開く</a>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="home_portfolio_tokenmon_title">Tokenmon</h3>
-            <p data-i18n="home_portfolio_tokenmon_desc">Claude Code および Codex の使用を受動的遭遇とローカル Dex の進行に変えるパブリック macOS メニュー バー アプリ。</p>
-            <a class="inline-link" href="/ja/projects/tokenmon/" data-i18n="home_portfolio_tokenmon_cta">Tokenmonを開く</a>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="home_portfolio_labs_title">Labs</h3>
-            <p data-i18n="home_portfolio_labs_desc">ゲーム、プロトタイプ、および限定的な実験は、より強力な適合ストーリーと一般リリースのパスを獲得するまで、ここに留まります。</p>
-            <a class="inline-link" href="/ja/projects/#labs" data-i18n="home_portfolio_labs_cta">ラボレーンを見る</a>
-          </article>
-        </div>
-      </section>
-
-      <section class="section proof-section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="home_proof_eyebrow">発送方法</p>
-          <h2 data-i18n="home_proof_title">幅広いカテゴリー範囲、明示的なリリース規律。</h2>
-          <p data-i18n="home_proof_desc">Aroido は、リリース バーが表示されたままの場合に限り、曖昧に聞こえることなくカテゴリ全体を構築できます。</p>
-          <p data-i18n="home_proof_measure_note">つまり、公開製品、ラボ、プルーフはすべて別のレーンに留まります。</p>
-        </div>
-        <div class="metric-grid proof-grid">
-          <article class="metric-card">
-            <p class="mini-label" data-i18n="home_proof_1_label">公共</p>
-            <h3 data-i18n="home_proof_1_title">インストールと製品ストーリーの準備ができたら出荷</h3>
-            <p data-i18n="home_proof_1_body">公開リリースには、製品ページ、リポジトリ パス、およびツールの対象者に関する明確な説明が必要です。</p>
-          </article>
-          <article class="metric-card">
-            <p class="mini-label" data-i18n="home_proof_2_label">ラボ</p>
-            <h3 data-i18n="home_proof_2_title">実験は迅速に行われますが、誠実さを保ちます</h3>
-            <p data-i18n="home_proof_2_body">ゲームやより大まかな実験は、すでに完成した製品であるかのように装うことなく進化することができます。</p>
-          </article>
-          <article class="metric-card">
-            <p class="mini-label" data-i18n="home_proof_3_label">証拠</p>
-            <h3 data-i18n="home_proof_3_title">作業の後に目に見える痕跡を残す</h3>
-            <p data-i18n="home_proof_3_body">デモ、リリースノート、リポジトリ、および製品ページにより、何が現在現実であり、何が今も動いているのかが明確になります。</p>
-          </article>
+        <div class="product-group" id="web-products" aria-labelledby="products-group-web">
+          <div class="product-group-head">
+            <h3 id="products-group-web" data-i18n="products_group_web_title">Webゲームと実験</h3>
+            <p data-i18n="products_group_web_desc">リンクを開くだけ。インストールも登録も不要です。</p>
+          </div>
+          <div class="product-grid">
+            <article class="product-card" id="product-kkochi">
+              <a class="product-card-media" href="https://kkochi.aroido.com/" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/kkochi.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-web" data-i18n="product_status_web">ブラウザで遊べる</span></p>
+                <h4 class="product-card-title" data-i18n="product_kkochi_name">串ポチャ（꼬치 포차）</h4>
+                <p class="product-card-platform" data-i18n="product_kkochi_platform">スマホのブラウザ · 2〜8人</p>
+                <p class="product-card-desc" data-i18n="product_kkochi_desc">注文どおりに具材を串に刺し、焼いて味付けし、先に出した人が勝つパーティーゲームです。ルームのリンクを共有するだけで、登録は不要です。</p>
+                <a class="inline-link product-card-link" href="https://kkochi.aroido.com/" rel="noopener" data-i18n="product_kkochi_cta" data-track-event="product_card_click" data-track-label="product_kkochi">串ポチャで遊ぶ</a>
+              </div>
+            </article>
+            <article class="product-card" id="product-snow">
+              <a class="product-card-media" href="https://snow.aroido.com/" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/snow.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-web" data-i18n="product_status_web">ブラウザで遊べる</span></p>
+                <h4 class="product-card-title" data-i18n="product_snow_name">雪の降る村（눈 오는 마을）</h4>
+                <p class="product-card-platform" data-i18n="product_snow_platform">Web · 韓国語</p>
+                <p class="product-card-desc" data-i18n="product_snow_desc">クリスマスマーケットが開かれた雪の村を、ほかの訪問者と一緒に歩き、プレゼントを探し、屋台を見て回れるWeb空間です。ログイン不要です。</p>
+                <a class="inline-link product-card-link" href="https://snow.aroido.com/" rel="noopener" data-i18n="product_snow_cta" data-track-event="product_card_click" data-track-label="product_snow">雪の降る村へ</a>
+              </div>
+            </article>
+            <article class="product-card" id="product-gyebo">
+              <a class="product-card-media" href="https://gyebo.aroido.com/" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img class="product-card-image" src="/assets/products/gyebo.jpg" alt="" width="720" height="378" loading="lazy" decoding="async" />
+              </a>
+              <div class="product-card-body">
+                <p class="product-card-meta"><span class="product-status is-web" data-i18n="product_status_web">ブラウザで遊べる</span></p>
+                <h4 class="product-card-title" data-i18n="product_gyebo_name">流行系譜（유행계보）</h4>
+                <p class="product-card-platform" data-i18n="product_gyebo_platform">Web · 韓国語・英語</p>
+                <p class="product-card-desc" data-i18n="product_gyebo_desc">Threadsで広がった流行を、最初の投稿から派生した投稿まで1ページにまとめて見せます。</p>
+                <a class="inline-link product-card-link" href="https://gyebo.aroido.com/" rel="noopener" data-i18n="product_gyebo_cta" data-track-event="product_card_click" data-track-label="product_gyebo">流行系譜を見る</a>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
       <section class="section reveal" data-reveal>
         <div class="section-head">
-          <p class="section-eyebrow" data-i18n="home_why_eyebrow">何が結びついているのか</p>
-          <h2 data-i18n="why_title">異なるカテゴリーでも同じ製品規格。</h2>
+          <p class="section-eyebrow" data-i18n="home_why_eyebrow">作り方</p>
+          <h2 data-i18n="why_title">2人で作り、1つの製品で1つの課題を解く。</h2>
         </div>
         <div class="split-grid">
           <article class="story-card">
-            <h3 data-i18n="why_card1_title">人々がすでに感じているワークフローの摩擦を軽減する</h3>
-            <p data-i18n="why_card1_body">最良の出発点は、リポジトリドリフト、スクランブル表示、または焦点を絞ったツールに値する別の繰り返しの問題など、本当に迷惑な問題です。</p>
+            <h3 data-i18n="why_card1_title">自分たちが実際に困ったことから始める</h3>
+            <p data-i18n="why_card1_body">ある場所でやろうとしたことを忘れる、スリープ後にディスプレイ配置が崩れる、職場で子どもの写真を見たい。ほとんどの製品は、日常で自分たちが感じた不便から始まりました。</p>
           </article>
           <article class="story-card">
-            <h3 data-i18n="why_card2_title">コントロールを魔法の陰に隠すのではなく、常に表示したままにします</h3>
-            <p data-i18n="why_card2_body">私たちは、目に見えない自動化を過度に約束するのではなく、診断を表示し、境界を調整し、ユーザー制御を行う製品を好みます。</p>
+            <h3 data-i18n="why_card2_title">AIで速く作り、公開は丁寧に</h3>
+            <p data-i18n="why_card2_body">毎日AIコーディングツールで開発しています。実機で確認し、インストール手順がきちんと動くときだけ公開します。</p>
           </article>
           <article class="story-card">
-            <h3 data-i18n="why_card3_title">AI風味の主張だけでなく、実際のソフトウェアを出荷する</h3>
-            <p data-i18n="why_card3_body">AIネイティブ の速度が重要なのは、最終結果が依然として明確なリリースストーリーを持つ意図的なソフトウェアのように見える場合に限られます。</p>
+            <h3 data-i18n="why_card3_title">データはできるだけ手元に</h3>
+            <p data-i18n="why_card3_body">できる限りデータは端末の中に置きます。モングル絵日記とTokenmonはアカウント不要で、アプリごとにプライバシーポリシーを公開しています。</p>
           </article>
         </div>
       </section>
 
-      <section class="section reveal" data-reveal>
+      <section id="faq" class="section faq-section" aria-labelledby="faq-title">
         <div class="section-head">
-          <p class="section-eyebrow" data-i18n="home_outcome_eyebrow">配送先</p>
-          <h2 data-i18n="impact_title">スタジオ全体に 3 つの明確な製品レーン。</h2>
+          <p class="section-eyebrow" data-i18n="home_faq_eyebrow">よくある質問</p>
+          <h2 id="faq-title" data-i18n="home_faq_title">Aroidoについて</h2>
         </div>
-        <div class="route-grid">
-          <article class="route-card">
-            <h3 data-i18n="impact_card1_title">開発者ワークフローツール</h3>
-            <p data-i18n="impact_card1_body">VibeSmith のような プロダクト は、チームが AIコーディング システムをより明確で安全にし、リポジトリ間で再利用しやすくするのに役立ちます。</p>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="impact_card2_title">デスクトップユーティリティ</h3>
-            <p data-i18n="impact_card2_body">LayoutRecall のような プロダクト は、あらゆる隣接する問題を解決するふりをすることなく、摩擦の多い Mac ワークフローを修正します。</p>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="impact_card3_title">遊び心のある開発者の仲間たち</h3>
-            <p data-i18n="impact_card3_body">Tokenmon のような プロダクト を使用すると、生産性ダッシュボードのふりをすることなく、実際の開発者の作業の横で遊び心のあるループを実行できます。</p>
-          </article>
+        <div class="home-faq-list">
+          <details class="home-faq-item" open>
+            <summary data-i18n="home_faq_q1">Aroidoとは？</summary>
+            <p data-i18n="home_faq_a1">Aroidoは韓国・ソウルの2人のソフトウェアスタジオです。iPhone、Mac、Web向けの自社製品を企画・開発・運営しています。</p>
+          </details>
+          <details class="home-faq-item">
+            <summary data-i18n="home_faq_q2">今使える製品は？</summary>
+            <p data-i18n="home_faq_a2">iPhoneではHobocode、写真到着、モングル絵日記、MacではVibeSmith、LayoutRecall、Tokenmon、ブラウザでは串ポチャ、雪の降る村、流行系譜が使えます。トコンネは近日App Storeで公開予定です。</p>
+          </details>
+          <details class="home-faq-item">
+            <summary data-i18n="home_faq_q3">対応言語は？</summary>
+            <p data-i18n="home_faq_a3">このサイトは英語、韓国語、日本語、簡体字中国語で表示できます。製品ごとの対応言語は各カードに記載しており、一部のアプリは現在韓国語のみです。</p>
+          </details>
+          <details class="home-faq-item">
+            <summary data-i18n="home_faq_q4">問い合わせ方法は？</summary>
+            <p data-i18n="home_faq_a4">製品への質問、不具合の報告、コラボレーションのご相談はお問い合わせページからどうぞ。各アプリにはサポートページもあります。</p>
+          </details>
         </div>
       </section>
 
       <section id="contact" class="contact-panel reveal" data-reveal>
-        <h2 data-i18n="home_contact_title">摩擦に合ったレーンから始めてください。</h2>
-        <p data-i18n="home_contact_description">まず公開製品を参照してください。ラボ、コラボレーション、または将来のリリースについて質問したい場合は、共有の Aroido 連絡先パスを使用してください。</p>
+        <h2 data-i18n="home_contact_title">ご質問やご意見はありますか？</h2>
+        <p data-i18n="home_contact_description">製品へのご質問、不具合の報告、コラボレーションのご提案はお問い合わせページからどうぞ。</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="/ja/projects/" data-i18n="home_contact_primary" data-track-event="hero_cta_click" data-track-label="home_contact_open_products">製品を閲覧する</a>
-          <a class="btn btn-ghost" href="/ja/projects/tokenmon/" data-i18n="home_contact_secondary" data-track-event="hero_cta_click" data-track-label="home_contact_open_tokenmon">「Tokenmon」を参照</a>
-          <a class="btn btn-ghost" href="/ja/contact/" data-i18n="home_contact_tertiary" data-track-event="contact_cta_click" data-track-label="home_contact_open_form">お問い合わせ Aroido</a>
+          <a class="btn btn-primary" href="/ja/contact/" data-i18n="home_contact_primary" data-track-event="contact_cta_click" data-track-label="home_contact_open_form">Aroidoに問い合わせる</a>
+          <a class="btn btn-ghost" href="/ja/projects/" data-i18n="home_contact_secondary" data-track-event="hero_cta_click" data-track-label="home_contact_open_products">すべての製品を見る</a>
+          <a class="btn btn-ghost" href="/ja/blog/" data-i18n="home_contact_tertiary" data-track-event="hero_cta_click" data-track-label="home_contact_open_blog">ブログを読む</a>
         </div>
       </section>
     </main>
