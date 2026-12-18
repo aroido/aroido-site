@@ -274,44 +274,83 @@
         </div>
       </header>
 
-      <section class="hero hero-hype reveal" data-reveal>
-        <div class="home-hero-grid">
-          <div class="home-hero-copy">
-            <p class="kicker" data-i18n="hero_kicker">Aroido · Seoul</p>
-            <h1 data-i18n="hero_title">iPhone apps, Mac tools, and web games.</h1>
-            <p class="hero-description" data-i18n="hero_description">Aroido is a two-person studio in Seoul. From a notes app that remembers places to a menu bar tool for AI coding and party games you play with friends, each product solves one clear problem and is out where you can try it today.</p>
-            <ul class="hero-punch">
-              <li data-i18n="home_hero_punch_1">10 products across iPhone, Mac, and the web</li>
-              <li data-i18n="home_hero_punch_2">Each product lists its platform, languages, and where to get it</li>
-              <li data-i18n="home_hero_punch_3">What we learn while building goes on the blog</li>
-            </ul>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#products" data-i18n="home_hero_cta_primary" data-track-event="hero_cta_click" data-track-label="home_jump_products">See all products</a>
-              <a class="btn btn-ghost" href="/hobocode/" data-i18n="home_hero_cta_secondary" data-track-event="hero_cta_click" data-track-label="home_open_hobocode_hero">Get Hobocode</a>
-              <a class="btn btn-ghost" href="/blog/" data-i18n="home_hero_cta_tertiary" data-track-event="hero_cta_click" data-track-label="home_open_blog">Read the blog</a>
-            </div>
-            <div class="hype-strip" aria-label="Quick value signals" data-i18n-aria-label="aria_quick_signals">
-              <span class="hype-item" data-i18n="home_hype_1">iPhone apps</span>
-              <span class="hype-item" data-i18n="home_hype_2">Mac tools</span>
-              <span class="hype-item" data-i18n="home_hype_3">Web games</span>
+      <section class="home-spot reveal" data-reveal aria-labelledby="home-spot-title">
+        <div class="home-spot-copy">
+          <p class="home-spot-badge" data-i18n="home_spot_badge">New · Dec 8</p>
+          <h1 id="home-spot-title" data-i18n="home_spot_title">Photos you send arrive on their widget</h1>
+          <p class="home-spot-desc" data-i18n="home_spot_desc">Add a short note to a photo and send it. It shows up right away on the other person's iPhone, iPad, or Mac widget. The photo is waiting there even with notifications off, and you can also use it just between your own devices.</p>
+          <div class="home-spot-app">
+            <img class="home-spot-icon" src="/assets/home/icon-arrival.jpg" alt="" width="240" height="240" decoding="async" />
+            <div>
+              <p class="home-spot-app-name" data-i18n="product_arrival_name">Photo Arrival (사진도착)</p>
+              <p class="home-spot-app-meta" data-i18n="home_spot_app_meta">iPhone · iPad · Mac · Free</p>
+              <p class="home-spot-app-meta" data-i18n="home_spot_app_region">Available on the Korean App Store only</p>
             </div>
           </div>
-          <aside class="home-hero-proof" aria-label="Product preview" data-i18n-aria-label="aria_home_hero_visual">
-            <p class="mini-label" data-i18n="home_hero_visual_eyebrow">AVAILABLE NOW</p>
-            <h2 data-i18n="home_hero_visual_title">Pick one and try it today</h2>
-            <p data-i18n="home_hero_visual_desc">Apps are on the App Store, Mac tools install from GitHub, and games open in your browser.</p>
-            <div class="home-hero-mosaic">
-              <a href="#product-hobocode" tabindex="-1" aria-hidden="true"><img src="/assets/products/hobocode.jpg" alt="" width="720" height="378" decoding="async" /></a>
-              <a href="#product-arrival" tabindex="-1" aria-hidden="true"><img src="/assets/products/arrival.jpg" alt="" width="720" height="378" decoding="async" /></a>
-              <a href="#product-kkochi" tabindex="-1" aria-hidden="true"><img src="/assets/products/kkochi.jpg" alt="" width="720" height="378" decoding="async" /></a>
-              <a href="#product-tokenmon" tabindex="-1" aria-hidden="true"><img src="/assets/products/tokenmon.jpg" alt="" width="720" height="378" decoding="async" /></a>
+          <div class="home-spot-actions">
+            <a class="btn btn-dark" href="https://apps.apple.com/kr/app/id6841218987" rel="noopener" data-i18n="home_spot_cta_store" data-track-event="hero_cta_click" data-track-label="home_spot_arrival_store">Get it on the App Store</a>
+            <a class="btn btn-ghost" href="https://photoarrival.aroido.com/" rel="noopener" data-i18n="home_spot_cta_more" data-track-event="hero_cta_click" data-track-label="home_spot_arrival_more">More about Photo Arrival</a>
+          </div>
+        </div>
+        <div class="home-spot-phones" role="img" aria-label="Photo Arrival app screen and home screen widget" data-i18n-aria-label="aria_home_spot_phones">
+          <div class="home-spot-phone home-spot-phone-1"><img src="/assets/home/arrival-app.jpg" alt="" width="418" height="905" decoding="async" fetchpriority="high" /></div>
+          <div class="home-spot-phone home-spot-phone-2"><img src="/assets/home/arrival-widget.jpg" alt="" width="482" height="1000" decoding="async" /></div>
+        </div>
+        <nav class="home-others" aria-labelledby="home-others-label">
+          <p class="home-others-label" id="home-others-label" data-i18n="home_others_label">More from Aroido</p>
+          <a class="home-other-app" href="/hobocode/" data-track-event="hero_cta_click" data-track-label="home_others_hobocode">
+            <img src="/assets/home/icon-hobocode.jpg" alt="" width="240" height="240" loading="lazy" decoding="async" />
+            <span class="home-other-app-name" data-i18n="product_hobocode_name">Hobocode</span>
+            <small data-i18n="home_others_hobocode_desc">Place notes</small>
+          </a>
+          <a class="home-other-app" href="https://aroido.com/mongle/" hreflang="ko" data-track-event="hero_cta_click" data-track-label="home_others_mongle">
+            <img src="/assets/home/icon-mongle.jpg" alt="" width="240" height="240" loading="lazy" decoding="async" />
+            <span class="home-other-app-name" data-i18n="product_mongle_name">Mongle Picture Diary</span>
+            <small data-i18n="home_others_mongle_desc">Photo picture diary</small>
+          </a>
+          <a class="home-other-app" href="https://aroido.com/ttokeotne/" data-track-event="hero_cta_click" data-track-label="home_others_ttokeotne">
+            <img src="/assets/home/icon-ttokeotne.jpg" alt="" width="240" height="240" loading="lazy" decoding="async" />
+            <span class="home-other-app-name" data-i18n="product_ttokeotne_name">Ttokeotne (또컸네)</span>
+            <small data-i18n="home_others_ttokeotne_desc">Coming soon</small>
+          </a>
+          <a class="home-other-link" href="#mac-products" data-i18n="home_others_mac" data-track-event="hero_cta_click" data-track-label="home_others_mac">3 Mac tools</a>
+          <a class="home-other-link" href="#web-products" data-i18n="home_others_web" data-track-event="hero_cta_click" data-track-label="home_others_web">3 web games</a>
+        </nav>
+      </section>
+
+      <section id="news" class="section home-news reveal" data-reveal aria-labelledby="home-news-title">
+        <div class="home-news-head">
+          <div class="section-head">
+            <p class="section-eyebrow" data-i18n="home_news_eyebrow">NEWS</p>
+            <h2 id="home-news-title" data-i18n="home_news_title">What's new at Aroido</h2>
+          </div>
+          <a class="btn btn-ghost" href="/blog/" data-i18n="home_news_more" data-track-event="hero_cta_click" data-track-label="home_news_blog">More on the blog</a>
+        </div>
+        <div class="home-news-grid">
+          <a class="home-news-card" href="/hobocode/" data-track-event="product_card_click" data-track-label="home_news_hobocode_siri">
+            <img class="home-news-image" src="/assets/products/hobocode.jpg" alt="" width="1080" height="567" loading="lazy" decoding="async" />
+            <div class="home-news-body">
+              <p class="home-news-meta"><span class="product-status is-live" data-i18n="home_news_tag_update">Update</span> <span data-i18n="home_news_hobocode_meta">2026.11.30 · Hobocode</span></p>
+              <h3 data-i18n="home_news_hobocode_title">Leave notes with Siri</h3>
+              <p data-i18n="home_news_hobocode_desc">Just ask Siri, and a Hobocode note is saved at the place you are right now.</p>
             </div>
-            <ul class="home-hero-proof-list">
-              <li data-i18n="home_hero_visual_point_1">iPhone: Hobocode, Photo Arrival, Mongle Picture Diary</li>
-              <li data-i18n="home_hero_visual_point_2">Mac: VibeSmith, LayoutRecall, Tokenmon</li>
-              <li data-i18n="home_hero_visual_point_3">Web: Kkochi Pocha, Snow Village, Gyebo</li>
-            </ul>
-          </aside>
+          </a>
+          <a class="home-news-card" href="https://aroido.com/ttokeotne/" data-track-event="product_card_click" data-track-label="home_news_ttokeotne">
+            <img class="home-news-image" src="/assets/products/ttokeotne.jpg" alt="" width="1080" height="567" loading="lazy" decoding="async" />
+            <div class="home-news-body">
+              <p class="home-news-meta"><span class="product-status is-soon" data-i18n="home_news_tag_soon">Coming soon</span> <span data-i18n="home_news_ttokeotne_meta">Soon · Ttokeotne</span></p>
+              <h3 data-i18n="home_news_ttokeotne_title">Watch your child grow, straight from your photo library</h3>
+              <p data-i18n="home_news_ttokeotne_desc">Finds your child's face in your photos and plays them in date order.</p>
+            </div>
+          </a>
+          <a class="home-news-card home-news-card-blog" data-home-latest-post href="/blog/when-the-ad-editor-said-very-good/" data-track-event="hero_cta_click" data-track-label="home_news_latest_post">
+            <span class="home-news-cover" lang="en">When the Ad Editor Said Very Good</span>
+            <div class="home-news-body">
+              <p class="home-news-meta"><span class="product-status is-web" data-i18n="home_news_tag_blog">Blog</span> <time data-home-latest-post-date datetime="2026-12-18">2026.12.18</time></p>
+              <h3 data-i18n="home_news_blog_title">Notes from building our products</h3>
+              <p data-i18n="home_news_blog_desc">Our most recent post.</p>
+            </div>
+          </a>
         </div>
       </section>
 
