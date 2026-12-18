@@ -262,11 +262,16 @@ function applyHomeSpotVariants(html, localeCode) {
 }
 
 function applyLocalizedMediaSources(html, localeCode) {
-  const attributePattern = new RegExp("\\sdata-media-src-" + getLocale(localeCode).mediaKey + '="([^"]+)"');
-  return html.replace(/<img\b[^>]*>/g, (tag) => {
-    const match = tag.match(attributePattern);
-    return match ? tag.replace(/\ssrc="[^"]*"/, ' src="' + match[1] + '"') : tag;
-  });
+  const mediaKey = getLocale(localeCode).mediaKey;
+  // data-media-<attr>-<mediaKey> swaps src on images and poster/data-src on home videos.
+  return html.replace(/<(?:img|video)\b[^>]*>/g, (tag) =>
+    ["src", "poster", "data-src"].reduce((current, attribute) => {
+      const match = current.match(new RegExp("\\sdata-media-" + attribute + "-" + mediaKey + '="([^"]+)"'));
+      return match
+        ? current.replace(new RegExp("\\s" + attribute + '="[^"]*"'), " " + attribute + '="' + match[1] + '"')
+        : current;
+    }, tag)
+  );
 }
 
 function localizeStaticPage(sourceHtml, messages, localeCode, routePath) {
