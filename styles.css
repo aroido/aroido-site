@@ -3166,6 +3166,10 @@ html[data-theme="dark"] .product-card-platform {
   scroll-margin-top: var(--anchor-offset);
 }
 
+.home-spot-variant {
+  display: contents;
+}
+
 .home-spot-copy {
   min-width: 0;
 }

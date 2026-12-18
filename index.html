@@ -275,27 +275,53 @@
       </header>
 
       <section class="home-spot reveal" data-reveal aria-labelledby="home-spot-title">
-        <div class="home-spot-copy">
-          <p class="home-spot-badge" data-i18n="home_spot_badge">New · Dec 8</p>
-          <h1 id="home-spot-title" data-i18n="home_spot_title">Photos you send arrive on their widget</h1>
-          <p class="home-spot-desc" data-i18n="home_spot_desc">Add a short note to a photo and send it. It shows up right away on the other person's iPhone, iPad, or Mac widget. The photo is waiting there even with notifications off, and you can also use it just between your own devices.</p>
-          <div class="home-spot-app">
-            <img class="home-spot-icon" src="/assets/home/icon-arrival.jpg" alt="" width="240" height="240" decoding="async" />
-            <div>
-              <p class="home-spot-app-name" data-i18n="product_arrival_name">Photo Arrival (사진도착)</p>
-              <p class="home-spot-app-meta" data-i18n="home_spot_app_meta">iPhone · iPad · Mac · Free</p>
-              <p class="home-spot-app-meta" data-i18n="home_spot_app_region">Available on the Korean App Store only</p>
+        <div class="home-spot-variant" data-home-spot-default>
+          <div class="home-spot-copy">
+            <p class="home-spot-badge" data-i18n="home_kkochi_badge">Free browser game</p>
+            <h1 id="home-spot-title" data-i18n="home_kkochi_title">Skewer, grill, and sauce every order for your guests</h1>
+            <p class="home-spot-desc" data-i18n="home_kkochi_desc">Run a Korean street-food stall right in your browser. Start with two practice guests and no timer, then grow your stall from a handcart to a tavern, or send a room link and play with up to 8 friends. No sign-up, no download.</p>
+            <div class="home-spot-app">
+              <img class="home-spot-icon" src="/assets/home/icon-kkochi.jpg" alt="" width="240" height="240" decoding="async" />
+              <div>
+                <p class="home-spot-app-name" data-i18n="home_kkochi_app_name">Kkochi Pocha</p>
+                <p class="home-spot-app-meta" data-i18n="home_kkochi_app_meta">Browser game · Phone or computer · Free</p>
+                <p class="home-spot-app-meta" data-i18n="home_kkochi_app_langs">Plays in English, Japanese, Chinese, Korean, and more</p>
+              </div>
+            </div>
+            <div class="home-spot-actions">
+              <a class="btn btn-dark" href="https://kkochi.aroido.com/" rel="noopener" data-i18n="home_kkochi_cta_play" data-track-event="hero_cta_click" data-track-label="home_spot_kkochi_play">Play now</a>
+              <a class="btn btn-ghost" href="#web-products" data-i18n="home_kkochi_cta_more" data-track-event="hero_cta_click" data-track-label="home_spot_kkochi_more">See our other games</a>
             </div>
           </div>
-          <div class="home-spot-actions">
-            <a class="btn btn-dark" href="https://apps.apple.com/kr/app/id6841218987" rel="noopener" data-i18n="home_spot_cta_store" data-track-event="hero_cta_click" data-track-label="home_spot_arrival_store">Get it on the App Store</a>
-            <a class="btn btn-ghost" href="https://photoarrival.aroido.com/" rel="noopener" data-i18n="home_spot_cta_more" data-track-event="hero_cta_click" data-track-label="home_spot_arrival_more">More about Photo Arrival</a>
+          <div class="home-spot-phones" role="img" aria-label="Kkochi Pocha start screen and gameplay" data-i18n-aria-label="aria_home_kkochi_phones">
+            <div class="home-spot-phone home-spot-phone-1"><img src="/assets/home/kkochi-lobby-en.jpg" data-media-src-en="/assets/home/kkochi-lobby-en.jpg" data-media-src-ja="/assets/home/kkochi-lobby-ja.jpg" data-media-src-zh-hans="/assets/home/kkochi-lobby-zh-hans.jpg" alt="" width="480" height="1038" decoding="async" fetchpriority="high" /></div>
+            <div class="home-spot-phone home-spot-phone-2"><img src="/assets/home/kkochi-play-en.jpg" data-media-src-en="/assets/home/kkochi-play-en.jpg" data-media-src-ja="/assets/home/kkochi-play-ja.jpg" data-media-src-zh-hans="/assets/home/kkochi-play-zh-hans.jpg" alt="" width="480" height="1038" decoding="async" /></div>
           </div>
-        </div>
-        <div class="home-spot-phones" role="img" aria-label="Photo Arrival app screen and home screen widget" data-i18n-aria-label="aria_home_spot_phones">
-          <div class="home-spot-phone home-spot-phone-1"><img src="/assets/home/arrival-app.jpg" alt="" width="418" height="905" decoding="async" fetchpriority="high" /></div>
-          <div class="home-spot-phone home-spot-phone-2"><img src="/assets/home/arrival-widget.jpg" alt="" width="482" height="1000" decoding="async" /></div>
-        </div>
+        </div><!-- home-spot-default:end -->
+        <template data-home-spot-locales="ko">
+          <div class="home-spot-variant">
+            <div class="home-spot-copy">
+              <p class="home-spot-badge" data-i18n="home_spot_badge">New · Dec 8</p>
+              <h1 id="home-spot-title" data-i18n="home_spot_title">Photos you send arrive on their widget</h1>
+              <p class="home-spot-desc" data-i18n="home_spot_desc">Add a short note to a photo and send it. It shows up right away on the other person's iPhone, iPad, or Mac widget. The photo is waiting there even with notifications off, and you can also use it just between your own devices.</p>
+              <div class="home-spot-app">
+                <img class="home-spot-icon" src="/assets/home/icon-arrival.jpg" alt="" width="240" height="240" decoding="async" />
+                <div>
+                  <p class="home-spot-app-name" data-i18n="product_arrival_name">Photo Arrival (사진도착)</p>
+                  <p class="home-spot-app-meta" data-i18n="home_spot_app_meta">iPhone · iPad · Mac · Free</p>
+                </div>
+              </div>
+              <div class="home-spot-actions">
+                <a class="btn btn-dark" href="https://apps.apple.com/kr/app/id6841218987" rel="noopener" data-i18n="home_spot_cta_store" data-track-event="hero_cta_click" data-track-label="home_spot_arrival_store">Get it on the App Store</a>
+                <a class="btn btn-ghost" href="https://photoarrival.aroido.com/" rel="noopener" data-i18n="home_spot_cta_more" data-track-event="hero_cta_click" data-track-label="home_spot_arrival_more">More about Photo Arrival</a>
+              </div>
+            </div>
+            <div class="home-spot-phones" role="img" aria-label="Photo Arrival app screen and home screen widget" data-i18n-aria-label="aria_home_spot_phones">
+              <div class="home-spot-phone home-spot-phone-1"><img src="/assets/home/arrival-app.jpg" alt="" width="418" height="905" decoding="async" fetchpriority="high" /></div>
+              <div class="home-spot-phone home-spot-phone-2"><img src="/assets/home/arrival-widget.jpg" alt="" width="482" height="1000" decoding="async" /></div>
+            </div>
+          </div>
+        </template>
         <nav class="home-others" aria-labelledby="home-others-label">
           <p class="home-others-label" id="home-others-label" data-i18n="home_others_label">More from Aroido</p>
           <a class="home-other-app" href="/hobocode/" data-track-event="hero_cta_click" data-track-label="home_others_hobocode">

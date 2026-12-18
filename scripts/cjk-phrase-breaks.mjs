@@ -29,7 +29,7 @@ function encodeEntities(value) {
 
 const ZH_WORDS = new Intl.Segmenter("zh-Hans", { granularity: "word" });
 // Site terms that both BudouX and the ICU dictionary split.
-const ZH_KEEP_TOGETHER = ["显示器", "工作流", "第一"];
+const ZH_KEEP_TOGETHER = ["显示器", "工作流", "第一", "上菜"];
 
 // The Chinese BudouX model sometimes splits inside a word (管|理, 上|下文).
 // Keep only boundaries that the ICU dictionary also treats as word boundaries.

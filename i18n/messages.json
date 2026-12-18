@@ -1254,7 +1254,15 @@
     "home_news_tag_blog": "Blog",
     "home_news_blog_title": "Notes from building our products",
     "home_news_blog_desc": "Our most recent post.",
-    "home_spot_app_region": "Available on the Korean App Store only"
+    "home_kkochi_badge": "Free browser game",
+    "home_kkochi_title": "Skewer, grill, and sauce every order for your guests",
+    "home_kkochi_desc": "Run a Korean street-food stall right in your browser. Start with two practice guests and no timer, then grow your stall from a handcart to a tavern, or send a room link and play with up to 8 friends. No sign-up, no download.",
+    "home_kkochi_app_meta": "Browser game · Phone or computer · Free",
+    "home_kkochi_app_langs": "Plays in English, Japanese, Chinese, Korean, and more",
+    "home_kkochi_cta_play": "Play now",
+    "home_kkochi_cta_more": "See our other games",
+    "aria_home_kkochi_phones": "Kkochi Pocha start screen and gameplay",
+    "home_kkochi_app_name": "Kkochi Pocha"
   },
   "ko": {
     "page_title": "Aroido | 일, 데스크톱, 놀이를 가로지르는 AI-네이티브 소프트웨어",
@@ -2511,7 +2519,15 @@
     "home_news_tag_blog": "블로그",
     "home_news_blog_title": "만들면서 겪은 일을 적는 개발 일지",
     "home_news_blog_desc": "가장 최근 글이에요. 글은 영어로 써요.",
-    "home_spot_app_region": "한국 App Store"
+    "home_kkochi_badge": "무료 브라우저 게임",
+    "home_kkochi_title": "주문서대로 꽂고, 굽고, 발라서 손님에게 내놓아요",
+    "home_kkochi_desc": "브라우저에서 바로 하는 포장마차 게임이에요. 시간 제한 없는 연습 손님 둘로 시작하고, 리어카에서 주점까지 가게를 키우거나 방 링크를 보내 최대 8명이 함께 즐길 수 있어요. 가입도 설치도 필요 없어요.",
+    "home_kkochi_app_meta": "브라우저 게임 · 휴대폰·컴퓨터 · 무료",
+    "home_kkochi_app_langs": "한국어·영어·일본어·중국어 등 지원",
+    "home_kkochi_cta_play": "바로 플레이",
+    "home_kkochi_cta_more": "다른 게임 보기",
+    "aria_home_kkochi_phones": "꼬치 포차 시작 화면과 플레이 화면",
+    "home_kkochi_app_name": "꼬치 포차"
   },
   "ja": {
     "page_title": "Aroido | 仕事、デスクトップ、遊びを横断するAIネイティブソフトウェア",
@@ -3768,7 +3784,15 @@
     "home_news_tag_blog": "ブログ",
     "home_news_blog_title": "作りながら経験したことを書く開発日誌",
     "home_news_blog_desc": "最新の記事です。記事は英語で書いています。",
-    "home_spot_app_region": "韓国のApp Storeでのみ配信中"
+    "home_kkochi_badge": "無料ブラウザゲーム",
+    "home_kkochi_title": "注文通りに刺して焼いて塗って、お客さんへ！",
+    "home_kkochi_desc": "韓国の屋台を、ブラウザでそのまま営業できるゲームです。まずは時間制限なしの練習のお客さん2人から。リヤカーから居酒屋まで屋台を育てたり、部屋のリンクを送って最大8人で遊んだりできます。登録もダウンロードもいりません。",
+    "home_kkochi_app_meta": "ブラウザゲーム · スマホ・PC · 無料",
+    "home_kkochi_app_langs": "日本語・英語・中国語・韓国語などに対応",
+    "home_kkochi_cta_play": "今すぐ遊ぶ",
+    "home_kkochi_cta_more": "ほかのゲームを見る",
+    "aria_home_kkochi_phones": "コチポチャのスタート画面とプレイ画面",
+    "home_kkochi_app_name": "コチポチャ（꼬치 포차）"
   },
   "zh-Hans": {
     "page_title": "Aroido | 跨工作、桌面与娱乐的 AI 原生软件",
@@ -5025,6 +5049,14 @@
     "home_news_tag_blog": "博客",
     "home_news_blog_title": "记录开发过程的开发日志",
     "home_news_blog_desc": "这是最新的一篇。文章用英文撰写。",
-    "home_spot_app_region": "目前仅在韩国 App Store 上架"
+    "home_kkochi_badge": "免费网页游戏",
+    "home_kkochi_title": "照订单串好、烤好、刷酱，上菜啦！",
+    "home_kkochi_desc": "在浏览器里经营一家韩式路边摊。先从两位不限时的练习客人开始，之后可以把小摊从手推车一路开成小酒馆，也能发出房间链接，和最多 8 个人一起玩。不用注册，也不用下载。",
+    "home_kkochi_app_meta": "网页游戏 · 手机或电脑 · 免费",
+    "home_kkochi_app_langs": "支持中文、英语、日语、韩语等",
+    "home_kkochi_cta_play": "马上开玩",
+    "home_kkochi_cta_more": "看看其他游戏",
+    "aria_home_kkochi_phones": "韩摊串串的开始界面和游戏画面",
+    "home_kkochi_app_name": "韩摊串串（꼬치 포차）"
   }
 }
