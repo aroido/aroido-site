@@ -887,7 +887,8 @@
       }
 
       const value = getTranslation(language, key);
-      if (typeof value === "string" && value.length > 0) {
+      // Skip identical text so build-time <wbr> phrase breaks in CJK headings survive.
+      if (typeof value === "string" && value.length > 0 && node.textContent !== value) {
         node.textContent = value;
       }
     });
