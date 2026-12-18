@@ -274,44 +274,83 @@
         </div>
       </header>
 
-      <section class="hero hero-hype reveal" data-reveal>
-        <div class="home-hero-grid">
-          <div class="home-hero-copy">
-            <p class="kicker" data-i18n="hero_kicker">Aroido · 서울</p>
-            <h1 data-i18n="hero_title">iPhone 앱, Mac 도구, 웹 게임을 만듭니다.</h1>
-            <p class="hero-description" data-i18n="hero_description">Aroido는 서울의 2인 스튜디오입니다. 장소를 기억하는 메모 앱부터 AI 코딩용 메뉴 막대 도구, 친구와 함께하는 브라우저 게임까지, 문제 하나를 분명하게 푸는 제품을 만들어 바로 써 볼 수 있게 공개합니다.</p>
-            <ul class="hero-punch">
-              <li data-i18n="home_hero_punch_1">iPhone·Mac·웹을 합쳐 제품 10개</li>
-              <li data-i18n="home_hero_punch_2">제품마다 플랫폼·지원 언어·받는 곳을 함께 적었습니다</li>
-              <li data-i18n="home_hero_punch_3">만들면서 배운 점은 블로그에 기록합니다</li>
-            </ul>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#products" data-i18n="home_hero_cta_primary" data-track-event="hero_cta_click" data-track-label="home_jump_products">전체 제품 보기</a>
-              <a class="btn btn-ghost" href="/ko/hobocode/" data-i18n="home_hero_cta_secondary" data-track-event="hero_cta_click" data-track-label="home_open_hobocode_hero">호보코드 보기</a>
-              <a class="btn btn-ghost" href="/ko/blog/" data-i18n="home_hero_cta_tertiary" data-track-event="hero_cta_click" data-track-label="home_open_blog">블로그 읽기</a>
-            </div>
-            <div class="hype-strip" aria-label="핵심 가치 신호" data-i18n-aria-label="aria_quick_signals">
-              <span class="hype-item" data-i18n="home_hype_1">iPhone 앱</span>
-              <span class="hype-item" data-i18n="home_hype_2">Mac 도구</span>
-              <span class="hype-item" data-i18n="home_hype_3">웹 게임</span>
+      <section class="home-spot reveal" data-reveal aria-labelledby="home-spot-title">
+        <div class="home-spot-copy">
+          <p class="home-spot-badge" data-i18n="home_spot_badge">새로 나왔어요 · 12월 8일</p>
+          <h1 id="home-spot-title" data-i18n="home_spot_title">보낸 사진이 위젯에 도착해요</h1>
+          <p class="home-spot-desc" data-i18n="home_spot_desc">사진에 한마디를 붙여 보내면 상대의 iPhone·iPad·Mac 위젯에 바로 떠요. 알림을 꺼 둬도 사진은 도착해 있고, 혼자 내 기기끼리 써도 돼요.</p>
+          <div class="home-spot-app">
+            <img class="home-spot-icon" src="/assets/home/icon-arrival.jpg" alt="" width="240" height="240" decoding="async" />
+            <div>
+              <p class="home-spot-app-name" data-i18n="product_arrival_name">사진도착</p>
+              <p class="home-spot-app-meta" data-i18n="home_spot_app_meta">iPhone · iPad · Mac · 무료</p>
+              <p class="home-spot-app-meta" data-i18n="home_spot_app_region">한국 App Store</p>
             </div>
           </div>
-          <aside class="home-hero-proof" aria-label="제품 미리 보기" data-i18n-aria-label="aria_home_hero_visual">
-            <p class="mini-label" data-i18n="home_hero_visual_eyebrow">지금 쓸 수 있는 것</p>
-            <h2 data-i18n="home_hero_visual_title">오늘 바로 써 볼 수 있습니다</h2>
-            <p data-i18n="home_hero_visual_desc">앱은 App Store에서, Mac 도구는 GitHub에서 받고, 게임은 브라우저에서 바로 엽니다.</p>
-            <div class="home-hero-mosaic">
-              <a href="#product-hobocode" tabindex="-1" aria-hidden="true"><img src="/assets/products/hobocode.jpg" alt="" width="720" height="378" decoding="async" /></a>
-              <a href="#product-arrival" tabindex="-1" aria-hidden="true"><img src="/assets/products/arrival.jpg" alt="" width="720" height="378" decoding="async" /></a>
-              <a href="#product-kkochi" tabindex="-1" aria-hidden="true"><img src="/assets/products/kkochi.jpg" alt="" width="720" height="378" decoding="async" /></a>
-              <a href="#product-tokenmon" tabindex="-1" aria-hidden="true"><img src="/assets/products/tokenmon.jpg" alt="" width="720" height="378" decoding="async" /></a>
+          <div class="home-spot-actions">
+            <a class="btn btn-dark" href="https://apps.apple.com/kr/app/id6841218987" rel="noopener" data-i18n="home_spot_cta_store" data-track-event="hero_cta_click" data-track-label="home_spot_arrival_store">App Store에서 받기</a>
+            <a class="btn btn-ghost" href="https://photoarrival.aroido.com/" rel="noopener" data-i18n="home_spot_cta_more" data-track-event="hero_cta_click" data-track-label="home_spot_arrival_more">사진도착 자세히 보기</a>
+          </div>
+        </div>
+        <div class="home-spot-phones" role="img" aria-label="사진도착 앱 화면과 홈 화면 위젯" data-i18n-aria-label="aria_home_spot_phones">
+          <div class="home-spot-phone home-spot-phone-1"><img src="/assets/home/arrival-app.jpg" alt="" width="418" height="905" decoding="async" fetchpriority="high" /></div>
+          <div class="home-spot-phone home-spot-phone-2"><img src="/assets/home/arrival-widget.jpg" alt="" width="482" height="1000" decoding="async" /></div>
+        </div>
+        <nav class="home-others" aria-labelledby="home-others-label">
+          <p class="home-others-label" id="home-others-label" data-i18n="home_others_label">Aroido의 다른 앱</p>
+          <a class="home-other-app" href="/ko/hobocode/" data-track-event="hero_cta_click" data-track-label="home_others_hobocode">
+            <img src="/assets/home/icon-hobocode.jpg" alt="" width="240" height="240" loading="lazy" decoding="async" />
+            <span class="home-other-app-name" data-i18n="product_hobocode_name">호보코드</span>
+            <small data-i18n="home_others_hobocode_desc">장소 메모</small>
+          </a>
+          <a class="home-other-app" href="https://aroido.com/mongle/" hreflang="ko" data-track-event="hero_cta_click" data-track-label="home_others_mongle">
+            <img src="/assets/home/icon-mongle.jpg" alt="" width="240" height="240" loading="lazy" decoding="async" />
+            <span class="home-other-app-name" data-i18n="product_mongle_name">몽글그림일기</span>
+            <small data-i18n="home_others_mongle_desc">사진 그림일기</small>
+          </a>
+          <a class="home-other-app" href="https://aroido.com/ttokeotne/" data-track-event="hero_cta_click" data-track-label="home_others_ttokeotne">
+            <img src="/assets/home/icon-ttokeotne.jpg" alt="" width="240" height="240" loading="lazy" decoding="async" />
+            <span class="home-other-app-name" data-i18n="product_ttokeotne_name">또컸네</span>
+            <small data-i18n="home_others_ttokeotne_desc">출시 준비 중</small>
+          </a>
+          <a class="home-other-link" href="#mac-products" data-i18n="home_others_mac" data-track-event="hero_cta_click" data-track-label="home_others_mac">Mac 도구 3개</a>
+          <a class="home-other-link" href="#web-products" data-i18n="home_others_web" data-track-event="hero_cta_click" data-track-label="home_others_web">웹 게임 3개</a>
+        </nav>
+      </section>
+
+      <section id="news" class="section home-news reveal" data-reveal aria-labelledby="home-news-title">
+        <div class="home-news-head">
+          <div class="section-head">
+            <p class="section-eyebrow" data-i18n="home_news_eyebrow">새 소식</p>
+            <h2 id="home-news-title" data-i18n="home_news_title">Aroido에서 요즘 생긴 일</h2>
+          </div>
+          <a class="btn btn-ghost" href="/ko/blog/" data-i18n="home_news_more" data-track-event="hero_cta_click" data-track-label="home_news_blog">블로그에서 더 보기</a>
+        </div>
+        <div class="home-news-grid">
+          <a class="home-news-card" href="/ko/hobocode/" data-track-event="product_card_click" data-track-label="home_news_hobocode_siri">
+            <img class="home-news-image" src="/assets/products/hobocode.jpg" alt="" width="1080" height="567" loading="lazy" decoding="async" />
+            <div class="home-news-body">
+              <p class="home-news-meta"><span class="product-status is-live" data-i18n="home_news_tag_update">업데이트</span> <span data-i18n="home_news_hobocode_meta">2026.11.30 · 호보코드</span></p>
+              <h3 data-i18n="home_news_hobocode_title">이제 Siri로 메모를 남겨요</h3>
+              <p data-i18n="home_news_hobocode_desc">“호보코드에 바닐라라떼가 맛있다고 메모해”라고 말하면 지금 있는 곳에 저장돼요.</p>
             </div>
-            <ul class="home-hero-proof-list">
-              <li data-i18n="home_hero_visual_point_1">iPhone: 호보코드, 사진도착, 몽글그림일기</li>
-              <li data-i18n="home_hero_visual_point_2">Mac: VibeSmith, LayoutRecall, Tokenmon</li>
-              <li data-i18n="home_hero_visual_point_3">웹: 꼬치 포차, 눈 오는 마을, 유행계보</li>
-            </ul>
-          </aside>
+          </a>
+          <a class="home-news-card" href="https://aroido.com/ttokeotne/" data-track-event="product_card_click" data-track-label="home_news_ttokeotne">
+            <img class="home-news-image" src="/assets/products/ttokeotne.jpg" alt="" width="1080" height="567" loading="lazy" decoding="async" />
+            <div class="home-news-body">
+              <p class="home-news-meta"><span class="product-status is-soon" data-i18n="home_news_tag_soon">준비 중</span> <span data-i18n="home_news_ttokeotne_meta">곧 나와요 · 또컸네</span></p>
+              <h3 data-i18n="home_news_ttokeotne_title">사진첩 속 아이가 자라는 영상</h3>
+              <p data-i18n="home_news_ttokeotne_desc">사진첩에서 아이 얼굴을 찾아 날짜순으로 이어 줘요.</p>
+            </div>
+          </a>
+          <a class="home-news-card home-news-card-blog" data-home-latest-post href="/ko/blog/when-the-ad-editor-said-very-good/" data-track-event="hero_cta_click" data-track-label="home_news_latest_post">
+            <span class="home-news-cover" lang="en">When the Ad Editor Said Very Good</span>
+            <div class="home-news-body">
+              <p class="home-news-meta"><span class="product-status is-web" data-i18n="home_news_tag_blog">블로그</span> <time data-home-latest-post-date datetime="2026-12-18">2026.12.18</time></p>
+              <h3 data-i18n="home_news_blog_title">만들면서 겪은 일을 적는 개발 일지</h3>
+              <p data-i18n="home_news_blog_desc">가장 최근 글이에요. 글은 영어로 써요.</p>
+            </div>
+          </a>
         </div>
       </section>
 

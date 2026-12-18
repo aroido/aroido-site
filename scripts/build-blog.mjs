@@ -1122,9 +1122,49 @@ function buildOutputMap(posts) {
     }
   });
 
+  if (posts[0]) {
+    for (const locale of PUBLIC_LOCALES) {
+      const homeRelativePath = getHomeRelativePath(locale.code);
+      const homeHtml = fs.readFileSync(path.join(ROOT_DIR, homeRelativePath), "utf8");
+      output.set(homeRelativePath, renderHomeLatestPost(homeHtml, posts[0], locale.code));
+    }
+  }
+
   output.set("rss.xml", renderRss(posts));
   output.set("sitemap.xml", renderSitemap(posts, archivePages));
   return output;
+}
+
+function getHomeRelativePath(localeCode) {
+  const homePath = localizePath("/", localeCode);
+  return homePath === "/" ? "index.html" : path.join(homePath.replace(/^\/|\/$/g, ""), "index.html");
+}
+
+// Keeps the "latest post" card on every home page pointed at the newest post.
+function renderHomeLatestPost(html, post, localeCode) {
+  const dateMatch = post.dateRaw.match(/^\d{4}-\d{2}-\d{2}/);
+  const dateValue = dateMatch ? dateMatch[0] : post.isoDate.slice(0, 10);
+  const replacements = [
+    [
+      /(<a\b[^>]*\sdata-home-latest-post\s[^>]*\bhref=")[^"]*(")/,
+      (match, start, end) => `${start}${escapeHtml(localizePath(post.path, localeCode))}${end}`,
+    ],
+    [
+      /(<span class="home-news-cover"[^>]*>)[\s\S]*?(<\/span>)/,
+      (match, start, end) => `${start}${escapeHtml(post.title)}${end}`,
+    ],
+    [
+      /<time data-home-latest-post-date datetime="[^"]*">[^<]*<\/time>/,
+      () => `<time data-home-latest-post-date datetime="${dateValue}">${dateValue.replaceAll("-", ".")}</time>`,
+    ],
+  ];
+
+  return replacements.reduce((current, [pattern, replacer]) => {
+    if (!pattern.test(current)) {
+      throw new Error(`Home latest post card is missing a placeholder for ${localeCode}: ${pattern}`);
+    }
+    return current.replace(pattern, replacer);
+  }, html);
 }
 
 function writeOutputs(outputMap) {
