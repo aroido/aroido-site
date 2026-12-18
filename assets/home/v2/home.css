@@ -358,3 +358,13 @@ html[lang^=ja] .phr,html[lang^=zh] .phr{word-break:keep-all;overflow-wrap:break-
 
 
 @media (max-width:899px){.rail .all{display:none}}
+
+/* reel layout is measured by home.js (layoutReel) so the device never covers the card */
+.js:not(.rm) .dev .phone{--pw:var(--reel-pw,min(230px,25svh))}
+.js:not(.rm) .dev .mac{width:var(--reel-macw,min(540px,62svh))}
+.js:not(.rm) .track,.js:not(.rm) .ghost,.js:not(.rm) .wash{top:var(--reel-cy,38%)}
+.js:not(.rm) .app-card .grp{display:none}
+.js:not(.rm) .reel-pin:not(.tight) .app-card .desc{display:block}
+.js:not(.rm) .reel-pin.tight .app-card .desc{display:none}
+@media (max-width:899px){.js:not(.rm) .app-card .btn{min-height:48px;padding:0 18px;font-size:15px}.js:not(.rm) .app-card .row{gap:8px}}
+.js:not(.rm) .reel-pin.tighter .app-card .ghostbtn{display:none}
