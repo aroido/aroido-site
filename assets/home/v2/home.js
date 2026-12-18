@@ -224,13 +224,56 @@
   if (!rm && canHover) addEventListener("pointermove", function (e) { mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5; }, { passive: true });
   var darkEls = $$(".shelf,.dark,.ft");
   function reelMetrics() { var r = reel.getBoundingClientRect(); return { top: r.top + scrollY, h: reel.offsetHeight }; }
+  // The shelf moves sideways: swipe, drag, trackpad, arrow keys, or the numbered rail.
+  var target = 0, drag = 0, dragging = false;
+  function goTo(i) { target = clamp(i, 0, order.length - 1); drag = 0; }
   function scrollToApp(i) {
     if (rm) { cards[i] && cards[i].scrollIntoView({ block: "center" }); return; }
-    var m = reelMetrics();
-    scrollTo({ top: m.top + (i / (order.length - 1)) * (m.h - innerHeight) + 2, behavior: "smooth" });
+    goTo(i);
+    var r = reel.getBoundingClientRect();
+    if (Math.abs(r.top) > 4) scrollTo({ top: r.top + scrollY, behavior: "smooth" });
   }
-  railBtns.forEach(function (b, i) { b.addEventListener("click", function () { scrollToApp(i); }); });
-  devs.forEach(function (dv, i) { dv.addEventListener("click", function () { if (i !== cur) scrollToApp(i); }); });
+  railBtns.forEach(function (b, i) { b.addEventListener("click", function () { goTo(i); }); });
+  devs.forEach(function (dv, i) { dv.addEventListener("click", function () { if (i !== cur) goTo(i); }); });
+  function spacing() { var vw = innerWidth; return vw < 900 ? vw * 0.6 : clamp(vw * 0.3, 300, 440); }
+  if (!rm && pin) {
+    var prevBtn = d.createElement("button"), nextBtn = d.createElement("button");
+    prevBtn.type = nextBtn.type = "button"; prevBtn.className = "rail-step prev"; nextBtn.className = "rail-step next";
+    prevBtn.innerHTML = '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>';
+    nextBtn.innerHTML = '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+    rail.insertBefore(prevBtn, rail.firstChild); rail.insertBefore(nextBtn, $("#railAll"));
+    prevBtn.addEventListener("click", function () { goTo(Math.round(target) - 1); });
+    nextBtn.addEventListener("click", function () { goTo(Math.round(target) + 1); });
+    pin.stepButtons = [prevBtn, nextBtn];
+    var sx = 0, sy = 0, axis = "";
+    pin.addEventListener("touchstart", function (e) { var t = e.touches[0]; sx = t.clientX; sy = t.clientY; axis = ""; }, { passive: true });
+    pin.addEventListener("touchmove", function (e) {
+      var t = e.touches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+      if (!axis && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) axis = Math.abs(dx) > Math.abs(dy) ? "x" : "y";
+      if (axis === "x") { dragging = true; drag = clamp(-dx / spacing(), -target - 0.4, order.length - 1 - target + 0.4); }
+    }, { passive: true });
+    pin.addEventListener("touchend", function (e) {
+      if (axis !== "x") return;
+      var dx = e.changedTouches[0].clientX - sx, n = Math.round(-dx / spacing());
+      if (!n && Math.abs(dx) > 40) n = dx < 0 ? 1 : -1;
+      dragging = false; goTo(Math.round(target) + n);
+      track("home_shelf_swipe", { label: names[Math.round(target)] });
+    }, { passive: true });
+    var wheelAcc = 0, wheelLock = 0;
+    pin.addEventListener("wheel", function (e) {
+      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+      e.preventDefault();
+      var now = Date.now(); if (now < wheelLock) return;
+      wheelAcc += e.deltaX;
+      if (Math.abs(wheelAcc) > 50) { goTo(Math.round(target) + (wheelAcc > 0 ? 1 : -1)); wheelAcc = 0; wheelLock = now + 450; }
+    }, { passive: false });
+    d.addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      var r = pin.getBoundingClientRect(); if (r.top > innerHeight * 0.4 || r.bottom < innerHeight * 0.6) return;
+      var tag = (d.activeElement && d.activeElement.tagName) || ""; if (/INPUT|TEXTAREA|SELECT/.test(tag)) return;
+      e.preventDefault(); goTo(Math.round(target) + (e.key === "ArrowRight" ? 1 : -1));
+    });
+  }
   $$('a[href="#apps"]').forEach(function (a) { a.addEventListener("click", function (e) { if (rm) return; e.preventDefault(); scrollToApp(0); }); });
 
   function setActive(i) {
@@ -242,6 +285,7 @@
     requestAnimationFrame(function () { requestAnimationFrame(function () { $$("span", ghost).forEach(function (s) { s.style.transform = "none"; s.style.opacity = "1"; }); }); });
     // The bar switches only to an app the visitor actually stopped on, not ones scrolled past.
     if (mbar && mbar.setMbFromShelf) { clearTimeout(mbar._dwell); mbar._dwell = setTimeout(function () { if (cur === i && inReelPrev) mbar.setMbFromShelf(i); }, 1200); }
+    if (pin.stepButtons) { pin.stepButtons[0].setAttribute("aria-label", names[Math.max(i - 1, 0)]); pin.stepButtons[1].setAttribute("aria-label", names[Math.min(i + 1, order.length - 1)]); }
     railBtns.forEach(function (b, j) { b.classList.toggle("on", j === i); if (j === i) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); });
     idxIcons.forEach(function (sp, j) { sp.classList.toggle("on", j === i); });
     idxNum.innerHTML = (i < 9 ? "0" : "") + (i + 1) + "<i>/" + order.length + "</i>";
@@ -311,15 +355,16 @@
       hd.classList.toggle("is-solid", y > 20);
       var dark = false; darkEls.forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top <= 36 && r.bottom > 36) dark = true; });
       hd.classList.toggle("is-dark", dark);
-      var m = reelMetrics(), inReel = y >= m.top - innerHeight * 0.3 && y <= m.top + m.h - innerHeight * 0.7;
+      var m = reelMetrics(), inReel = y >= m.top - innerHeight * 0.35 && y <= m.top + m.h - innerHeight * 0.65;
       if (Math.abs(dy) > 4 && !menu.classList.contains("open")) hd.classList.toggle("is-hidden", dy > 0 && y > 400 && !inReel);
       if (inReel !== inReelPrev) { inReelPrev = inReel; idxNum.hidden = !inReel; if (!inReel) idxLabel.textContent = kicker; else idxLabel.textContent = names[Math.max(cur, 0)]; }
       if (mbar) {
         var heroB = $("#top").getBoundingClientRect().bottom, ftT = $(".ft").getBoundingClientRect().top;
         mbar.classList.toggle("show", heroB < 0 && ftT > innerHeight * 0.85 && !(y >= m.top - innerHeight * 0.5 && y <= m.top + m.h - innerHeight * 0.5));
       }
-      var p = clamp((y - m.top) / (m.h - innerHeight), 0, 1) * (order.length - 1);
-      ps += (p - ps) * 0.14; if (Math.abs(p - ps) < 0.0005) ps = p;
+      var p = target + drag;
+      ps += (p - ps) * (dragging ? 0.5 : 0.14); if (Math.abs(p - ps) < 0.0005) ps = p;
+      if (pin.stepButtons) { pin.stepButtons[0].disabled = target <= 0; pin.stepButtons[1].disabled = target >= order.length - 1; }
       var vw = innerWidth, sp = vw < 900 ? vw * 0.6 : clamp(vw * 0.3, 300, 440);
       devs.forEach(function (dv, j) {
         var dd = j - ps, ad = Math.abs(dd), isMac = !!$(".mac", dv);
