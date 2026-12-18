@@ -44,6 +44,8 @@ The original pull request also records rerunning the affected specs after the fi
 
 *The follow-up commit at 375 CSS pixels in Playwright WebKit. The full task and progress count fit here. This is a wider viewport than the historical comparison.*
 
+There is a small trap in using scroll width as the only check. It tells you that a line extends past its container. It cannot tell you whether the missing part is a task name, a count, or a bit of punctuation. Two labels can overflow by the same amount and leave players with very different information. For a small game, I would keep the measurements in the test output and ask the reviewer to read the visible label before deciding how serious the failure is.
+
 ### Give the next review a sentence to check
 
 An agent can take screenshots at three widths in the time it takes me to remember which browser profile ran last. I still need to say what I want a person to learn from each frame. For this case, I would start with “At the narrowest supported width, a player can read the full task name and start directions.” I would then decide separately whether the progress count has to be visible in that same bar or can be read from the task list. The answer changes what we should measure and how much space the copy can use.

@@ -127,8 +127,8 @@
           <p class="article-excerpt">A narrow WebKit viewport changed the wording of a Snow Village task. Reopening both builds showed exactly what the shorter label bought us.</p>
           <div class="article-meta">
             <span>2026年12月18日</span>
-            <span>阅读约需 4 分钟</span>
-            <span>870 词</span>
+            <span>阅读约需 5 分钟</span>
+            <span>956 词</span>
           </div>
           <ul class="tag-list" aria-label="Post tags"><li>snow-village</li><li>ai-workflows</li><li>localization</li><li>testing</li></ul>
         </section>
@@ -152,6 +152,7 @@
 <p>The original pull request also records rerunning the affected specs after the fix. This replay asked a narrower question about the historical builds. We held the viewport width constant and opened each build through the game’s join screen. We then checked the visible task line and its measured width. A positive test result and a screenshot are useful at different levels of detail. The screenshot tells us exactly which information a visitor could read in that state.</p>
 <p><img src="/assets/blog/the-phone-sized-test-that-changed-two-words/wide.webp" alt="The follow-up Snow Village build at 375 pixels, where the English task and its progress count are both visible" loading="lazy" decoding="async" /></p>
 <p><em>The follow-up commit at 375 CSS pixels in Playwright WebKit. The full task and progress count fit here. This is a wider viewport than the historical comparison.</em></p>
+<p>There is a small trap in using scroll width as the only check. It tells you that a line extends past its container. It cannot tell you whether the missing part is a task name, a count, or a bit of punctuation. Two labels can overflow by the same amount and leave players with very different information. For a small game, I would keep the measurements in the test output and ask the reviewer to read the visible label before deciding how serious the failure is.</p>
 <h3>Give the next review a sentence to check</h3>
 <p>An agent can take screenshots at three widths in the time it takes me to remember which browser profile ran last. I still need to say what I want a person to learn from each frame. For this case, I would start with “At the narrowest supported width, a player can read the full task name and start directions.” I would then decide separately whether the progress count has to be visible in that same bar or can be read from the task list. The answer changes what we should measure and how much space the copy can use.</p>
 <p>I would keep the screenshots next to the test record with the commit, language, viewport width and steps to get there. A review that says “the English HUD fits” leaves too much to reconstruct. A record that shows where the ellipsis went gives the next person something concrete to check when a longer task arrives. In this case, the result worth carrying forward is simple. At the narrower width, shortening the prefix made room for the missing noun. The evidence also shows the next question to ask about the progress count.</p>
