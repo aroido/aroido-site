@@ -183,6 +183,22 @@
     },
   };
 
+  applyHomeSpotVariant(resolveInitialLanguage());
+
+  // Mirrors applyHomeSpotVariants in scripts/generate-localized-pages.mjs for the root page,
+  // which picks its language in the browser. Runs before translatable nodes are collected.
+  function applyHomeSpotVariant(language) {
+    document.querySelectorAll("template[data-home-spot-locales]").forEach((template) => {
+      const locales = (template.getAttribute("data-home-spot-locales") || "").split(/\s+/);
+      const defaultVariant = template.parentElement?.querySelector("[data-home-spot-default]");
+      if (!locales.includes(language) || !defaultVariant) {
+        return;
+      }
+      defaultVariant.replaceWith(template.content.cloneNode(true));
+      template.remove();
+    });
+  }
+
   const dom = {
     metaDescription: document.getElementById("metaDescription"),
     ogTitle: document.querySelector('meta[property="og:title"]'),

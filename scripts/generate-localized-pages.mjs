@@ -240,6 +240,35 @@ function makeRootSafeAssets(html) {
     .replace(/\ssrc="(?:\.\/|\.\.\/|\.\.\/\.\.\/)*script\.js"/g, ' src="/script.js"');
 }
 
+// The home spotlight can differ by locale. <template data-home-spot-locales="ko"> replaces
+// the default block for the listed locales and is dropped everywhere else.
+function applyHomeSpotVariants(html, localeCode) {
+  const templatePattern = /\n[ \t]*<template data-home-spot-locales="([^"]+)">\n([\s\S]*?)\n[ \t]*<\/template>(?=\n)/g;
+  const defaultPattern = /<div class="home-spot-variant" data-home-spot-default>[\s\S]*?<\/div><!-- home-spot-default:end -->/;
+  let replacement = null;
+  const withoutTemplates = html.replace(templatePattern, (match, locales, content) => {
+    if (locales.split(/\s+/).includes(localeCode)) {
+      replacement = content.replace(/^ {2}/gm, "").trim();
+    }
+    return "";
+  });
+  if (replacement === null) {
+    return withoutTemplates;
+  }
+  if (!defaultPattern.test(withoutTemplates)) {
+    throw new Error("Home spotlight default block is missing");
+  }
+  return withoutTemplates.replace(defaultPattern, () => replacement);
+}
+
+function applyLocalizedMediaSources(html, localeCode) {
+  const attributePattern = new RegExp("\\sdata-media-src-" + getLocale(localeCode).mediaKey + '="([^"]+)"');
+  return html.replace(/<img\b[^>]*>/g, (tag) => {
+    const match = tag.match(attributePattern);
+    return match ? tag.replace(/\ssrc="[^"]*"/, ' src="' + match[1] + '"') : tag;
+  });
+}
+
 function localizeStaticPage(sourceHtml, messages, localeCode, routePath) {
   const locale = getLocale(localeCode);
   const titleKey = getRequiredAttribute(sourceHtml, "data-title-key", "page_title");
@@ -247,7 +276,8 @@ function localizeStaticPage(sourceHtml, messages, localeCode, routePath) {
   const title = getMessage(messages, localeCode, titleKey);
   const description = getMessage(messages, localeCode, descriptionKey);
 
-  let html = sourceHtml;
+  let html = applyHomeSpotVariants(sourceHtml, localeCode);
+  html = applyLocalizedMediaSources(html, localeCode);
   html = removeExistingLanguageSwitch(html);
   html = rewriteInternalLinks(html, localeCode);
   html = insertLanguageSwitch(html, messages, localeCode, routePath);
