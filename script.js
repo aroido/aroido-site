@@ -954,9 +954,51 @@
       button.setAttribute("aria-pressed", String(isActive));
       if (isActive) {
         button.setAttribute("aria-current", "true");
+        if (dom.headerControlsToggleLabel) {
+          dom.headerControlsToggleLabel.textContent = button.textContent.trim();
+        }
       } else {
         button.removeAttribute("aria-current");
       }
+    });
+  }
+
+  // On phones the language and theme switches collapse behind one button so the header stays two rows.
+  function initializeHeaderControlsToggle() {
+    const controls = dom.topbar ? dom.topbar.querySelector(".header-controls") : null;
+    if (!controls || !controls.querySelector(".lang-switch, .theme-switch")) {
+      return;
+    }
+
+    if (!controls.id) {
+      controls.id = "header-controls";
+    }
+
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "header-controls-toggle";
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-controls", controls.id);
+    toggle.setAttribute("aria-label", "Language and theme");
+    toggle.setAttribute("data-i18n-aria-label", "aria_header_controls_toggle");
+    toggle.innerHTML =
+      '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">' +
+      '<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>' +
+      '<path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18" fill="none" stroke="currentColor" stroke-width="1.8"/>' +
+      '</svg><span class="header-controls-toggle-label"></span>' +
+      '<svg class="header-controls-toggle-chevron" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false">' +
+      '<path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>' +
+      "</svg>";
+
+    dom.topbar.insertBefore(toggle, controls);
+    dom.topbar.classList.add("has-controls-toggle");
+    dom.translatableAriaLabelNodes.push(toggle);
+    dom.headerControlsToggleLabel = toggle.querySelector(".header-controls-toggle-label");
+
+    toggle.addEventListener("click", () => {
+      const isOpen = toggle.getAttribute("aria-expanded") !== "true";
+      toggle.setAttribute("aria-expanded", String(isOpen));
+      dom.topbar.classList.toggle("is-controls-open", isOpen);
     });
   }
 
@@ -1620,6 +1662,7 @@
     initializeVideoEmbeds();
     initializeCopyCommandButtons();
     initializeTallyPopupButtons();
+    initializeHeaderControlsToggle();
     initializeLanguageSwitch();
     initializeVoicePanels();
     initializeRevealMotion();
