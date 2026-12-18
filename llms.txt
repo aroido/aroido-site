@@ -19,7 +19,7 @@ Product availability and language support differ by product. Some iPhone apps ar
 
 ## Web games and experiments
 
-- [Kkochi Pocha (꼬치 포차)](https://kkochi.aroido.com/): Browser party game for 2–8 players on phones. Skewer ingredients to match the order, grill, season, and serve first. One room link, no sign-up.
+- [Kkochi Pocha (꼬치 포차)](https://kkochi.aroido.com/): Browser game for phones and computers, played solo or with 2–8 players. Skewer, grill, and season each order to match. Grow your own stall from a handcart to a tavern, or share one room link and race friends to serve first. No sign-up.
 - [Snow Village (눈 오는 마을)](https://snow.aroido.com/): Shared winter village with a Christmas market. Walk with other visitors, find gifts, browse stalls. No login. Korean.
 - [Gyebo (유행계보)](https://gyebo.aroido.com/): Traces a trend spreading on Threads from the original post to its spin-offs on one page.
 
