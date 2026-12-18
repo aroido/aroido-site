@@ -32,6 +32,8 @@ The bar has two jobs. On the left is the description of the next task, assembled
 
 In our replay, the space for the text was 184 CSS pixels in both builds. WebKit reported 238 pixels of scroll width with the old wording and 190 with the new wording. The 48 pixels came out of the contents of the line. At this width and in this browser run, some text still exceeded the space. Reading the two frames side by side made the benefit specific. You can now see that you are looking for gift boxes, while the exact count of boxes already found is still out of view in the bar.
 
+The screenshot also gives a translator somewhere to start. They can see the prefix beside the button and judge how much the two cues repeat each other. A spreadsheet with the strings on separate rows would make that relationship easy to miss.
+
 ### What the test record can tell an agent
 
 The [localization pull request](https://github.com/aroido/snow-village/pull/22) records two problems from the browser run. One was an expectation for the application iframe URL. The URL now carried a language parameter, so the test needed to expect it. The other was the English guide overflow. That sent the work back to the product copy. Both required editing a file, but the important decision was which file reflected the intended behavior.
