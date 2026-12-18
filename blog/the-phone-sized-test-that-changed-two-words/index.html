@@ -127,7 +127,7 @@
           <div class="article-meta">
             <span>Dec 18, 2026</span>
             <span>5 min read</span>
-            <span>956 words</span>
+            <span>998 words</span>
           </div>
           <ul class="tag-list" aria-label="Post tags"><li>snow-village</li><li>ai-workflows</li><li>localization</li><li>testing</li></ul>
         </section>
@@ -145,6 +145,7 @@
 <p><img src="/assets/blog/the-phone-sized-test-that-changed-two-words/after.webp" alt="English Snow Village after the wording change, showing “Next: Find 3 gift boxes” beside Directions" loading="lazy" decoding="async" /></p>
 <p><em>The follow-up commit reopened at the same 320 CSS pixels. The task name is now readable. The progress count still falls beyond the visible text.</em></p>
 <p>In our replay, the space for the text was 184 CSS pixels in both builds. WebKit reported 238 pixels of scroll width with the old wording and 190 with the new wording. The 48 pixels came out of the contents of the line. At this width and in this browser run, some text still exceeded the space. Reading the two frames side by side made the benefit specific. You can now see that you are looking for gift boxes, while the exact count of boxes already found is still out of view in the bar.</p>
+<p>The screenshot also gives a translator somewhere to start. They can see the prefix beside the button and judge how much the two cues repeat each other. A spreadsheet with the strings on separate rows would make that relationship easy to miss.</p>
 <h3>What the test record can tell an agent</h3>
 <p>The <a href="https://github.com/aroido/snow-village/pull/22" rel="noreferrer" target="_blank">localization pull request</a> records two problems from the browser run. One was an expectation for the application iframe URL. The URL now carried a language parameter, so the test needed to expect it. The other was the English guide overflow. That sent the work back to the product copy. Both required editing a file, but the important decision was which file reflected the intended behavior.</p>
 <p>That distinction is easy to lose when handing an AI coding agent a failed run. “Fix the failing tests” leaves it to infer whether the assertion or the rendered page is wrong. For this bar, a better instruction is to state what must be readable and what must stay actionable, then ask the agent to enter the game in English, save the frame and report what the browser measured. The image lets someone else check whether the words that remain visible are the words the player actually needs.</p>
