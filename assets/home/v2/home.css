@@ -368,3 +368,8 @@ html[lang^=ja] .phr,html[lang^=zh] .phr{word-break:keep-all;overflow-wrap:break-
 .js:not(.rm) .reel-pin.tight .app-card .desc{display:none}
 @media (max-width:899px){.js:not(.rm) .app-card .btn{min-height:48px;padding:0 18px;font-size:15px}.js:not(.rm) .app-card .row{gap:8px}}
 .js:not(.rm) .reel-pin.tighter .app-card .ghostbtn{display:none}
+
+.mbar{touch-action:pan-y;padding-bottom:14px}
+.mb-dots{position:absolute;left:50%;bottom:5px;display:flex;gap:4px;transform:translateX(-50%);pointer-events:none}
+.mb-dots i{width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.3;transition:opacity .2s,width .3s}
+.mb-dots i.on{opacity:.9;width:12px;border-radius:2px}

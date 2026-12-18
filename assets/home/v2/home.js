@@ -240,6 +240,8 @@
     var name = names[i];
     ghost.innerHTML = Array.from(name).map(function (ch, j) { return '<span style="transition:transform .7s cubic-bezier(.16,1,.3,1) ' + j * 25 + "ms,opacity .5s " + j * 25 + 'ms;transform:translateY(40%);opacity:0">' + (ch === " " ? "&nbsp;" : ch.replace(/&/g, "&amp;").replace(/</g, "&lt;")) + "</span>"; }).join("");
     requestAnimationFrame(function () { requestAnimationFrame(function () { $$("span", ghost).forEach(function (s) { s.style.transform = "none"; s.style.opacity = "1"; }); }); });
+    // The bar switches only to an app the visitor actually stopped on, not ones scrolled past.
+    if (mbar && mbar.setMbFromShelf) { clearTimeout(mbar._dwell); mbar._dwell = setTimeout(function () { if (cur === i && inReelPrev) mbar.setMbFromShelf(i); }, 1200); }
     railBtns.forEach(function (b, j) { b.classList.toggle("on", j === i); if (j === i) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); });
     idxIcons.forEach(function (sp, j) { sp.classList.toggle("on", j === i); });
     idxNum.innerHTML = (i < 9 ? "0" : "") + (i + 1) + "<i>/" + order.length + "</i>";
@@ -267,6 +269,40 @@
     pin.style.setProperty("--reel-pw", Math.round(clamp(a * 0.9 / 2.1667, 74, 230)) + "px");
     pin.style.setProperty("--reel-macw", Math.round(Math.min(540, innerWidth * 0.86, a * 0.9 * 16 / 10.6)) + "px");
   }
+  /* ---------- mobile bar: follows the shelf, swipe to switch apps ---------- */
+  var mbApps = [], mbIdx = 0;
+  if (mbar) {
+    mbApps = cards.map(function (c) {
+      var k = c.getAttribute("data-app"), m = $('.mapp[href] b[data-i18n="hv2_apps_' + k + '_name"]', menu), entry = m ? m.closest(".mapp") : null;
+      var btn = $(".btn.primary", c), ic = entry ? entry.querySelector("img,.tile") : null;
+      return { name: names[cards.indexOf(c)], line: entry ? ($("small", entry) || {}).textContent || "" : "", href: btn ? btn.getAttribute("href") : "#", cta: btn ? ($("span[data-i18n]", btn) || btn).textContent.trim() : "", icon: ic ? ic.outerHTML : "" };
+    });
+    var heroName = ($(".mt b", mbar) || {}).textContent;
+    mbIdx = Math.max(0, mbApps.map(function (x) { return x.name; }).indexOf(heroName));
+    var dots = d.createElement("span"); dots.className = "mb-dots"; dots.setAttribute("aria-hidden", "true");
+    dots.innerHTML = mbApps.map(function () { return "<i></i>"; }).join("");
+    mbar.appendChild(dots);
+    var mbGo = $(".go", mbar), mbIcon = $(".mb-icon", mbar), mbName = $(".mt b", mbar), mbLine = $(".mt small", mbar);
+    var setMb = function (i, dir) {
+      i = (i + mbApps.length) % mbApps.length;
+      var a = mbApps[i]; if (!a) return;
+      var changed = i !== mbIdx; mbIdx = i;
+      mbIcon.innerHTML = a.icon; mbName.textContent = a.name; mbLine.textContent = a.line;
+      mbGo.textContent = a.cta; mbGo.setAttribute("href", a.href); mbGo.setAttribute("data-track-label", "home_mbar_" + cards[i].getAttribute("data-app"));
+      [].forEach.call(dots.children, function (dt, j) { dt.classList.toggle("on", j === i); });
+      if (changed && dir && !rm && mbar.animate) mbar.querySelector(".mt").animate([{ opacity: 0, transform: "translateX(" + dir * 24 + "px)" }, { opacity: 1, transform: "none" }], { duration: 320, easing: "cubic-bezier(.16,1,.3,1)" });
+    };
+    setMb(mbIdx);
+    var sx = 0, sy = 0, swiping = false;
+    mbar.addEventListener("touchstart", function (e) { var t = e.touches[0]; sx = t.clientX; sy = t.clientY; swiping = true; }, { passive: true });
+    mbar.addEventListener("touchend", function (e) {
+      if (!swiping) return; swiping = false;
+      var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) { setMb(mbIdx + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1); track("home_mbar_swipe", { label: mbApps[mbIdx].name }); }
+    }, { passive: true });
+    mbar.setMbFromShelf = function (i) { setMb(i, i > mbIdx ? 1 : -1); };
+  }
+
   if (!rm && reel) {
     setActive(0);
     addEventListener("resize", function () { cur = -1; });
