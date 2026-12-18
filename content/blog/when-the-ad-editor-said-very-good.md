@@ -1,6 +1,6 @@
 ---
 title: "When the Ad Editor Said Very Good"
-date: 2026-12-16T18:55:52+09:00
+date: "2026-12-18T10:04:01+09:00"
 excerpt: "We turned existing Hobocode videos into a fuller set of app campaign assets. The editor’s rating rose immediately. The delivery report answered a different question."
 slug: "when-the-ad-editor-said-very-good"
 coverImage: "/assets/blog/when-the-ad-editor-said-very-good/library-landscape.webp"
