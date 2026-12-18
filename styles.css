@@ -4243,3 +4243,15 @@ html[data-theme="dark"] .article-hero {
   }
 }
 
+
+/* long code lines scroll inside their block instead of widening the article */
+.article-shell > *,
+.article-body,
+.article-body > *,
+.article-prose {
+  min-width: 0;
+}
+
+.article-code {
+  max-width: 100%;
+}

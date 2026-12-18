@@ -335,8 +335,8 @@ html[lang^=ja] .phr,html[lang^=zh] .phr{word-break:keep-all;overflow-wrap:break-
 .app-card .btn{min-height:50px;font-size:16px;padding:0 22px}
 
 /* shelf: pinned 3D reel when motion is allowed */
-.js:not(.rm) .reel{height:calc(10 * 90svh + 100svh)}
-.js:not(.rm) .reel-pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.js:not(.rm) .reel{height:100svh;min-height:560px}
+.js:not(.rm) .reel-pin{position:relative;height:100%;overflow:hidden;touch-action:pan-y}
 .js:not(.rm) .wash,.js:not(.rm) .ghost,.js:not(.rm) .track{display:block}
 .js:not(.rm) .rail{display:flex}
 .js:not(.rm) .apps-list{position:absolute;left:0;right:0;bottom:92px;display:grid;grid-template-columns:none;align-items:end;width:auto;margin:0;padding:0 20px;z-index:2}
@@ -373,3 +373,12 @@ html[lang^=ja] .phr,html[lang^=zh] .phr{word-break:keep-all;overflow-wrap:break-
 .mb-dots{position:absolute;left:50%;bottom:5px;display:flex;gap:4px;transform:translateX(-50%);pointer-events:none}
 .mb-dots i{width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.3;transition:opacity .2s,width .3s}
 .mb-dots i.on{opacity:.9;width:12px;border-radius:2px}
+
+main{overflow-x:clip}
+.rail-step{display:inline-grid;place-items:center;width:44px;min-width:44px;height:44px;border-radius:50%;border:0;background:transparent;box-shadow:inset 0 0 0 1px #6E7066;color:var(--dkText);cursor:pointer;transition:background-color .2s,opacity .2s}
+.rail-step:hover{background:#2A2B26}
+.rail-step:disabled{opacity:.3;cursor:default}
+.rail .rail-step::after,.rail .rail-step::before{display:none!important}
+.rail .rail-step.prev{margin-right:8px}
+.rail .rail-step.next{margin-left:8px}
+@media (max-width:899px){.rail .rail-step{font-size:inherit!important;min-width:44px}}
