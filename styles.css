@@ -3078,16 +3078,6 @@ html:not(:lang(en)) :where(.kicker, .mini-label, .section-eyebrow, .media-tag, .
   object-fit: cover;
 }
 
-.product-card-image.is-icon {
-  object-fit: contain;
-  padding: 0.6rem;
-  background: #eef6ff;
-}
-
-#product-vibesmith .product-card-image {
-  object-position: top;
-}
-
 .product-card-body {
   display: flex;
   flex: 1;
@@ -3316,5 +3306,86 @@ html:not(:lang(en)) :where(.status-pill, .header-context, .hype-item) {
 @media (max-width: 700px) {
   html:lang(ja) .main-nav a {
     font-size: 0.76rem;
+  }
+}
+
+/* Header settings toggle: hidden on wide screens, collapses language and theme switches on phones. */
+.header-controls-toggle {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .topbar.has-controls-toggle {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+
+  .header-controls-toggle {
+    display: inline-flex;
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    align-items: center;
+    gap: 0.3rem;
+    min-height: 2.5rem;
+    padding: 0.35rem 0.7rem;
+    border: 2px solid var(--line);
+    border-radius: 999px;
+    background: #fff;
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .header-controls-toggle-chevron {
+    transition: transform 160ms ease;
+  }
+
+  .header-controls-toggle[aria-expanded="true"] .header-controls-toggle-chevron {
+    transform: rotate(180deg);
+  }
+
+  .topbar.has-controls-toggle:not(.is-controls-open) .header-controls :where(.lang-switch, .theme-switch) {
+    display: none;
+  }
+
+  .topbar.has-controls-toggle:not(.is-controls-open) .header-controls:not(:has(.header-context)) {
+    display: none;
+  }
+
+  html[data-theme="dark"] .header-controls-toggle {
+    border-color: rgba(141, 160, 199, 0.54);
+    background: rgba(19, 29, 52, 0.9);
+    color: var(--ink);
+  }
+
+  /* Home product shelves: one horizontally scrollable row per group instead of a long single column. */
+  .products-shelves .product-grid {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: min(78%, 300px);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 0.1rem;
+    padding: 0.1rem 0.1rem 0.6rem;
+    margin-inline: -0.1rem;
+    scrollbar-width: thin;
+  }
+
+  .products-shelves .product-card {
+    scroll-snap-align: start;
+  }
+
+  .products-shelves .product-card:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 700px) and (prefers-reduced-motion: reduce) {
+  .header-controls-toggle-chevron {
+    transition: none;
   }
 }
