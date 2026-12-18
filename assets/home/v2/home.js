@@ -243,7 +243,8 @@
     railBtns.forEach(function (b, j) { b.classList.toggle("on", j === i); if (j === i) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); });
     idxIcons.forEach(function (sp, j) { sp.classList.toggle("on", j === i); });
     idxNum.innerHTML = (i < 9 ? "0" : "") + (i + 1) + "<i>/" + order.length + "</i>";
-    idxLabel.textContent = name;
+    if (inReelPrev) idxLabel.textContent = name;
+    layoutReel();
     devs.forEach(function (dv, j) {
       var v = $("video", dv); dv.classList.toggle("on", j === i);
       if (!v) return;
@@ -252,6 +253,20 @@
     });
   }
 
+  // Fit the device above the active card so they never overlap, whatever the visible height.
+  function layoutReel() {
+    if (rm || cur < 0) return;
+    var card = cards[cur], hdH = hd.offsetHeight || 64, H = pin.clientHeight, gap = innerWidth < 900 ? 76 : 92;
+    function room() { return H - gap - card.offsetHeight - hdH - 36; }
+    pin.classList.remove("tight", "tighter");
+    var a = room();
+    if (a < 300) { pin.classList.add("tight"); a = room(); }
+    if (a < 220) { pin.classList.add("tighter"); a = room(); }
+    a = Math.max(a, 160);
+    pin.style.setProperty("--reel-cy", Math.round(hdH + 18 + a / 2) + "px");
+    pin.style.setProperty("--reel-pw", Math.round(clamp(a * 0.9 / 2.1667, 74, 230)) + "px");
+    pin.style.setProperty("--reel-macw", Math.round(Math.min(540, innerWidth * 0.86, a * 0.9 * 16 / 10.6)) + "px");
+  }
   if (!rm && reel) {
     setActive(0);
     addEventListener("resize", function () { cur = -1; });
