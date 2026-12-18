@@ -5,6 +5,7 @@ import path from "node:path";
 import process from "node:process";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { addPhraseBreaks } from "./cjk-phrase-breaks.mjs";
 import {
   DEFAULT_LOCALE,
   PUBLIC_LOCALES,
@@ -1033,7 +1034,12 @@ function renderSitemap(posts, archivePages) {
     lastmod: getFileLastModifiedIso(route.sourcePath),
   }));
   // Korean-only product pages that are not part of the localized route set.
-  const singleLocaleEntries = ["ttokeotne/index.html", "ttokeotne/privacy/index.html", "arrival/privacy/index.html"]
+  const singleLocaleEntries = [
+    "mongle/index.html",
+    "ttokeotne/index.html",
+    "ttokeotne/privacy/index.html",
+    "arrival/privacy/index.html",
+  ]
     .filter((sourcePath) => fs.existsSync(path.join(ROOT_DIR, sourcePath)))
     .map((sourcePath) => ({
       loc: `/${sourcePath.replace(/index\.html$/, "")}`,
@@ -1094,7 +1100,10 @@ function buildOutputMap(posts) {
       );
       output.set(
         relativeOutputPath,
-        renderBlogIndexPage(pagePosts, pageNumber, totalPages, locale.code, messages)
+        addPhraseBreaks(
+          renderBlogIndexPage(pagePosts, pageNumber, totalPages, locale.code, messages),
+          locale.code
+        )
       );
     }
   }

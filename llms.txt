@@ -8,7 +8,7 @@ Product availability and language support differ by product. Some iPhone apps ar
 
 - [Hobocode](https://aroido.com/hobocode/): Location notes app for iPhone. Save notes and photos at a place and find them on the map when you return. App Store, iOS 18+, Korean, English, Japanese.
 - [Photo Arrival (사진도착)](https://photoarrival.aroido.com/): Send a photo with a short note and it appears on the other person's iPhone, iPad, or Mac widget, even with notifications off. Korean App Store.
-- [Mongle Picture Diary (몽글그림일기)](https://apps.apple.com/kr/app/id6795733917): Turns photos from a day, week, or month into a picture-diary draft. Processed on device, no account. Korean App Store. Support: https://aroido.com/mongle/support/
+- [Mongle Picture Diary (몽글그림일기)](https://aroido.com/mongle/): Turns photos from a day, week, or month into a picture-diary draft. Processed on device, no account, free. Korean App Store: https://apps.apple.com/kr/app/id6795733917. Support: https://aroido.com/mongle/support/
 - [Ttokeotne (또컸네)](https://aroido.com/ttokeotne/): Finds a child's face across the photo library, aligns it, and plays the photos in date order as a growing-up video. Coming soon to the App Store (Korea).
 
 ## Mac and AI coding tools

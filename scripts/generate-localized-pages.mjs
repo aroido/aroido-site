@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import process from "node:process";
 import { fileURLToPath } from "node:url";
+import { addPhraseBreaks } from "./cjk-phrase-breaks.mjs";
 import {
   DEFAULT_LOCALE,
   PUBLIC_LOCALES,
@@ -262,6 +263,7 @@ function localizeStaticPage(sourceHtml, messages, localeCode, routePath) {
   html = replaceMetaContentByAttribute(html, "name", "twitter:description", description);
   html = replaceStructuredData(html, localeCode);
   html = replaceDataI18nText(html, messages, localeCode);
+  html = addPhraseBreaks(html, localeCode);
   // Match the existing Hobocode landing's default storefront, never a campaign CPP.
   const hobocodeStorefront = { en: "us", ko: "kr", ja: "jp", "zh-Hans": "cn" }[localeCode];
   html = html.replace(/(<a\b(?=[^>]*\bdata-hobocode-store)[^>]*\bhref=")[^"]*(")/g,
