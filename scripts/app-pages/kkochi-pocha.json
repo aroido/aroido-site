@@ -1,0 +1,906 @@
+{
+  "slug": "kkochi-pocha",
+  "app": "kkochi",
+  "tint": "#E8743B",
+  "icon": "/assets/home/v2/img/icons/kkochi.jpg",
+  "nameKey": "hv2_apps_kkochi_name",
+  "titleKey": "kk_seo_title",
+  "descriptionKey": "kk_meta_description",
+  "group": "hv2_groups_web",
+  "play": {
+    "url": "https://kkochi.aroido.com/",
+    "labelKey": "hv2_apps_kkochi_cta"
+  },
+  "ogImage": "https://kkochi.aroido.com/og.png",
+  "alternateName": [
+    "꼬치 포차",
+    "コチポチャ",
+    "韩摊串串",
+    "韓攤串串"
+  ],
+  "ld": {
+    "type": "VideoGame",
+    "genre": "Cooking action game",
+    "gamePlatform": [
+      "Web browser",
+      "Mobile",
+      "PC"
+    ],
+    "operatingSystem": "Web browser",
+    "applicationCategory": "GameApplication",
+    "playMode": [
+      "SinglePlayer",
+      "MultiPlayer"
+    ],
+    "numberOfPlayers": {
+      "@type": "QuantitativeValue",
+      "minValue": 1,
+      "maxValue": 8
+    },
+    "price": "0"
+  },
+  "hero": {
+    "kickerKey": "kk_kicker",
+    "leadKey": "kk_lead",
+    "descKey": "kk_desc",
+    "secondary": {
+      "href": "#how",
+      "labelKey": "kk_cta_how"
+    },
+    "video": {
+      "src": "/assets/home/v2/media/kk-{k}.mp4",
+      "poster": "/assets/home/v2/media/kk-{k}.jpg",
+      "keys": [
+        "en",
+        "ko",
+        "ja",
+        "zh-hans"
+      ]
+    },
+    "chips": [
+      "kk_verb_0",
+      "kk_verb_1",
+      "kk_verb_2",
+      "kk_verb_3"
+    ],
+    "facts": [
+      "kk_fact_device",
+      "kk_fact_players",
+      "kk_fact_price",
+      "kk_fact_langs"
+    ]
+  },
+  "steps": {
+    "id": "how",
+    "kickerKey": "kk_how_kicker",
+    "titleKey": "kk_how_title",
+    "subKey": "kk_how_sub",
+    "items": [
+      [
+        "kk_verb_0",
+        "kk_step_0",
+        "swipe"
+      ],
+      [
+        "kk_verb_1",
+        "kk_step_1",
+        "hold"
+      ],
+      [
+        "kk_verb_2",
+        "kk_step_2",
+        "rub"
+      ],
+      [
+        "kk_verb_3",
+        "kk_step_3",
+        "up"
+      ]
+    ],
+    "shots": [
+      [
+        "/assets/apps/kkochi/order-{k}.jpg",
+        [
+          "en",
+          "ko",
+          "ja",
+          "zh-hans"
+        ],
+        "kk_shot_order"
+      ],
+      [
+        "/assets/apps/kkochi/grill-{k}.jpg",
+        [
+          "en",
+          "ko",
+          "ja",
+          "zh-hans"
+        ],
+        "kk_shot_grill"
+      ],
+      [
+        "/assets/apps/kkochi/serve-{k}.jpg",
+        [
+          "en",
+          "ko",
+          "ja",
+          "zh-hans"
+        ],
+        "kk_shot_serve"
+      ]
+    ]
+  },
+  "modes": {
+    "kickerKey": "kk_modes_kicker",
+    "titleKey": "kk_modes_title",
+    "items": [
+      [
+        "kk_mode_0_t",
+        "kk_mode_0_tag",
+        "kk_mode_0_b",
+        "/assets/apps/kkochi/practice-{k}.jpg"
+      ],
+      [
+        "kk_mode_1_t",
+        "kk_mode_1_tag",
+        "kk_mode_1_b",
+        "/assets/apps/kkochi/solo-{k}.jpg"
+      ],
+      [
+        "kk_mode_2_t",
+        "kk_mode_2_tag",
+        "kk_mode_2_b",
+        "/assets/apps/kkochi/friends-{k}.jpg"
+      ]
+    ],
+    "imgKeys": [
+      "en",
+      "ko",
+      "ja",
+      "zh-hans",
+      "zh-hant"
+    ]
+  },
+  "marquee": {
+    "kickerKey": "kk_guests_kicker",
+    "titleKey": "kk_guests_title",
+    "subKey": "kk_guests_sub",
+    "items": [
+      [
+        "kk_guest_hurry_n",
+        "kk_guest_hurry_note"
+      ],
+      [
+        "kk_guest_regular_n",
+        "kk_guest_regular_note"
+      ],
+      [
+        "kk_guest_fickle_n",
+        "kk_guest_fickle_note"
+      ],
+      [
+        "kk_guest_drunk_n",
+        "kk_guest_drunk_note"
+      ],
+      [
+        "kk_guest_upside_n",
+        "kk_guest_upside_note"
+      ],
+      [
+        "kk_guest_group_n",
+        "kk_guest_group_note"
+      ],
+      [
+        "kk_guest_shadow_n",
+        "kk_guest_shadow_note"
+      ],
+      [
+        "kk_guest_influencer_n",
+        "kk_guest_influencer_note"
+      ],
+      [
+        "kk_guest_vip_n",
+        "kk_guest_vip_note"
+      ],
+      [
+        "kk_guest_boss_n",
+        "kk_guest_boss_note"
+      ]
+    ]
+  },
+  "info": {
+    "kickerKey": "kk_info_kicker",
+    "titleKey": "kk_info_title",
+    "rows": [
+      [
+        "kk_info_genre",
+        {
+          "key": "kk_info_genre_v"
+        }
+      ],
+      [
+        "kk_info_platform",
+        {
+          "key": "kk_info_platform_v"
+        }
+      ],
+      [
+        "kk_info_players",
+        {
+          "key": "kk_fact_players"
+        }
+      ],
+      [
+        "kk_info_price",
+        {
+          "key": "kk_fact_price"
+        }
+      ],
+      [
+        "kk_info_account",
+        {
+          "key": "kk_info_account_v"
+        }
+      ],
+      [
+        "kk_info_langs",
+        {
+          "text": "한국어 · English · 日本語 · 简体中文 · 繁體中文 · Bahasa Indonesia · Português"
+        }
+      ],
+      [
+        "kk_info_maker",
+        {
+          "key": "kk_info_maker_v"
+        }
+      ],
+      [
+        "kk_info_privacy",
+        {
+          "link": "https://kkochi.aroido.com/privacy/",
+          "text": "kkochi.aroido.com/privacy"
+        }
+      ]
+    ]
+  },
+  "faq": {
+    "titleKey": "kk_faq_title",
+    "items": [
+      [
+        "kk_faq_0_q",
+        "kk_faq_0_a"
+      ],
+      [
+        "kk_faq_1_q",
+        "kk_faq_1_a"
+      ],
+      [
+        "kk_faq_2_q",
+        "kk_faq_2_a"
+      ],
+      [
+        "kk_faq_3_q",
+        "kk_faq_3_a"
+      ],
+      [
+        "kk_faq_4_q",
+        "kk_faq_4_a"
+      ]
+    ]
+  },
+  "end": {
+    "titleKey": "kk_end_title",
+    "subKey": "kk_end_sub"
+  },
+  "strings": {
+    "kk_seo_title": {
+      "en": "Kkochi Pocha · Free skewer game for phone and PC | Aroido",
+      "ko": "꼬치 포차 · 휴대폰·PC로 하는 무료 꼬치 게임 | Aroido",
+      "ja": "コチポチャ · スマホとPCで遊べる無料の串ゲーム | Aroido",
+      "zh-Hans": "韩摊串串 · 手机和电脑都能玩的免费串串游戏 | Aroido",
+      "zh-Hant": "韓攤串串 · 手機和電腦都能玩的免費串燒遊戲 | Aroido"
+    },
+    "kk_meta_description": {
+      "en": "Kkochi Pocha is a free browser game. Skewer, grill, and sauce each order, then serve it. Practice with no timer, take on the same daily guests as everyone else, grow your own stall, or race up to 8 friends with one room link.",
+      "ko": "꼬치 포차는 브라우저에서 하는 무료 게임이에요. 주문서대로 꼬치를 꽂고 굽고 양념해서 내놓아요. 시간 제한 없는 연습, 모두 같은 손님을 받는 오늘의 장사, 내 포차 키우기, 방 링크로 최대 8명이 겨루는 친구 대결이 있어요.",
+      "ja": "コチポチャはブラウザで遊べる無料ゲームです。注文どおりに串を刺し、焼いてタレを塗って出します。時間制限なしの練習、全員が同じお客さんを迎える本日営業、マイ屋台、部屋のリンクで最大8人と競う友達対決があります。",
+      "zh-Hans": "韩摊串串是一款在浏览器里玩的免费游戏。照订单把食材串好、烤好、刷酱再上菜。有不限时的练习、所有人接待同样客人的今日营业、经营我的摊位，还有用房间链接最多 8 人一起比的好友对决。",
+      "zh-Hant": "韓攤串串是一款在瀏覽器裡玩的免費遊戲。照訂單把食材串好、烤好、刷醬再上菜。有不限時的練習、所有人接待同樣客人的今日營業、經營我的攤位，還有用房間連結最多 8 人一起比的好友對決。"
+    },
+    "kk_kicker": {
+      "en": "Browser game · Free · No sign-up",
+      "ko": "브라우저 게임 · 무료 · 가입 없이",
+      "ja": "ブラウザゲーム · 無料 · 登録不要",
+      "zh-Hans": "浏览器游戏 · 免费 · 无需注册",
+      "zh-Hant": "瀏覽器遊戲 · 免費 · 免註冊"
+    },
+    "kk_lead": {
+      "en": "Skewer, grill and sauce each order for your guests",
+      "ko": "주문서대로 꽂고, 굽고, 발라서 손님에게 내놓아요",
+      "ja": "注文どおりに刺して焼いて塗って、お客さんへ！",
+      "zh-Hans": "照订单串好、烤好、刷酱，上菜啦！",
+      "zh-Hant": "照訂單串好、烤好、刷醬，上菜囉！"
+    },
+    "kk_desc": {
+      "en": "Every guest hands you a different ticket. Stack the pieces in order, grill or sauce the ones marked on the ticket, then swipe up to serve. Get one piece wrong and it comes back.",
+      "ko": "손님마다 주문서가 달라요. 재료를 순서대로 꽂고, 굽기·양념 표시가 있는 조각은 화로에서 손본 뒤 위로 밀어 내놓아요. 하나라도 틀리면 퇴짜예요.",
+      "ja": "お客さんごとに注文票が違います。具材を順番どおりに刺し、焼き・タレの印がある具は火床で仕上げてから、上にスワイプして出します。ひとつでも違えば突き返されます。",
+      "zh-Hans": "每位客人的订单都不一样。按顺序串好食材，标着烤或刷酱的就在炉子上处理，再往上滑上菜。错一个就会被退单。",
+      "zh-Hant": "每位客人的訂單都不一樣。按順序串好食材，標著烤或刷醬的就在爐子上處理，再往上滑上菜。錯一個就會被退單。"
+    },
+    "kk_cta_how": {
+      "en": "How to play",
+      "ko": "하는 법 보기",
+      "ja": "遊び方を見る",
+      "zh-Hans": "看玩法",
+      "zh-Hant": "看玩法"
+    },
+    "kk_fact_device": {
+      "en": "Phone or computer",
+      "ko": "휴대폰·컴퓨터",
+      "ja": "スマホ・PC",
+      "zh-Hans": "手机·电脑",
+      "zh-Hant": "手機·電腦"
+    },
+    "kk_fact_players": {
+      "en": "Solo or 2–8 players",
+      "ko": "혼자 또는 2~8명",
+      "ja": "1人または2〜8人",
+      "zh-Hans": "单人或 2–8 人",
+      "zh-Hant": "單人或 2–8 人"
+    },
+    "kk_fact_price": {
+      "en": "Free",
+      "ko": "무료",
+      "ja": "無料",
+      "zh-Hans": "免费",
+      "zh-Hant": "免費"
+    },
+    "kk_fact_langs": {
+      "en": "7 languages",
+      "ko": "7개 언어",
+      "ja": "7言語",
+      "zh-Hans": "7 种语言",
+      "zh-Hant": "7 種語言"
+    },
+    "kk_verb_0": {
+      "en": "Skewer",
+      "ko": "꽂기",
+      "ja": "刺す",
+      "zh-Hans": "串",
+      "zh-Hant": "串"
+    },
+    "kk_verb_1": {
+      "en": "Grill",
+      "ko": "굽기",
+      "ja": "焼く",
+      "zh-Hans": "烤",
+      "zh-Hant": "烤"
+    },
+    "kk_verb_2": {
+      "en": "Sauce",
+      "ko": "양념",
+      "ja": "タレ",
+      "zh-Hans": "刷酱",
+      "zh-Hant": "刷醬"
+    },
+    "kk_verb_3": {
+      "en": "Pull",
+      "ko": "빼기",
+      "ja": "抜く",
+      "zh-Hans": "取下",
+      "zh-Hant": "取下"
+    },
+    "kk_how_kicker": {
+      "en": "How to play",
+      "ko": "하는 법",
+      "ja": "遊び方",
+      "zh-Hans": "玩法",
+      "zh-Hant": "玩法"
+    },
+    "kk_how_title": {
+      "en": "Four moves, that’s all",
+      "ko": "손동작은 네 가지예요",
+      "ja": "手の動きは4つだけ",
+      "zh-Hans": "只有四个手势",
+      "zh-Hant": "只有四個手勢"
+    },
+    "kk_how_sub": {
+      "en": "Use your finger on a phone, or click and drag on a computer. No keyboard needed.",
+      "ko": "휴대폰은 손가락으로, 컴퓨터는 마우스로 끌어서 해요. 키보드는 쓰지 않아요.",
+      "ja": "スマホは指で、PCはマウスでドラッグして操作します。キーボードは使いません。",
+      "zh-Hans": "手机用手指，电脑用鼠标拖动。不用键盘。",
+      "zh-Hant": "手機用手指，電腦用滑鼠拖曳。不用鍵盤。"
+    },
+    "kk_step_0": {
+      "en": "Swipe each plate toward the skewer, in the order on the ticket.",
+      "ko": "주문서 순서대로 재료 접시를 꼬치 쪽으로 밀어 넣어요.",
+      "ja": "注文票の順番どおりに、具材の皿を串のほうへスライドします。",
+      "zh-Hans": "照订单顺序，把食材盘子往竹签方向滑。",
+      "zh-Hant": "照訂單順序，把食材盤子往竹籤方向滑。"
+    },
+    "kk_step_1": {
+      "en": "Hold down on the grill and let go when the gauge hits green. Too soon is raw, too long is burnt.",
+      "ko": "화로를 꾹 누르고 있다가 게이지가 초록 칸일 때 떼요. 일찍 떼면 덜 익고, 오래 누르면 타요.",
+      "ja": "火床を長押しして、ゲージが緑のところで離します。早いと生焼け、長いと焦げます。",
+      "zh-Hans": "按住炉子，计量条到绿色区时松开。太早没熟，太久会烤焦。",
+      "zh-Hant": "按住爐子，計量條到綠色區時放開。太早沒熟，太久會烤焦。"
+    },
+    "kk_step_2": {
+      "en": "Press on the grill and rub left and right six times.",
+      "ko": "화로 위를 누른 채 좌우로 여섯 번 문질러요.",
+      "ja": "火床の上で押したまま、左右に6回こすります。",
+      "zh-Hans": "在炉子上按住，左右来回刷六次。",
+      "zh-Hant": "在爐子上按住，左右來回刷六次。"
+    },
+    "kk_step_3": {
+      "en": "Got a piece wrong? Tap the skewer to pull off the top one. When it’s right, swipe up to serve.",
+      "ko": "잘못 꽂았으면 꼬치를 톡 쳐서 맨 위 조각을 빼요. 다 맞으면 위로 밀어 내놓아요.",
+      "ja": "間違えたら串をタップして、いちばん上の具を抜きます。できたら上にスワイプして出します。",
+      "zh-Hans": "串错了就点一下竹签，取下最上面那块。做好后往上滑上菜。",
+      "zh-Hant": "串錯了就點一下竹籤，取下最上面那塊。做好後往上滑上菜。"
+    },
+    "kk_shot_order": {
+      "en": "Read the ticket, then stack",
+      "ko": "주문서를 보고 꽂아요",
+      "ja": "注文票を見て刺す",
+      "zh-Hans": "看订单串食材",
+      "zh-Hant": "看訂單串食材"
+    },
+    "kk_shot_grill": {
+      "en": "Let go in the green",
+      "ko": "초록 칸에서 떼면 알맞게 익어요",
+      "ja": "緑で離せばちょうどいい焼き加減",
+      "zh-Hans": "在绿色区松开，刚好烤熟",
+      "zh-Hant": "在綠色區放開，剛好烤熟"
+    },
+    "kk_shot_serve": {
+      "en": "Get it right and you make the sale",
+      "ko": "맞게 내면 매출이 올라요",
+      "ja": "正しく出せば売上アップ",
+      "zh-Hans": "做对了营收就上涨",
+      "zh-Hant": "做對了營收就上漲"
+    },
+    "kk_modes_kicker": {
+      "en": "Modes",
+      "ko": "놀이 방식",
+      "ja": "モード",
+      "zh-Hans": "模式",
+      "zh-Hant": "模式"
+    },
+    "kk_modes_title": {
+      "en": "Play solo or with friends",
+      "ko": "혼자 해도, 같이 해도 돼요",
+      "ja": "ひとりでも、友達とでも",
+      "zh-Hans": "一个人玩，和朋友一起也行",
+      "zh-Hant": "一個人玩，和朋友一起也行"
+    },
+    "kk_mode_0_t": {
+      "en": "Start your stall",
+      "ko": "바로 장사 시작",
+      "ja": "すぐに営業スタート",
+      "zh-Hans": "马上开始营业",
+      "zh-Hant": "馬上開始營業"
+    },
+    "kk_mode_0_tag": {
+      "en": "Two practice guests first, no timer",
+      "ko": "연습 손님 둘부터, 시간 제한 없이",
+      "ja": "まずは練習のお客さん2人、時間制限なし",
+      "zh-Hans": "先接待两位练习客人，不限时",
+      "zh-Hant": "先接待兩位練習客人，不限時"
+    },
+    "kk_mode_0_b": {
+      "en": "First-timers start with two practice guests. No timer and no score. You learn to skewer, grill, sauce, and pull by doing it, and the game tells you right away when a piece is wrong.",
+      "ko": "처음 오면 연습 손님 둘을 먼저 받아요. 시간 제한도 점수도 없이 꽂기·굽기·양념·빼기를 손으로 익히고, 틀린 조각은 바로 알려 줘요.",
+      "ja": "初めてなら、まず練習のお客さん2人から。時間制限もスコアもなく、刺す・焼く・タレ・抜くを手で覚えます。間違えた具はその場で教えてくれます。",
+      "zh-Hans": "第一次来会先接待两位练习客人。不限时也不计分，亲手学会串、烤、刷酱和取下，串错了会马上提示。",
+      "zh-Hant": "第一次來會先接待兩位練習客人。不限時也不計分，親手學會串、烤、刷醬和取下，串錯了會馬上提示。"
+    },
+    "kk_mode_1_t": {
+      "en": "Solo stall",
+      "ko": "혼자 장사",
+      "ja": "ひとり営業",
+      "zh-Hans": "独自开店",
+      "zh-Hant": "獨自開店"
+    },
+    "kk_mode_1_tag": {
+      "en": "Daily · Grow my stall",
+      "ko": "오늘의 장사 · 내 포차 키우기",
+      "ja": "本日営業 · マイ屋台",
+      "zh-Hans": "今日营业 · 经营我的摊位",
+      "zh-Hant": "今日營業 · 經營我的攤位"
+    },
+    "kk_mode_1_b": {
+      "en": "In Daily, everyone gets the same guests in the same order. You get three tries a day, and your best sales go on the rankings. In Grow my stall, you buy ingredients, add decorations, and turn a handcart into a tavern.",
+      "ko": "오늘의 장사는 날마다 모두가 같은 순서로 같은 손님을 받아요. 하루 세 번 도전해 가장 높은 매출이 랭킹에 올라요. 내 포차 키우기에서는 장을 보고 소품을 들여 리어카를 선술집까지 키워요.",
+      "ja": "本日営業では、毎日全員が同じ順番で同じお客さんを迎えます。1日3回挑戦でき、いちばん高い売上がランキングに載ります。マイ屋台では仕入れをして小物を置き、リヤカーを居酒屋まで育てます。",
+      "zh-Hans": "今日营业里，每天所有人按同样顺序接待同样的客人。一天可以挑战三次，最高营收会登上排行榜。经营我的摊位则要进货、摆小物，把推车一路开成小酒馆。",
+      "zh-Hant": "今日營業裡，每天所有人按同樣順序接待同樣的客人。一天可以挑戰三次，最高營收會登上排行榜。經營我的攤位則要進貨、擺小物，把推車一路開成小酒館。"
+    },
+    "kk_mode_2_t": {
+      "en": "Vs. friends",
+      "ko": "친구랑 대결",
+      "ja": "友達と対決",
+      "zh-Hans": "好友对决",
+      "zh-Hant": "好友對決"
+    },
+    "kk_mode_2_tag": {
+      "en": "Make a room, send the link, up to 8 players",
+      "ko": "방을 만들어 링크를 보내면 8명까지",
+      "ja": "部屋を作ってリンクを送れば8人まで",
+      "zh-Hans": "开房间发链接，最多 8 人",
+      "zh-Hant": "開房傳連結，最多 8 人"
+    },
+    "kk_mode_2_b": {
+      "en": "Everyone gets the same ticket, and the first correct skewers score the most. The host picks the spice level, from Mild to Max, and 3, 5, or 8 rounds. Between rounds you can send a few set taunts.",
+      "ko": "모두 같은 주문서를 받고, 맞게 먼저 낸 순서대로 점수를 받아요. 방장이 매운 정도(순한맛~극한맛)와 판 수(3·5·8판)를 정해요. 판 사이에는 정해진 놀리기 문구를 보낼 수 있어요.",
+      "ja": "全員に同じ注文票が届き、正しく早く出した順に点数が入ります。部屋主が辛さ（甘口〜激辛）とラウンド数（3・5・8）を決めます。ラウンドの合間には決まったからかい文を送れます。",
+      "zh-Hans": "大家拿到同一张订单，按做对上菜的先后得分。房主决定辣度（不辣到极辣）和局数（3、5、8 局）。局与局之间可以发送几句固定的调侃。",
+      "zh-Hant": "大家拿到同一張訂單，按做對上菜的先後得分。房主決定辣度（不辣到極辣）和局數（3、5、8 局）。局與局之間可以傳送幾句固定的調侃。"
+    },
+    "kk_guests_kicker": {
+      "en": "Guests",
+      "ko": "손님",
+      "ja": "お客さん",
+      "zh-Hans": "客人",
+      "zh-Hant": "客人"
+    },
+    "kk_guests_title": {
+      "en": "The guests get pickier",
+      "ko": "갈수록 손님이 까다로워져요",
+      "ja": "お客さんはだんだん手ごわくなる",
+      "zh-Hans": "客人会越来越挑剔",
+      "zh-Hant": "客人會越來越挑剔"
+    },
+    "kk_guests_sub": {
+      "en": "In solo play, special guests start mixing in from the sixth guest. Every 25th guest is a TV producer who comes to film.",
+      "ko": "혼자 장사에서는 여섯 번째 손님부터 특별 손님이 섞여 와요. 25번째 손님마다 방송국 PD가 촬영하러 와요.",
+      "ja": "ひとり営業では6人目から特別なお客さんが混ざります。25人ごとにテレビPDが撮影に来ます。",
+      "zh-Hans": "独自开店时，从第六位客人起会混进特殊客人。每第 25 位客人是来拍摄的电视导演。",
+      "zh-Hant": "獨自開店時，從第六位客人起會混進特殊客人。每第 25 位客人是來拍攝的電視導演。"
+    },
+    "kk_guest_hurry_n": {
+      "en": "In a rush",
+      "ko": "급한 손님",
+      "ja": "せっかち",
+      "zh-Hans": "急客",
+      "zh-Hant": "急客"
+    },
+    "kk_guest_hurry_note": {
+      "en": "Less patient · 1.5× sales",
+      "ko": "참을성이 짧아요 · 매출 1.5배",
+      "ja": "待ち時間が短い · 売上1.5倍",
+      "zh-Hans": "耐心较短 · 营收 1.5 倍",
+      "zh-Hant": "耐心較短 · 營收 1.5 倍"
+    },
+    "kk_guest_regular_n": {
+      "en": "Regular",
+      "ko": "단골",
+      "ja": "常連さん",
+      "zh-Hans": "熟客",
+      "zh-Hant": "熟客"
+    },
+    "kk_guest_regular_note": {
+      "en": "Correct order restores a heart · lose 2 if missed",
+      "ko": "맞게 내면 하트 회복 · 놓치면 하트 2개",
+      "ja": "正解でハート回復 · 逃すとハート2個減",
+      "zh-Hans": "做对回复爱心 · 错过扣 2 颗爱心",
+      "zh-Hant": "做對回復愛心 · 錯過扣 2 顆愛心"
+    },
+    "kk_guest_fickle_n": {
+      "en": "Fickle",
+      "ko": "변덕 손님",
+      "ja": "気まぐれ",
+      "zh-Hans": "善变客",
+      "zh-Hant": "善變客"
+    },
+    "kk_guest_fickle_note": {
+      "en": "Changes the order once · 2.5× sales",
+      "ko": "꽂는 도중 주문을 한 번 바꿔요 · 매출 2.5배",
+      "ja": "途中で注文を一度変更 · 売上2.5倍",
+      "zh-Hans": "串到一半会改单 · 营收 2.5 倍",
+      "zh-Hant": "串到一半會改單 · 營收 2.5 倍"
+    },
+    "kk_guest_drunk_n": {
+      "en": "Tipsy",
+      "ko": "취한 손님",
+      "ja": "酔っ払い",
+      "zh-Hans": "醉客",
+      "zh-Hant": "醉客"
+    },
+    "kk_guest_drunk_note": {
+      "en": "Ticket folds after 3 seconds · 2.5× sales",
+      "ko": "주문서가 3초 뒤 접혀요 · 매출 2.5배",
+      "ja": "注文票が3秒後に閉じる · 売上2.5倍",
+      "zh-Hans": "订单 3 秒后折起 · 营收 2.5 倍",
+      "zh-Hant": "訂單 3 秒後折起 · 營收 2.5 倍"
+    },
+    "kk_guest_upside_n": {
+      "en": "Upside-down",
+      "ko": "거꾸로 손님",
+      "ja": "さかさま客",
+      "zh-Hans": "倒拿客",
+      "zh-Hant": "倒拿客"
+    },
+    "kk_guest_upside_note": {
+      "en": "Holds the ticket upside down · 2× sales",
+      "ko": "주문서를 거꾸로 들고 와요 · 매출 2배",
+      "ja": "注文票を逆さに持ってくる · 売上2倍",
+      "zh-Hans": "把订单倒着拿来 · 营收 2 倍",
+      "zh-Hant": "把訂單倒著拿來 · 營收 2 倍"
+    },
+    "kk_guest_group_n": {
+      "en": "Group",
+      "ko": "단체 손님",
+      "ja": "団体客",
+      "zh-Hans": "团体客",
+      "zh-Hant": "團體客"
+    },
+    "kk_guest_group_note": {
+      "en": "Two skewers judged together · one mistake rejects both",
+      "ko": "꼬치 두 개를 한 번에 판정 · 하나라도 틀리면 퇴짜",
+      "ja": "串二本をまとめて判定 · 一本でも違えば突き返し",
+      "zh-Hans": "两串一起判定 · 错一串就退单",
+      "zh-Hant": "兩串一起判定 · 錯一串就退單"
+    },
+    "kk_guest_shadow_n": {
+      "en": "Shadow",
+      "ko": "그림자 손님",
+      "ja": "影の客",
+      "zh-Hans": "影子客",
+      "zh-Hant": "影子客"
+    },
+    "kk_guest_shadow_note": {
+      "en": "The ticket shows only silhouettes · 1.8× sales",
+      "ko": "주문서 재료가 그림자로만 보여요 · 매출 1.8배",
+      "ja": "注文票の具材が影だけで見える · 売上1.8倍",
+      "zh-Hans": "订单食材只看得到影子 · 营收 1.8 倍",
+      "zh-Hant": "訂單食材只看得到影子 · 營收 1.8 倍"
+    },
+    "kk_guest_influencer_n": {
+      "en": "Influencer",
+      "ko": "인플루언서",
+      "ja": "インフルエンサー",
+      "zh-Hans": "网红",
+      "zh-Hant": "網紅"
+    },
+    "kk_guest_influencer_note": {
+      "en": "3× sales if you never remove a piece",
+      "ko": "한 번도 빼지 않으면 매출 3배",
+      "ja": "一度も外さなければ売上3倍",
+      "zh-Hans": "一次都不拔掉就营收 3 倍",
+      "zh-Hant": "一次都不拔掉就營收 3 倍"
+    },
+    "kk_guest_vip_n": {
+      "en": "VIP",
+      "ko": "VIP",
+      "ja": "VIP",
+      "zh-Hans": "VIP",
+      "zh-Hant": "VIP"
+    },
+    "kk_guest_vip_note": {
+      "en": "3× sales · lose 2 hearts if missed",
+      "ko": "매출 3배 · 놓치면 하트 2개",
+      "ja": "売上3倍 · 逃すとハート2個減",
+      "zh-Hans": "营收 3 倍 · 错过扣 2 颗爱心",
+      "zh-Hant": "營收 3 倍 · 錯過扣 2 顆愛心"
+    },
+    "kk_guest_boss_n": {
+      "en": "TV producer",
+      "ko": "방송국 PD",
+      "ja": "テレビPD",
+      "zh-Hans": "电视导演",
+      "zh-Hant": "電視導演"
+    },
+    "kk_guest_boss_note": {
+      "en": "Every 25th guest · two gimmicks at once · 4× sales",
+      "ko": "25번째마다 와요 · 기믹 두 개 · 매출 4배",
+      "ja": "25人ごとに来る · 仕掛け二つ · 売上4倍",
+      "zh-Hans": "每 25 位来一次 · 两个机关 · 营收 4 倍",
+      "zh-Hant": "每 25 位來一次 · 兩個機關 · 營收 4 倍"
+    },
+    "kk_info_kicker": {
+      "en": "At a glance",
+      "ko": "한눈에 보기",
+      "ja": "概要",
+      "zh-Hans": "一览",
+      "zh-Hant": "一覽"
+    },
+    "kk_info_title": {
+      "en": "Kkochi Pocha in short",
+      "ko": "꼬치 포차 정보",
+      "ja": "コチポチャの基本情報",
+      "zh-Hans": "韩摊串串基本信息",
+      "zh-Hant": "韓攤串串基本資訊"
+    },
+    "kk_info_genre": {
+      "en": "Genre",
+      "ko": "장르",
+      "ja": "ジャンル",
+      "zh-Hans": "类型",
+      "zh-Hant": "類型"
+    },
+    "kk_info_genre_v": {
+      "en": "Cooking action game",
+      "ko": "요리 액션 게임",
+      "ja": "料理アクションゲーム",
+      "zh-Hans": "料理动作游戏",
+      "zh-Hant": "料理動作遊戲"
+    },
+    "kk_info_platform": {
+      "en": "Platform",
+      "ko": "플랫폼",
+      "ja": "対応環境",
+      "zh-Hans": "平台",
+      "zh-Hant": "平台"
+    },
+    "kk_info_platform_v": {
+      "en": "Any browser on a phone, tablet, or computer. Nothing to install.",
+      "ko": "휴대폰·태블릿·컴퓨터 브라우저. 설치할 필요 없어요.",
+      "ja": "スマホ・タブレット・PCのブラウザ。インストール不要。",
+      "zh-Hans": "手机、平板、电脑浏览器，无需安装。",
+      "zh-Hant": "手機、平板、電腦瀏覽器，免安裝。"
+    },
+    "kk_info_players": {
+      "en": "Players",
+      "ko": "인원",
+      "ja": "人数",
+      "zh-Hans": "人数",
+      "zh-Hant": "人數"
+    },
+    "kk_info_price": {
+      "en": "Price",
+      "ko": "가격",
+      "ja": "価格",
+      "zh-Hans": "价格",
+      "zh-Hant": "價格"
+    },
+    "kk_info_account": {
+      "en": "Account",
+      "ko": "가입",
+      "ja": "登録",
+      "zh-Hans": "注册",
+      "zh-Hant": "註冊"
+    },
+    "kk_info_account_v": {
+      "en": "Not needed. Sign in only if you want to keep your records.",
+      "ko": "필요 없어요. 기록을 지키고 싶을 때만 로그인해요.",
+      "ja": "不要です。記録を残したいときだけログインします。",
+      "zh-Hans": "不需要。想保存记录时再登录。",
+      "zh-Hant": "不需要。想保存紀錄時再登入。"
+    },
+    "kk_info_langs": {
+      "en": "Languages",
+      "ko": "언어",
+      "ja": "言語",
+      "zh-Hans": "语言",
+      "zh-Hant": "語言"
+    },
+    "kk_info_maker": {
+      "en": "Made by",
+      "ko": "만든 곳",
+      "ja": "開発",
+      "zh-Hans": "开发",
+      "zh-Hant": "開發"
+    },
+    "kk_info_maker_v": {
+      "en": "Aroido, Seoul",
+      "ko": "Aroido (서울)",
+      "ja": "Aroido（ソウル）",
+      "zh-Hans": "Aroido（首尔）",
+      "zh-Hant": "Aroido（首爾）"
+    },
+    "kk_info_privacy": {
+      "en": "Privacy",
+      "ko": "개인정보",
+      "ja": "プライバシー",
+      "zh-Hans": "隐私",
+      "zh-Hant": "隱私"
+    },
+    "kk_faq_title": {
+      "en": "Questions about Kkochi Pocha",
+      "ko": "꼬치 포차, 이런 게 궁금해요",
+      "ja": "コチポチャのよくある質問",
+      "zh-Hans": "关于韩摊串串的常见问题",
+      "zh-Hant": "關於韓攤串串的常見問題"
+    },
+    "kk_faq_0_q": {
+      "en": "Is Kkochi Pocha free?",
+      "ko": "꼬치 포차는 무료인가요?",
+      "ja": "コチポチャは無料ですか？",
+      "zh-Hans": "韩摊串串免费吗？",
+      "zh-Hant": "韓攤串串免費嗎？"
+    },
+    "kk_faq_0_a": {
+      "en": "Yes. Open kkochi.aroido.com in your browser and start. There’s nothing to install and no sign-up.",
+      "ko": "네, 무료예요. 설치나 가입 없이 브라우저에서 kkochi.aroido.com을 열면 바로 시작해요.",
+      "ja": "はい、無料です。インストールも登録もいらず、ブラウザで kkochi.aroido.com を開けばすぐ遊べます。",
+      "zh-Hans": "免费。不用安装也不用注册，在浏览器打开 kkochi.aroido.com 就能玩。",
+      "zh-Hant": "免費。不用安裝也不用註冊，在瀏覽器打開 kkochi.aroido.com 就能玩。"
+    },
+    "kk_faq_1_q": {
+      "en": "How many friends can play together?",
+      "ko": "친구랑 몇 명까지 같이 할 수 있나요?",
+      "ja": "友達と何人まで一緒に遊べますか？",
+      "zh-Hans": "最多能和几个朋友一起玩？",
+      "zh-Hant": "最多能和幾個朋友一起玩？"
+    },
+    "kk_faq_1_a": {
+      "en": "Two to eight per room. Make a new room and send the invite link or the four-character room code. You can practice on your own while you wait.",
+      "ko": "한 방에 2~8명이에요. 새 방을 만들어 초대 링크나 방 코드 4자리를 보내면 돼요. 친구를 기다리는 동안 혼자 연습할 수 있어요.",
+      "ja": "1部屋2〜8人です。新しい部屋を作って、招待リンクか4文字の部屋コードを送ります。友達を待つ間はひとりで練習できます。",
+      "zh-Hans": "每个房间 2 到 8 人。新建房间后发送邀请链接或 4 位房间代码即可。等朋友时可以先自己练习。",
+      "zh-Hant": "每個房間 2 到 8 人。建立房間後傳送邀請連結或 4 碼房間代碼即可。等朋友時可以先自己練習。"
+    },
+    "kk_faq_2_q": {
+      "en": "Does it work on a computer?",
+      "ko": "컴퓨터에서도 되나요?",
+      "ja": "PCでも遊べますか？",
+      "zh-Hans": "电脑上也能玩吗？",
+      "zh-Hant": "電腦上也能玩嗎？"
+    },
+    "kk_faq_2_a": {
+      "en": "Yes. Swipe with your finger on a phone, or click and drag with a mouse on a computer. There are no keyboard controls.",
+      "ko": "네. 휴대폰은 손가락으로 밀고, 컴퓨터는 마우스로 끌어서 밀어요. 키보드 조작은 없어요.",
+      "ja": "はい。スマホは指で、PCはマウスでドラッグして操作します。キーボード操作はありません。",
+      "zh-Hans": "可以。手机用手指滑，电脑用鼠标拖动。没有键盘操作。",
+      "zh-Hant": "可以。手機用手指滑，電腦用滑鼠拖曳。沒有鍵盤操作。"
+    },
+    "kk_faq_3_q": {
+      "en": "Is it hard for beginners?",
+      "ko": "처음 하는데 어렵지 않을까요?",
+      "ja": "初めてでも難しくないですか？",
+      "zh-Hans": "第一次玩会不会很难？",
+      "zh-Hant": "第一次玩會不會很難？"
+    },
+    "kk_faq_3_a": {
+      "en": "First-timers start with practice and no timer. Two practice guests walk you through skewering, grilling, saucing, and pulling, and you’re told right away when a piece is wrong.",
+      "ko": "처음 오면 시간 제한 없는 연습부터 해요. 연습 손님 둘에게 꽂기·굽기·양념·빼기를 차례로 익히고, 틀린 조각은 바로 알려 줘요.",
+      "ja": "初めての人は時間制限なしの練習から始まります。練習のお客さん2人で刺す・焼く・タレ・抜くを順に覚え、間違えた具はその場で教えてくれます。",
+      "zh-Hans": "第一次来会先做不限时的练习。两位练习客人带你依次学会串、烤、刷酱和取下，串错了会马上提示。",
+      "zh-Hant": "第一次來會先做不限時的練習。兩位練習客人帶你依次學會串、烤、刷醬和取下，串錯了會馬上提示。"
+    },
+    "kk_faq_4_q": {
+      "en": "Which languages are supported?",
+      "ko": "어떤 언어로 할 수 있나요?",
+      "ja": "対応している言語は？",
+      "zh-Hans": "支持哪些语言？",
+      "zh-Hant": "支援哪些語言？"
+    },
+    "kk_faq_4_a": {
+      "en": "Korean, English, Japanese, Simplified and Traditional Chinese, Indonesian, and Portuguese. You can switch at the bottom of the start screen.",
+      "ko": "한국어, 영어, 일본어, 중국어 간체·번체, 인도네시아어, 포르투갈어예요. 첫 화면 아래에서 바꿀 수 있어요.",
+      "ja": "韓国語、英語、日本語、中国語（簡体字・繁体字）、インドネシア語、ポルトガル語です。最初の画面の下で切り替えられます。",
+      "zh-Hans": "韩语、英语、日语、简体中文、繁体中文、印尼语和葡萄牙语。可以在首页下方切换。",
+      "zh-Hant": "韓語、英語、日語、簡體中文、繁體中文、印尼語和葡萄牙語。可以在首頁下方切換。"
+    },
+    "kk_end_title": {
+      "en": "Ready for your first guest?",
+      "ko": "첫 손님 받아 볼까요?",
+      "ja": "最初のお客さん、迎えてみませんか？",
+      "zh-Hans": "来接待第一位客人吧",
+      "zh-Hant": "來接待第一位客人吧"
+    },
+    "kk_end_sub": {
+      "en": "Play instantly, no sign-up",
+      "ko": "가입 없이 바로 시작해요",
+      "ja": "登録なしですぐ遊べる",
+      "zh-Hans": "不用注册，马上开玩",
+      "zh-Hant": "不用註冊，馬上開玩"
+    },
+    "app_more_title": {
+      "en": "More from Aroido",
+      "ko": "Aroido의 다른 앱",
+      "ja": "Aroidoのほかのアプリ",
+      "zh-Hans": "Aroido 的其他应用",
+      "zh-Hant": "Aroido 的其他應用"
+    },
+    "kk_more_link": {
+      "en": "About Kkochi Pocha",
+      "ko": "꼬치 포차 알아보기",
+      "ja": "コチポチャについて",
+      "zh-Hans": "了解韩摊串串",
+      "zh-Hant": "了解韓攤串串"
+    }
+  }
+}
