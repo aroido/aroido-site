@@ -3,22 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Why Multi-Repo AI Coding Gets Messy After the Third Repository | Aroido Blog</title>
-    <meta id="metaDescription" name="description" content="Cursor, Claude Code, MCP, and GitLab Duo can accelerate one repo quickly. The real systems problem begins when standards, dependencies, and context have to survive across many repos." />
-    <meta name="robots" content="noindex, follow" />
-    <link rel="canonical" href="https://aroido.com/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" />
+    <title>3つ目のリポジトリから、複数リポジトリのAIコーディングが散らかる理由 | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリならすぐに加速できます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。" />
+    <link rel="canonical" href="https://aroido.com/ja/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" />
+    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" />
+    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://aroido.com/zh-hant/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" />
     <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" />
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="ja_JP" />
-    <meta property="og:title" content="Why Multi-Repo AI Coding Gets Messy After the Third Repository | Aroido Blog" />
-    <meta property="og:description" content="Cursor, Claude Code, MCP, and GitLab Duo can accelerate one repo quickly. The real systems problem begins when standards, dependencies, and context have to survive across many repos." />
-    <meta property="og:url" content="https://aroido.com/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" />
+    <meta property="og:title" content="3つ目のリポジトリから、複数リポジトリのAIコーディングが散らかる理由 | Aroido Blog" />
+    <meta property="og:description" content="Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリならすぐに加速できます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。" />
+    <meta property="og:url" content="https://aroido.com/ja/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" />
     <meta property="og:image" content="https://aroido.com/assets/vibesmith-community/01-dashboard-en-light.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Why Multi-Repo AI Coding Gets Messy After the Third Repository | Aroido Blog" />
-    <meta name="twitter:description" content="Cursor, Claude Code, MCP, and GitLab Duo can accelerate one repo quickly. The real systems problem begins when standards, dependencies, and context have to survive across many repos." />
+    <meta name="twitter:title" content="3つ目のリポジトリから、複数リポジトリのAIコーディングが散らかる理由 | Aroido Blog" />
+    <meta name="twitter:description" content="Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリならすぐに加速できます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。" />
     <meta name="twitter:image" content="https://aroido.com/assets/vibesmith-community/01-dashboard-en-light.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
@@ -27,10 +30,10 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Why Multi-Repo AI Coding Gets Messy After the Third Repository",
-  "description": "Cursor, Claude Code, MCP, and GitLab Duo can accelerate one repo quickly. The real systems problem begins when standards, dependencies, and context have to survive across many repos.",
+  "headline": "3つ目のリポジトリから、複数リポジトリのAIコーディングが散らかる理由",
+  "description": "Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリならすぐに加速できます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。",
   "datePublished": "2026-03-11T02:30:00.000Z",
-  "dateModified": "2026-03-11T10:41:08.000Z",
+  "dateModified": "2026-12-19T00:33:06.682Z",
   "inLanguage": "ja-JP",
   "mainEntityOfPage": "https://aroido.com/ja/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/",
   "url": "https://aroido.com/ja/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/",
@@ -61,7 +64,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
     />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
@@ -109,7 +112,8 @@
             <a class="lang-btn" href="/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" data-lang="en" hreflang="en" lang="en-US">EN</a>
             <a class="lang-btn" href="/ko/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
             <a class="lang-btn" href="/ja/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" data-lang="ja" hreflang="ja" lang="ja-JP" aria-current="true" aria-pressed="true">JA</a>
-            <a class="lang-btn" href="/zh-hans/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+            <a class="lang-btn" href="/zh-hans/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简中</a>
+            <a class="lang-btn" href="/zh-hant/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
           </nav>
           <div class="theme-switch" role="group" aria-label="Theme switch" data-i18n-aria-label="aria_theme_switch">
             <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">自動</button>
@@ -122,12 +126,12 @@
         <section class="article-hero reveal" data-reveal>
           <p class="kicker" data-i18n="blog_post_label">ブログ記事</p>
           <a class="inline-link article-back-link" href="/ja/blog/" data-i18n="blog_back_to_blog">ブログに戻る</a>
-          <h1>Why Multi-Repo AI Coding Gets Messy After the Third Repository</h1>
-          <p class="article-excerpt">Cursor, Claude Code, MCP, and GitLab Duo can accelerate one repo quickly. The real systems problem begins when standards, dependencies, and context have to survive across many repos.</p>
+          <h1>3つ目の<wbr>リポジトリから、<wbr>複数リポジトリの<wbr>AIコーディングが<wbr>散らかる<wbr>理由</h1>
+          <p class="article-excerpt">Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリならすぐに加速できます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。</p>
           <div class="article-meta">
             <span>2026年3月11日</span>
-            <span>約4分で読めます</span>
-            <span>794語</span>
+            <span>約6分で読めます</span>
+            <span>2869文字</span>
           </div>
           <ul class="tag-list" aria-label="Post tags"><li>multi-repo</li><li>ai-coding</li><li>vibesmith</li></ul>
         </section>
@@ -135,60 +139,60 @@
         <div class="article-layout">
           <section class="article-body">
             <div class="article-prose">
-<p>If your team is already using Cursor, Claude Code, MCP, or GitLab Duo in one repository, the early experience can look deceptively clean. A single repo hides a lot of coordination cost.</p>
-<p>Then the second and third repositories arrive. Someone copies rules by hand. Someone forgets one MCP server. Someone ports a prompt file but not the related hook. A background agent fixes code in one repo with a workflow that does not exist in the next repo. The problem stops being &quot;which AI tool should we use?&quot; and becomes &quot;how do we keep our operating standard coherent across all these repos?&quot;</p>
-<p>That is the core problem VibeSmith is trying to solve.</p>
-<h2>Quick takeaways</h2>
-<ul><li>Multi-repo AI coding usually breaks at the standards layer before it breaks at the model layer.</li><li>Cursor, Claude Code, MCP, and GitLab Duo all help locally, but teams still need cross-repo operating discipline.</li><li>The most expensive failures are setup drift, hidden dependencies, and weak handoffs between repos.</li></ul>
-<p><img src="/assets/vibesmith-community/01-dashboard-en-light.png" alt="VibeSmith dashboard showing repo-wide status, conflicts, and coverage" title="VibeSmith dashboard overview" loading="lazy" decoding="async" /></p>
-<p><em>One of the failure modes in multi-repo AI teams is that no one has a single view of what standards and reusable assets are actually active.</em></p>
-<h2>The first repository lies to you</h2>
-<p>The first repo tends to make teams overconfident because local success hides cross-repo drift.</p>
-<p>What usually looks fine in repo one:</p>
-<ul><li>One <code>AGENTS.md</code>, <code>CLAUDE.md</code>, or <code>.cursor/rules</code> setup seems manageable.</li><li>One set of MCP connections feels easy to remember.</li><li>One or two reusable components can still be copied by hand.</li><li>Reviewers can keep the workflow in their heads.</li></ul>
-<p>What starts breaking by repo three or four:</p>
-<ul><li>Setup knowledge lives in chat history instead of versioned instructions.</li><li>Rules diverge by tool instead of reflecting one team standard.</li><li>Hidden dependencies only appear after reuse fails.</li><li>Release-time review discovers mismatched assumptions too late.</li></ul>
-<p>The problem is not just &quot;AI context.&quot; It is operational drift.</p>
-<h2>The latest tools still leave a systems gap</h2>
-<p>The current docs from Cursor, Anthropic, GitLab, and MCP all point toward more capable agent workflows.</p>
-<ul><li>Cursor documents persistent project rules, MCP integrations, and background agents.</li><li>Anthropic documents Claude Code hooks, slash commands, project memory, and MCP usage in the terminal.</li><li>GitLab documents the Duo Agent Platform, including agents, flows, AGENTS.md customization, MCP clients, and knowledge graph features.</li><li>MCP itself keeps evolving as a real interoperability layer instead of ad hoc tool glue.</li></ul>
-<p>All of that matters. But none of those features automatically solve cross-repo consistency for your team.</p>
-<p>That is why multi-repo AI coding becomes a systems problem. Your team now has three separate questions to answer:</p>
-<ol><li>What instructions should every agent see?</li><li>What tools should every repo connect to?</li><li>What dependencies, components, and release checks must move together?</li></ol>
-<p>When those answers are scattered across repo-specific files, local tool settings, and tribal memory, the team gets faster in bursts and slower in aggregate.</p>
-<h2>Four signals that the problem is already real</h2>
-<p>You do not need a massive platform migration to know the problem exists. These signals are usually enough:</p>
-<h3>1. Kickoff quality is inconsistent</h3>
-<p>New repos start with the same debates over rules, prompts, hooks, and MCP setup because no one can point to one trusted baseline.</p>
-<h3>2. Reuse fails in partial ways</h3>
-<p>A component moves, but its linked commands or dependencies do not. The copied asset works just enough to pass early checks and then fails later.</p>
-<h3>3. Reviewers lose confidence</h3>
-<p>When AI-generated changes arrive from different tools and repos, reviewers spend more time reconstructing intent than validating the actual change.</p>
-<h3>4. Your best operator becomes the hidden integration layer</h3>
-<p>One person ends up remembering which repo has the right commands, where the better rule file lives, and which workflow is actually safe. That does not scale.</p>
-<h2>What a better multi-repo standard looks like</h2>
-<p>The goal is not to force every repo to look identical. The goal is to make the operating model legible.</p>
-<p>For us, that means a standard should make four things obvious:</p>
-<ul><li>Shared instructions: which rules, memories, and agent guidance are canonical</li><li>Shared tool surface: which MCP servers, hooks, slash commands, and agent capabilities are expected</li><li>Shared dependency view: which reusable pieces carry hidden coupling</li><li>Shared release posture: what must be checked before the change ships</li></ul>
-<p>This is the gap between &quot;we use AI coding tools&quot; and &quot;we run an AI coding system.&quot;</p>
-<h2>Where VibeSmith fits</h2>
-<p>VibeSmith is not trying to replace Cursor, Claude Code, GitLab Duo, or MCP. Those are important parts of the stack.</p>
-<p>The product is aimed at the layer above them: the team operating layer where reusable standards, components, and dependencies have to stay coherent across repositories. If the same setup debate keeps reappearing, that is the layer worth productizing.</p>
-<p>If that sounds familiar, start with the <a href="/ja/projects/vibesmith/">VibeSmith product page</a>.</p>
-<h2>Related reads</h2>
-<ul><li><a href="/ja/blog/cursor-rules-vs-agents-md/">Cursor Rules vs AGENTS.md: What Teams Should Standardize, and Where</a></li><li><a href="/ja/blog/what-mcp-changes-for-ai-coding-workflows/">What MCP Changes for AI Coding Workflows, and What It Does Not</a></li><li><a href="/ja/blog/gitlab-duo-agent-platform-for-multi-repo-teams/">GitLab Duo Agent Platform for Multi-Repo Teams: Where Governance Starts</a></li></ul>
-<h2>Official references</h2>
-<ul><li><a href="https://docs.cursor.com/en/context/rules" rel="noreferrer" target="_blank">Cursor Rules</a></li><li><a href="https://docs.cursor.com/context/model-context-protocol" rel="noreferrer" target="_blank">Cursor MCP</a></li><li><a href="https://docs.anthropic.com/en/docs/claude-code/overview" rel="noreferrer" target="_blank">Claude Code overview</a></li><li><a href="https://docs.gitlab.com/user/duo_agent_platform/" rel="noreferrer" target="_blank">GitLab Duo Agent Platform</a></li><li><a href="https://modelcontextprotocol.io/specification/" rel="noreferrer" target="_blank">MCP specification versioning</a></li></ul>
+<p>チームがすでに1つのリポジトリでCursor、Claude Code、MCP、GitLab Duoを使っているなら、初めのうちの体験は、見かけ上きれいに見えることがあります。リポジトリが1つだと、調整のコストの多くが隠れるからです。</p>
+<p>そのうち、2つ目、3つ目のリポジトリが現れます。誰かがルールを手でコピーします。誰かがMCPサーバーを1つ入れ忘れます。誰かがプロンプトのファイルは移したのに、関連するフックは移しません。バックグラウンドエージェントが、あるリポジトリでは、次のリポジトリに存在しないワークフローでコードを直します。問題は「どのAIツールを使うか」ではなくなり、「これだけのリポジトリで、運用の標準をどう一貫させるか」に変わります。</p>
+<p>これが、VibeSmithが解決しようとしている中心的な問題です。</p>
+<h2>ポイント</h2>
+<ul><li>複数リポジトリのAIコーディングは、たいてい、モデルのレイヤーより先に、標準のレイヤーで壊れます。</li><li>Cursor、Claude Code、MCP、GitLab Duoは、どれもローカルでは役に立ちますが、チームにはリポジトリをまたいだ運用の規律がやはり必要です。</li><li>最もコストのかかる失敗は、セットアップのずれ、隠れた依存関係、リポジトリ間の弱い引き継ぎです。</li></ul>
+<p><img src="/assets/vibesmith-community/01-dashboard-en-light.png" alt="リポジトリ全体のステータス、競合、カバレッジを示すVibeSmithのダッシュボード" title="VibeSmithのダッシュボードの概要" loading="lazy" decoding="async" /></p>
+<p><em>複数リポジトリのAIチームで起こる失敗のパターンの1つは、実際にどの標準と再利用できる資産が有効なのかを、1か所で見渡せる人がいないことです。</em></p>
+<h2>最初の<wbr>リポジトリは<wbr>嘘を<wbr>つく</h2>
+<p>最初のリポジトリでは、チームが自信過剰になりがちです。ローカルでの成功が、リポジトリをまたいだずれを隠してしまうからです。</p>
+<p>1つ目のリポジトリでは、たいてい問題なく見えること。</p>
+<ul><li><code>AGENTS.md</code>、<code>CLAUDE.md</code>、<code>.cursor/rules</code>のいずれか1セットなら、管理できそうに思える。</li><li>MCPの接続が1セットなら、覚えておくのも簡単に感じる。</li><li>1つか2つの再利用できるコンポーネントなら、まだ手でコピーできる。</li><li>レビュアーが、ワークフローを頭の中に入れておける。</li></ul>
+<p>3つ目か4つ目のリポジトリで壊れ始めること。</p>
+<ul><li>セットアップの知識が、バージョン管理された指示ではなく、チャットの履歴にある。</li><li>ルールが、チームの1つの標準を反映せず、ツールごとにばらばらになる。</li><li>隠れた依存関係が、再利用に失敗してはじめて現れる。</li><li>リリース時のレビューで、食い違った前提が、遅すぎる段階で見つかる。</li></ul>
+<p>問題は、「AIのコンテキスト」だけではありません。運用のずれです。</p>
+<h2>最新の<wbr>ツールでも、<wbr>仕組みの<wbr>すき間は<wbr>残る</h2>
+<p>Cursor、Anthropic、GitLab、MCPの現行のドキュメントは、どれも、より高機能なエージェントのワークフローを指し示しています。</p>
+<ul><li>Cursorは、永続的なプロジェクトルール、MCPとの連携、バックグラウンドエージェントを文書化しています。</li><li>Anthropicは、Claude Codeのフック、スラッシュコマンド、プロジェクトメモリ、ターミナルでのMCPの利用を文書化しています。</li><li>GitLabは、エージェント、フロー、AGENTS.mdによるカスタマイズ、MCPクライアント、ナレッジグラフの機能を含む、Duo Agent Platformを文書化しています。</li><li>MCP自体も、その場しのぎのツールの接着剤ではなく、本当の相互運用性のレイヤーとして進化を続けています。</li></ul>
+<p>そのどれもが重要です。ただし、どの機能も、チームのリポジトリをまたいだ一貫性を自動では解決しません。</p>
+<p>だから、複数リポジトリのAIコーディングは、仕組みの問題になります。チームは、3つの別々の問いに答える必要があります。</p>
+<ol><li>すべてのエージェントに、どの指示を見せるべきか。</li><li>すべてのリポジトリが、どのツールに接続すべきか。</li><li>どの依存関係、コンポーネント、リリース時のチェックを、一緒に動かす必要があるか。</li></ol>
+<p>その答えが、リポジトリ固有のファイル、ローカルのツール設定、暗黙の記憶に散らばっていると、チームは瞬間的には速くなり、全体では遅くなります。</p>
+<h2>問題が<wbr>すでに<wbr>現実に<wbr>なっている<wbr>4つの<wbr>サイン</h2>
+<p>問題の存在を知るのに、大規模なプラットフォームの移行は要りません。たいてい、次のサインで十分です。</p>
+<h3>1. 立ち上げの<wbr>質が<wbr>一定しない</h3>
+<p>新しいリポジトリは、毎回、ルール、プロンプト、フック、MCPのセットアップについて同じ議論から始まります。信頼できる1つの基準を、誰も示せないからです。</p>
+<h3>2. 再利用が<wbr>部分的にしか<wbr>成功しない</h3>
+<p>コンポーネントは移っても、それに結びつくコマンドや依存関係が移りません。コピーした資産は、初期のチェックを通る程度には動き、あとで失敗します。</p>
+<h3>3. レビュアーが<wbr>自信を<wbr>失う</h3>
+<p>AIが生成した変更が、別々のツールやリポジトリから届くと、レビュアーは、実際の変更を検証するより、意図を組み立て直すのに時間を使います。</p>
+<h3>4. いちばんの<wbr>担当者が、<wbr>隠れた<wbr>連携の<wbr>レイヤーに<wbr>なる</h3>
+<p>どのリポジトリに正しいコマンドがあり、よりよいルールファイルがどこにあり、どのワークフローが本当に安全かを、1人の人が覚えている状態になります。これは、スケールしません。</p>
+<h2>より<wbr>良い<wbr>複数リポジトリの<wbr>標準とは</h2>
+<p>目標は、すべてのリポジトリを同じ見た目にそろえることではありません。運用モデルを読み取れるようにすることです。</p>
+<p>私たちにとって、標準は4つのことを明確にするものです。</p>
+<ul><li>共有する指示：どのルール、メモリ、エージェント向けのガイダンスが正本か</li><li>共有するツールの範囲：どのMCPサーバー、フック、スラッシュコマンド、エージェントの機能が期待されるか</li><li>共有する依存関係の見方：どの再利用できる部品が、隠れた結合を抱えているか</li><li>共有するリリースの姿勢：変更を出す前に、何を確認しなければならないか</li></ul>
+<p>これが、「AIコーディングのツールを使っている」と「AIコーディングの仕組みを運用している」とのあいだにあるすき間です。</p>
+<h2>VibeSmithの<wbr>立ち位置</h2>
+<p>VibeSmithは、Cursor、Claude Code、GitLab Duo、MCPを置き換えようとはしていません。それらは、スタックの重要な部分です。</p>
+<p>このプロダクトが狙うのは、それらの上にあるレイヤー、つまり、再利用できる標準、コンポーネント、依存関係を、リポジトリをまたいで一貫させる必要がある、チームの運用レイヤーです。同じセットアップの議論が何度も現れるなら、それがプロダクト化する価値のあるレイヤーです。</p>
+<p>心当たりがあるなら、まず<a href="/ja/projects/vibesmith/">VibeSmithの製品ページ</a>をご覧ください。</p>
+<h2>関連記事</h2>
+<ul><li><a href="/ja/blog/cursor-rules-vs-agents-md/">Cursor RulesとAGENTS.md：チームは何をどこで標準化すべきか</a></li><li><a href="/ja/blog/what-mcp-changes-for-ai-coding-workflows/">MCPがAIコーディングのワークフローで変えること、変えないこと</a></li><li><a href="/ja/blog/gitlab-duo-agent-platform-for-multi-repo-teams/">複数リポジトリのチームのためのGitLab Duo Agent Platform：ガバナンスはどこから始まるか</a></li></ul>
+<h2>公式リファレンス</h2>
+<ul><li><a href="https://docs.cursor.com/en/context/rules" rel="noreferrer" target="_blank">Cursor Rules</a></li><li><a href="https://docs.cursor.com/context/model-context-protocol" rel="noreferrer" target="_blank">Cursor MCP</a></li><li><a href="https://docs.anthropic.com/en/docs/claude-code/overview" rel="noreferrer" target="_blank">Claude Codeの概要</a></li><li><a href="https://docs.gitlab.com/user/duo_agent_platform/" rel="noreferrer" target="_blank">GitLab Duo Agent Platform</a></li><li><a href="https://modelcontextprotocol.io/specification/" rel="noreferrer" target="_blank">MCP仕様のバージョニング</a></li></ul>
             </div>
 
           <nav class="article-nav" aria-label="Article navigation">
             <a class="article-nav-card" href="/ja/blog/why-teams-should-prune-unused-ai-components/">
                     <span class="mini-label" data-i18n="blog_article_nav_prev">前の記事</span>
-                    <strong>Why Teams Should Prune Unused AI Components Before They Pollute Context</strong>
+                    <strong>使われていないAIコンポーネントがコンテキストを汚す前に、チームが整理すべき理由</strong>
                   </a>
             <a class="article-nav-card" href="/ja/blog/cursor-rules-vs-agents-md/">
                     <span class="mini-label" data-i18n="blog_article_nav_next">次の記事</span>
-                    <strong>Cursor Rules vs AGENTS.md: What Teams Should Standardize, and Where</strong>
+                    <strong>Cursor RulesとAGENTS.md：チームは何をどこで標準化すべきか</strong>
                   </a>
           </nav>
           </section>
@@ -199,16 +203,16 @@
               <ul class="article-recent-list">
                 
                       <li>
-                        <a href="/ja/blog/why-teams-should-prune-unused-ai-components/">Why Teams Should Prune Unused AI Components Before They Pollute Context</a>
-                        <span>Unused skills, agents, commands, hooks, and rules are not passive clutter. They add search noise, distort AI context, and make cross-repo reuse riskier unless teams clean them deliberately.</span>
+                        <a href="/ja/blog/why-teams-should-prune-unused-ai-components/">使われていないAIコンポーネントがコンテキストを汚す前に、チームが整理すべき理由</a>
+                        <span>使われていないスキル、エージェント、コマンド、フック、ルールは、ただ置いてあるだけの散らかりではありません。検索のノイズになり、AIのコンテキストを歪め、意図して片付けなければ、リポジトリをまたぐ再利用のリスクを高めます。</span>
                       </li>
                       <li>
-                        <a href="/ja/blog/the-tutorial-review-that-needed-a-mouse/">The Tutorial Review That Needed a Mouse</a>
-                        <span>An independent AI review caught a mismatch in our game’s practice instructions. The fix started with tracing which words a player actually sees.</span>
+                        <a href="/ja/blog/the-tutorial-review-that-needed-a-mouse/">マウスが必要だったチュートリアルのレビュー</a>
+                        <span>独立したAIレビューが、ゲームの練習用の説明文の食い違いを見つけました。修正は、プレイヤーが実際に目にする言葉をたどることから始まりました。</span>
                       </li>
                       <li>
-                        <a href="/ja/blog/what-our-agents-could-verify-on-a-map/">What Our AI Agents Could Verify on a Map</a>
-                        <span>A Hobocode map test exposed large-text layout problems and showed us how to tell where an agent’s test evidence ends.</span>
+                        <a href="/ja/blog/what-our-agents-could-verify-on-a-map/">AIエージェントが地図で検証できたこと</a>
+                        <span>Hobocodeの地図のテストで、大きな文字サイズでのレイアウトの問題が見つかり、エージェントのテスト結果がどこまでを裏付けるのかを見分ける方法も分かりました。</span>
                       </li>
               </ul>
             </div>
@@ -216,6 +220,15 @@
         </div>
       </article>
     </main>
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <a class="site-footer-brand" href="/ja/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
+        <nav class="site-footer-links" aria-label="Aroido">
+          <a href="/ja/projects/" data-i18n="nav_projects">製品</a><a href="/ja/team/" data-i18n="nav_team">チーム</a><a href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a><a href="/ja/privacy/" data-i18n="hv2_footer_privacy">プライバシーポリシー</a>
+        </nav>
+        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">ソウルで2人が作っています</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+      </div>
+    </footer>
     <script src="../../../script.js"></script>
   </body>
 </html>

@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="zh-Hant" data-static-meta="true" data-locale="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>面向多儲存庫團隊的 GitLab Duo Agent Platform：治理從哪裡開始 | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="GitLab Duo Agent Platform 把 agents、flows、AGENTS.md 自訂、MCP 和生命週期整合拉得更近了。對多儲存庫團隊來說，這是治理的起點，而不是終點。" />
+    <link rel="canonical" href="https://aroido.com/zh-hant/blog/gitlab-duo-agent-platform-for-multi-repo-teams/" />
+    <link rel="alternate" hreflang="en" href="https://aroido.com/blog/gitlab-duo-agent-platform-for-multi-repo-teams/" />
+    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/gitlab-duo-agent-platform-for-multi-repo-teams/" />
+    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/gitlab-duo-agent-platform-for-multi-repo-teams/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/gitlab-duo-agent-platform-for-multi-repo-teams/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://aroido.com/zh-hant/blog/gitlab-duo-agent-platform-for-multi-repo-teams/" />
+    <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/gitlab-duo-agent-platform-for-multi-repo-teams/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aroido" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:title" content="面向多儲存庫團隊的 GitLab Duo Agent Platform：治理從哪裡開始 | Aroido Blog" />
+    <meta property="og:description" content="GitLab Duo Agent Platform 把 agents、flows、AGENTS.md 自訂、MCP 和生命週期整合拉得更近了。對多儲存庫團隊來說，這是治理的起點，而不是終點。" />
+    <meta property="og:url" content="https://aroido.com/zh-hant/blog/gitlab-duo-agent-platform-for-multi-repo-teams/" />
+    <meta property="og:image" content="https://aroido.com/assets/vibesmith-community/02-components-en-light.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="面向多儲存庫團隊的 GitLab Duo Agent Platform：治理從哪裡開始 | Aroido Blog" />
+    <meta name="twitter:description" content="GitLab Duo Agent Platform 把 agents、flows、AGENTS.md 自訂、MCP 和生命週期整合拉得更近了。對多儲存庫團隊來說，這是治理的起點，而不是終點。" />
+    <meta name="twitter:image" content="https://aroido.com/assets/vibesmith-community/02-components-en-light.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "面向多儲存庫團隊的 GitLab Duo Agent Platform：治理從哪裡開始",
+  "description": "GitLab Duo Agent Platform 把 agents、flows、AGENTS.md 自訂、MCP 和生命週期整合拉得更近了。對多儲存庫團隊來說，這是治理的起點，而不是終點。",
+  "datePublished": "2026-03-06T00:30:00.000Z",
+  "dateModified": "2026-12-19T00:33:49.670Z",
+  "inLanguage": "zh-Hant",
+  "mainEntityOfPage": "https://aroido.com/zh-hant/blog/gitlab-duo-agent-platform-for-multi-repo-teams/",
+  "url": "https://aroido.com/zh-hant/blog/gitlab-duo-agent-platform-for-multi-repo-teams/",
+  "keywords": [
+    "gitlab-duo",
+    "governance",
+    "multi-repo"
+  ],
+  "image": [
+    "https://aroido.com/assets/vibesmith-community/02-components-en-light.png"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "url": "https://aroido.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-app-icon-dark-512.png"
+    }
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      window.gtag = window.gtag || gtag;
+      gtag("js", new Date());
+      gtag("config", "G-WWH8VEQSRM");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../../../styles.css" />
+  </head>
+  <body>
+    <!-- Generated by scripts/build-blog.mjs. Do not edit directly. -->
+    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">跳到正文</a>
+    <main id="main-content" class="site-shell">
+
+
+      <header class="topbar reveal" data-reveal>
+        <a class="brand brand-link brand-with-mark" href="/zh-hant/">
+          <img
+            class="brand-mark"
+            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
+            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
+            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
+            alt="Aroido"
+            width="140"
+            height="56"
+            decoding="async"
+          />
+        </a>
+        <nav class="main-nav" aria-label="Main navigation" data-i18n-aria-label="aria_main_nav">
+          <a href="/zh-hant/" data-i18n="nav_home">首頁</a>
+          <a href="/zh-hant/projects/" data-i18n="nav_projects">產品</a>
+          <a href="/zh-hant/blog/" data-i18n="nav_blog" aria-current="page">部落格</a>
+          <a href="/zh-hant/team/" data-i18n="nav_team">團隊</a>
+          <a href="/zh-hant/contact/" data-i18n="nav_contact">聯絡</a>
+        </nav>
+        <div class="header-controls">
+
+          <nav class="lang-switch" aria-label="語言切換" data-i18n-aria-label="aria_language_switch">
+            <a class="lang-btn" href="/blog/gitlab-duo-agent-platform-for-multi-repo-teams/" data-lang="en" hreflang="en" lang="en-US">EN</a>
+            <a class="lang-btn" href="/ko/blog/gitlab-duo-agent-platform-for-multi-repo-teams/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
+            <a class="lang-btn" href="/ja/blog/gitlab-duo-agent-platform-for-multi-repo-teams/" data-lang="ja" hreflang="ja" lang="ja-JP">JA</a>
+            <a class="lang-btn" href="/zh-hans/blog/gitlab-duo-agent-platform-for-multi-repo-teams/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简中</a>
+            <a class="lang-btn" href="/zh-hant/blog/gitlab-duo-agent-platform-for-multi-repo-teams/" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant" aria-current="true" aria-pressed="true">繁中</a>
+          </nav>
+          <div class="theme-switch" role="group" aria-label="Theme switch" data-i18n-aria-label="aria_theme_switch">
+            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">自動</button>
+            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">淺色</button>
+            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">深色</button>
+          </div>
+        </div>
+      </header>
+      <article class="article-shell">
+        <section class="article-hero reveal" data-reveal>
+          <p class="kicker" data-i18n="blog_post_label">部落格文章</p>
+          <a class="inline-link article-back-link" href="/zh-hant/blog/" data-i18n="blog_back_to_blog">返回部落格</a>
+          <h1>面向<wbr>多儲存庫團隊<wbr>的 <wbr>GitLab <wbr>Duo <wbr>Agent <wbr>Platform：<wbr>治理從<wbr>哪裡<wbr>開始</h1>
+          <p class="article-excerpt">GitLab Duo Agent Platform 把 agents、flows、AGENTS.md 自訂、MCP 和生命週期整合拉得更近了。對多儲存庫團隊來說，這是治理的起點，而不是終點。</p>
+          <div class="article-meta">
+            <span>2026年3月6日</span>
+            <span>閱讀約需 4 分鐘</span>
+            <span>1788 字</span>
+          </div>
+          <ul class="tag-list" aria-label="Post tags"><li>gitlab-duo</li><li>governance</li><li>multi-repo</li></ul>
+        </section>
+
+        <div class="article-layout">
+          <section class="article-body">
+            <div class="article-prose">
+<p>GitLab 目前的 Duo Agent Platform 文件之所以有意思，是因為它把話題從單次對話式的輔助，推向了更完整的運作介面，包括 agents、flows、AI catalog、自訂規則、AGENTS.md 檔案、MCP 客戶端、MCP 服務端支援，以及知識圖譜能力。</p>
+<p>這對有多個儲存庫的團隊很重要，因為 AI 程式設計系統通常就是在治理這一環上垮掉的。</p>
+<p>問題很少是「agent 能不能寫程式碼？」，而是 agent 周圍的系統，能不能讓它的行為在各個儲存庫、評審者和發布路徑之間保持清晰可讀。</p>
+<h2>要點</h2>
+<ul><li>GitLab Duo Agent Platform 的意義在於，它把 AI 的行為拉近了交付生命週期。</li><li>平台層面的治理有幫助，但儲存庫層面的標準仍然決定團隊能否保持一致。</li><li>多儲存庫團隊仍然需要清單、依賴可見性，以及跨儲存庫的上線紀律。</li></ul>
+<p><img src="/assets/vibesmith/release-impact.svg" alt="VibeSmith 的工作流示意圖，展示可複用的標準與發布影響" title="VibeSmith 發布影響" loading="lazy" decoding="async" /></p>
+<p><em>平台治理有幫助，但儲存庫層面的現實，仍然決定標準在落地時能否真正存活。</em></p>
+<h2>GitLab <wbr>現在<wbr>發布了<wbr>什麼</h2>
+<p>根據 GitLab 目前的文件，Duo Agent Platform 是一個 AI 原生的介面，把多個助手嵌入到整個軟體開發生命週期裡。</p>
+<p>文件中列出的功能包括：</p>
+<ul><li>Agentic chat</li><li>基礎、自訂和外部的 agents</li><li>用於多 agent 任務執行的 flows</li><li>一個 AI catalog</li><li>自訂規則和基於 AGENTS.md 的專案上下文</li><li>用於連線外部工具的 MCP 客戶端</li><li>一個讓外部 AI 工具回連 GitLab 的 MCP 服務端</li><li>用於更豐富程式碼理解的知識圖譜</li></ul>
+<p>GitLab 的文件還指出，在 GitLab 18.8 及更高版本里，應當直接開啟 Agent Platform，而不是依賴 beta 和實驗性的開關。</p>
+<p>這讓它不止是一個研究演示，而是一個有明確主張的治理介面。</p>
+<h2>為什麼<wbr>這是<wbr>真正的<wbr>進步</h2>
+<p>對有多個儲存庫的團隊來說，GitLab 的方向很重要，因為它讓生命週期、許可權和 agent 的行為靠得更近。</p>
+<p>這立刻改善了幾件事：</p>
+<h3>對話更<wbr>貼近實際的<wbr>交付</h3>
+<p>平台不再把 AI 程式設計當作一個單獨的聊天產品，而是放在 issue、合併請求、CI/CD 和專案上下文的旁邊。</p>
+<h3>團隊<wbr>專屬的<wbr>行為<wbr>更容易<wbr>討論</h3>
+<p>自訂 agents、AGENTS.md 支援和程式碼評審指令，都為團隊更有意識地寫下自己的期望提供了地方。</p>
+<h3>外部上下文不再<wbr>那麼<wbr>隨意</h3>
+<p>MCP 客戶端和服務端讓連線周邊工具鏈變得更容易，不必每次都另起爐灶設計一套整合方案。</p>
+<p>這些都是有意義的進步。</p>
+<h2>但<wbr>治理<wbr>並不在<wbr>平台層<wbr>結束</h2>
+<p>這是我們不斷回到的一點。</p>
+<p>平台可以提供控制面，但它不會自動解決：</p>
+<ul><li>哪個儲存庫的標準是權威的</li><li>哪些可複用資產屬於一起</li><li>複製一個元件時，哪些依賴需要跟著走</li><li>哪些規則在各儲存庫間的差異是有正當理由的，哪些只是意外的漂移</li><li>評審者如何快速理解跨多個儲存庫和 agent 介面發生了什麼變化</li></ul>
+<p>這就是平台治理和儲存庫本地標準必須配合工作的原因。</p>
+<h2>AGENTS.md <wbr>和 <wbr>MCP <wbr>有用，但<wbr>單靠<wbr>它們<wbr>仍不<wbr>完整</h2>
+<p>GitLab 在 Agent Platform 裡明確支援 AGENTS.md 和與 MCP 相關的工作流。我們認為這是正確的方向。</p>
+<p>但這些工具周圍需要一份一致的清單：</p>
+<ul><li>儲存庫指引存放在哪裡？</li><li>哪些 agent 指令可以跨工具移植？</li><li>特定的工作流需要哪些 MCP 連線？</li><li>哪些是每個儲存庫共享的，哪些只限於一個產品？</li></ul>
+<p>沒有這份清單，團隊最終得到的仍然是一個個區域性正確的孤島。</p>
+<h2>我們<wbr>如何<wbr>看待 <wbr>GitLab <wbr>Duo 在<wbr>技術棧<wbr>中的<wbr>位置</h2>
+<p>對多儲存庫團隊，我們這樣看待技術棧：</p>
+<ol><li>GitLab Duo Agent Platform，負責生命週期整合、治理介面和審批上下文</li><li>AGENTS.md、Cursor Rules、Claude Code 的 hooks 和命令這類儲存庫本地的檔案，負責本地行為</li><li>一個跨儲存庫的運作層，能在同一個地方展示可複用的資產、依賴和上線預期</li></ol>
+<p>第三層正是 VibeSmith 所針對的產品問題。</p>
+<p>我們對 GitLab Duo 感興趣，恰恰是因為它讓治理更具體。但最難的部分仍然在更低的一層，那就是在以不同速度演進的各個儲存庫之間，讓可複用的標準保持一致。</p>
+<h2>相關閱讀</h2>
+<ul><li><a href="/zh-hant/blog/what-mcp-changes-for-ai-coding-workflows/">MCP 為 AI 程式設計工作流帶來了什麼改變，又有什麼沒變</a></li><li><a href="/zh-hant/blog/cursor-rules-vs-agents-md/">Cursor Rules 與 AGENTS.md：團隊應該在哪裡、統一什麼</a></li><li><a href="/zh-hant/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/">為什麼多儲存庫 AI 程式設計在第三個儲存庫之後會變得混亂</a></li></ul>
+<h2>官方<wbr>參考資料</h2>
+<ul><li><a href="https://docs.gitlab.com/user/duo_agent_platform/" rel="noreferrer" target="_blank">GitLab Duo Agent Platform</a></li><li><a href="https://docs.gitlab.com/user/duo_agent_platform/agents/" rel="noreferrer" target="_blank">GitLab Duo agents</a></li><li><a href="https://docs.gitlab.com/user/get_started/get_started_agent_platform/" rel="noreferrer" target="_blank">GitLab Duo Agent Platform 入門</a></li><li><a href="https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/" rel="noreferrer" target="_blank">GitLab MCP 概覽</a></li><li><a href="https://docs.gitlab.com/user/project/repository/knowledge_graph/" rel="noreferrer" target="_blank">GitLab Knowledge Graph</a></li></ul>
+            </div>
+
+          <nav class="article-nav" aria-label="Article navigation">
+            <a class="article-nav-card" href="/zh-hant/blog/cursor-background-agents-for-teams/">
+                    <span class="mini-label" data-i18n="blog_article_nav_prev">上一篇文章</span>
+                    <strong>團隊如何用 Cursor Background Agents：速度、安全與交接</strong>
+                  </a>
+            <div class="article-nav-card is-empty" aria-hidden="true"></div>
+          </nav>
+          </section>
+
+          <aside class="article-aside">
+            <div class="article-aside-card">
+              <p class="section-eyebrow" data-i18n="blog_related_reads">相關閱讀</p>
+              <ul class="article-recent-list">
+                
+                      <li>
+                        <a href="/zh-hant/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/">為什麼多儲存庫 AI 程式設計在第三個儲存庫之後會變得混亂</a>
+                        <span>Cursor、Claude Code、MCP 和 GitLab Duo 能很快加速一個儲存庫。真正的系統問題，從標準、依賴和上下文必須在許多儲存庫之間存續時才開始。</span>
+                      </li>
+                      <li>
+                        <a href="/zh-hant/blog/cursor-background-agents-for-teams/">團隊如何用 Cursor Background Agents：速度、安全與交接</a>
+                        <span>Cursor Background Agents 能加快跨儲存庫的工作，但官方文件也把取捨說得很清楚：遠端執行、自動執行命令、網路存取和評審紀律都很重要。</span>
+                      </li>
+                      <li>
+                        <a href="/zh-hant/blog/when-the-ad-editor-said-very-good/">廣告編輯器顯示「非常好」的時候</a>
+                        <span>我們把現有的 Hobocode 影片做成了更完整的一套應用廣告素材。編輯器裡的評級立刻上升了，而投放報告回答的是另一個問題。</span>
+                      </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <a class="site-footer-brand" href="/zh-hant/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
+        <nav class="site-footer-links" aria-label="Aroido">
+          <a href="/zh-hant/projects/" data-i18n="nav_projects">產品</a><a href="/zh-hant/team/" data-i18n="nav_team">團隊</a><a href="/zh-hant/blog/" data-i18n="hv2_nav_blog">部落格</a><a href="/zh-hant/contact/" data-i18n="hv2_nav_contact">聯絡我們</a><a href="/zh-hant/privacy/" data-i18n="hv2_footer_privacy">隱私權政策</a>
+        </nav>
+        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">兩個人在首爾製作</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+      </div>
+    </footer>
+    <script src="../../../script.js"></script>
+  </body>
+</html>

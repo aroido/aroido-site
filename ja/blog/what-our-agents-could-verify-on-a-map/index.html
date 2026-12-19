@@ -3,22 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>What Our AI Agents Could Verify on a Map | Aroido Blog</title>
-    <meta id="metaDescription" name="description" content="A Hobocode map test exposed large-text layout problems and showed us how to tell where an agent’s test evidence ends." />
-    <meta name="robots" content="noindex, follow" />
-    <link rel="canonical" href="https://aroido.com/blog/what-our-agents-could-verify-on-a-map/" />
+    <title>AIエージェントが地図で検証できたこと | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="Hobocodeの地図のテストで、大きな文字サイズでのレイアウトの問題が見つかり、エージェントのテスト結果がどこまでを裏付けるのかを見分ける方法も分かりました。" />
+    <link rel="canonical" href="https://aroido.com/ja/blog/what-our-agents-could-verify-on-a-map/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/blog/what-our-agents-could-verify-on-a-map/" />
+    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/what-our-agents-could-verify-on-a-map/" />
+    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/what-our-agents-could-verify-on-a-map/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/what-our-agents-could-verify-on-a-map/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://aroido.com/zh-hant/blog/what-our-agents-could-verify-on-a-map/" />
     <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/what-our-agents-could-verify-on-a-map/" />
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="ja_JP" />
-    <meta property="og:title" content="What Our AI Agents Could Verify on a Map | Aroido Blog" />
-    <meta property="og:description" content="A Hobocode map test exposed large-text layout problems and showed us how to tell where an agent’s test evidence ends." />
-    <meta property="og:url" content="https://aroido.com/blog/what-our-agents-could-verify-on-a-map/" />
+    <meta property="og:title" content="AIエージェントが地図で検証できたこと | Aroido Blog" />
+    <meta property="og:description" content="Hobocodeの地図のテストで、大きな文字サイズでのレイアウトの問題が見つかり、エージェントのテスト結果がどこまでを裏付けるのかを見分ける方法も分かりました。" />
+    <meta property="og:url" content="https://aroido.com/ja/blog/what-our-agents-could-verify-on-a-map/" />
     <meta property="og:image" content="https://aroido.com/assets/hobocode/og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="What Our AI Agents Could Verify on a Map | Aroido Blog" />
-    <meta name="twitter:description" content="A Hobocode map test exposed large-text layout problems and showed us how to tell where an agent’s test evidence ends." />
+    <meta name="twitter:title" content="AIエージェントが地図で検証できたこと | Aroido Blog" />
+    <meta name="twitter:description" content="Hobocodeの地図のテストで、大きな文字サイズでのレイアウトの問題が見つかり、エージェントのテスト結果がどこまでを裏付けるのかを見分ける方法も分かりました。" />
     <meta name="twitter:image" content="https://aroido.com/assets/hobocode/og.jpg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
@@ -27,10 +30,10 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "What Our AI Agents Could Verify on a Map",
-  "description": "A Hobocode map test exposed large-text layout problems and showed us how to tell where an agent’s test evidence ends.",
+  "headline": "AIエージェントが地図で検証できたこと",
+  "description": "Hobocodeの地図のテストで、大きな文字サイズでのレイアウトの問題が見つかり、エージェントのテスト結果がどこまでを裏付けるのかを見分ける方法も分かりました。",
   "datePublished": "2026-11-30T09:56:56.000Z",
-  "dateModified": "2026-11-30T09:58:42.000Z",
+  "dateModified": "2026-12-19T00:31:29.178Z",
   "inLanguage": "ja-JP",
   "mainEntityOfPage": "https://aroido.com/ja/blog/what-our-agents-could-verify-on-a-map/",
   "url": "https://aroido.com/ja/blog/what-our-agents-could-verify-on-a-map/",
@@ -62,7 +65,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
     />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
@@ -110,7 +113,8 @@
             <a class="lang-btn" href="/blog/what-our-agents-could-verify-on-a-map/" data-lang="en" hreflang="en" lang="en-US">EN</a>
             <a class="lang-btn" href="/ko/blog/what-our-agents-could-verify-on-a-map/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
             <a class="lang-btn" href="/ja/blog/what-our-agents-could-verify-on-a-map/" data-lang="ja" hreflang="ja" lang="ja-JP" aria-current="true" aria-pressed="true">JA</a>
-            <a class="lang-btn" href="/zh-hans/blog/what-our-agents-could-verify-on-a-map/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+            <a class="lang-btn" href="/zh-hans/blog/what-our-agents-could-verify-on-a-map/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简中</a>
+            <a class="lang-btn" href="/zh-hant/blog/what-our-agents-could-verify-on-a-map/" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
           </nav>
           <div class="theme-switch" role="group" aria-label="Theme switch" data-i18n-aria-label="aria_theme_switch">
             <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">自動</button>
@@ -123,12 +127,12 @@
         <section class="article-hero reveal" data-reveal>
           <p class="kicker" data-i18n="blog_post_label">ブログ記事</p>
           <a class="inline-link article-back-link" href="/ja/blog/" data-i18n="blog_back_to_blog">ブログに戻る</a>
-          <h1>What Our AI Agents Could Verify on a Map</h1>
-          <p class="article-excerpt">A Hobocode map test exposed large-text layout problems and showed us how to tell where an agent’s test evidence ends.</p>
+          <h1>AIエージェントが<wbr>地図で<wbr>検証できた<wbr>こと</h1>
+          <p class="article-excerpt">Hobocodeの地図のテストで、大きな文字サイズでのレイアウトの問題が見つかり、エージェントのテスト結果がどこまでを裏付けるのかを見分ける方法も分かりました。</p>
           <div class="article-meta">
             <span>2026年11月30日</span>
-            <span>約5分で読めます</span>
-            <span>972語</span>
+            <span>約6分で読めます</span>
+            <span>2796文字</span>
           </div>
           <ul class="tag-list" aria-label="Post tags"><li>hobocode</li><li>ai-coding</li><li>quality-assurance</li><li>accessibility</li></ul>
         </section>
@@ -136,34 +140,34 @@
         <div class="article-layout">
           <section class="article-body">
             <div class="article-prose">
-<p>During an October 2026 test of <a href="https://aroido.com/hobocode/" rel="noreferrer" target="_blank">Hobocode</a>, our location notes app, we gave two AI agents a map screen to check. One took iOS and the other took Android. We wanted to know what happened with larger text and when someone moved the map between regions served by different map providers. The agents found layout problems we could see in screenshots. They also ran into a less visible problem. Their tools could move the test location, but we couldn&#39;t exercise the map gesture we wanted to verify.</p>
-<h2>Quick takeaways</h2>
-<ul><li>Give an agent the interaction you want tested, including how it should start and what state should survive it.</li><li>Record the environment and input method alongside the result. A change in test location covers a specific path through the app.</li><li>Save screenshots for visual findings. Keep checks that require touch or spoken output open until you can observe them.</li></ul>
-<h2>Give each agent a screen to test</h2>
-<p>We split the work by platform and asked both agents to leave the source alone. That gave us two sets of observations from a single test round. It also meant the screenshots showed what each agent actually encountered before any layout fixes. Each report distinguished between cases that ran and ones the agent couldn&#39;t exercise. We brought the findings together in a single QA issue.</p>
-<p>Larger text gave the agents a concrete task. On iOS, they flagged the summary of the collapsed map panel and saw the confirmation control crowd the picker title with the keyboard open. On Android, the map obscured part of the search guidance at a larger font size. Each observation gave us a screen and a setting to reproduce. A general instruction to review accessibility would have made it easy to spend the whole session listing labels and miss the layout people see while searching.</p>
-<p>The reports also showed the limits of a screenshot. Both agents could inspect accessibility labels and view structure to some extent. We still had an open question about how VoiceOver and TalkBack read the controls in use. For a screen that changes as you move through search results, what gets focus after the change matters as much as whether each button has a label.</p>
-<h2>Specify who moves the map</h2>
-<p>The harder case had two actions that could lead to a similar screenshot. The test tooling could change the reported location, and the app could move the map to that position. A person browsing the map could also drag the viewport to a new region. Both actions can put a new area on screen. The second one requires the app to follow a gesture across a boundary and settle with the right map provider.</p>
-<p>The difference matters in the code. On Android, the provider logic has separate entry points for an anchor change, the start of a camera gesture, and the moment the camera settles. The code can decide which region a settled camera belongs to. A test that changes the location can still tell us something about rendering and location handling. The way it enters the app determines which part of that code it can cover.</p>
-<p>We could change the test coordinates during the review. We couldn&#39;t carry out the intended finger-driven transition with the available input tooling. The open test needed to check the transition in both directions, what happens near the boundary, and whether the camera and panel stay where the user expects when the provider changes. We kept those cases open in the combined report. That gave the next person a specific interaction to run on a device, without asking them to repeat every emulator check.</p>
-<h2>Keep tooling failures in the report</h2>
-<p>Even the simpler inputs took some care. On iOS, one launch mode prevented the simulated location change from taking effect. The agent used a different launch mode for location-dependent checks. On Android, an attempt to enter longer text failed. That left the long-card scrolling check unrun, even though the agent could still report the search guidance problem from the screen it reached.</p>
-<p>Those details were worth preserving because they explain how to resume. A tester picking up the iOS location check can start with the launch mode that accepted the input. A tester picking up the Android scrolling check needs a reliable way to enter enough text and then actually scroll the card. In both cases, we know where the earlier attempt ended. A report that only says it tested maps on two platforms would lose the information that lets the next check start in the right place.</p>
-<h2>Write the handoff as a reproducible action</h2>
-<p>For a similar feature, I&#39;d start with three lines in the test brief. Name the starting state, describe what a person does with their hands or assistive technology, and spell out what they should see or hear afterward. In the map case, that means opening the panel, moving the map by touch, and checking the panel and viewport after the provider changes. Give the person running the check a clear stopping point when their tools can&#39;t perform an input.</p>
-<p>Then ask for a result at the same level of detail. A screenshot can support a finding about an obscured line of text. A gesture test can report which directions were tried and whether the camera and panel held their state. A spoken-accessibility check can record where focus went and what the screen reader announced. These are short observations that someone else can verify or follow up on.</p>
-<p>We could use the agents&#39; findings as soon as the reports came in. The larger-text observations gave us concrete screens to revisit. The unrun cases gave us a smaller, better defined device test. That is the handoff I&#39;d aim for whenever an agent has access to only part of the environment where a feature will run.</p>
+<p>2026年10月に、位置情報メモアプリの<a href="https://aroido.com/hobocode/" rel="noreferrer" target="_blank">Hobocode</a>をテストしたとき、2つのAIエージェントに地図画面の確認を任せました。1つはiOS、もう1つはAndroidの担当です。文字を大きくしたときに何が起こるか、そして地図が別々の地図プロバイダーが担当する地域のあいだを動いたときに何が起こるかを知りたいと考えていました。エージェントは、スクリーンショットで確認できるレイアウトの問題を見つけました。目に見えにくい問題にも突き当たりました。ツールではテスト用の位置を動かせても、検証したかった地図のジェスチャーは実行できなかったのです。</p>
+<h2>ポイント</h2>
+<ul><li>エージェントには、テストしてほしい操作を、開始のしかたと、その後も維持されるべき状態まで含めて渡します。</li><li>結果と一緒に、環境と入力方法を記録します。テスト用の位置を変えるテストがカバーするのは、アプリの中の特定の経路です。</li><li>スクリーンショットは、見た目に関する発見のために残します。タッチや音声出力が必要なチェックは、実際に観測できるまで未完了のままにします。</li></ul>
+<h2>エージェントごとに<wbr>テストする<wbr>画面を<wbr>割り<wbr>当てる</h2>
+<p>作業はプラットフォームごとに分け、どちらのエージェントにも、ソースには手を付けないよう頼みました。これで、1回のテストから2組の観測が得られました。レイアウトの修正が入る前に、各エージェントが実際に出会った状況をスクリーンショットが示してくれたということでもあります。各レポートでは、実行できたケースと、エージェントが実行できなかったケースを区別しました。発見は、1つのQAの課題にまとめました。</p>
+<p>大きな文字サイズは、エージェントに具体的なタスクを与えてくれました。iOSでは、折りたたんだ地図パネルの概要に指摘が入り、キーボードを開いた状態で、確認用のコントロールがピッカーのタイトルを圧迫するのが見つかりました。Androidでは、フォントを大きくすると、地図が検索のガイドの一部を隠していました。どの観測も、再現できる画面と設定を与えてくれました。「アクセシビリティをレビューして」という一般的な指示では、ラベルを並べるだけでセッションが終わってしまい、検索中に人が目にするレイアウトを見逃していたかもしれません。</p>
+<p>レポートは、スクリーンショットの限界も示しました。どちらのエージェントも、アクセシビリティのラベルとビューの構造を、ある程度は確認できました。それでも、VoiceOverとTalkBackが、実際に使われている状態でコントロールをどう読み上げるかについては、疑問が残りました。検索結果をたどるにつれて変わる画面では、各ボタンにラベルがあるかどうかと同じくらい、変化のあとにフォーカスがどこへ移るかが重要です。</p>
+<h2>地図を<wbr>動かすのは<wbr>誰かを<wbr>明確に<wbr>する</h2>
+<p>難しいケースには、似たスクリーンショットにつながる2つの操作がありました。テスト用のツールは、報告される位置を変えられ、アプリは地図をその位置に動かせます。地図を見ている人が、ドラッグして表示範囲を別の地域に動かすこともあります。どちらの操作でも、新しいエリアが画面に出ます。後者では、アプリがジェスチャーを追って境界をまたぎ、正しい地図プロバイダーで落ち着く必要があります。</p>
+<p>この違いは、コードの上でも重要です。Androidでは、プロバイダーのロジックに、アンカーの変更、カメラのジェスチャーの開始、カメラが静止する瞬間という、別々の入り口があります。コードは、静止したカメラがどの地域に属するかを判断できます。位置を変えるテストでも、描画と位置の処理については、分かることがあります。アプリにどう入るかによって、そのコードのどの部分をカバーできるかが決まります。</p>
+<p>レビューのあいだ、テスト用の座標は変えられました。使えた入力ツールでは、意図していた指による切り替えは実行できませんでした。未完了のテストでは、両方向の切り替え、境界の近くで何が起こるか、プロバイダーが変わったときにカメラとパネルがユーザーの期待する位置にとどまるか、を確認する必要がありました。それらのケースは、まとめたレポートで未完了のままにしました。そのおかげで、次の担当者には、実機で実行すべき具体的な操作が示され、エミュレーターでのチェックをすべてやり直す必要はなくなりました。</p>
+<h2>ツールの<wbr>失敗も<wbr>レポートに<wbr>残す</h2>
+<p>もっと単純な入力でも、注意が必要でした。iOSでは、あるひとつの起動モードのせいで、シミュレートした位置の変更が反映されませんでした。エージェントは、位置に依存するチェックには、別の起動モードを使いました。Androidでは、長めのテキストを入力する試みが失敗しました。そのため、長いカードのスクロールのチェックは未実行のままでしたが、エージェントは、たどり着いた画面から、検索ガイドの問題を報告できました。</p>
+<p>これらの詳細を残す価値があったのは、再開のしかたが分かるからです。iOSの位置のチェックを引き継ぐテスターは、入力を受け付けた起動モードから始められます。Androidのスクロールのチェックを引き継ぐテスターには、十分な量のテキストを確実に入力して、実際にカードをスクロールする方法が必要です。どちらの場合も、前の試みがどこで終わったかが分かっています。「2つのプラットフォームで地図をテストした」としか書かれていないレポートでは、次のチェックを正しい場所から始めるための情報が失われてしまいます。</p>
+<h2>引き継ぎは、<wbr>再現できる<wbr>操作と<wbr>して<wbr>書く</h2>
+<p>同じような機能なら、テストの依頼書は3行から始めます。開始の状態に名前を付ける。人が手や支援技術で何をするかを説明する。そのあとに何を見聞きするはずかを書き出す。地図の場合なら、パネルを開き、タッチで地図を動かし、プロバイダーが変わったあとのパネルと表示範囲を確認する、ということです。ツールで入力できないときは、確認する人に、はっきりした止まり場所を与えます。</p>
+<p>そのうえで、同じ細かさの結果を求めます。スクリーンショットは、隠れた1行のテキストについての発見を裏付けられます。ジェスチャーのテストは、どの方向を試したか、カメラとパネルが状態を保ったかを報告できます。音声のアクセシビリティの確認では、フォーカスがどこへ移り、スクリーンリーダーが何を読み上げたかを記録できます。これらは、ほかの人が確認でき、続きを担当できる、短い観測です。</p>
+<p>エージェントの発見は、レポートが届いてすぐに使えました。大きな文字サイズに関する観測からは、見直すべき具体的な画面が分かりました。実行されなかったケースからは、範囲がより小さく、はっきりした実機テストが得られました。エージェントが、機能が動く環境の一部にしかアクセスできないときは、いつもこうした引き継ぎを目指したいと思います。</p>
             </div>
 
           <nav class="article-nav" aria-label="Article navigation">
             <a class="article-nav-card" href="/ja/blog/when-two-stars-need-a-next-step/">
                     <span class="mini-label" data-i18n="blog_article_nav_prev">前の記事</span>
-                    <strong>When a Two-Star Result Needs a Next Step</strong>
+                    <strong>星2つの結果に、次の一歩が必要なとき</strong>
                   </a>
             <a class="article-nav-card" href="/ja/blog/limits-that-keep-a-shared-snow-park-tidy/">
                     <span class="mini-label" data-i18n="blog_article_nav_next">次の記事</span>
-                    <strong>The Small Limits That Keep a Shared 40-Person Snow Park Tidy</strong>
+                    <strong>40人で使う共有の雪のパークを整った状態に保つ、小さな制限</strong>
                   </a>
           </nav>
           </section>
@@ -174,16 +178,16 @@
               <ul class="article-recent-list">
                 
                       <li>
-                        <a href="/ja/blog/permission-button-in-a-help-screen/">The Permission Button in a Help Screen</a>
-                        <span>A Siri permission button inherited the styling and accessibility behavior of a help illustration. We changed the help step and added a simulator check for the action itself.</span>
+                        <a href="/ja/blog/permission-button-in-a-help-screen/">ヘルプ画面の中にある許可ボタン</a>
+                        <span>Siriの許可ボタンが、ヘルプ用イラストのスタイルとアクセシビリティの挙動をそのまま引き継いでいました。ヘルプのステップを変更し、操作そのものを確認するシミュレーターのテストを追加しました。</span>
                       </li>
                       <li>
-                        <a href="/ja/blog/when-the-ad-editor-said-very-good/">When the Ad Editor Said Very Good</a>
-                        <span>We turned existing Hobocode videos into a fuller set of app campaign assets. The editor’s rating rose immediately. The delivery report answered a different question.</span>
+                        <a href="/ja/blog/when-the-ad-editor-said-very-good/">広告エディターが「非常に良い」と言ったとき</a>
+                        <span>既存のHobocodeの動画を、アプリキャンペーン用の、より充実した素材一式にしました。エディターの評価はすぐに上がりました。配信レポートが答えていたのは、別の問いでした。</span>
                       </li>
                       <li>
-                        <a href="/ja/blog/the-tutorial-review-that-needed-a-mouse/">The Tutorial Review That Needed a Mouse</a>
-                        <span>An independent AI review caught a mismatch in our game’s practice instructions. The fix started with tracing which words a player actually sees.</span>
+                        <a href="/ja/blog/the-tutorial-review-that-needed-a-mouse/">マウスが必要だったチュートリアルのレビュー</a>
+                        <span>独立したAIレビューが、ゲームの練習用の説明文の食い違いを見つけました。修正は、プレイヤーが実際に目にする言葉をたどることから始まりました。</span>
                       </li>
               </ul>
             </div>
@@ -191,6 +195,15 @@
         </div>
       </article>
     </main>
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <a class="site-footer-brand" href="/ja/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
+        <nav class="site-footer-links" aria-label="Aroido">
+          <a href="/ja/projects/" data-i18n="nav_projects">製品</a><a href="/ja/team/" data-i18n="nav_team">チーム</a><a href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a><a href="/ja/privacy/" data-i18n="hv2_footer_privacy">プライバシーポリシー</a>
+        </nav>
+        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">ソウルで2人が作っています</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+      </div>
+    </footer>
     <script src="../../../script.js"></script>
   </body>
 </html>

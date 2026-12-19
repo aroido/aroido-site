@@ -262,11 +262,14 @@ function applyHomeSpotVariants(html, localeCode) {
 }
 
 function applyLocalizedMediaSources(html, localeCode) {
-  const mediaKey = getLocale(localeCode).mediaKey;
+  const locale = getLocale(localeCode);
+  const mediaKeys = [locale.mediaKey, locale.mediaFallbackKey].filter(Boolean);
   // data-media-<attr>-<mediaKey> swaps src on images and poster/data-src on home videos.
   return html.replace(/<(?:img|video)\b[^>]*>/g, (tag) =>
     ["src", "poster", "data-src"].reduce((current, attribute) => {
-      const match = current.match(new RegExp("\\sdata-media-" + attribute + "-" + mediaKey + '="([^"]+)"'));
+      const match = mediaKeys
+        .map((mediaKey) => current.match(new RegExp("\\sdata-media-" + attribute + "-" + mediaKey + '="([^"]+)"')))
+        .find(Boolean);
       return match
         ? current.replace(new RegExp("\\s" + attribute + '="[^"]*"'), " " + attribute + '="' + match[1] + '"')
         : current;
@@ -300,7 +303,7 @@ function localizeStaticPage(sourceHtml, messages, localeCode, routePath) {
   html = replaceDataI18nText(html, messages, localeCode);
   html = addPhraseBreaks(html, localeCode);
   // Match the existing Hobocode landing's default storefront, never a campaign CPP.
-  const hobocodeStorefront = { en: "us", ko: "kr", ja: "jp", "zh-Hans": "cn" }[localeCode];
+  const hobocodeStorefront = { en: "us", ko: "kr", ja: "jp", "zh-Hans": "cn", "zh-Hant": "tw" }[localeCode];
   html = html.replace(/(<a\b(?=[^>]*\bdata-hobocode-store)[^>]*\bhref=")[^"]*(")/g,
     `$1https://apps.apple.com/${hobocodeStorefront}/app/apple-store/id6820969894?pt=128325300&ct=aroido_home&mt=8$2`);
   html = replaceAriaLabels(html, messages, localeCode);
@@ -322,11 +325,28 @@ function buildOutputMap() {
 
     for (const locale of PUBLIC_LOCALES.filter((entry) => entry.code !== DEFAULT_LOCALE)) {
       const relativePath = path.join(locale.pathSegment, route.sourcePath);
-      output.set(relativePath, localizeStaticPage(sourceHtml, messages, locale.code, route.routePath));
+      output.set(
+        relativePath,
+        keepLatestPostTitle(
+          localizeStaticPage(sourceHtml, messages, locale.code, route.routePath),
+          path.join(ROOT_DIR, relativePath)
+        )
+      );
     }
   }
 
   return output;
+}
+
+// scripts/build-blog.mjs owns the home "latest post" title and writes the translated title
+// for each locale, so keep whatever it last wrote instead of the English source title.
+function keepLatestPostTitle(html, existingPath) {
+  const pattern = /(<span class="home-news-cover"[^>]*>)[\s\S]*?(<\/span>)/;
+  if (!pattern.test(html) || !fs.existsSync(existingPath)) {
+    return html;
+  }
+  const existing = fs.readFileSync(existingPath, "utf8").match(pattern);
+  return existing ? html.replace(pattern, () => existing[0]) : html;
 }
 
 function listHtmlFiles(directoryPath) {
@@ -362,7 +382,7 @@ function compareOutputs(outputMap) {
   }
 
   const expectedSet = new Set(
-    Array.from(outputMap.keys()).filter((entry) => /^(ko|ja|zh-hans)\//.test(entry))
+    Array.from(outputMap.keys()).filter((entry) => /^(ko|ja|zh-hans|zh-hant)\//.test(entry))
   );
   for (const locale of PUBLIC_LOCALES.filter((entry) => entry.code !== DEFAULT_LOCALE)) {
     const localeRoot = path.join(ROOT_DIR, locale.pathSegment);

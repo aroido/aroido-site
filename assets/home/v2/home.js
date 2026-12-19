@@ -357,7 +357,7 @@
       hd.classList.toggle("is-dark", dark);
       var m = reelMetrics(), inReel = y >= m.top - innerHeight * 0.35 && y <= m.top + m.h - innerHeight * 0.65;
       if (Math.abs(dy) > 4 && !menu.classList.contains("open")) hd.classList.toggle("is-hidden", dy > 0 && y > 400 && !inReel);
-      if (inReel !== inReelPrev) { inReelPrev = inReel; idxNum.hidden = !inReel; if (!inReel) idxLabel.textContent = kicker; else idxLabel.textContent = names[Math.max(cur, 0)]; }
+      if (inReel !== inReelPrev) { inReelPrev = inReel; hd.classList.toggle("in-reel", inReel); idxNum.hidden = !inReel; if (!inReel) idxLabel.textContent = kicker; else idxLabel.textContent = names[Math.max(cur, 0)]; }
       if (mbar) {
         var heroB = $("#top").getBoundingClientRect().bottom, ftT = $(".ft").getBoundingClientRect().top;
         mbar.classList.toggle("show", heroB < 0 && ftT > innerHeight * 0.85 && !(y >= m.top - innerHeight * 0.5 && y <= m.top + m.h - innerHeight * 0.5));

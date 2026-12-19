@@ -8,7 +8,7 @@
   const THEME_MODE_KEY = "aroido:theme-mode";
   const DEFAULT_THEME_MODE = "auto";
   const SUPPORTED_THEME_MODES = ["auto", "light", "dark"];
-  const SUPPORTED_LANGUAGES = ["en", "ko", "ja", "zh-Hans"];
+  const SUPPORTED_LANGUAGES = ["en", "ko", "ja", "zh-Hans", "zh-Hant"];
   const LOCALE_METADATA = {
     en: {
       prefix: "",
@@ -37,6 +37,13 @@
       htmlLang: "zh-Hans",
       ogLocale: "zh_CN",
       mediaKey: "zh-hans",
+    },
+    "zh-Hant": {
+      prefix: "/zh-hant",
+      pathSegment: "zh-hant",
+      htmlLang: "zh-Hant",
+      ogLocale: "zh_TW",
+      mediaKey: "zh-hant",
     },
   };
   const PATH_SEGMENT_TO_LANGUAGE = SUPPORTED_LANGUAGES.reduce((segments, language) => {
@@ -489,6 +496,9 @@
     }
 
     const lower = value.toLowerCase().replace("_", "-");
+    if (/^zh-(hant|tw|hk|mo)/.test(lower)) {
+      return "zh-Hant";
+    }
     if (lower === "zh" || lower.startsWith("zh-hans") || lower.startsWith("zh-cn")) {
       return "zh-Hans";
     }

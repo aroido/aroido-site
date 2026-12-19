@@ -78,6 +78,40 @@ function isBlogRoute(routePath) {
   return routePath.startsWith("/blog/");
 }
 
+// Blog pages are indexable in a locale only when their content is really translated:
+// a post needs content/blog/<locale>/<file>.md, and an archive page needs every listed post translated.
+const translatedSlugCache = new Map();
+function getTranslatedSlugs(locale) {
+  if (!translatedSlugCache.has(locale.code)) {
+    const directory = path.join(ROOT_DIR, "content", "blog", locale.pathSegment);
+    const slugs = new Set(
+      fs.existsSync(directory)
+        ? fs
+            .readdirSync(directory)
+            .filter((name) => name.endsWith(".md"))
+            .map((name) => fs.readFileSync(path.join(directory, name), "utf8").match(/^slug:\s*"?([a-z0-9-]+)"?\s*$/m)?.[1])
+            .filter(Boolean)
+        : []
+    );
+    translatedSlugCache.set(locale.code, slugs);
+  }
+  return translatedSlugCache.get(locale.code);
+}
+
+const indexableBlogPages = new Set();
+function isTranslatedBlogPage(routePath, locale, html) {
+  if (locale.code === DEFAULT_LOCALE) {
+    return true;
+  }
+  const translated = getTranslatedSlugs(locale);
+  const postMatch = routePath.match(/^\/blog\/([a-z0-9-]+)\/$/);
+  if (postMatch && postMatch[1] !== "page") {
+    return translated.has(postMatch[1]);
+  }
+  const listed = [...html.matchAll(/<h2><a href="\/[a-z-]+\/blog\/([a-z0-9-]+)\/">/g)].map((match) => match[1]);
+  return listed.length > 0 && listed.every((slug) => translated.has(slug));
+}
+
 function verifyPage(routePath, locale) {
   const relativePath = relativeIndexPath(routePath, locale.code);
   const absolutePath = path.join(ROOT_DIR, relativePath);
@@ -88,10 +122,14 @@ function verifyPage(routePath, locale) {
 
   const html = fs.readFileSync(absolutePath, "utf8");
   const label = `${relativePath}`;
-  // Blog posts are English-only, so every locale points to the English page.
   const isBlog = isBlogRoute(routePath);
-  const canonicalUrl = localizeUrl(routePath, isBlog ? DEFAULT_LOCALE : locale.code);
-  const expectsNoindex = isBlog && locale.code !== DEFAULT_LOCALE;
+  const isTranslated = !isBlog || isTranslatedBlogPage(routePath, locale, html);
+  if (isBlog && isTranslated) {
+    indexableBlogPages.add(localizeUrl(routePath, locale.code));
+  }
+  // Untranslated blog copies point to the English page.
+  const canonicalUrl = localizeUrl(routePath, isTranslated ? locale.code : DEFAULT_LOCALE);
+  const expectsNoindex = !isTranslated;
 
   assertContains(label, html, `<html lang="${locale.htmlLang}`);
   assertContains(label, html, `<link rel="canonical" href="${canonicalUrl}"`);
@@ -100,11 +138,15 @@ function verifyPage(routePath, locale) {
 
   for (const link of buildHreflangLinks(routePath)) {
     const alternateTag = `<link rel="alternate" hreflang="${link.hreflang}" href="${link.href}" />`;
-    if (!isBlog || link.href === canonicalUrl) {
+    if (!isBlog || link.href === canonicalUrl || link.hreflang === "x-default") {
       assertContains(label, html, alternateTag);
-    } else if (html.includes(alternateTag)) {
-      errors.push(`${label} must not list hreflang ${link.hreflang} for an English-only blog page`);
+    } else if (html.includes(alternateTag) && !isTranslated) {
+      errors.push(`${label} must not list hreflang ${link.hreflang} for an untranslated blog page`);
     }
+  }
+
+  if (isBlog && !isTranslated && !html.includes('<div class="article-prose" lang="en">') && /class="article-prose"/.test(html)) {
+    errors.push(`${label} shows English text without lang="en"`);
   }
 
   if (/\?lang=/.test(html)) {
@@ -146,10 +188,21 @@ function verifySitemap(routePaths) {
     for (const locale of PUBLIC_LOCALES) {
       const expectedUrl = localizeUrl(routePath, locale.code);
       const expectedTag = `<loc>${expectedUrl}</loc>`;
-      if (!isBlogRoute(routePath) || locale.code === DEFAULT_LOCALE) {
+      if (!isBlogRoute(routePath) || indexableBlogPages.has(expectedUrl)) {
         assertContains("sitemap.xml", sitemap, expectedTag);
       } else if (sitemap.includes(expectedTag)) {
         errors.push(`sitemap.xml must not list noindex blog copy ${expectedUrl}`);
+      }
+    }
+  }
+
+  // Each indexable translated blog page must list itself and only indexable pages as alternates.
+  for (const url of indexableBlogPages) {
+    const relativePath = url.replace(SITE_URL + "/", "").replace(/\/?$/, "/") + "index.html";
+    const html = fs.readFileSync(path.join(ROOT_DIR, relativePath.replace(/^\//, "")), "utf8");
+    for (const match of html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)" \/>/g)) {
+      if (match[1] !== "x-default" && !indexableBlogPages.has(match[2])) {
+        errors.push(`${relativePath} lists hreflang ${match[1]} for an untranslated page ${match[2]}`);
       }
     }
   }

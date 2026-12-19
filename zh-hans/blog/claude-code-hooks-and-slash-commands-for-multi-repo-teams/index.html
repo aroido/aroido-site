@@ -3,22 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Claude Code Hooks and Slash Commands for Multi-Repo Teams | Aroido Blog</title>
-    <meta id="metaDescription" name="description" content="Claude Code is increasingly powerful, but multi-repo teams get the most leverage from shared hooks, project commands, and durable review gates rather than one-off prompts." />
-    <meta name="robots" content="noindex, follow" />
-    <link rel="canonical" href="https://aroido.com/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" />
+    <title>面向多仓库团队的 Claude Code Hooks 与斜杠命令 | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="Claude Code 越来越强大，但多仓库团队从共享的 hooks、项目命令和持久的评审关卡中得到的助力，比一次性的提示词更大。" />
+    <link rel="canonical" href="https://aroido.com/zh-hans/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" />
+    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" />
+    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://aroido.com/zh-hant/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" />
     <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" />
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="zh_CN" />
-    <meta property="og:title" content="Claude Code Hooks and Slash Commands for Multi-Repo Teams | Aroido Blog" />
-    <meta property="og:description" content="Claude Code is increasingly powerful, but multi-repo teams get the most leverage from shared hooks, project commands, and durable review gates rather than one-off prompts." />
-    <meta property="og:url" content="https://aroido.com/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" />
+    <meta property="og:title" content="面向多仓库团队的 Claude Code Hooks 与斜杠命令 | Aroido Blog" />
+    <meta property="og:description" content="Claude Code 越来越强大，但多仓库团队从共享的 hooks、项目命令和持久的评审关卡中得到的助力，比一次性的提示词更大。" />
+    <meta property="og:url" content="https://aroido.com/zh-hans/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" />
     <meta property="og:image" content="https://aroido.com/assets/vibesmith-community/02-components-en-light.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Claude Code Hooks and Slash Commands for Multi-Repo Teams | Aroido Blog" />
-    <meta name="twitter:description" content="Claude Code is increasingly powerful, but multi-repo teams get the most leverage from shared hooks, project commands, and durable review gates rather than one-off prompts." />
+    <meta name="twitter:title" content="面向多仓库团队的 Claude Code Hooks 与斜杠命令 | Aroido Blog" />
+    <meta name="twitter:description" content="Claude Code 越来越强大，但多仓库团队从共享的 hooks、项目命令和持久的评审关卡中得到的助力，比一次性的提示词更大。" />
     <meta name="twitter:image" content="https://aroido.com/assets/vibesmith-community/02-components-en-light.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
@@ -27,10 +30,10 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Claude Code Hooks and Slash Commands for Multi-Repo Teams",
-  "description": "Claude Code is increasingly powerful, but multi-repo teams get the most leverage from shared hooks, project commands, and durable review gates rather than one-off prompts.",
+  "headline": "面向多仓库团队的 Claude Code Hooks 与斜杠命令",
+  "description": "Claude Code 越来越强大，但多仓库团队从共享的 hooks、项目命令和持久的评审关卡中得到的助力，比一次性的提示词更大。",
   "datePublished": "2026-03-09T00:15:00.000Z",
-  "dateModified": "2026-03-11T10:41:08.000Z",
+  "dateModified": "2026-12-19T00:28:22.780Z",
   "inLanguage": "zh-Hans",
   "mainEntityOfPage": "https://aroido.com/zh-hans/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/",
   "url": "https://aroido.com/zh-hans/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/",
@@ -61,7 +64,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
     />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
@@ -109,7 +112,8 @@
             <a class="lang-btn" href="/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" data-lang="en" hreflang="en" lang="en-US">EN</a>
             <a class="lang-btn" href="/ko/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
             <a class="lang-btn" href="/ja/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" data-lang="ja" hreflang="ja" lang="ja-JP">JA</a>
-            <a class="lang-btn" href="/zh-hans/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans" aria-current="true" aria-pressed="true">中文</a>
+            <a class="lang-btn" href="/zh-hans/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans" aria-current="true" aria-pressed="true">简中</a>
+            <a class="lang-btn" href="/zh-hant/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
           </nav>
           <div class="theme-switch" role="group" aria-label="Theme switch" data-i18n-aria-label="aria_theme_switch">
             <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">自动</button>
@@ -122,12 +126,12 @@
         <section class="article-hero reveal" data-reveal>
           <p class="kicker" data-i18n="blog_post_label">博客文章</p>
           <a class="inline-link article-back-link" href="/zh-hans/blog/" data-i18n="blog_back_to_blog">返回博客</a>
-          <h1>Claude Code Hooks and Slash Commands for Multi-Repo Teams</h1>
-          <p class="article-excerpt">Claude Code is increasingly powerful, but multi-repo teams get the most leverage from shared hooks, project commands, and durable review gates rather than one-off prompts.</p>
+          <h1>面向多<wbr>仓库团队<wbr>的 <wbr>Claude <wbr>Code <wbr>Hooks <wbr>与斜杠命令</h1>
+          <p class="article-excerpt">Claude Code 越来越强大，但多仓库团队从共享的 hooks、项目命令和持久的评审关卡中得到的助力，比一次性的提示词更大。</p>
           <div class="article-meta">
             <span>2026年3月9日</span>
             <span>阅读约需 4 分钟</span>
-            <span>705 词</span>
+            <span>1727 字</span>
           </div>
           <ul class="tag-list" aria-label="Post tags"><li>claude-code</li><li>hooks</li><li>commands</li></ul>
         </section>
@@ -135,54 +139,54 @@
         <div class="article-layout">
           <section class="article-body">
             <div class="article-prose">
-<p>Claude Code has moved well beyond &quot;ask a model for code in the terminal.&quot; Anthropic&#39;s current docs position it as an agentic coding tool that can edit files, run commands, work with the web, and pull in external context through MCP.</p>
-<p>That is useful, but it also creates a new team problem. Once Claude Code can act, the quality of your shared operating rules matters more than the quality of your ad hoc prompt.</p>
-<p>For multi-repo teams, the highest-leverage parts of Claude Code are not the flashy one-off sessions. They are the parts you can version, reuse, and enforce: hooks, slash commands, and project memory.</p>
-<h2>Quick takeaways</h2>
-<ul><li>Claude Code gets more valuable as teams standardize hooks, commands, and project memory.</li><li>Repo-local automation without cross-repo discipline quickly turns into command drift.</li><li>The best Claude Code workflows are reusable, inspectable, and enforceable.</li></ul>
-<p><img src="/assets/vibesmith-community/01-search-demo.gif" alt="Animated VibeSmith search workflow showing reusable navigation and context" title="VibeSmith search flow" loading="lazy" decoding="async" /></p>
-<p><em>The more agentic your workflow becomes, the more expensive undocumented exceptions become.</em></p>
-<h2>What Claude Code gives teams right now</h2>
-<p>Anthropic&#39;s docs describe Claude Code as a terminal-native tool that can:</p>
-<ul><li>build features from plain-English descriptions</li><li>debug issues in context</li><li>navigate a codebase</li><li>automate tasks such as linting, merge conflict resolution, and release notes</li><li>use MCP to reach external tools and data sources</li></ul>
-<p>That baseline already matters. But the real operational gains start when the tool stops being treated as a personal assistant and starts being treated as shared infrastructure.</p>
-<h2>Hooks are where enforcement begins</h2>
-<p>Claude Code hooks are one of the clearest examples of this. The official hooks documentation shows project-level configuration in <code>.claude/settings.json</code>, matcher-based execution, and the ability to block actions through hook exit codes.</p>
-<p>That means hooks can become your first real enforcement layer for:</p>
-<ul><li>style checks after write or edit actions</li><li>secret scanning before risky operations</li><li>prompt validation before a large run starts</li><li>repo-specific constraints that should not rely on memory</li></ul>
-<p>The key point is not that hooks exist. It is that hooks let a repo turn policy into executable behavior.</p>
-<p>That is a very different category from &quot;remember to ask the model nicely.&quot;</p>
-<h2>Slash commands are not just shortcuts</h2>
-<p>Anthropic&#39;s slash command docs are also more important than they look. Custom slash commands are Markdown files stored in project or user scope, and they can include frontmatter, arguments, file references, and model preferences.</p>
-<p>For a team, that means you can package repeatable tasks such as:</p>
-<ul><li>security review prompts</li><li>release-note generation flows</li><li>migration checklists</li><li>repo bootstrap routines</li><li>review templates for specific subsystems</li></ul>
-<p>This matters because repetition is where real delivery cost hides. If every repo asks for the same investigation in a slightly different way, you do not have an AI advantage. You have prompt drift.</p>
-<h2>Project memory is only useful if it stays consistent</h2>
-<p>Claude Code also leans on project memory through <code>CLAUDE.md</code>. That is useful, but it introduces a familiar multi-repo problem: one repo has the updated project memory, another still has the old one, and no one is sure which workflow is current.</p>
-<p>The same thing happens with hooks and slash commands if teams do not manage them deliberately.</p>
-<p>Typical failure patterns:</p>
-<ul><li>a useful hook exists in only one repo</li><li>custom commands get copied without the underlying assumption that made them safe</li><li><code>CLAUDE.md</code> explains the happy path but not the blocking constraints</li><li>one repo adopts MCP-connected workflows that the others cannot reproduce</li></ul>
-<p>At that point the team is not lacking agent power. It is lacking systems discipline.</p>
-<h2>How we think about Claude Code in practice</h2>
-<p>For multi-repo teams, our preferred structure is:</p>
-<ol><li>shared repo-level context for build, review, and release expectations</li><li>project hooks for enforceable boundaries</li><li>custom slash commands for repeatable workflows</li><li>explicit inventory of which commands, dependencies, and instructions travel together across repos</li></ol>
-<p>Claude Code gives teams more leverage, but it also magnifies inconsistency. The stronger the agent, the more costly the undocumented exception becomes.</p>
-<p>That is why we keep coming back to the same question: what is standardized, where is it stored, and how can the team inspect it across repositories?</p>
-<p>This is the layer where <a href="/zh-hans/projects/vibesmith/">VibeSmith</a> becomes relevant. We are less interested in isolated prompting wins than in keeping reusable standards coherent across many repos.</p>
-<h2>Related reads</h2>
-<ul><li><a href="/zh-hans/blog/cursor-rules-vs-agents-md/">Cursor Rules vs AGENTS.md: What Teams Should Standardize, and Where</a></li><li><a href="/zh-hans/blog/what-mcp-changes-for-ai-coding-workflows/">What MCP Changes for AI Coding Workflows, and What It Does Not</a></li><li><a href="/zh-hans/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/">Why Multi-Repo AI Coding Gets Messy After the Third Repository</a></li></ul>
-<h2>Official references</h2>
-<ul><li><a href="https://docs.anthropic.com/en/docs/claude-code/overview" rel="noreferrer" target="_blank">Claude Code overview</a></li><li><a href="https://docs.anthropic.com/en/docs/claude-code/hooks" rel="noreferrer" target="_blank">Claude Code hooks</a></li><li><a href="https://docs.anthropic.com/en/docs/claude-code/slash-commands" rel="noreferrer" target="_blank">Claude Code slash commands</a></li><li><a href="https://docs.anthropic.com/en/release-notes/claude-code" rel="noreferrer" target="_blank">Claude Code release notes</a></li></ul>
+<p>Claude Code 早已不只是“在终端里向模型要代码”。Anthropic 目前的文档把它定位为一款 agentic 编程工具，能编辑文件、运行命令、访问网络，并通过 MCP 引入外部上下文。</p>
+<p>这很有用，但也给团队带来了新问题。一旦 Claude Code 能够动手，你们共享的运作规则的质量，就比临时提示词的质量更重要。</p>
+<p>对多仓库团队而言，Claude Code 中杠杆最高的部分不是那些炫目的一次性会话，而是可以纳入版本管理、复用并强制执行的部分，即 hooks、斜杠命令和项目记忆。</p>
+<h2>要点</h2>
+<ul><li>团队统一 hooks、命令和项目记忆之后，Claude Code 的价值会更大。</li><li>没有跨仓库约束的仓库本地自动化，很快会变成命令漂移。</li><li>最好的 Claude Code 工作流可复用、可检查，也可强制执行。</li></ul>
+<p><img src="/assets/vibesmith-community/01-search-demo.gif" alt="VibeSmith 搜索工作流的动画，展示可复用的导航和上下文" title="VibeSmith 搜索流程" loading="lazy" decoding="async" /></p>
+<p><em>工作流越是 agentic，没有记录在案的例外就越昂贵。</em></p>
+<h2>Claude <wbr>Code <wbr>目前能<wbr>为团队<wbr>提供<wbr>什么</h2>
+<p>Anthropic 的文档把 Claude Code 描述为一款原生运行在终端里的工具，它可以：</p>
+<ul><li>根据白话描述构建功能</li><li>结合上下文调试问题</li><li>浏览代码库</li><li>自动完成 lint、解决合并冲突、生成发布说明之类的任务</li><li>通过 MCP 接入外部工具和数据源</li></ul>
+<p>仅这个基础就已经很重要。但真正的运维收益，是从不再把这个工具当作个人助手、而是当作共享基础设施的时候开始的。</p>
+<h2>hooks 是<wbr>强制约束的<wbr>起点</h2>
+<p>Claude Code 的 hooks 是这方面最清楚的例子之一。官方的 hooks 文档展示了放在 <code>.claude/settings.json</code> 里的项目级配置、基于匹配器的执行，以及通过 hook 的退出码阻止操作的能力。</p>
+<p>这意味着 hooks 可以成为你的第一道真正的强制层，用于：</p>
+<ul><li>在写入或编辑操作之后做风格检查</li><li>在高风险操作之前做密钥扫描</li><li>在大规模运行开始之前校验提示词</li><li>不应该依赖记忆的、特定于仓库的约束</li></ul>
+<p>重点不在于 hooks 存在，而在于 hooks 让仓库能把策略变成可执行的行为。</p>
+<p>这和“记得客客气气地请求模型”完全是两个类别。</p>
+<h2>斜杠命令<wbr>不只是<wbr>快捷方式</h2>
+<p>Anthropic 的斜杠命令文档也比看上去更重要。自定义斜杠命令是存放在项目或用户范围内的 Markdown 文件，可以包含 frontmatter、参数、文件引用和模型偏好。</p>
+<p>对团队来说，这意味着你可以把这些可重复的任务打包起来：</p>
+<ul><li>安全评审提示词</li><li>发布说明生成流程</li><li>迁移检查清单</li><li>仓库初始化流程</li><li>针对特定子系统的评审模板</li></ul>
+<p>这一点很重要，因为真正的交付成本就藏在重复里。如果每个仓库都用略有不同的方式提出同样的调查，你拥有的不是 AI 优势，而是提示词漂移。</p>
+<h2>项目记忆<wbr>只有<wbr>保持<wbr>一致<wbr>才有用</h2>
+<p>Claude Code 还依赖通过 <code>CLAUDE.md</code> 实现的项目记忆。这很有用，但会带来一个多仓库团队熟悉的问题，一个仓库里的项目记忆是更新过的，另一个仓库还是旧的，没人确定哪个工作流才是当前的。</p>
+<p>如果团队不有意识地管理，hooks 和斜杠命令也会出现同样的情况。</p>
+<p>典型的失败模式：</p>
+<ul><li>一个有用的 hook 只存在于一个仓库里</li><li>自定义命令被复制了，却没带上让它们安全的底层前提</li><li><code>CLAUDE.md</code> 讲了顺利的路径，却没讲会拦住人的约束</li><li>一个仓库采用了接入 MCP 的工作流，其他仓库无法复现</li></ul>
+<p>到这个地步，团队缺的不是 agent 的能力，而是系统层面的纪律。</p>
+<h2>我们在<wbr>实践中<wbr>如何<wbr>看待 <wbr>Claude <wbr>Code</h2>
+<p>对多仓库团队，我们偏好的结构是：</p>
+<ol><li>仓库级的共享上下文，说明构建、评审和发布的预期</li><li>用项目 hooks 设定可强制执行的边界</li><li>用自定义斜杠命令承载可重复的工作流</li><li>明确列出哪些命令、依赖和指令需要一起在各仓库间流转</li></ol>
+<p>Claude Code 给团队带来更多杠杆，也会放大不一致。agent 越强，没有记录在案的例外代价越高。</p>
+<p>这就是我们不断回到同一个问题的原因：什么被标准化了，存放在哪里，团队又如何跨仓库检查它？</p>
+<p><a href="/zh-hans/projects/vibesmith/">VibeSmith</a> 就是在这一层变得有意义的。比起零散的提示词小胜利，我们更关心让可复用的标准在众多仓库间保持一致。</p>
+<h2>相关阅读</h2>
+<ul><li><a href="/zh-hans/blog/cursor-rules-vs-agents-md/">Cursor Rules 与 AGENTS.md：团队应该在哪里、统一什么</a></li><li><a href="/zh-hans/blog/what-mcp-changes-for-ai-coding-workflows/">MCP 为 AI 编程工作流带来了什么改变，又有什么没变</a></li><li><a href="/zh-hans/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/">为什么多仓库 AI 编程在第三个仓库之后会变得混乱</a></li></ul>
+<h2>官方<wbr>参考资料</h2>
+<ul><li><a href="https://docs.anthropic.com/en/docs/claude-code/overview" rel="noreferrer" target="_blank">Claude Code 概览</a></li><li><a href="https://docs.anthropic.com/en/docs/claude-code/hooks" rel="noreferrer" target="_blank">Claude Code hooks</a></li><li><a href="https://docs.anthropic.com/en/docs/claude-code/slash-commands" rel="noreferrer" target="_blank">Claude Code 斜杠命令</a></li><li><a href="https://docs.anthropic.com/en/release-notes/claude-code" rel="noreferrer" target="_blank">Claude Code 发布说明</a></li></ul>
             </div>
 
           <nav class="article-nav" aria-label="Article navigation">
             <a class="article-nav-card" href="/zh-hans/blog/cursor-rules-vs-agents-md/">
                     <span class="mini-label" data-i18n="blog_article_nav_prev">上一篇文章</span>
-                    <strong>Cursor Rules vs AGENTS.md: What Teams Should Standardize, and Where</strong>
+                    <strong>Cursor Rules 与 AGENTS.md：团队应该在哪里、统一什么</strong>
                   </a>
             <a class="article-nav-card" href="/zh-hans/blog/what-mcp-changes-for-ai-coding-workflows/">
                     <span class="mini-label" data-i18n="blog_article_nav_next">下一篇文章</span>
-                    <strong>What MCP Changes for AI Coding Workflows, and What It Does Not</strong>
+                    <strong>MCP 为 AI 编程工作流带来了什么改变，又有什么没变</strong>
                   </a>
           </nav>
           </section>
@@ -193,16 +197,16 @@
               <ul class="article-recent-list">
                 
                       <li>
-                        <a href="/zh-hans/blog/when-the-ad-editor-said-very-good/">When the Ad Editor Said Very Good</a>
-                        <span>We turned existing Hobocode videos into a fuller set of app campaign assets. The editor’s rating rose immediately. The delivery report answered a different question.</span>
+                        <a href="/zh-hans/blog/when-the-ad-editor-said-very-good/">广告编辑器显示“非常好”的时候</a>
+                        <span>我们把现有的 Hobocode 视频做成了更完整的一套应用广告素材。编辑器里的评级立刻上升了，而投放报告回答的是另一个问题。</span>
                       </li>
                       <li>
-                        <a href="/zh-hans/blog/giving-the-game-hud-a-background/">Giving the Game HUD a Background</a>
-                        <span>A dark backing made the controls easier to read in Kkochi Pocha. A clipped label taught us to give the background its own room.</span>
+                        <a href="/zh-hans/blog/giving-the-game-hud-a-background/">给游戏 HUD 加一层背景</a>
+                        <span>加上深色底板后，韩摊串串里的控件更容易看清了。一条被截断的提示又让我们明白，背景需要有自己的空间。</span>
                       </li>
                       <li>
-                        <a href="/zh-hans/blog/rehearsing-a-booth-before-it-opened/">Rehearsing a Booth That Wasn’t Open Yet</a>
-                        <span>An approved booth would first appear in the middle of the night. We used the game’s own schedule to rehearse the visit locally and gave the coding agent a concrete scene to verify.</span>
+                        <a href="/zh-hans/blog/rehearsing-a-booth-before-it-opened/">为尚未开张的摊位彩排</a>
+                        <span>一个已批准的摊位要到半夜才会第一次出现。我们用游戏自己的排期在本地彩排了这次参观，给编程 agent 一个可以核对的具体场景。</span>
                       </li>
               </ul>
             </div>
@@ -210,6 +214,15 @@
         </div>
       </article>
     </main>
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <a class="site-footer-brand" href="/zh-hans/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
+        <nav class="site-footer-links" aria-label="Aroido">
+          <a href="/zh-hans/projects/" data-i18n="nav_projects">产品</a><a href="/zh-hans/team/" data-i18n="nav_team">团队</a><a href="/zh-hans/blog/" data-i18n="hv2_nav_blog">博客</a><a href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a><a href="/zh-hans/privacy/" data-i18n="hv2_footer_privacy">隐私政策</a>
+        </nav>
+        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">两个人在首尔制作</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+      </div>
+    </footer>
     <script src="../../../script.js"></script>
   </body>
 </html>
