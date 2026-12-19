@@ -363,7 +363,7 @@
    "ko": "소식은 스레드에서",
    "ja": "お知らせはThreadsで",
    "zh-Hans": "消息在 Threads 发布",
-   "zh-Hant": "訊息在 Threads 發布"
+   "zh-Hant": "最新消息在 Threads 發布"
   },
   "ga_mode_2_b": {
    "en": "New spaces and updates are posted on Threads at @aroido_bigcat.",
@@ -391,7 +391,7 @@
    "ko": "소식",
    "ja": "お知らせ",
    "zh-Hans": "消息",
-   "zh-Hant": "訊息"
+   "zh-Hant": "最新消息"
   },
   "ga_faq_0_q": {
    "en": "What is Trend Atlas?",

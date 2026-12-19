@@ -29,8 +29,7 @@
   },
   "facts": [
    "g3_fact_device",
-   "app_soon",
-   "g3_fact_sub"
+   "app_soon"
   ],
   "media": {
    "kind": "art",
@@ -90,12 +89,6 @@
     "app_l_status",
     {
      "key": "g3_info_status"
-    }
-   ],
-   [
-    "g3_info_sub_l",
-    {
-     "key": "g3_fact_sub"
     }
    ],
    [
@@ -166,7 +159,7 @@
    "ko": "자세히 보기",
    "ja": "詳しく見る",
    "zh-Hans": "了解详情",
-   "zh-Hant": "瞭解詳情"
+   "zh-Hant": "了解詳情"
   },
   "hv2_apps_gallery3_badge": {
    "en": "Soon",
