@@ -113,6 +113,7 @@ if [[ "$MODE" == "full" ]]; then
   add_check "static:smoke-content" "grep -q '<!doctype html' index.html || grep -qi '<html' index.html"
   if [[ -f scripts/verify-localized-output.mjs ]]; then
     add_check "static:localized-output" "node scripts/verify-localized-output.mjs"
+    add_check "static:home-cards" "node scripts/verify-home-cards.mjs"
   fi
 fi
 
