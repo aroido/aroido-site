@@ -3685,7 +3685,9 @@ html:lang(zh-Hant) .hero h1,
 html:lang(zh-Hans) .page-hero h1,
 html:lang(zh-Hant) .page-hero h1 {
   word-break: keep-all;
-  overflow-wrap: break-word;
+  /* anywhere (unlike break-word) also shrinks min-content, so a phrase wider than the
+     screen breaks inside instead of widening grid parents past the viewport. */
+  overflow-wrap: anywhere;
 }
 
 html:not(:lang(en)) :where(.status-pill, .header-context, .hype-item) {
@@ -4156,6 +4158,21 @@ html[data-theme="dark"] .team-person-card-accent,
 html[data-theme="dark"] .home-side-card-accent {
   background: #cdff26;
   color: #191a17;
+  border-color: #191a17;
+}
+
+/* Text on lime cards stays dark in both themes; a lime button inside a lime card becomes dark. */
+:is(.route-card.highlight, .story-card.highlight, .focus-card.highlight, .proof-section .metric-card, .team-person-card-accent, .home-side-card-accent) :is(p:not(.download-path), h2, h3, h4, li:not(.proof-chip), .mini-label) {
+  color: #191a17;
+}
+
+:is(.route-card.highlight, .story-card.highlight, .focus-card.highlight, .proof-section .metric-card, .team-person-card-accent, .home-side-card-accent) :is(p:not(.download-path), li:not(.proof-chip)) {
+  color: rgba(25, 26, 23, 0.78);
+}
+
+:is(.route-card.highlight, .story-card.highlight, .focus-card.highlight) .btn-primary {
+  background: #191a17;
+  color: #cdff26;
   border-color: #191a17;
 }
 

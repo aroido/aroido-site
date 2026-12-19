@@ -114,6 +114,7 @@ if [[ "$MODE" == "full" ]]; then
   if [[ -f scripts/verify-localized-output.mjs ]]; then
     add_check "static:localized-output" "node scripts/verify-localized-output.mjs"
     add_check "static:home-cards" "node scripts/verify-home-cards.mjs"
+    add_check "static:internal-links" "node scripts/verify-internal-links.mjs"
   fi
 fi
 

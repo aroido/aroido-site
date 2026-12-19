@@ -425,14 +425,14 @@
    "ko": "토끼에게 당근 주기",
    "ja": "うさぎにニンジン",
    "zh-Hans": "给兔子喂胡萝卜",
-   "zh-Hant": "給兔子喂胡蘿蔔"
+   "zh-Hant": "餵兔子吃紅蘿蔔"
   },
   "sv_mode_4_b": {
    "en": "Rabbits hop around the village. Hand one a carrot.",
    "ko": "마을을 뛰어다니는 토끼에게 당근을 줘요.",
    "ja": "村を跳ね回るうさぎに、ニンジンをあげましょう。",
    "zh-Hans": "小镇里有蹦来蹦去的兔子，喂它一根胡萝卜吧。",
-   "zh-Hant": "小鎮裡有蹦來蹦去的兔子，餵它一根胡蘿蔔吧。"
+   "zh-Hant": "小鎮裡有蹦來蹦去的兔子，餵牠一根紅蘿蔔吧。"
   },
   "sv_mode_5_t": {
    "en": "Reactions and photos",
@@ -502,7 +502,7 @@
    "ko": "모르는 사람이 말을 걸 수 있나요?",
    "ja": "知らない人から話しかけられますか？",
    "zh-Hans": "陌生人能给我发消息吗？",
-   "zh-Hant": "陌生人能給我發訊息嗎？"
+   "zh-Hant": "陌生人能傳訊息給我嗎？"
   },
   "sv_faq_2_a": {
    "en": "No. There's no free chat. People can only send one of five reactions.",

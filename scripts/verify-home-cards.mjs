@@ -26,6 +26,21 @@ for (const locale of PUBLIC_LOCALES) {
   }
 }
 
+// Each all-apps menu entry must open the detail page of the app it names.
+const pages = fs.readdirSync(path.join(ROOT_DIR, "scripts/app-pages")).filter((f) => f.endsWith(".json"))
+  .map((f) => JSON.parse(fs.readFileSync(path.join(ROOT_DIR, "scripts/app-pages", f), "utf8")));
+const slugByName = new Map(pages.map((p) => [p.nameKey, p.slug]));
+for (const locale of PUBLIC_LOCALES) {
+  const rel = localizePath("/", locale.code).replace(/^\/|\/$/g, "");
+  const file = path.join(ROOT_DIR, rel, "index.html");
+  const html = fs.readFileSync(file, "utf8");
+  for (const [, href, nameKey] of html.matchAll(/<a class="mapp"[^>]*href="([^"]+)"[^>]*>[\s\S]*?data-i18n="(hv2_apps_[a-z0-9]+_name)"/g)) {
+    const slug = slugByName.get(nameKey);
+    if (!slug || !href.endsWith("/projects/" + slug + "/")) errors.push(path.relative(ROOT_DIR, file) + ": menu entry " + nameKey + " links to " + href);
+  }
+}
+
+
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);

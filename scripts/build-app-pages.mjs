@@ -172,7 +172,7 @@ function build(page, msg, home) {
 
   const endBtn = play.url
     ? '<a class="btn rv" href="' + play.url + '"' + playAttrs("app_page_" + page.app + "_end") + ">" + t(play.labelKey) + ' <span class="arr">' + ARROW + "</span></a>"
-    : (h.secondary ? '<a class="btn rv" href="' + h.secondary.href + '">' + t(h.secondary.labelKey) + ' <span class="arr">' + ARROW + "</span></a>" : "");
+    : (h.secondary && !h.secondary.href.startsWith("#") ? '<a class="btn rv" href="' + h.secondary.href + '">' + t(h.secondary.labelKey) + ' <span class="arr">' + ARROW + "</span></a>" : "");
   const end = '<section class="ap-end" aria-labelledby="endTitle"><div class="wrap">' + t(page.end.titleKey, "h2", ' class="phr rv" id="endTitle"') + t(page.end.subKey, "p", ' class="rv"') + endBtn + "</div></section>";
 
   const others = entries.filter((m) => m !== own).map((m) => '<a href="' + m[1] + '">' + m[2] + "<span>" + m[3] + "</span></a>").join("");
