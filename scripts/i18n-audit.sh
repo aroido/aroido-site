@@ -22,7 +22,7 @@ const rootDir = process.env.ROOT_DIR;
 const messagesFile = process.env.MESSAGES_FILE;
 const messages = JSON.parse(fs.readFileSync(messagesFile, "utf8"));
 const errors = [];
-const expectedLocaleCodes = ["en", "ko", "ja", "zh-Hans"];
+const expectedLocaleCodes = ["en", "ko", "ja", "zh-Hans", "zh-Hant"];
 const requiredLocaleFields = [
   "code",
   "label",

@@ -6,6 +6,7 @@
 html[lang^=ja]{--font:var(--lat),"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",var(--ko);--disp:var(--font)}
 html[lang=zh-Hant]{--font:var(--lat),"PingFang TC","Noto Sans TC","Microsoft JhengHei",var(--ko);--disp:var(--font)}
 html[lang=zh-Hans]{--font:var(--lat),"PingFang SC","Noto Sans SC","Microsoft YaHei",var(--ko);--disp:var(--font)}
+html[lang=zh-Hant]{--font:var(--lat),"PingFang TC","Noto Sans TC","Microsoft JhengHei",var(--ko);--disp:var(--font)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
@@ -56,7 +57,9 @@ button{font:inherit;color:inherit}
 .langpop a:hover{background:var(--hover)}
 .langpop a[aria-current=true]::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px var(--text)}
 @media (max-width:899px){.idx-icons,.hd .hide-m,#langBtn .code{display:none}#langBtn{padding:0;width:44px}.hbtn.solid{padding:0 14px}.hd{gap:8px;padding:0 12px;height:64px}.idx-pill{padding:0 14px;gap:8px}.langpop{top:58px;right:12px}}
-@media (max-width:420px){.brand b{display:none}}
+/* Phones and tablets: the app counter only appears while the app shelf is on screen; the brand name fills the spot elsewhere. */
+@media (max-width:899px){.hd:not(.in-reel) .idx{visibility:hidden}}
+@media (max-width:420px){.hd.in-reel .brand b{display:none}}
 
 /* ---------- menu (all apps) ---------- */
 .menu{position:fixed;inset:0;z-index:70;background:var(--dk);color:var(--dkText);overflow:auto;clip-path:circle(0 at calc(100% - 44px) 36px);visibility:hidden;transition:clip-path .7s var(--expo),visibility 0s .7s}

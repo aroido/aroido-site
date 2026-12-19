@@ -1,4 +1,4 @@
-// Four-locale copy for /hobocode/. Korean is the review language; English is canonical.
+// Five-locale copy for /hobocode/. zh-hant was converted from zh-hans with OpenCC (Taiwan phrases) and reviewed. Korean is the review language; English is canonical.
 const base = {
  "ko": {
   "lang": "ko",
@@ -67,6 +67,23 @@ const base = {
   "endBody": "iPhone 版 Hobocode 现已在 App Store 上架。",
   "privacy": "隐私政策",
   "support": "支持"
+ },
+ "zh-hant": {
+  "lang": "zh-Hant",
+  "prefix": "/zh-hant",
+  "title": "Hobocode | iPhone 地點筆記 App",
+  "description": "為想記住的地點儲存筆記、照片和專屬標記。Hobocode 是一款 iPhone 地點筆記 App，現已在 App Store 上架。",
+  "skip": "跳到內文",
+  "about": "使用方式",
+  "soon": "在 App Store 下載",
+  "eyebrow": "把繞過的彎路，變成自己的小竅門。",
+  "hero": "好不容易弄明白，<br><em>下次就派上用場。</em>",
+  "intro": "為地點儲存筆記、照片和專屬標記。<br>Hobocode 是一款 iPhone 地點筆記 App。",
+  "explore": "看看一句話怎麼派上用場",
+  "end": "再繞一圈之前，<br>先留一句吧。",
+  "endBody": "iPhone 版 Hobocode 現已在 App Store 上架。",
+  "privacy": "隱私權政策",
+  "support": "支援"
  }
 };
 const extra = {
@@ -581,6 +598,134 @@ const extra = {
   "filmNote": "视频为英语版。片中的地点和备忘均为示例。要在灵动岛显示备忘内容，请在应用设置中打开 Show Memo Text。",
   "notificationCaption": "英语通知示例 · 模拟抵达旧金山 Ferry Building",
   "ogAlt": "深色墙面上的 Hobocode 粉笔标记"
+ },
+ "zh-hant": {
+  "replay": "重新播放",
+  "heroMemo": {
+   "place": "溫柔咖啡",
+   "dist": "→ 9m",
+   "body": "掛耳選低酸的。<br>下次問問咖啡豆。",
+   "date": "Oct 15"
+  },
+  "heroAlt": "一段短影片：經過鐵路，停在磚牆上用粉筆畫的⊗標記前",
+  "wallTitle": "給每個地點留一句筆記。",
+  "wallBody": "停車入口、下次要點的菜。把下次再來時用得上的事記下來。",
+  "wallLabel": "地點筆記範例",
+  "pause": "暫停動畫",
+  "play": "繼續動畫",
+  "memos": [
+   [
+    "parking",
+    "停車場",
+    "→ 9m",
+    "入口在建築物後面。<br>地下二層人少。",
+    "Oct 3"
+   ],
+   [
+    "spoon-fork",
+    "韓吉火鍋",
+    "→ 40m",
+    "兩個人：小份火鍋＋一份炒飯。",
+    "Aug 15"
+   ],
+   [
+    "cup",
+    "素淡咖啡",
+    "→ 12m",
+    "拿鐵少糖。<br>下次坐窗邊。",
+    "Oct 14"
+   ],
+   [
+    "toilet",
+    "百貨商店",
+    "→ 25m",
+    "扶梯後面的洗手間人少。",
+    "Sep 28"
+   ],
+   [
+    "calendar",
+    "文化中心",
+    "→ 60m",
+    "週三的課在三樓302室。",
+    "Sep 9"
+   ],
+   [
+    "tree",
+    "散步路線",
+    "→ 120m",
+    "回來時走河邊。",
+    "Oct 1"
+   ]
+  ],
+  "arriveTitle": "又來了？<br>筆記來打個招呼。",
+  "steps": [
+   [
+    "開啟地點提醒",
+    "為每個記過的地點設定提醒範圍，可選50 公尺到 500 公尺。"
+   ],
+   [
+    "再次來到附近",
+    "確認你的位置是否進入了提醒範圍。"
+   ],
+   [
+    "提醒你看筆記",
+    "點選通知開啟 App，檢視筆記。"
+   ]
+  ],
+  "conditions": "需要位置和通知權限。若要在未使用 App 時收到提醒，請將位置存取權限設為「始終」。下方範例與預設值一樣隱藏筆記內文。",
+  "place": "Ferry Building",
+  "notifAlt": "App 模擬抵達舊金山 Ferry Building 後傳送的真實英語 iOS 通知。預設隱藏筆記內文。",
+  "screensTitle": "在 App 裡是這樣的。",
+  "screensBody": "以下為英語版 App 的真實畫面。目前 App 支援韓語、英語和日語，尚不支援繁體中文。",
+  "screens": [
+   [
+    "home",
+    "首頁",
+    "優先顯示你現在所在位置附近的筆記。",
+    "英語版主頁：Ferry Building 的虛構計畫筆記與舊金山 Apple 地圖。"
+   ],
+   [
+    "map",
+    "地圖",
+    "在地圖上找到記過筆記的地點。",
+    "英語版 Apple 地圖：舊金山 Ferry Building 的儲存地點。"
+   ],
+   [
+    "alert",
+    "地點提醒",
+    "為每個地點開啟提醒並設定範圍。",
+    "英語版地點設定：Ferry Building 的舊金山地址、到達提醒關閉、半徑330英尺。"
+   ],
+   [
+    "editor",
+    "筆記",
+    "檢視地點和地圖，閱讀並修改筆記。",
+    "英語版編輯器：Ferry Building 的虛構計畫筆記、舊金山地址和 Apple 地圖。"
+   ],
+   [
+    "mark",
+    "自己的標記",
+    "為筆記選擇合適的標記。",
+    "英語版標記選擇器：Ferry Building 的虛構計畫筆記。"
+   ],
+   [
+    "onboarding",
+    "開始使用",
+    "瞭解如何在地點留下筆記。",
+    "英語版首次啟動畫面：範例筆記和下一步按鈕。"
+   ]
+  ],
+  "disclosure": "於2026年10月19日從開發版本中拍攝，模擬位置為舊金山。Ferry Building 是真實公共地點，筆記為虛構計畫範例，並非到訪評價。首次啟動畫面使用 App 內建的虛構範例。畫面可能與當前版本略有不同，本網站不提供地圖或通知功能。",
+  "mediaLocale": "en",
+  "studio": "製作方 Aroido",
+  "products": "Aroido 產品",
+  "walkthrough": "觀看英語版 App 操作",
+  "filmTitle": "25 秒瞭解 Hobocode",
+  "filmBody": "人少的電梯、上次點的菜、陰涼的好位置。當場寫下一行，再次到達時會先透過動態島或通知提醒你。",
+  "filmLabel": "Hobocode 介紹影片（英語版，25 秒）",
+  "filmNote": "影片為英語版。片中的地點和備忘錄均為範例。要在動態島顯示備忘錄內容，請在 App 設定中開啟 Show Memo Text。",
+  "notificationCaption": "英語通知範例 · 模擬抵達舊金山 Ferry Building",
+  "ogAlt": "深色牆面上的 Hobocode 粉筆標記"
  }
 };
 export const copy = Object.fromEntries(Object.keys(base).map(k => [k, { ...base[k], ...extra[k] }]));

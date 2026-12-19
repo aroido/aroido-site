@@ -12,7 +12,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = name => fs.readFileSync(path.join(root, name), 'utf8');
 const sitemap = read('sitemap.xml');
 const paths = PUBLIC_LOCALES.map(l => localizePath('/hobocode/', l.code));
-const storefronts = {'/hobocode/': 'us', '/ko/hobocode/': 'kr', '/ja/hobocode/': 'jp', '/zh-hans/hobocode/': 'cn'};
+const storefronts = {'/hobocode/': 'us', '/ko/hobocode/': 'kr', '/ja/hobocode/': 'jp', '/zh-hans/hobocode/': 'cn', '/zh-hant/hobocode/': 'tw'};
 assert(!STATIC_I18N_ROUTES.some(r => r.routePath === '/hobocode/'), 'Custom landing must not become translation input');
 assert(!sitemap.includes('<loc>https://aroido.com/hobocode/get/</loc>'), 'noindex redirect must stay out of sitemap');
 const snapshots = new Map();
@@ -44,6 +44,9 @@ const redirectCases = [
   {ua: 'iPhone', languages: ['en-US', 'ko-KR'], expected: appStore('us')},
   {ua: 'iPhone', languages: ['fr-FR', 'ja-JP'], expected: appStore('jp')},
   {ua: 'iPhone', languages: ['zh-CN'], expected: appStore('cn')},
+  {ua: 'iPhone', languages: ['zh-TW'], expected: appStore('tw')},
+  {ua: 'iPhone', languages: ['zh-Hant-HK'], expected: appStore('tw')},
+  {ua: 'Android', languages: ['zh-TW'], expected: '/zh-hant/hobocode/?utm_source=test'},
   {ua: 'iPhone', languages: ['fr-FR'], expected: appStore('us')},
   {ua: 'iPhone', languages: [], language: 'ko-KR', expected: appStore('kr')},
   {ua: 'Android', languages: ['ja-JP'], expected: '/ja/hobocode/?utm_source=test'},

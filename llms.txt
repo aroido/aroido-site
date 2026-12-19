@@ -1,6 +1,6 @@
 # Aroido
 
-> Aroido is a two-person software studio in Seoul, South Korea (builders: Bigcat and Kkachi). We design, build, and run our own iPhone apps, Mac and AI coding tools, and browser games. The site is available in English, Korean (/ko/), Japanese (/ja/), and Simplified Chinese (/zh-hans/).
+> Aroido is a two-person software studio in Seoul, South Korea (builders: Bigcat and Kkachi). We design, build, and run our own iPhone apps, Mac and AI coding tools, and browser games. The site is available in English, Korean (/ko/), Japanese (/ja/), Simplified Chinese (/zh-hans/), and Traditional Chinese (/zh-hant/). Blog posts are translated into all five languages.
 
 Product availability and language support differ by product. Some iPhone apps are currently on the Korean App Store only.
 

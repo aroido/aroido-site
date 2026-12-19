@@ -37,7 +37,7 @@ export const PUBLIC_LOCALES = [
   },
   {
     code: "zh-Hans",
-    label: "中文",
+    label: "简中",
     prefix: "/zh-hans",
     pathSegment: "zh-hans",
     htmlLang: "zh-Hans",
@@ -45,6 +45,19 @@ export const PUBLIC_LOCALES = [
     jsonLdLanguage: "zh-Hans",
     hreflang: "zh-Hans",
     mediaKey: "zh-hans",
+  },
+  {
+    code: "zh-Hant",
+    label: "繁中",
+    prefix: "/zh-hant",
+    pathSegment: "zh-hant",
+    htmlLang: "zh-Hant",
+    ogLocale: "zh_TW",
+    jsonLdLanguage: "zh-Hant",
+    hreflang: "zh-Hant",
+    mediaKey: "zh-hant",
+    // Pages and videos without a Traditional Chinese version fall back to Simplified Chinese media.
+    mediaFallbackKey: "zh-hans",
   },
 ];
 

@@ -30,6 +30,11 @@ html:lang(zh-Hans) {
     "Noto Sans CJK SC", sans-serif;
 }
 
+html:lang(zh-Hant) {
+  --font-sans: "Space Grotesk", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC",
+    "Noto Sans CJK TC", sans-serif;
+}
+
 html[data-theme="dark"] {
   --bg-base: #060a13;
   --bg-layer: #0f1628;
@@ -84,7 +89,7 @@ body {
   background: #fff;
   color: var(--ink);
   text-decoration: none;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.76rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -211,7 +216,7 @@ body::before {
   border-radius: 999px;
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(16, 223, 251, 0.12));
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75);
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.68rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -310,7 +315,7 @@ body::before {
 
 .kicker {
   margin: 0 0 0.65rem;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   font-size: 0.75rem;
@@ -366,7 +371,7 @@ body::before {
 .page-hero h1 {
   margin: 0;
   max-width: 12ch;
-  font-family: "Bebas Neue", "Impact", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(3.2rem, 12.4vw, 8.2rem);
   line-height: 0.92;
   letter-spacing: 0.012em;
@@ -399,7 +404,9 @@ html:lang(ko) .page-hero h1,
 html:lang(ja) .hero h1,
 html:lang(ja) .page-hero h1,
 html:lang(zh-Hans) .hero h1,
-html:lang(zh-Hans) .page-hero h1 {
+html:lang(zh-Hant) .hero h1,
+html:lang(zh-Hans) .page-hero h1,
+html:lang(zh-Hant) .page-hero h1 {
   max-width: 14ch;
   font-family: var(--font-sans);
   font-size: clamp(2.6rem, 8.8vw, 5.2rem);
@@ -547,7 +554,7 @@ html:lang(zh-Hans) .page-hero h1 {
 .home-hero-proof-caption,
 .page-hero-proof-caption {
   margin: 0;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.73rem;
   letter-spacing: 0.03em;
   color: rgba(198, 216, 235, 0.72);
@@ -703,7 +710,7 @@ html:lang(zh-Hans) .page-hero h1 {
   border: 1px solid rgba(19, 25, 36, 0.2);
   border-radius: 999px;
   padding: 0.35rem 0.7rem;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.71rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -862,7 +869,7 @@ html:lang(zh-Hans) .page-hero h1 {
 .section-eyebrow,
 .mini-label {
   margin: 0;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   font-size: 0.74rem;
@@ -927,7 +934,7 @@ html:lang(zh-Hans) .page-hero h1 {
   border-radius: 10px;
   background: rgba(255, 255, 255, 0.76);
   padding: 0.46rem 0.6rem;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.82rem;
   line-height: 1.4;
   color: var(--ink-soft);
@@ -967,7 +974,7 @@ html:lang(zh-Hans) .page-hero h1 {
   background: rgba(255, 255, 255, 0.9);
   color: var(--ink);
   padding: 0.32rem 0.68rem;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -1000,7 +1007,7 @@ html:lang(zh-Hans) .page-hero h1 {
 .download-command code {
   display: block;
   white-space: pre-wrap;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.8rem;
   line-height: 1.52;
   word-break: break-word;
@@ -1057,7 +1064,7 @@ html:lang(zh-Hans) .page-hero h1 {
   border: 1px solid rgba(24, 35, 56, 0.16);
   border-radius: 999px;
   padding: 0.34rem 0.66rem;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.74rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -1130,7 +1137,7 @@ html:lang(zh-Hans) .page-hero h1 {
 
 .media-tag {
   width: fit-content;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   font-size: 0.7rem;
@@ -1155,7 +1162,7 @@ html:lang(zh-Hans) .page-hero h1 {
 
 .media-card figcaption {
   font-size: 0.84rem;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   background: rgba(255, 255, 255, 0.72);
   border-radius: 9px;
   padding: 0.35rem 0.5rem;
@@ -1316,7 +1323,7 @@ html:lang(zh-Hans) .page-hero h1 {
   border-radius: 999px;
   background: var(--accent-lime);
   color: #09101b;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.73rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -1431,7 +1438,7 @@ html:lang(zh-Hans) .page-hero h1 {
   background: rgba(255, 255, 255, 0.85);
   padding: 0.34rem 0.72rem;
   font-size: 0.78rem;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -1619,7 +1626,7 @@ html:lang(zh-Hans) .page-hero h1 {
 .proof-kpi {
   display: block;
   margin-top: 0.58rem;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: clamp(1.08rem, 2.2vw, 1.45rem);
   line-height: 1;
   letter-spacing: -0.03em;
@@ -1695,7 +1702,7 @@ html:lang(zh-Hans) .page-hero h1 {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.38rem;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.76rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -2470,7 +2477,7 @@ html[data-theme="dark"] .product-app-icon {
   border-radius: 999px;
   padding: 0.38rem 0.72rem;
   background: rgba(255, 255, 255, 0.62);
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.7rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -2561,7 +2568,7 @@ html[data-theme="dark"] .product-app-icon {
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 0.32rem 0.62rem;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.72rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -2597,7 +2604,7 @@ html[data-theme="dark"] .product-app-icon {
   padding: 0.48rem 0.82rem;
   color: var(--ink);
   text-decoration: none;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.76rem;
 }
 
@@ -2638,7 +2645,7 @@ html[data-theme="dark"] .product-app-icon {
   display: flex;
   flex-wrap: wrap;
   gap: 0.66rem;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.76rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -2729,7 +2736,7 @@ html[data-theme="dark"] .product-app-icon {
   border-radius: 0.36rem;
   padding: 0.12rem 0.32rem;
   background: rgba(16, 16, 16, 0.08);
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.92em;
 }
 
@@ -2996,7 +3003,8 @@ html:lang(ko) body {
 }
 
 html:lang(ja) body,
-html:lang(zh-Hans) body {
+html:lang(zh-Hans) body,
+html:lang(zh-Hant) body {
   line-break: strict;
   overflow-wrap: break-word;
 }
@@ -3094,7 +3102,7 @@ html:not(:lang(en)) :where(.kicker, .mini-label, .section-eyebrow, .media-tag, .
   border: 1.5px solid var(--line);
   border-radius: 999px;
   padding: 0.16rem 0.55rem;
-  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.72rem;
   letter-spacing: 0.02em;
   background: var(--accent-lime);
@@ -3627,7 +3635,9 @@ html:not(:lang(en)) :where(.kicker, .mini-label, .section-eyebrow, .media-tag, .
   html:lang(ja) .hero h1,
   html:lang(ja) .page-hero h1,
   html:lang(zh-Hans) .hero h1,
-  html:lang(zh-Hans) .page-hero h1 {
+  html:lang(zh-Hant) .hero h1,
+  html:lang(zh-Hans) .page-hero h1,
+  html:lang(zh-Hant) .page-hero h1 {
     /* Fit about nine CJK characters per line so phrase-level breaks rarely overflow. */
     max-width: 100%;
     font-size: clamp(1.75rem, 8.6vw, 3.3rem);
@@ -3669,8 +3679,11 @@ html:lang(ja) :where(h1, h2, h3, h4),
 html:lang(ja) .hero h1,
 html:lang(ja) .page-hero h1,
 html:lang(zh-Hans) :where(h1, h2, h3, h4),
+html:lang(zh-Hant) :where(h1, h2, h3, h4),
 html:lang(zh-Hans) .hero h1,
-html:lang(zh-Hans) .page-hero h1 {
+html:lang(zh-Hant) .hero h1,
+html:lang(zh-Hans) .page-hero h1,
+html:lang(zh-Hant) .page-hero h1 {
   word-break: keep-all;
   overflow-wrap: break-word;
 }
@@ -3796,6 +3809,11 @@ html:lang(ja) {
 
 html:lang(zh-Hans) {
   --font-sans: "Space Grotesk", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC",
+    "Pretendard Variable", sans-serif;
+}
+
+html:lang(zh-Hant) {
+  --font-sans: "Space Grotesk", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC",
     "Pretendard Variable", sans-serif;
 }
 
@@ -4000,7 +4018,9 @@ html:lang(ko) .page-hero h1,
 html:lang(ja) .hero h1,
 html:lang(ja) .page-hero h1,
 html:lang(zh-Hans) .hero h1,
-html:lang(zh-Hans) .page-hero h1 {
+html:lang(zh-Hant) .hero h1,
+html:lang(zh-Hans) .page-hero h1,
+html:lang(zh-Hant) .page-hero h1 {
   font-family: var(--font-sans);
   font-weight: 800;
   font-size: clamp(2.2rem, 5vw, 4.4rem);
@@ -4254,4 +4274,69 @@ html[data-theme="dark"] .article-hero {
 
 .article-code {
   max-width: 100%;
+}
+
+/* Dark footer shared by company pages, matching the home footer. */
+.site-footer {
+  margin-top: 72px;
+  padding: 48px 0 28px;
+  background: #171815;
+  color: #f6f6ef;
+}
+
+.site-footer-inner {
+  width: min(1200px, calc(100% - 40px));
+  margin: 0 auto;
+  display: grid;
+  gap: 16px;
+}
+
+.site-footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  justify-self: start;
+  min-height: 44px;
+  color: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.site-footer-brand img {
+  width: 28px;
+  height: 28px;
+}
+
+.site-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+}
+
+.site-footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #b9bcae;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-footer-links a:hover {
+  color: #f6f6ef;
+}
+
+.site-footer-bot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 8px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid #34352f;
+  color: #b9bcae;
+  font-size: 14px;
 }

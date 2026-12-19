@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import {copy} from './content.mjs';
 import {paintPath, silhouette, townSvg, wearSvg} from './art.mjs';
 
-// Builds /hobocode/ (4 locales) as static HTML plus generated SVG art. --check compares instead of writing.
+// Builds /hobocode/ (5 locales) as static HTML plus generated SVG art. --check compares instead of writing.
 const root = '../..', m = '/hobocode/media/';
 // Match the web storefront to the landing/browser language. pt (provider ID) and ct let App Store
 // Connect's campaign report count downloads that came through these pages (2026-11-29).
@@ -11,6 +11,7 @@ const STORE_PAGE = {
   ko: 'https://apps.apple.com/kr/app/apple-store/id6820969894',
   ja: 'https://apps.apple.com/jp/app/apple-store/id6820969894',
   'zh-Hans': 'https://apps.apple.com/cn/app/apple-store/id6820969894',
+  'zh-Hant': 'https://apps.apple.com/tw/app/apple-store/id6820969894',
 };
 const CAMPAIGN = ct => '?pt=128325300&ct=' + ct + '&mt=8';
 const APP_STORE = Object.fromEntries(Object.entries(STORE_PAGE).map(([lang, url]) => [lang, url + CAMPAIGN('hobocode_web')]));
@@ -52,7 +53,7 @@ for (const c of Object.values(copy)) {
     c.screens.map(([k, name, text, alt], i) => '<li class="reveal" style="--d:' + i * 120 + 'ms"><figure><div class="phone"><img src="' + media + 'screen-' + k + '.webp" width="660" height="1434" alt="' + alt + '" loading="lazy" decoding="async"></div><figcaption><b>' + name + '</b><span>' + text + '</span></figcaption></figure></li>').join('') + '</ul><p class="demo-disclosure">' + c.disclosure + '</p><div class="walkthrough"><h3>' + c.walkthrough + '</h3><video controls playsinline preload="none" poster="' + media + 'screen-home.webp" width="660" height="1434" aria-label="' + c.walkthrough + '"><source src="' + media + 'walkthrough.mp4" type="video/mp4"></video></div></section>' +
     // 5. Closing.
     '<section class="closing"><img src="' + m + 'chalk-mark-web.webp" alt="" width="76" height="76" loading="lazy"><h2>' + c.end + '</h2><a class="store-button" href="' + appStore + '">' + c.soon + '</a><p>' + c.endBody + '</p></section></main>' +
-    '<footer><span>© 2026 Aroido · Hobocode</span><nav aria-label="' + c.support + '"><a href="' + c.prefix + '/">' + c.studio + '</a><a href="' + c.prefix + '/projects/">' + c.products + '</a><a href="' + c.prefix + '/hobocode/privacy/">' + c.privacy + '</a><a href="' + c.prefix + '/hobocode/support/">' + c.support + '</a></nav><nav class="locale" aria-label="Language"><a href="/hobocode/" lang="en">EN</a><a href="/ko/hobocode/" lang="ko">한국어</a><a href="/ja/hobocode/" lang="ja">日本語</a><a href="/zh-hans/hobocode/" lang="zh-Hans">中文</a></nav></footer>' +
+    '<footer><span>© 2026 Aroido · Hobocode</span><nav aria-label="' + c.support + '"><a href="' + c.prefix + '/">' + c.studio + '</a><a href="' + c.prefix + '/projects/">' + c.products + '</a><a href="' + c.prefix + '/hobocode/privacy/">' + c.privacy + '</a><a href="' + c.prefix + '/hobocode/support/">' + c.support + '</a></nav><nav class="locale" aria-label="Language"><a href="/hobocode/" lang="en">EN</a><a href="/ko/hobocode/" lang="ko">한국어</a><a href="/ja/hobocode/" lang="ja">日本語</a><a href="/zh-hans/hobocode/" lang="zh-Hans">简体中文</a><a href="/zh-hant/hobocode/" lang="zh-Hant">繁體中文</a></nav></footer>' +
     '<script type="module" src="/hobocode/landing.js"></script></body></html>\n';
   files.set(root + path + 'index.html', html);
 }
@@ -63,11 +64,11 @@ for (const c of Object.values(copy)) {
 const STORE_URLS = {ios: STORE_PAGE, android: ''};
 files.set(root + '/hobocode/get/index.html', '<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hobocode</title><meta name="robots" content="noindex"><meta name="theme-color" content="#0e0e0e"><link rel="canonical" href="https://aroido.com/hobocode/"><link rel="icon" href="' + m + 'app-icon-web.png">' +
   '<script>(function(){var S=' + JSON.stringify(STORE_URLS) + ',u=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1),and=/Android/i.test(u),ls=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]),p="",lang="en";' +
-  'for(var i=0;i<ls.length;i++){var l=String(ls[i]).toLowerCase();if(l.indexOf("ko")===0){p="/ko";lang="ko";break}if(l.indexOf("ja")===0){p="/ja";lang="ja";break}if(l.indexOf("zh")===0){p="/zh-hans";lang="zh-Hans";break}if(l.indexOf("en")===0)break}' +
+  'for(var i=0;i<ls.length;i++){var l=String(ls[i]).toLowerCase();if(l.indexOf("ko")===0){p="/ko";lang="ko";break}if(l.indexOf("ja")===0){p="/ja";lang="ja";break}if(/^zh-(hant|tw|hk|mo)/.test(l)){p="/zh-hant";lang="zh-Hant";break}if(l.indexOf("zh")===0){p="/zh-hans";lang="zh-Hans";break}if(l.indexOf("en")===0)break}' +
   'var c=(/[?&]ct=([A-Za-z0-9_]{1,40})(&|$)/.exec(location.search)||[])[1]||"hobocode_get";' +
   'location.replace((ios&&S.ios[lang]+"?pt=128325300&ct="+c+"&mt=8")||(and&&S.android)||(p+"/hobocode/"+location.search))})()</script>' +
   '<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0e0e0e;color:#f2f2f2;font:15px/1.6 -apple-system,system-ui,sans-serif;text-align:center}img{width:64px;height:64px;background:#111;border:1px solid #2c2c2c;border-radius:8px;padding:10px}a{color:inherit}nav{display:flex;gap:18px;justify-content:center;margin-top:8px}nav a{min-height:44px;display:inline-flex;align-items:center}</style></head>' +
-  '<body><main><img src="' + m + 'chalk-mark-web.webp" alt="" width="64" height="64"><h1 style="font-size:20px;margin:16px 0 4px"><a href="/hobocode/">hobo code</a></h1><nav aria-label="Language"><a href="/hobocode/" lang="en">EN</a><a href="/ko/hobocode/" lang="ko">한국어</a><a href="/ja/hobocode/" lang="ja">日本語</a><a href="/zh-hans/hobocode/" lang="zh-Hans">中文</a></nav></main></body></html>\n');
+  '<body><main><img src="' + m + 'chalk-mark-web.webp" alt="" width="64" height="64"><h1 style="font-size:20px;margin:16px 0 4px"><a href="/hobocode/">hobo code</a></h1><nav aria-label="Language"><a href="/hobocode/" lang="en">EN</a><a href="/ko/hobocode/" lang="ko">한국어</a><a href="/ja/hobocode/" lang="ja">日本語</a><a href="/zh-hans/hobocode/" lang="zh-Hans">简体中文</a><a href="/zh-hant/hobocode/" lang="zh-Hant">繁體中文</a></nav></main></body></html>\n');
 files.set(root + '/hobocode/media/town.svg', townSvg(VIEW));
 files.set(root + '/hobocode/media/wear.svg', wearSvg(300, 160, 1000, 700));
 files.set(root + '/hobocode/landing.css', fs.readFileSync('style.css', 'utf8'));
