@@ -103,8 +103,8 @@ MCP를 들이고 나면 거버넌스 질문이 더 구체적으로 바뀌어요.
 ## 함께 읽을 글
 
 - [멀티 저장소 팀을 위한 Claude Code 훅과 슬래시 명령](/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/)
-- [멀티 저장소 팀을 위한 GitLab Duo Agent Platform: 거버넌스가 시작되는 곳](/blog/gitlab-duo-agent-platform-for-multi-repo-teams/)
-- [멀티 저장소 AI 코딩이 세 번째 저장소부터 엉키는 이유](/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/)
+- [멀티 저장소 팀을 위한 GitLab Duo Agent Platform: 거버넌스가 시작되는 지점](/blog/gitlab-duo-agent-platform-for-multi-repo-teams/)
+- [멀티 저장소 AI 코딩이 세 번째 저장소부터 지저분해지는 이유](/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/)
 
 ## 공식 참고 자료
 

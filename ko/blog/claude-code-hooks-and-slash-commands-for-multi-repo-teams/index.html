@@ -33,7 +33,7 @@
   "headline": "멀티 저장소 팀을 위한 Claude Code 훅과 슬래시 명령",
   "description": "Claude Code는 갈수록 강력해지고 있어요. 그래도 멀티 저장소 팀에게 가장 도움이 되는 건 일회성 프롬프트보다 공유하는 훅, 프로젝트 명령, 오래 유지되는 리뷰 게이트예요.",
   "datePublished": "2026-03-09T00:15:00.000Z",
-  "dateModified": "2026-12-19T08:32:39.000Z",
+  "dateModified": "2026-12-19T08:50:58.000Z",
   "inLanguage": "ko-KR",
   "mainEntityOfPage": "https://aroido.com/ko/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/",
   "url": "https://aroido.com/ko/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/",
@@ -144,7 +144,7 @@
 <h2>한눈에 보기</h2>
 <ul><li>팀이 훅, 명령, 프로젝트 메모리를 표준화할수록 Claude Code의 가치가 커져요.</li><li>저장소 간 원칙 없이 저장소마다 따로 자동화하면 명령이 금세 제각각으로 어긋나요.</li><li>가장 좋은 Claude Code 워크플로는 재사용하고, 들여다보고, 강제할 수 있어요.</li></ul>
 <p><img src="/assets/vibesmith-community/01-search-demo.gif" alt="재사용할 수 있는 탐색과 컨텍스트를 보여 주는 VibeSmith 검색 워크플로 애니메이션" title="VibeSmith 검색 흐름" loading="lazy" decoding="async" /></p>
-<p><em>워크플로가 에이전트에 더 많이 기댈수록, 문서화되지 않은 예외의 비용도 커져요.</em></p>
+<p><em>워크플로가 에이전트에 더 많이 기댈수록, 문서화되지 않은 예외 때문에 치르는 대가도 커져요.</em></p>
 <h2>지금 Claude Code가 팀에 주는 것</h2>
 <p>Anthropic 문서는 Claude Code를 다음과 같은 일을 하는 터미널 네이티브 도구로 설명해요.</p>
 <ul><li>자연어 설명만으로 기능 만들기</li><li>맥락 안에서 문제 디버깅하기</li><li>코드베이스 탐색하기</li><li>린트, 머지 충돌 해결, 릴리스 노트 같은 작업 자동화하기</li><li>MCP로 외부 도구와 데이터 소스에 닿기</li></ul>
@@ -169,11 +169,11 @@
 <h2>저희가 실제로 Claude Code를 바라보는 방식</h2>
 <p>멀티 저장소 팀에게 저희가 선호하는 구조는 이래요.</p>
 <ol><li>빌드, 리뷰, 릴리스 기준을 담은 저장소 수준의 공유 컨텍스트</li><li>강제할 수 있는 경계를 만드는 프로젝트 훅</li><li>반복되는 워크플로를 담은 커스텀 슬래시 명령</li><li>어떤 명령, 의존성, 지침이 저장소 사이를 함께 옮겨 다니는지 적은 명시적인 인벤토리</li></ol>
-<p>Claude Code 덕분에 팀이 할 수 있는 일은 늘지만, 저장소마다 달라지는 문제도 함께 커져요. 에이전트가 강할수록 문서화되지 않은 예외의 비용이 커져요.</p>
-<p>그래서 저희는 계속 같은 질문으로 돌아와요. 무엇이 표준화돼 있고, 어디에 저장돼 있고, 팀이 여러 저장소에 걸쳐 그것을 어떻게 들여다볼 수 있는가?</p>
+<p>Claude Code 덕분에 팀이 할 수 있는 일은 늘지만, 저장소마다 달라지는 문제도 함께 커져요. 에이전트가 강할수록 문서화되지 않은 예외 때문에 치르는 대가가 커져요.</p>
+<p>그래서 저희는 늘 같은 질문을 다시 하게 돼요. 무엇이 표준화돼 있고, 어디에 저장돼 있고, 팀이 여러 저장소에 걸쳐 그것을 어떻게 들여다볼 수 있는가?</p>
 <p><a href="/ko/projects/vibesmith/">VibeSmith</a>가 쓰이는 자리가 여기예요. 저희는 프롬프트 하나로 거둔 단발성 성과보다, 재사용할 표준을 여러 저장소에서 일관되게 유지하는 데 더 관심이 있어요.</p>
 <h2>함께 읽을 글</h2>
-<ul><li><a href="/ko/blog/cursor-rules-vs-agents-md/">Cursor Rules와 AGENTS.md: 팀이 무엇을 어디에 표준화해야 할까</a></li><li><a href="/ko/blog/what-mcp-changes-for-ai-coding-workflows/">MCP가 AI 코딩 워크플로에서 바꾸는 것과 바꾸지 않는 것</a></li><li><a href="/ko/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/">멀티 저장소 AI 코딩이 세 번째 저장소부터 엉키는 이유</a></li></ul>
+<ul><li><a href="/ko/blog/cursor-rules-vs-agents-md/">Cursor Rules와 AGENTS.md: 팀이 무엇을 어디에 표준화해야 할까</a></li><li><a href="/ko/blog/what-mcp-changes-for-ai-coding-workflows/">MCP가 AI 코딩 워크플로에서 바꾸는 것과 바꾸지 않는 것</a></li><li><a href="/ko/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/">멀티 저장소 AI 코딩이 세 번째 저장소부터 지저분해지는 이유</a></li></ul>
 <h2>공식 참고 자료</h2>
 <ul><li><a href="https://docs.anthropic.com/en/docs/claude-code/overview" rel="noreferrer" target="_blank">Claude Code 개요</a></li><li><a href="https://docs.anthropic.com/en/docs/claude-code/hooks" rel="noreferrer" target="_blank">Claude Code 훅</a></li><li><a href="https://docs.anthropic.com/en/docs/claude-code/slash-commands" rel="noreferrer" target="_blank">Claude Code 슬래시 명령</a></li><li><a href="https://docs.anthropic.com/en/release-notes/claude-code" rel="noreferrer" target="_blank">Claude Code 릴리스 노트</a></li></ul>
             </div>
