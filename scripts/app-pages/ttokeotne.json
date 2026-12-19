@@ -564,11 +564,11 @@
    "zh-Hant": "什麼時候上線？"
   },
   "tt_faq_2_a": {
-   "en": "Soon, on the App Store. We'll announce it on this site when it's out.",
-   "ko": "곧 App Store에 올라와요. 출시하면 이 사이트에서 알려 드릴게요.",
-   "ja": "近いうちにApp Storeで公開します。公開したらこのサイトでお知らせします。",
-   "zh-Hans": "很快就会上架 App Store。上线后会在本网站通知。",
-   "zh-Hant": "很快就會上架 App Store。上線後會在本網站通知。"
+   "en": "We're getting it ready for the App Store. We'll announce it on this site when it's out.",
+   "ko": "App Store 출시를 준비하고 있어요. 출시하면 이 사이트에서 알려 드릴게요.",
+   "ja": "App Storeでの公開を準備しています。公開したらこのサイトでお知らせします。",
+   "zh-Hans": "正在准备上架 App Store。上线后会在本网站通知。",
+   "zh-Hant": "正在準備在 App Store 上架。上線後會在本網站通知。"
   },
   "tt_faq_3_q": {
    "en": "What if I have a lot of photos?",
@@ -592,11 +592,11 @@
    "zh-Hant": "比昨天又長大了"
   },
   "tt_end_sub": {
-   "en": "Coming soon to the App Store for iPhone.",
-   "ko": "곧 App Store에서 만나요.",
-   "ja": "まもなくApp Storeで公開します。",
-   "zh-Hans": "即将登陆 App Store。",
-   "zh-Hant": "即將在 App Store 上架。"
+   "en": "Getting ready for the App Store on iPhone.",
+   "ko": "App Store 출시를 준비하고 있어요.",
+   "ja": "App Storeでの公開を準備しています。",
+   "zh-Hans": "正在准备上架 App Store。",
+   "zh-Hant": "正在準備在 App Store 上架。"
   }
  }
 }

@@ -281,11 +281,11 @@
    "zh-Hant": "配一句話"
   },
   "pa_step_1": {
-   "en": "Write up to 60 characters. It shows up on the widget along with the photo.",
-   "ko": "60자까지 적을 수 있어요. 위젯에 사진과 함께 떠요.",
-   "ja": "60文字まで書けます。ウィジェットに写真と一緒に表示されます。",
-   "zh-Hans": "最多写 60 个字，会和照片一起显示在小组件上。",
-   "zh-Hant": "最多寫 60 個字，會和照片一起顯示在小元件上。"
+   "en": "Write up to 40 characters. It shows up on the widget along with the photo.",
+   "ko": "40자까지 적을 수 있어요. 위젯에 사진과 함께 떠요.",
+   "ja": "40文字まで書けます。ウィジェットに写真と一緒に表示されます。",
+   "zh-Hans": "最多写 40 个字，会和照片一起显示在小组件上。",
+   "zh-Hant": "最多寫 40 個字，會和照片一起顯示在小元件上。"
   },
   "pa_step_2_t": {
    "en": "It lands on their widget",

@@ -1,7 +1,7 @@
 ---
 title: "멀티 저장소 AI 코딩이 세 번째 저장소부터 지저분해지는 이유"
 date: "2026-03-11T11:30:00+09:00"
-excerpt: "Cursor, Claude Code, MCP, GitLab Duo는 저장소 하나의 속도를 금방 올려 줘요. 진짜 시스템 문제는 표준과 의존성, 컨텍스트가 여러 저장소에서 살아남아야 할 때 시작돼요."
+excerpt: "Cursor, Claude Code, MCP, GitLab Duo는 저장소 하나의 속도를 금방 올려 줘요. 진짜 문제는 표준과 의존성, 컨텍스트를 여러 저장소에서 유지해야 할 때 시작돼요."
 slug: "why-multi-repo-ai-coding-gets-messy-after-the-third-repository"
 coverImage: "/assets/vibesmith-community/01-dashboard-en-light.png"
 tags:
@@ -11,7 +11,7 @@ tags:
 draft: false
 ---
 
-팀이 이미 저장소 하나에서 Cursor, Claude Code, MCP, GitLab Duo를 쓰고 있다면, 초반 경험은 실제보다 깔끔해 보일 수 있어요. 저장소가 하나일 때는 조율 비용이 많이 가려져요.
+팀이 이미 저장소 하나에서 Cursor, Claude Code, MCP, GitLab Duo를 쓰고 있다면, 처음에는 실제보다 깔끔하게 굴러가는 것처럼 보일 수 있어요. 저장소가 하나일 때는 조율하는 데 드는 품이 잘 드러나지 않거든요.
 
 그러다 두 번째, 세 번째 저장소가 생겨요. 누군가는 규칙을 손으로 복사해요. 누군가는 MCP 서버 하나를 빠뜨려요. 누군가는 프롬프트 파일은 옮기고 관련 훅은 안 옮겨요. 백그라운드 에이전트가 한 저장소에서 코드를 고치는데, 그 워크플로가 옆 저장소에는 없어요. 문제는 "어떤 AI 도구를 써야 할까?"에서 "이 모든 저장소에서 운영 표준을 어떻게 일관되게 유지할까?"로 바뀌어요.
 
@@ -105,7 +105,7 @@ VibeSmith는 Cursor, Claude Code, GitLab Duo, MCP를 대체하려는 제품이 �
 
 VibeSmith는 그 위의 계층을 겨냥해요. 재사용하는 표준, 컴포넌트, 의존성이 여러 저장소에서 일관되게 유지돼야 하는 팀 운영 계층이에요. 같은 설정 논쟁이 계속 되풀이된다면 제품으로 만들 만한 계층이 바로 거기예요.
 
-익숙한 이야기라면 [VibeSmith 제품 페이지](/projects/vibesmith/)부터 보세요.
+남 얘기 같지 않다면 [VibeSmith 제품 페이지](/projects/vibesmith/)부터 보세요.
 
 ## 함께 읽을 글
 

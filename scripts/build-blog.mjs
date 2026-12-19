@@ -765,8 +765,9 @@ function renderSiteFooter(messages, localeCode) {
     </footer>`;
 }
 
-function renderTagList(post) {
-  if (!post.tagsWithSlugs.length) {
+// Tags are English slugs, so only the English pages show them.
+function renderTagList(post, localeCode) {
+  if (!post.tagsWithSlugs.length || localeCode !== "en") {
     return "";
   }
 
@@ -782,19 +783,11 @@ function rewriteHtmlHrefs(html, localeCode) {
   });
 }
 
-function formatPostCountLabel(messages, localeCode, count) {
-  const key = count === 1 ? "blog_post_count_one" : "blog_post_count_other";
-  return formatMessage(messages, localeCode, key, { count });
-}
 
 function formatReadingTime(messages, localeCode, minutes) {
   return formatMessage(messages, localeCode, "blog_reading_minutes", { count: minutes });
 }
 
-function formatWordCount(messages, localeCode, post) {
-  const key = post.countUnit === "characters" ? "blog_char_count" : "blog_word_count";
-  return formatMessage(messages, localeCode, key, { count: post.wordCount });
-}
 
 function renderPostCard(post, localeCode, messages) {
   const postPath = localizePath(post.path, localeCode);
@@ -811,7 +804,7 @@ function renderPostCard(post, localeCode, messages) {
             <p class="mini-label">${escapeHtml(formatDisplayDate(post.date, localeCode))} · ${escapeHtml(formatReadingTime(messages, localeCode, post.readingMinutes))}</p>
             <h2><a href="${escapeHtml(postPath)}">${escapeHtml(post.title)}</a></h2>
             <p>${escapeHtml(post.excerpt)}</p>
-            ${renderTagList(post)}
+            ${renderTagList(post, localeCode)}
             <a class="inline-link" href="${escapeHtml(postPath)}" data-i18n="blog_read_more">${escapeHtml(getMessage(messages, localeCode, "blog_read_more"))}</a>
           </article>`;
 }
@@ -908,13 +901,6 @@ ${renderTopbar("blog", localeCode, routePath, messages)}
           ${escapeHtml(getMessage(messages, localeCode, "blog_archive_copy"))}
         </p>
         <div class="blog-hero-meta">
-          <span class="blog-pill">${escapeHtml(formatPostCountLabel(messages, localeCode, posts.length))}</span>
-          <span class="blog-pill">${escapeHtml(
-            formatMessage(messages, localeCode, "blog_page_count", {
-              page: pageNumber,
-              total: totalPages,
-            })
-          )}</span>
           <span class="blog-pill">${escapeHtml(getMessage(messages, localeCode, "blog_topic_pill"))}</span>
         </div>
       </section>
@@ -1064,9 +1050,8 @@ ${renderTopbar("blog", localeCode, post.path, messages)}
           <div class="article-meta">
             <span>${escapeHtml(formatDisplayDate(post.date, localeCode))}</span>
             <span>${escapeHtml(formatReadingTime(messages, localeCode, post.readingMinutes))}</span>
-            <span>${escapeHtml(formatWordCount(messages, localeCode, post))}</span>
           </div>
-          ${renderTagList(post)}
+          ${renderTagList(post, localeCode)}
         </section>
 
         <div class="article-layout">
