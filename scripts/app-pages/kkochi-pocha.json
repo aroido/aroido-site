@@ -2,7 +2,6 @@
   "slug": "kkochi-pocha",
   "app": "kkochi",
   "tint": "#E8743B",
-  "icon": "/assets/home/v2/img/icons/kkochi.jpg",
   "nameKey": "hv2_apps_kkochi_name",
   "titleKey": "kk_seo_title",
   "descriptionKey": "kk_meta_description",
@@ -47,16 +46,6 @@
       "href": "#how",
       "labelKey": "kk_cta_how"
     },
-    "video": {
-      "src": "/assets/home/v2/media/kk-{k}.mp4",
-      "poster": "/assets/home/v2/media/kk-{k}.jpg",
-      "keys": [
-        "en",
-        "ko",
-        "ja",
-        "zh-hans"
-      ]
-    },
     "chips": [
       "kk_verb_0",
       "kk_verb_1",
@@ -68,7 +57,18 @@
       "kk_fact_players",
       "kk_fact_price",
       "kk_fact_langs"
-    ]
+    ],
+    "media": {
+      "kind": "phone",
+      "video": "/assets/home/v2/media/kk-{k}.mp4",
+      "poster": "/assets/home/v2/media/kk-{k}.jpg",
+      "keys": [
+        "en",
+        "ko",
+        "ja",
+        "zh-hans"
+      ]
+    }
   },
   "steps": {
     "id": "how",
@@ -76,90 +76,117 @@
     "titleKey": "kk_how_title",
     "subKey": "kk_how_sub",
     "items": [
-      [
-        "kk_verb_0",
-        "kk_step_0",
-        "swipe"
-      ],
-      [
-        "kk_verb_1",
-        "kk_step_1",
-        "hold"
-      ],
-      [
-        "kk_verb_2",
-        "kk_step_2",
-        "rub"
-      ],
-      [
-        "kk_verb_3",
-        "kk_step_3",
-        "up"
-      ]
+      {
+        "t": "kk_verb_0",
+        "b": "kk_step_0",
+        "gesture": "swipe"
+      },
+      {
+        "t": "kk_verb_1",
+        "b": "kk_step_1",
+        "gesture": "hold"
+      },
+      {
+        "t": "kk_verb_2",
+        "b": "kk_step_2",
+        "gesture": "rub"
+      },
+      {
+        "t": "kk_verb_3",
+        "b": "kk_step_3",
+        "gesture": "up"
+      }
     ],
     "shots": [
-      [
-        "/assets/apps/kkochi/order-{k}.jpg",
-        [
+      {
+        "src": "/assets/apps/kkochi/order-{k}.jpg",
+        "keys": [
           "en",
           "ko",
           "ja",
           "zh-hans"
         ],
-        "kk_shot_order"
-      ],
-      [
-        "/assets/apps/kkochi/grill-{k}.jpg",
-        [
+        "caption": "kk_shot_order"
+      },
+      {
+        "src": "/assets/apps/kkochi/grill-{k}.jpg",
+        "keys": [
           "en",
           "ko",
           "ja",
           "zh-hans"
         ],
-        "kk_shot_grill"
-      ],
-      [
-        "/assets/apps/kkochi/serve-{k}.jpg",
-        [
+        "caption": "kk_shot_grill"
+      },
+      {
+        "src": "/assets/apps/kkochi/serve-{k}.jpg",
+        "keys": [
           "en",
           "ko",
           "ja",
           "zh-hans"
         ],
-        "kk_shot_serve"
-      ]
+        "caption": "kk_shot_serve"
+      }
     ]
   },
   "modes": {
     "kickerKey": "kk_modes_kicker",
     "titleKey": "kk_modes_title",
     "items": [
-      [
-        "kk_mode_0_t",
-        "kk_mode_0_tag",
-        "kk_mode_0_b",
-        "/assets/apps/kkochi/practice-{k}.jpg"
-      ],
-      [
-        "kk_mode_1_t",
-        "kk_mode_1_tag",
-        "kk_mode_1_b",
-        "/assets/apps/kkochi/solo-{k}.jpg"
-      ],
-      [
-        "kk_mode_2_t",
-        "kk_mode_2_tag",
-        "kk_mode_2_b",
-        "/assets/apps/kkochi/friends-{k}.jpg"
-      ]
+      {
+        "t": "kk_mode_0_t",
+        "tag": "kk_mode_0_tag",
+        "b": "kk_mode_0_b",
+        "media": {
+          "src": "/assets/apps/kkochi/practice-{k}.jpg",
+          "keys": [
+            "en",
+            "ko",
+            "ja",
+            "zh-hans",
+            "zh-hant"
+          ],
+          "w": 540,
+          "h": 692
+        }
+      },
+      {
+        "t": "kk_mode_1_t",
+        "tag": "kk_mode_1_tag",
+        "b": "kk_mode_1_b",
+        "media": {
+          "src": "/assets/apps/kkochi/solo-{k}.jpg",
+          "keys": [
+            "en",
+            "ko",
+            "ja",
+            "zh-hans",
+            "zh-hant"
+          ],
+          "w": 540,
+          "h": 623
+        }
+      },
+      {
+        "t": "kk_mode_2_t",
+        "tag": "kk_mode_2_tag",
+        "b": "kk_mode_2_b",
+        "media": {
+          "src": "/assets/apps/kkochi/friends-{k}.jpg",
+          "keys": [
+            "en",
+            "ko",
+            "ja",
+            "zh-hans",
+            "zh-hant"
+          ],
+          "w": 540,
+          "h": 623
+        }
+      }
     ],
-    "imgKeys": [
-      "en",
-      "ko",
-      "ja",
-      "zh-hans",
-      "zh-hant"
-    ]
+    "id": "modes"
   },
   "marquee": {
     "kickerKey": "kk_guests_kicker",
@@ -206,7 +233,8 @@
         "kk_guest_boss_n",
         "kk_guest_boss_note"
       ]
-    ]
+    ],
+    "id": "guests"
   },
   "info": {
     "kickerKey": "kk_info_kicker",
@@ -902,5 +930,6 @@
       "zh-Hans": "了解韩摊串串",
       "zh-Hant": "了解韓攤串串"
     }
-  }
+  },
+  "order": 1
 }

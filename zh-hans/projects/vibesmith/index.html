@@ -1,13 +1,14 @@
 <!doctype html>
-<html lang="zh-Hans" data-title-key="vibe_seo_title" data-description-key="vibe_meta_description" data-locale="zh-Hans">
+<html lang="zh-Hans" data-title-key="vs_seo_title" data-description-key="vs_meta_description" data-locale="zh-Hans">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VibeSmith | 在仓库偏差扩散前检查 AI 编程配置</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
+    <title>VibeSmith · 找出各仓库之间不一致的 AI 编程配置 | Aroido</title>
     <meta
       id="metaDescription"
       name="description"
-      content="VibeSmith 帮助在多个仓库中使用 AI 的团队，检查 Cursor 和 Claude Code 工作流里正在生效的组件、隐藏依赖、浪费的上下文和配置偏差。"
+      content="VibeSmith 是一款免费开源的 macOS App，面向在多个仓库中使用 Cursor 或 Claude Code 的团队。可以看到每个仓库实际生效的配置、组件之间隐藏的依赖，以及变得过大的上下文文件。"
     />
     <link rel="canonical" href="https://aroido.com/zh-hans/projects/vibesmith/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/projects/vibesmith/" />
@@ -19,43 +20,142 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="zh_CN" />
-    <meta property="og:title" content="VibeSmith | 在仓库偏差扩散前检查 AI 编程配置" />
-    <meta property="og:description" content="VibeSmith 帮助在多个仓库中使用 AI 的团队，检查 Cursor 和 Claude Code 工作流里正在生效的组件、隐藏依赖、浪费的上下文和配置偏差。" />
+    <meta property="og:title" content="VibeSmith · 找出各仓库之间不一致的 AI 编程配置 | Aroido" />
+    <meta
+      property="og:description"
+      content="VibeSmith 是一款免费开源的 macOS App，面向在多个仓库中使用 Cursor 或 Claude Code 的团队。可以看到每个仓库实际生效的配置、组件之间隐藏的依赖，以及变得过大的上下文文件。"
+    />
     <meta property="og:url" content="https://aroido.com/zh-hans/projects/vibesmith/" />
-    <meta property="og:image" content="https://aroido.com/assets/og/vibesmith-og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image" content="https://aroido.com/assets/home/v2/media/vibesmith.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="VibeSmith | 在仓库偏差扩散前检查 AI 编程配置" />
-    <meta name="twitter:description" content="VibeSmith 帮助在多个仓库中使用 AI 的团队，检查 Cursor 和 Claude Code 工作流里正在生效的组件、隐藏依赖、浪费的上下文和配置偏差。" />
-    <meta name="twitter:image" content="https://aroido.com/assets/og/vibesmith-og.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/assets/vibesmith-brand/icon-192.png" />
+    <meta name="twitter:title" content="VibeSmith · 找出各仓库之间不一致的 AI 编程配置 | Aroido" />
+    <meta
+      name="twitter:description"
+      content="VibeSmith 是一款免费开源的 macOS App，面向在多个仓库中使用 Cursor 或 Claude Code 的团队。可以看到每个仓库实际生效的配置、组件之间隐藏的依赖，以及变得过大的上下文文件。"
+    />
+    <meta name="twitter:image" content="https://aroido.com/assets/home/v2/media/vibesmith.jpg" />
+    <meta name="theme-color" content="#171815" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
     <script type="application/ld+json">
-      {
+{
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "VibeSmith",
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Web",
-        "url": "https://aroido.com/zh-hans/projects/vibesmith/",
-        "codeRepository": "https://github.com/aroido/vibesmith",
-        "license": "https://github.com/aroido/vibesmith/blob/main/LICENSE",
-        "inLanguage": "zh-Hans",
-        "description": "An AI coding repo drift audit layer for multi-repo teams using Cursor and Claude Code workflows.",
-        "featureList": [
-                "Cross-project component inventory and search",
-                "Dependency and conflict review before rollout",
-                "Context-heavy setup and cleanup candidates become visible earlier",
-                "Copy components across projects with dependency-aware flow"
+        "@graph": [
+                {
+                        "@type": "WebPage",
+                        "@id": "https://aroido.com/zh-hans/projects/vibesmith/#webpage",
+                        "url": "https://aroido.com/zh-hans/projects/vibesmith/",
+                        "name": "VibeSmith · See where AI coding setups drift across repos | Aroido",
+                        "description": "VibeSmith is a free, open-source macOS app for teams using Cursor or Claude Code across many repositories. See which setup is active in each repo, hidden dependencies between pieces, and context files that grew too big.",
+                        "inLanguage": "zh-Hans",
+                        "isPartOf": {
+                                "@id": "https://aroido.com/zh-hans/#website"
+                        },
+                        "about": {
+                                "@id": "https://aroido.com/zh-hans/projects/vibesmith/#app"
+                        },
+                        "breadcrumb": {
+                                "@id": "https://aroido.com/zh-hans/projects/vibesmith/#breadcrumb"
+                        }
+                },
+                {
+                        "@type": "BreadcrumbList",
+                        "@id": "https://aroido.com/zh-hans/projects/vibesmith/#breadcrumb",
+                        "itemListElement": [
+                                {
+                                        "@type": "ListItem",
+                                        "position": 1,
+                                        "name": "Aroido",
+                                        "item": "https://aroido.com/"
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 2,
+                                        "name": "应用",
+                                        "item": "https://aroido.com/#apps"
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 3,
+                                        "name": "VibeSmith",
+                                        "item": "https://aroido.com/projects/vibesmith/"
+                                }
+                        ]
+                },
+                {
+                        "@type": "SoftwareApplication",
+                        "@id": "https://aroido.com/zh-hans/projects/vibesmith/#app",
+                        "name": "VibeSmith",
+                        "alternateName": [
+                                "Vibe Smith"
+                        ],
+                        "url": "https://aroido.com/zh-hans/projects/vibesmith/",
+                        "mainEntityOfPage": "https://aroido.com/zh-hans/projects/vibesmith/",
+                        "description": "规则、命令和上下文文件在仓库之间复制来复制去，慢慢就不一样了。VibeSmith 把它们放到一个仪表盘上，让你看清哪里启用了什么、谁依赖谁、哪些变得太大。",
+                        "image": "https://aroido.com/assets/home/v2/media/vibesmith.jpg",
+                        "applicationCategory": "DeveloperApplication",
+                        "operatingSystem": "macOS",
+                        "downloadUrl": "https://github.com/aroido/vibesmith/releases/latest",
+                        "sameAs": [
+                                "https://github.com/aroido/vibesmith",
+                                "https://youtu.be/Nt6I_bM_gx8"
+                        ],
+                        "offers": {
+                                "@type": "Offer",
+                                "price": "0",
+                                "priceCurrency": "USD",
+                                "availability": "https://schema.org/InStock"
+                        },
+                        "publisher": {
+                                "@type": "Organization",
+                                "@id": "https://aroido.com/zh-hans/#organization",
+                                "name": "Aroido",
+                                "url": "https://aroido.com/zh-hans/"
+                        }
+                },
+                {
+                        "@type": "FAQPage",
+                        "@id": "https://aroido.com/zh-hans/projects/vibesmith/#faq",
+                        "mainEntity": [
+                                {
+                                        "@type": "Question",
+                                        "name": "VibeSmith 会改动我的仓库吗？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "不会。它先呈现现有内容，不会改写仓库结构。"
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "支持哪些工具？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "Cursor 和 Claude Code 的配置。"
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "免费吗？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "是的。源代码在 GitHub 公开，预发布版本也在那里下载。"
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "以前用的是 GitLab tap，怎么办？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "先运行 brew untap aroido/vibesmith，再用上面的命令重新 tap GitHub 仓库。"
+                                        }
+                                }
+                        ]
+                }
         ]
 }
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
     <script>
@@ -68,595 +168,84 @@
       gtag("config", "G-WWH8VEQSRM");
     </script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
-    <script async src="https://tally.so/widgets/embed.js"></script>
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">跳到正文</a>
-    <main id="main-content" class="site-shell">
-      <header class="topbar reveal" data-reveal>
-        <a class="brand brand-link brand-with-mark" href="/zh-hans/">
-          <img
-            class="brand-mark"
-            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
-            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            alt="Aroido"
-            width="140"
-            height="56"
-            decoding="async"
-          />
-        </a>
-        <nav class="main-nav" aria-label="主导航" data-i18n-aria-label="aria_main_nav">
-          <a href="/zh-hans/" data-i18n="nav_home">首页</a>
-          <a href="/zh-hans/projects/" data-nav-parent-current="true" data-i18n="nav_projects">产品</a>
-          <a href="/zh-hans/blog/" data-i18n="nav_blog">博客</a>
-          <a href="/zh-hans/team/" data-i18n="nav_team">团队</a>
-          <a href="/zh-hans/contact/" data-i18n="nav_contact" data-track-event="contact_cta_click" data-track-label="nav_open_contact_hub">联系</a>
-        </nav>
-        <div class="header-controls">
-          <nav class="header-context" aria-label="面包屑导航" data-i18n-aria-label="aria_breadcrumb">
-            <span class="header-context-mark" aria-hidden="true"></span>
-            <a href="/zh-hans/projects/" data-i18n="crumb_product">产品</a>
-            <span class="header-context-sep" aria-hidden="true">/</span>
-            <span aria-current="page" data-i18n="crumb_vibesmith">VibeSmith 详情</span>
-          </nav>
-                    <nav class="lang-switch" aria-label="语言切换" data-i18n-aria-label="aria_language_switch">
-            <a class="lang-btn" href="/projects/vibesmith/" data-lang="en" hreflang="en" lang="en-US">EN</a>
-            <a class="lang-btn" href="/ko/projects/vibesmith/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
-            <a class="lang-btn" href="/ja/projects/vibesmith/" data-lang="ja" hreflang="ja" lang="ja-JP">JA</a>
-            <a class="lang-btn" href="/zh-hans/projects/vibesmith/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans" aria-current="true" aria-pressed="true">简中</a>
-            <a class="lang-btn" href="/zh-hant/projects/vibesmith/" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-          </nav>
-          <div class="theme-switch" role="group" aria-label="主题切换" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">自动</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">浅色</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">深色</button>
-          </div>
+  <body class="hv2 ap" style="--tint:#9A7BFF">
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">跳到主要内容</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/zh-hans/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill" href="#top"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="32" height="32"><span data-i18n="hv2_apps_vibesmith_name">VibeSmith</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">简中</span><span class="sr" data-i18n="hv2_nav_lang">语言</span></button>
+        <a class="hbtn hide-m" href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">所有应用</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/projects/vibesmith/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/projects/vibesmith/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/projects/vibesmith/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/projects/vibesmith/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/projects/vibesmith/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="所有应用" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/zh-hans/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">关闭</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhone <wbr>应用</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/zh-hans/projects/trend-atlas/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">回到附近时，地点笔记会提醒你</small></span></a><a class="mapp" style="--i:1" href="https://photoarrival.aroido.com/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">照片到达</b><small data-i18n="hv2_apps_arrival_line">照片直接送到对方的小组件</small></span></a><a class="mapp" style="--i:2" href="https://aroido.com/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">Mongle 图画日记</b><small data-i18n="hv2_apps_mongle_line">几张照片，变成一篇图画日记</small></span></a><a class="mapp" style="--i:3" href="https://aroido.com/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">又长大了</b><small data-i18n="hv2_apps_ttokeotne_line">用相册里的照片，看孩子长大</small></span></a><a class="mapp" style="--i:4" href="/zh-hans/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">陈列舍不得丢的东西的个人展室</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">网页<wbr>游戏</h2>
+        <div class="mgrid"><a class="mapp" style="--i:4" href="/zh-hans/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">韩摊串串</b><small data-i18n="hv2_apps_kkochi_line">照订单串好、烤好、刷酱</small></span></a><a class="mapp" style="--i:5" href="https://snow.aroido.com/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">下雪的小镇</b><small data-i18n="hv2_apps_snow_line">大家一起逛的圣诞市集</small></span></a><a class="mapp" style="--i:6" href="https://gyebo.aroido.com/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行谱系</b><small data-i18n="hv2_apps_gyebo_line">900 多个线上空间的族谱</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Mac <wbr>工具</h2>
+        <div class="mgrid"><a class="mapp" style="--i:7" href="/zh-hans/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 编程的用量，变成怪物</small></span></a><a class="mapp" style="--i:8" href="/zh-hans/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">把乱掉的显示器排列恢复原样</small></span></a><a class="mapp" style="--i:9" href="/zh-hans/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">找出各仓库之间不一致的 AI 编程配置</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:10" href="/zh-hans/#news" data-i18n="hv2_nav_news">新动态</a><a style="--i:11" href="/zh-hans/#studio" data-i18n="hv2_nav_studio">工作室</a><a style="--i:12" href="/zh-hans/projects/" data-i18n="nav_projects">产品</a><a style="--i:13" href="/zh-hans/team/" data-i18n="nav_team">团队</a><a style="--i:14" href="/zh-hans/blog/" data-i18n="hv2_nav_blog">博客</a><a style="--i:15" href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a></div>
+      </div>
+    </div>
+    <main id="main">
+        <section class="ap-hero" id="top" aria-labelledby="apTitle">
+        <span class="ap-glow g1" aria-hidden="true"></span><span class="ap-glow g2" aria-hidden="true"></span>
+        <div class="wrap wide"><div>
+        <nav aria-label="面包屑导航" data-i18n-aria-label="aria_breadcrumb"><ol class="crumbs in" style="--i:0"><li><a href="/zh-hans/">Aroido</a></li><li><a href="/zh-hans/#apps" data-i18n="hv2_nav_apps">应用</a></li><li aria-current="page"><span data-i18n="hv2_apps_vibesmith_name">VibeSmith</span></li></ol></nav>
+        <div class="ap-id in" style="--i:1"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="60" height="60"><p data-i18n="vs_kicker">macOS App · 开源</p></div>
+        <h1 class="ap-h1 phr in" id="apTitle" style="--i:2" data-i18n="hv2_apps_vibesmith_name">VibeSmith</h1>
+        <p class="ap-lead phr in" style="--i:3" data-i18n="vs_lead">找出各仓库之间走样的 AI 编程配置</p>
+        <p class="ap-desc in" style="--i:4" data-i18n="vs_desc">规则、命令和上下文文件在仓库之间复制来复制去，慢慢就不一样了。VibeSmith 把它们放到一个仪表盘上，让你看清哪里启用了什么、谁依赖谁、哪些变得太大。</p>
+        <div class="ap-ctas in" style="--i:5"><a class="btn primary on-dark" href="#download" data-track-event="product_card_click" data-track-label="app_page_vibesmith"><span data-i18n="vs_cta_install">安装</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="btn line" href="https://github.com/aroido/vibesmith"><span data-i18n="vs_cta_github">在 GitHub 查看</span></a></div>
+        <ul class="facts in" style="--i:6"><li data-i18n="vs_fact_os">macOS App</li><li data-i18n="app_free">免费</li><li data-i18n="vs_fact_oss">开源</li><li data-i18n="vs_fact_tools">Cursor · Claude Code</li></ul>
         </div>
-      </header>
-
-      <section class="page-hero vibe-hero reveal" data-reveal>
-        <div class="page-hero-grid">
-          <div class="page-hero-copy">
-            <div class="kicker-row">
-              <img
-                class="vibe-app-icon vibe-app-icon-sm"
-                src="/assets/vibesmith-brand/icon-192.png"
-                alt=""
-                aria-hidden="true"
-                width="44"
-                height="44"
-                loading="lazy"
-                decoding="async"
-              />
-              <p class="kicker" data-i18n="vibe_kicker">VibeSmith</p>
-            </div>
-            <h1 data-i18n="vibe_title">在<wbr>偏差扩散<wbr>之前，<wbr>检查 <wbr>AI <wbr>编程仓库</h1>
-            <p data-i18n="vibe_description">VibeSmith 让多仓库团队在一个地方查看 Cursor 和 Claude Code 工作流中正在生效的组件、依赖风险和上下文过重的复用。它在 GitHub 上开源，现在就可以安装预发布版。</p>
-            <p class="hero-hook" data-i18n="vibe_hero_hook">如果从第三个仓库开始项目启动质量下降，就从这里开始。</p>
-            <div class="hero-actions vibe-hero-actions">
-              <a class="btn btn-primary" href="#download" data-i18n="vibe_cta_primary" data-track-event="download_cta_click" data-track-label="vibe_hero_open_download">查看发布与安装</a>
-              <a class="btn btn-ghost" href="#demo" data-i18n="vibe_hero_demo_cta" data-track-event="hero_cta_click" data-track-label="vibe_hero_open_demo">观看检查演示</a>
-              <a class="btn btn-ghost" href="https://github.com/aroido/vibesmith" target="_blank" rel="noreferrer" data-i18n="vibe_cta_github" data-track-event="hero_cta_click" data-track-label="vibe_hero_open_github">打开 GitHub 仓库</a>
-            </div>
-            <div class="hero-proof-row">
-              <span class="status-pill" data-i18n="vibe_status_pill_1">实时仪表板与演示</span>
-              <span class="status-pill" data-i18n="vibe_status_pill_2">GitHub 开源</span>
-              <span class="status-pill" data-i18n="vibe_status_pill_3">为多仓库 AI 团队打造</span>
-            </div>
-          </div>
-          <aside class="page-hero-proof" aria-label="VibeSmith 仪表板预览" data-i18n-aria-label="aria_vibe_hero_visual">
-            <p class="mini-label" data-i18n="vibe_hero_visual_eyebrow">首屏</p>
-            <h2 data-i18n="vibe_hero_visual_title">打开<wbr>仪表板，就<wbr>知道先该<wbr>检查<wbr>什么</h2>
-            <p data-i18n="vibe_hero_visual_desc">首屏把生效组件的数量、项目范围和早期冲突信号整理成一条基准线，让你在决定复制、清理或统一什么之前先看清现状。</p>
-            <div class="page-hero-proof-media">
-              <img
-                class="page-hero-proof-image"
-                src="/assets/vibesmith-community/01-dashboard-en-light.png"
-                alt=""
-                data-media-src-en-light="/assets/vibesmith-community/01-dashboard-en-light.png"
-                data-media-src-en-dark="/assets/vibesmith-community/01-dashboard-en-dark.png"
-                data-media-src-ko-light="/assets/vibesmith-community/01-dashboard-ko-light.png"
-                data-media-src-ko-dark="/assets/vibesmith-community/01-dashboard-ko-dark.png"
-                width="1400"
-                height="1555"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <ul class="page-hero-proof-list">
-              <li data-i18n="vibe_hero_visual_point_1">覆盖 skills、rules、commands、hooks 的运行基准</li>
-              <li data-i18n="vibe_hero_visual_point_2">在复用扩散之前就能看到的冲突与依赖信号</li>
-              <li data-i18n="vibe_hero_visual_point_3">按项目拆分，在下次启动前锁定清理对象</li>
-            </ul>
-            <p class="page-hero-proof-caption" data-i18n="vibe_hero_visual_caption">当前公开开源版本的仪表板界面。</p>
-          </aside>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="vibe_status_eyebrow">首先暴露的问题</p>
-          <h2 data-i18n="vibe_status_title">提前<wbr>看到<wbr>团队<wbr>通常<wbr>发现<wbr>太晚的<wbr>问题</h2>
-          <p data-i18n="vibe_status_desc">当团队需要在一个视图里看清跨仓库的配置偏差、复用风险和上下文膨胀时，VibeSmith 最有用。</p>
-        </div>
-        <div class="split-grid">
-          <article class="story-card highlight">
-            <p class="mini-label" data-i18n="vibe_status_card_1_label">偏差</p>
-            <h3 data-i18n="vibe_status_1">上下文过重的<wbr>配置</h3>
-            <p data-i18n="vibe_status_1_body">在新项目继承同样的臃肿之前，先看清哪些仓库层背负了过多的记忆、指令和配置噪音。</p>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="vibe_status_card_2_label">复用</p>
-            <h3 data-i18n="vibe_status_2">隐藏的<wbr>复用<wbr>风险</h3>
-            <p data-i18n="vibe_status_2_body">查看组件需要连带迁移哪些内容，避免复制粘贴式的初始化以代价高昂的方式部分失效。</p>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="vibe_status_card_3_label">发布</p>
-            <h3 data-i18n="vibe_status_3">依赖与<wbr>冲突的<wbr>意外</h3>
-            <p data-i18n="vibe_status_3_body">更早暴露关联风险，避免团队在发布周的评审中才第一次看到耦合问题。</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="vibe_need_eyebrow">第一周的痛点</p>
-          <h2 data-i18n="vibe_need_title">团队对<wbr>第一次<wbr>正式<wbr>检查的<wbr>期待</h2>
-          <p data-i18n="vibe_need_desc">常见的需求并不是又一个 AI 功能，而是跨仓库更清晰的运行视图。</p>
-        </div>
-        <div class="split-grid">
-          <article class="story-card">
-            <p class="mini-label" data-i18n="vibe_need_1_tag">需求 01</p>
-            <h3 data-i18n="vibe_need_1_title">想<wbr>知道<wbr>真正<wbr>生效的<wbr>标准是<wbr>什么</h3>
-            <p data-i18n="vibe_need_1_body">当规则、命令和指南在各仓库之间看似相同、实则略有差异并改变了行为时，团队就会浪费时间。</p>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="vibe_need_2_tag">需求 02</p>
-            <h3 data-i18n="vibe_need_2_title">复用时<wbr>不丢失关联上下文</h3>
-            <p data-i18n="vibe_need_2_body">用户想复制的是安全的基准，而不是把依赖藏到后面才暴露的半成品片段。</p>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="vibe_need_3_tag">需求 03</p>
-            <h3 data-i18n="vibe_need_3_title">在<wbr>上下文<wbr>浪费<wbr>变成<wbr>评审浪费<wbr>之前<wbr>减少它</h3>
-            <p data-i18n="vibe_need_3_body">混杂的记忆层和过时资产会带来 token 浪费、嘈杂的提示词和更长的评审周期。</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="demo" class="section section-media reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="vibe_media_eyebrow">产品截图</p>
-          <h2 data-i18n="vibe_media_title">源自多仓库 <wbr>AI <wbr>团队<wbr>真实<wbr>痛点的<wbr>工作流</h2>
-          <p data-i18n="vibe_media_desc">先看本页的演示视频了解整体流程，再逐一查看下面的决策界面。</p>
-          <ul class="proof-chip-row" aria-label="产品截图" data-i18n-aria-label="aria_visual_proof">
-            <li class="proof-chip" data-i18n="vibe_media_chip_1">可在本页播放的演示</li>
-            <li class="proof-chip" data-i18n="vibe_media_chip_2">用于决策的界面</li>
-            <li class="proof-chip" data-i18n="vibe_media_chip_3">仓库级可见性</li>
-          </ul>
-        </div>
-        <div class="single-grid">
-          <div class="media-card media-card-hero media-live media-video" data-video-embed data-video-id="Nt6I_bM_gx8">
-            <button
-              class="video-embed-trigger"
-              type="button"
-              data-video-trigger
-              aria-label="在本页播放 VibeSmith 演示视频"
-              data-i18n-aria-label="aria_video_vibe_play"
-              data-track-event="video_demo_play"
-              data-track-label="vibesmith_detail_demo_inline"
-            >
-              <img
-                class="video-embed-poster"
-                src="/assets/vibesmith-community/01-dashboard-en-light.png"
-                alt=""
-                data-media-src-en-light="/assets/vibesmith-community/01-dashboard-en-light.png"
-                data-media-src-en-dark="/assets/vibesmith-community/01-dashboard-en-dark.png"
-                data-media-src-ko-light="/assets/vibesmith-community/01-dashboard-ko-light.png"
-                data-media-src-ko-dark="/assets/vibesmith-community/01-dashboard-ko-dark.png"
-                width="1400"
-                height="1555"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="video-embed-scrim" aria-hidden="true"></span>
-              <span class="video-embed-content">
-                <span class="media-tag" data-i18n="video_demo_tag">产品演示</span>
-                <strong data-i18n="vibe_video_title">逐屏查看之前，先看产品演示</strong>
-                <span class="video-embed-copy" data-i18n="vibe_video_desc">使用公开演示视频，先了解真实流程，再浏览下面的决策界面。</span>
-                <span class="video-embed-cta" data-i18n="video_demo_cta">播放演示</span>
-              </span>
-            </button>
-            <noscript>
-              <iframe
-                class="video-embed-frame"
-                src="https://www.youtube-nocookie.com/embed/Nt6I_bM_gx8?rel=0"
-                title="VibeSmith product walkthrough video"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen
-              ></iframe>
-            </noscript>
-          </div>
-        </div>
-        <p class="video-note" data-i18n="vibe_video_note">用演示视频了解整体流程，再用下面的截图查看具体的决策点。</p>
-        <div class="media-inline-actions">
-          <a
-            class="inline-link"
-            href="https://youtu.be/Nt6I_bM_gx8?si=QA0Ib9a6SlO2pVTS"
-            target="_blank"
-            rel="noreferrer"
-            data-i18n="video_demo_watch_youtube"
-            data-track-event="video_demo_open_external"
-            data-track-label="vibesmith_detail_demo_youtube"
-          >在 YouTube 观看</a>
-          <a class="inline-link" href="#download" data-i18n="vibe_video_cta_secondary" data-track-event="hero_cta_click" data-track-label="vibesmith_detail_open_download">前往安装与文档</a>
-        </div>
-        <div class="media-proof-grid media-proof-grid-secondary">
-          <figure class="media-card media-live" role="img" aria-label="运维仪表板截图" data-i18n-aria-label="aria_media_vibe_hero_dashboard">
-            <img
-              class="media-visual"
-              src="/assets/vibesmith-community/01-dashboard-en-light.png"
-              alt="VibeSmith operations dashboard screenshot"
-              data-media-src-en-light="/assets/vibesmith-community/01-dashboard-en-light.png"
-              data-media-src-en-dark="/assets/vibesmith-community/01-dashboard-en-dark.png"
-              data-media-src-ko-light="/assets/vibesmith-community/01-dashboard-ko-light.png"
-              data-media-src-ko-dark="/assets/vibesmith-community/01-dashboard-ko-dark.png"
-              width="1400"
-              height="1555"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder media-overlay">
-              <span class="media-tag" data-i18n="vibe_media_gif_tag">工作流截图</span>
-              <strong data-i18n="vibe_media_gif_title">运维仪表板</strong>
-              <p data-i18n="vibe_media_gif_desc">在一个界面查看状态、冲突和覆盖范围。</p>
-            </div>
-            <figcaption data-i18n="vibe_media_gif_caption">当前公开开源版本的截图（运维仪表板）。</figcaption>
-          </figure>
-          <figure class="media-card media-live" role="img" aria-label="清单截图" data-i18n-aria-label="aria_media_vibe_inventory">
-            <img
-              class="media-visual"
-              src="/assets/vibesmith-community/02-components-en-light.png"
-              alt="VibeSmith component inventory"
-              data-media-src-en-light="/assets/vibesmith-community/02-components-en-light.png"
-              data-media-src-en-dark="/assets/vibesmith-community/02-components-en-dark.png"
-              data-media-src-ko-light="/assets/vibesmith-community/02-components-ko-light.png"
-              data-media-src-ko-dark="/assets/vibesmith-community/02-components-ko-dark.png"
-              width="1400"
-              height="1555"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder media-overlay">
-              <span class="media-tag" data-i18n="vibe_media_card1_tag">决策 01</span>
-              <strong data-i18n="vibe_media_card1_title">组件清单</strong>
-            </div>
-            <figcaption data-i18n="vibe_media_card1_caption">确认生效的组件和归属边界。</figcaption>
-          </figure>
-          <figure class="media-card media-live" role="img" aria-label="依赖关系图截图" data-i18n-aria-label="aria_media_vibe_dependency">
-            <img
-              class="media-visual"
-              src="/assets/vibesmith-community/03-dependencies-en-light.png"
-              alt="VibeSmith dependency graph panel"
-              data-media-src-en-light="/assets/vibesmith-community/03-dependencies-en-light.png"
-              data-media-src-en-dark="/assets/vibesmith-community/03-dependencies-en-dark.png"
-              data-media-src-ko-light="/assets/vibesmith-community/03-dependencies-ko-light.png"
-              data-media-src-ko-dark="/assets/vibesmith-community/03-dependencies-ko-dark.png"
-              width="1400"
-              height="1555"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder media-overlay">
-              <span class="media-tag" data-i18n="vibe_media_card2_tag">决策 02</span>
-              <strong data-i18n="vibe_media_card2_title">依赖关系图</strong>
-            </div>
-            <figcaption data-i18n="vibe_media_card2_caption">在发布有风险的改动之前追踪耦合路径。</figcaption>
-          </figure>
-          <figure class="media-card media-live" role="img" aria-label="组件详情截图" data-i18n-aria-label="aria_media_vibe_component">
-            <img
-              class="media-visual"
-              src="/assets/vibesmith-community/05-component-detail-en-light.png"
-              alt="VibeSmith component detail panel"
-              data-media-src-en-light="/assets/vibesmith-community/05-component-detail-en-light.png"
-              data-media-src-en-dark="/assets/vibesmith-community/05-component-detail-en-dark.png"
-              data-media-src-ko-light="/assets/vibesmith-community/05-component-detail-ko-light.png"
-              data-media-src-ko-dark="/assets/vibesmith-community/05-component-detail-ko-dark.png"
-              width="1400"
-              height="1555"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder media-overlay">
-              <span class="media-tag" data-i18n="vibe_media_card3_tag">决策 03</span>
-              <strong data-i18n="vibe_media_card3_title">组件详情</strong>
-            </div>
-            <figcaption data-i18n="vibe_media_card3_caption">查看元数据、关联命令和负责人。</figcaption>
-          </figure>
-          <figure class="media-card media-live" role="img" aria-label="项目与范围截图" data-i18n-aria-label="aria_media_vibe_projects_scope">
-            <img
-              class="media-visual"
-              src="/assets/vibesmith-community/06-projects-en-light.png"
-              alt="VibeSmith projects and scope panel"
-              data-media-src-en-light="/assets/vibesmith-community/06-projects-en-light.png"
-              data-media-src-en-dark="/assets/vibesmith-community/06-projects-en-dark.png"
-              data-media-src-ko-light="/assets/vibesmith-community/06-projects-ko-light.png"
-              data-media-src-ko-dark="/assets/vibesmith-community/06-projects-ko-dark.png"
-              width="1400"
-              height="1555"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder media-overlay">
-              <span class="media-tag" data-i18n="vibe_media_card4_tag">决策 04</span>
-              <strong data-i18n="vibe_media_card4_title">项目范围</strong>
-            </div>
-            <figcaption data-i18n="vibe_media_card4_caption">比较仓库范围和组件分布。</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="vibe_cap_eyebrow">核心工作流</p>
-          <h2 data-i18n="vibe_cap_title">VibeSmith <wbr>如何<wbr>减少<wbr>偏差</h2>
-        </div>
-        <div class="split-grid">
-          <article class="story-card">
-            <h3 data-i18n="vibe_cap_1_title">找到<wbr>当前<wbr>生效的<wbr>基准</h3>
-            <p data-i18n="vibe_cap_1_body">统一清单和搜索，显示各项目中仍在生效的 Skills、Agents、Commands、Hooks 和 Rules。</p>
-          </article>
-          <article class="story-card">
-            <h3 data-i18n="vibe_cap_2_title">复用时<wbr>不遗漏关联部件</h3>
-            <p data-i18n="vibe_cap_2_body">按依赖关系复制组件，让初始化保持一致，而不是部分失效。</p>
-          </article>
-          <article class="story-card">
-            <h3 data-i18n="vibe_cap_3_title">写入变更前<wbr>先评估影响</h3>
-            <p data-i18n="vibe_cap_3_body">通过带冲突策略的预览与应用，在更新共享配置前判断影响范围。</p>
-          </article>
-          <article class="story-card">
-            <h3 data-i18n="vibe_cap_4_title">在<wbr>发布周<wbr>之前<wbr>看到<wbr>风险</h3>
-            <p data-i18n="vibe_cap_4_body">依赖关系图、冲突评审和项目范围视图，让隐藏的耦合更早被发现。</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="vibe_signal_eyebrow">为什么重要</p>
-          <h2 data-i18n="vibe_signal_title">AI <wbr>编程工具先让<wbr>单个<wbr>仓库<wbr>变快，却没<wbr>解释<wbr>多个<wbr>仓库</h2>
-          <p data-i18n="vibe_signal_desc">Cursor、Claude Code 和 MCP 都是强大的本地工具。问题出现在团队需要在多个仓库中保持同样清晰的运行方式时。</p>
-        </div>
-        <div class="split-grid">
-          <article class="story-card">
-            <p data-i18n="vibe_signal_1">Cursor 的上下文以会话为单位，团队需要把可复用的标准外置，而不是依赖聊天记忆。</p>
-          </article>
-          <article class="story-card">
-            <p data-i18n="vibe_signal_2">Claude Code 的记忆和设置分布在多个层级，没有共享的运行层时，保持一致的成本会增加。</p>
-          </article>
-          <article class="story-card">
-            <p data-i18n="vibe_signal_3">MCP 扩展了能力，但服务器范围和权限边界需要明确的评审规范。</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="vibe_metrics_eyebrow">第一周指标</p>
-          <h2 data-i18n="vibe_metrics_title">第一周该<wbr>衡量<wbr>什么</h2>
-          <p data-i18n="vibe_metrics_desc">早期价值用一个仓库就能判断。关键是基准是否更清晰，而不是是否已经大规模推广。</p>
-        </div>
-        <div class="metric-grid">
-          <article class="metric-card">
-            <p class="mini-label" data-i18n="vibe_metric_1_label">成果 01</p>
-            <h3 data-i18n="vibe_metric_1_title">更快<wbr>得到<wbr>第一个<wbr>稳定<wbr>配置</h3>
-            <p data-i18n="vibe_metric_1_body">从安装到形成团队真正愿意保留的基准所需的时间。</p>
-          </article>
-          <article class="metric-card">
-            <p class="mini-label" data-i18n="vibe_metric_2_label">成果 02</p>
-            <h3 data-i18n="vibe_metric_2_title">仓库<wbr>之间的<wbr>意外<wbr>更少</h3>
-            <p data-i18n="vibe_metric_2_body">复制的规则、命令和组件在首次复用后是否依然一致。</p>
-          </article>
-          <article class="metric-card">
-            <p class="mini-label" data-i18n="vibe_metric_3_label">成果 03</p>
-            <h3 data-i18n="vibe_metric_3_title">清理<wbr>对象更<wbr>明确</h3>
-            <p data-i18n="vibe_metric_3_body">在上下文质量下降之前，能删除哪些过时、冲突或臃肿的资产。</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="rollout" class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="vibe_rollout_eyebrow">采用路径</p>
-          <h2 data-i18n="vibe_rollout_title">先用<wbr>一个<wbr>仓库验证<wbr>效果</h2>
-          <p data-i18n="vibe_rollout_desc">不需要全组织迁移。从小处开始，衡量偏差，只有基准改善后才扩大。</p>
-        </div>
-        <div class="split-grid">
-          <article class="story-card highlight">
-            <p class="mini-label" data-i18n="vibe_rollout_1_tag">第 1 步</p>
-            <h3 data-i18n="vibe_rollout_1_title">接入<wbr>一个<wbr>正在<wbr>使用的<wbr>仓库</h3>
-            <p data-i18n="vibe_rollout_1_body">安装开源版本，扫描那个反复出现同样配置问题的仓库。</p>
-            <ul class="stack-list compact">
-              <li data-i18n="vibe_rollout_1_item1">产出：生效组件与偏差点的第一条基准</li>
-              <li data-i18n="vibe_rollout_1_item2">产出：安装阻碍记录</li>
-            </ul>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="vibe_rollout_2_tag">第 2 步</p>
-            <h3 data-i18n="vibe_rollout_2_title">检查复用与<wbr>依赖<wbr>风险</h3>
-            <p data-i18n="vibe_rollout_2_body">用清单、详情和依赖视图，看清凭记忆复制配置时会坏掉什么。</p>
-            <ul class="stack-list compact">
-              <li data-i18n="vibe_rollout_2_item1">产出：清理候选</li>
-              <li data-i18n="vibe_rollout_2_item2">产出：关联依赖风险</li>
-            </ul>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="vibe_rollout_3_tag">第 3 步</p>
-            <h3 data-i18n="vibe_rollout_3_title">一个<wbr>工作流变<wbr>清爽后再<wbr>扩大</h3>
-            <p data-i18n="vibe_rollout_3_body">等一个团队能清楚说明配置后，再决定是否让其他仓库采用同样的基准。</p>
-            <ul class="stack-list compact">
-              <li data-i18n="vibe_rollout_3_item1">产出：保留／修正／扩大的决定</li>
-              <li data-i18n="vibe_rollout_3_item2">产出：深入合作或 Pro 的候选名单</li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section id="docs" class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="vibe_fit_eyebrow">适用范围</p>
-          <h2 data-i18n="vibe_fit_title">当<wbr>偏差<wbr>已经<wbr>拖慢<wbr>交付<wbr>速度时再<wbr>采用。</h2>
-          <p data-i18n="vibe_fit_desc">清晰的边界能让多仓库团队快速判断，而不会过度投入。</p>
-        </div>
-        <div class="split-grid">
-          <article class="story-card">
-            <h3 data-i18n="vibe_fit_good_title">适合</h3>
-            <ul class="stack-list compact">
-              <li data-i18n="vibe_fit_good_1">三个或以上的活跃仓库共用一个交付计划。</li>
-              <li data-i18n="vibe_fit_good_2">规则靠手工交接，导致项目启动质量下降。</li>
-              <li data-i18n="vibe_fit_good_3">发布评审一再很晚才发现依赖问题。</li>
-            </ul>
-          </article>
-          <article class="story-card">
-            <h3 data-i18n="vibe_fit_not_title">暂不适合</h3>
-            <ul class="stack-list compact">
-              <li data-i18n="vibe_fit_not_1">标准稳定、变更频率低的单仓库配置。</li>
-              <li data-i18n="vibe_fit_not_2">还无法为组件评审决策定义清晰标准的工作流。</li>
-              <li data-i18n="vibe_fit_not_3">期待一键自动化、却没有推广规范的工作流。</li>
-            </ul>
-          </article>
-          <article class="story-card highlight">
-            <h3 data-i18n="vibe_limits_title">当前<wbr>范围<wbr>（有意限定）</h3>
-            <p data-i18n="vibe_limits_desc">当前范围有意保持精简。目标是在承诺更广泛的自动化之前，先拿出看得见的成果。</p>
-            <ul class="stack-list compact">
-              <li data-i18n="vibe_limits_1">不强制重写仓库，先梳理现有结构。</li>
-              <li data-i18n="vibe_limits_2">云端全局策略自动化属于后续阶段，不在第一天提供。</li>
-              <li data-i18n="vibe_limits_3">共享推广层只有在真实仓库检查中反复得到验证后才会扩大。</li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section id="download" class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="vibe_download_eyebrow">下载</p>
-          <h2 data-i18n="vibe_download_title">安装<wbr>开源<wbr>版 <wbr>VibeSmith</h2>
-          <p data-i18n="vibe_download_desc">可选择 GitHub 发布页、直接下载 DMG 或通过 Homebrew 安装。</p>
-        </div>
-        <div class="download-grid">
-          <article class="route-card highlight">
-            <h3 data-i18n="vibe_download_card_title">方式 <wbr>A：GitHub <wbr>Release</h3>
-            <p data-i18n="vibe_download_card_desc">查看最新发布说明、下载已签名的 DMG，或浏览开源仓库。</p>
-            <p class="mini-label" data-i18n="vibe_download_release_page_label">最新 GitHub 发布</p>
-            <a
-              class="download-path"
-              data-community-release-url
-              href="https://github.com/aroido/vibesmith/releases"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              https://github.com/aroido/vibesmith/releases
-            </a>
-            <p class="mini-label" data-i18n="vibe_download_path_label">最新安装包</p>
-            <a
-              class="download-path"
-              data-community-archive-url
-              href="https://github.com/aroido/vibesmith/releases"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              https://github.com/aroido/vibesmith/releases
-            </a>
-            <p class="mini-label" data-i18n="vibe_download_sha_label">GitHub 仓库</p>
-            <a
-              class="download-path"
-              data-community-repository-url
-              href="https://github.com/aroido/vibesmith"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              https://github.com/aroido/vibesmith
-            </a>
-            <div class="hero-actions download-actions">
-              <a
-                class="btn btn-primary"
-                href="https://github.com/aroido/vibesmith/releases"
-                data-community-link="release"
-                data-i18n="vibe_download_cta"
-                data-track-event="download_cta_click"
-                data-track-label="vibe_download_release_page"
-              >打开最新 GitHub 发布</a>
-              <a
-                class="btn btn-ghost"
-                href="https://github.com/aroido/vibesmith/releases"
-                data-community-link="archive"
-                data-i18n="vibe_download_checksum_cta"
-                data-track-event="download_cta_click"
-                data-track-label="vibe_download_archive"
-              >从 GitHub 下载最新 DMG</a>
-              <a
-                class="btn btn-ghost"
-                href="https://github.com/aroido/vibesmith"
-                data-community-link="repository"
-                data-i18n="vibe_download_notes_cta"
-                data-track-event="download_cta_click"
-                data-track-label="vibe_download_repo"
-              >打开 GitHub 仓库</a>
-            </div>
-            <p class="download-note" data-community-release-status>
-              Latest public build: GitHub release channel, including prereleases.
-            </p>
-            <p class="download-note" data-i18n="vibe_download_note">GitHub 是正式的公开发布渠道，GitLab 仅作为旧镜像保留。</p>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="vibe_download_brew_title">方式 <wbr>B：Homebrew</h3>
-            <p data-i18n="vibe_download_brew_desc">GitHub 上的 Homebrew tap 跟随同一个公开发布渠道。用 Homebrew 安装；如果之前用过旧的 GitLab 路径，请先重新 tap。</p>
-            <div class="download-command-head">
-              <p class="mini-label" data-i18n="vibe_download_brew_label">安装与升级</p>
-              <button
-                class="copy-command-btn"
-                type="button"
-                data-copy-target="vibe-brew-command"
-                data-i18n="copy_command"
-                data-track-event="copy_command_click"
-                data-track-label="vibe_copy_brew_command"
-              >复制命令</button>
-            </div>
-            <pre id="vibe-brew-command" class="download-command"><code data-i18n="vibe_download_brew_command">brew update
+        <div class="ap-stage mac"><div class="ap-mac"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="scr"><video autoplay muted loop playsinline preload="metadata" poster="/assets/home/v2/media/vibesmith.jpg" src="/assets/home/v2/media/vibesmith.mp4"></video></div></div></div>
+        </div></section>
+        <section class="ap-sec" id="how" aria-labelledby="stepsTitle"><div class="wrap">
+        <p class="kicker" data-i18n="app_how_kicker">使用方法</p><h2 class="h2 phr rv" id="stepsTitle" data-i18n="vs_how_title">从<wbr>一个<wbr>仓库<wbr>开始，<wbr>再做<wbr>比较</h2>
+        <ol class="steps" style="--n:3"><li class="step rv txt-only" style="transition-delay:0ms"><div><h3><i>01</i><span data-i18n="vs_step_0_t">连接仓库</span></h3><p data-i18n="vs_step_0">连接你正在用的仓库。它不会改写任何东西，先把现有配置整理出来。</p></div></li><li class="step rv txt-only" style="transition-delay:70ms"><div><h3><i>02</i><span data-i18n="vs_step_1_t">查看生效的配置</span></h3><p data-i18n="vs_step_1">看清实际在用的规则和组件，以及让上下文膨胀的部分。</p></div></li><li class="step rv txt-only" style="transition-delay:140ms"><div><h3><i>03</i><span data-i18n="vs_step_2_t">复用前先检查</span></h3><p data-i18n="vs_step_2">复制到别的仓库前，先看它依赖什么，免得漏掉关联的部分。</p></div></li></ol>
+        <div class="shots"><figure class="shot rv" style="transition-delay:0ms"><div class="ap-plain"><img src="/assets/vibesmith-community/01-dashboard-en-light.jpg" data-media-src-ko="/assets/vibesmith-community/01-dashboard-ko-light.jpg" alt="" width="1400" height="1555"></div><figcaption data-i18n="vs_shot_dash">每个工作区一个仪表盘</figcaption></figure><figure class="shot rv" style="transition-delay:90ms"><div class="ap-plain"><img src="/assets/vibesmith-community/03-dependencies-en-light.jpg" data-media-src-ko="/assets/vibesmith-community/03-dependencies-ko-light.jpg" alt="" width="1400" height="1555"></div><figcaption data-i18n="vs_shot_deps">组件之间的依赖</figcaption></figure><figure class="shot rv" style="transition-delay:180ms"><div class="ap-plain"><img src="/assets/vibesmith-community/05-component-detail-en-light.jpg" data-media-src-ko="/assets/vibesmith-community/05-component-detail-ko-light.jpg" alt="" width="1400" height="1555"></div><figcaption data-i18n="vs_shot_detail">每个组件的详情</figcaption></figure></div>
+        </div></section>
+        <section class="ap-sec dark" id="fit" aria-labelledby="modesTitle"><div class="wrap">
+        <p class="kicker" data-i18n="vs_modes_kicker">适合哪些团队</p><h2 class="h2 phr rv" id="modesTitle" data-i18n="vs_modes_title">为<wbr>已经<wbr>感到<wbr>配置<wbr>走样的<wbr>团队</h2>
+        <div class="modes" style="--n:3"><article class="mode rv no-pic" style="transition-delay:0ms"><div class="txt"><h3 class="phr" data-i18n="vs_mode_0_t">仓库<wbr>很多，<wbr>团队<wbr>只有<wbr>一个</h3><p data-i18n="vs_mode_0_b">同时在多个仓库里使用 Cursor 或 Claude Code 的团队。</p></div></article><article class="mode rv no-pic" style="transition-delay:90ms"><div class="txt"><h3 class="phr" data-i18n="vs_mode_1_t">不强制<wbr>改写</h3><p data-i18n="vs_mode_1_b">先呈现现有结构。在你决定之前，什么都不会改。</p></div></article><article class="mode rv no-pic" style="transition-delay:180ms"><div class="txt"><h3 class="phr" data-i18n="vs_mode_2_t">刻意聚焦</h3><p data-i18n="vs_mode_2_b">如果只有一个仓库、规则也很少变，可能暂时还用不上。</p></div></article></div>
+        </div></section>
+        
+        <section class="ap-sec" id="download" aria-labelledby="installTitle"><div class="wrap">
+        <p class="kicker" data-i18n="app_install_kicker">安装</p><h2 class="h2 phr rv" id="installTitle" data-i18n="vs_install_title">安装开源<wbr>版本</h2><p class="ap-sub rv" data-i18n="vs_install_sub">GitHub 是公开发布渠道，也包括预发布版本。</p>
+        <div class="inst"><article class="inst-card rv" style="transition-delay:0ms"><p class="tag">01</p><h3 data-i18n="vs_inst_dmg_t">从 <wbr>GitHub <wbr>下载</h3><p data-i18n="vs_inst_dmg_b">在最新版本页面下载已签名的 DMG，查看更新说明。</p><a class="btn line" href="https://github.com/aroido/vibesmith/releases/latest"><span data-i18n="vs_inst_dmg_cta">GitHub 最新版本</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></article><article class="inst-card rv" style="transition-delay:90ms"><p class="tag">02</p><h3 data-i18n="vs_inst_brew_t">用 <wbr>Homebrew <wbr>安装</h3><p data-i18n="vs_inst_brew_b">Homebrew tap 跟随同一个发布渠道。</p><pre><code id="vibe-brew-command">brew update
 brew tap aroido/vibesmith https://github.com/aroido/homebrew-vibesmith.git
-brew install --cask aroido/vibesmith/vibesmith
-
-# If an older version is already installed:
-brew update
-brew upgrade --cask --greedy aroido/vibesmith/vibesmith</code></pre>
-            <p class="download-note" data-i18n="vibe_download_brew_note">推荐用这种方式通过 Homebrew 安装和升级。如果用过旧的 GitLab tap，请在重新 tap 之前运行 `brew untap aroido/vibesmith`。</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="contact" class="contact-panel reveal" data-reveal>
-        <h2 data-i18n="vibe_cta_title">从<wbr>一个<wbr>仓库<wbr>开始，<wbr>先让<wbr>偏差可见。</h2>
-        <p data-i18n="vibe_cta_description">想知道组件膨胀、隐藏依赖和上下文过重的配置是否已经拖慢团队，开源版本是最快的途径。如果希望有人从外部看看一个正在使用的仓库，可以在看完演示或安装后申请检查。</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#download" data-i18n="vibe_cta_primary" data-track-event="download_cta_click" data-track-label="vibe_contact_open_download">查看发布与安装</a>
-          <a class="btn btn-ghost" href="#docs" data-i18n="vibe_cta_secondary" data-track-event="hero_cta_click" data-track-label="vibe_open_docs">阅读适用性与采用指南</a>
-          <a class="btn btn-ghost" href="https://github.com/aroido/vibesmith" target="_blank" rel="noreferrer" data-i18n="vibe_cta_github" data-track-event="hero_cta_click" data-track-label="vibe_contact_open_github">打开 GitHub 仓库</a>
-          <a class="btn btn-ghost" href="https://tally.so/r/RG484l?intent=audit&amp;source=vibesmith_audit" data-i18n="vibe_cta_audit" data-track-event="contact_cta_click" data-track-label="vibe_open_audit" data-tally-popup="audit" data-tally-source="vibesmith_audit">申请仓库检查</a>
-        </div>
-      </section>
+brew install --cask aroido/vibesmith/vibesmith</code></pre></article><article class="inst-card rv" style="transition-delay:180ms"><p class="tag">03</p><h3 data-i18n="vs_inst_up_t">升级</h3><p data-i18n="vs_inst_up_b">已经装过的话，用这几行升级。如果用过旧的 GitLab tap，请先运行 brew untap aroido/vibesmith。</p><pre><code>brew update
+brew upgrade --cask --greedy aroido/vibesmith/vibesmith</code></pre></article></div>
+        <p class="inst-note" data-community-release-status data-i18n="vibe_download_release_status_fallback">最新公开版本：GitHub 发布通道，包括预发布。</p>
+        </div></section>
+        <section class="ap-sec" id="info" aria-labelledby="infoTitle"><div class="wrap glance">
+        <div><p class="kicker" data-i18n="app_info_kicker">一览</p><h2 class="h2 phr rv" id="infoTitle" data-i18n="hv2_apps_vibesmith_name">VibeSmith</h2></div>
+        <dl><div><dt data-i18n="app_l_platform">平台</dt><dd data-i18n="vs_info_platform">macOS App</dd></div><div><dt data-i18n="vs_info_tools_l">适用工具</dt><dd>Cursor · Claude Code</dd></div><div><dt data-i18n="app_l_price">价格</dt><dd data-i18n="app_free">免费</dd></div><div><dt data-i18n="app_l_source">源代码</dt><dd><a href="https://github.com/aroido/vibesmith">github.com/aroido/vibesmith</a></dd></div><div><dt data-i18n="vs_info_video_l">介绍视频</dt><dd><a href="https://youtu.be/Nt6I_bM_gx8"><span data-i18n="vs_info_video">在 YouTube 观看</span></a></dd></div><div><dt data-i18n="app_l_maker">开发</dt><dd data-i18n="app_maker_v">Aroido（首尔）</dd></div></dl>
+        </div></section>
+        <section class="ap-sec" id="faq" aria-labelledby="faqTitle" style="padding-top:0"><div class="wrap faq">
+        <div><p class="kicker">FAQ</p><h2 class="h2 phr rv" id="faqTitle" data-i18n="app_faq_title">常见问题</h2></div>
+        <div class="qa"><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa0" id="qb0"><span data-i18n="vs_faq_0_q">VibeSmith 会改动我的仓库吗？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa0" role="region" aria-labelledby="qb0"><div><p data-i18n="vs_faq_0_a">不会。它先呈现现有内容，不会改写仓库结构。</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa1" id="qb1"><span data-i18n="vs_faq_1_q">支持哪些工具？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa1" role="region" aria-labelledby="qb1"><div><p data-i18n="vs_faq_1_a">Cursor 和 Claude Code 的配置。</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa2" id="qb2"><span data-i18n="vs_faq_2_q">免费吗？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa2" role="region" aria-labelledby="qb2"><div><p data-i18n="vs_faq_2_a">是的。源代码在 GitHub 公开，预发布版本也在那里下载。</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa3" id="qb3"><span data-i18n="vs_faq_3_q">以前用的是 GitLab tap，怎么办？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa3" role="region" aria-labelledby="qb3"><div><p data-i18n="vs_faq_3_a">先运行 brew untap aroido/vibesmith，再用上面的命令重新 tap GitHub 仓库。</p></div></div></div></div>
+        </div></section>
+        <section class="ap-end" aria-labelledby="endTitle"><div class="wrap"><h2 class="phr rv" id="endTitle" data-i18n="vs_end_title">先从<wbr>一个<wbr>仓库<wbr>看起</h2><p class="rv" data-i18n="vs_end_sub">一个理顺了，再推广到其他仓库。</p><a class="btn rv" href="#download" data-track-event="product_card_click" data-track-label="app_page_vibesmith_end"><span data-i18n="vs_cta_install">安装</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></section>
+        <section class="ap-sec" id="more" aria-labelledby="moreTitle" style="padding-top:96px"><div class="wrap"><h2 class="h2 phr rv" id="moreTitle" data-i18n="app_more_title">Aroido 的<wbr>其他<wbr>应用</h2><div class="more"><a href="/zh-hans/projects/trend-atlas/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">回到附近时，地点笔记会提醒你</small></span></a><a href="https://photoarrival.aroido.com/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">照片到达</b><small data-i18n="hv2_apps_arrival_line">照片直接送到对方的小组件</small></span></a><a href="https://aroido.com/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">Mongle 图画日记</b><small data-i18n="hv2_apps_mongle_line">几张照片，变成一篇图画日记</small></span></a><a href="https://aroido.com/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">又长大了</b><small data-i18n="hv2_apps_ttokeotne_line">用相册里的照片，看孩子长大</small></span></a><a href="/zh-hans/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">陈列舍不得丢的东西的个人展室</small></span></a><a href="/zh-hans/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">韩摊串串</b><small data-i18n="hv2_apps_kkochi_line">照订单串好、烤好、刷酱</small></span></a><a href="https://snow.aroido.com/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">下雪的小镇</b><small data-i18n="hv2_apps_snow_line">大家一起逛的圣诞市集</small></span></a><a href="https://gyebo.aroido.com/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行谱系</b><small data-i18n="hv2_apps_gyebo_line">900 多个线上空间的族谱</small></span></a><a href="/zh-hans/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 编程的用量，变成怪物</small></span></a><a href="/zh-hans/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">把乱掉的显示器排列恢复原样</small></span></a></div></div></section>
     </main>
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <a class="site-footer-brand" href="/zh-hans/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
-        <nav class="site-footer-links" aria-label="Aroido">
-          <a href="/zh-hans/projects/" data-i18n="nav_projects">产品</a><a href="/zh-hans/team/" data-i18n="nav_team">团队</a><a href="/zh-hans/blog/" data-i18n="hv2_nav_blog">博客</a><a href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a><a href="/zh-hans/privacy/" data-i18n="hv2_footer_privacy">隐私政策</a>
-        </nav>
-        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">两个人在首尔制作</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="应用" data-i18n-aria-label="hv2_nav_apps"><a href="/zh-hans/#apps" data-i18n="hv2_nav_apps">应用</a><a href="/zh-hans/projects/" data-i18n="nav_projects">产品</a><a href="/zh-hans/#news" data-i18n="hv2_nav_news">新动态</a><a href="/zh-hans/team/" data-i18n="nav_team">团队</a><a href="/zh-hans/blog/" data-i18n="hv2_nav_blog">博客</a><a href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a><a href="/zh-hans/privacy/" data-i18n="hv2_footer_privacy">隐私政策</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/projects/vibesmith/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/projects/vibesmith/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/projects/vibesmith/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/projects/vibesmith/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/projects/vibesmith/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">两个人在首尔制作</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>
     </footer>
-    <script src="/script.js"></script>
   </body>
 </html>

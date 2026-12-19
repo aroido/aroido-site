@@ -1,13 +1,14 @@
 <!doctype html>
-<html lang="ja-JP" data-title-key="layout_seo_title" data-description-key="layout_meta_description" data-locale="ja">
+<html lang="ja-JP" data-title-key="lr_seo_title" data-description-key="lr_meta_description" data-locale="ja">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>LayoutRecall | 崩れたmacOSのディスプレイ配置を元に戻す</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
+    <title>LayoutRecall · スリープやドック再接続で崩れたMacのディスプレイ配置を復元 | Aroido</title>
     <meta
       id="metaDescription"
       name="description"
-      content="LayoutRecallは、スリープ復帰やドック再接続で崩れたディスプレイ配置を、保存したレイアウトに戻すmacOSメニューバーアプリです。"
+      content="LayoutRecallは、MacBook・ドック・複数ディスプレイの机のための、無料でオープンソースのmacOSメニューバーアプリです。信頼できる配置を保存しておき、スリープ・復帰・ドック再接続のあとに元に戻します。自動復元は確信があるときだけです。"
     />
     <link rel="canonical" href="https://aroido.com/ja/projects/layoutrecall/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/projects/layoutrecall/" />
@@ -19,51 +20,142 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="ja_JP" />
-    <meta property="og:title" content="LayoutRecall | 崩れたmacOSのディスプレイ配置を元に戻す" />
+    <meta property="og:title" content="LayoutRecall · スリープやドック再接続で崩れたMacのディスプレイ配置を復元 | Aroido" />
     <meta
       property="og:description"
-      content="LayoutRecallは、スリープ復帰やドック再接続で崩れたディスプレイ配置を、保存したレイアウトに戻すmacOSメニューバーアプリです。"
+      content="LayoutRecallは、MacBook・ドック・複数ディスプレイの机のための、無料でオープンソースのmacOSメニューバーアプリです。信頼できる配置を保存しておき、スリープ・復帰・ドック再接続のあとに元に戻します。自動復元は確信があるときだけです。"
     />
     <meta property="og:url" content="https://aroido.com/ja/projects/layoutrecall/" />
     <meta property="og:image" content="https://aroido.com/assets/layoutrecall/social-card.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="LayoutRecall | 崩れたmacOSのディスプレイ配置を元に戻す" />
+    <meta name="twitter:title" content="LayoutRecall · スリープやドック再接続で崩れたMacのディスプレイ配置を復元 | Aroido" />
     <meta
       name="twitter:description"
-      content="LayoutRecallは、スリープ復帰やドック再接続で崩れたディスプレイ配置を、保存したレイアウトに戻すmacOSメニューバーアプリです。"
+      content="LayoutRecallは、MacBook・ドック・複数ディスプレイの机のための、無料でオープンソースのmacOSメニューバーアプリです。信頼できる配置を保存しておき、スリープ・復帰・ドック再接続のあとに元に戻します。自動復元は確信があるときだけです。"
     />
     <meta name="twitter:image" content="https://aroido.com/assets/layoutrecall/social-card.png" />
+    <meta name="theme-color" content="#171815" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
     <script type="application/ld+json">
-      {
+{
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "LayoutRecall",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "macOS",
-        "url": "https://aroido.com/ja/projects/layoutrecall/",
-        "codeRepository": "https://github.com/aroido/layoutrecall",
-        "downloadUrl": "https://github.com/aroido/layoutrecall/releases",
-        "inLanguage": "ja-JP",
-        "description": "A macOS menu bar app that restores saved monitor layouts after sleep, wake, or reconnect when the display match is confident enough.",
-        "featureList": [
-                "Save one or more monitor layout profiles",
-                "Restore automatically only on strong matches",
-                "Use manual recovery controls when confidence is low",
-                "See diagnostics and dependency state from the menu bar"
+        "@graph": [
+                {
+                        "@type": "WebPage",
+                        "@id": "https://aroido.com/ja/projects/layoutrecall/#webpage",
+                        "url": "https://aroido.com/ja/projects/layoutrecall/",
+                        "name": "LayoutRecall · Restore your Mac monitor layout after sleep or dock reconnect | Aroido",
+                        "description": "LayoutRecall is a free, open-source macOS menu bar app for MacBook, dock, and multi-monitor desks. Save a layout you trust, and bring it back after sleep, wake, or a dock reconnect. It restores on its own only when it's confident.",
+                        "inLanguage": "ja-JP",
+                        "isPartOf": {
+                                "@id": "https://aroido.com/ja/#website"
+                        },
+                        "about": {
+                                "@id": "https://aroido.com/ja/projects/layoutrecall/#app"
+                        },
+                        "breadcrumb": {
+                                "@id": "https://aroido.com/ja/projects/layoutrecall/#breadcrumb"
+                        }
+                },
+                {
+                        "@type": "BreadcrumbList",
+                        "@id": "https://aroido.com/ja/projects/layoutrecall/#breadcrumb",
+                        "itemListElement": [
+                                {
+                                        "@type": "ListItem",
+                                        "position": 1,
+                                        "name": "Aroido",
+                                        "item": "https://aroido.com/"
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 2,
+                                        "name": "アプリ",
+                                        "item": "https://aroido.com/#apps"
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 3,
+                                        "name": "LayoutRecall",
+                                        "item": "https://aroido.com/projects/layoutrecall/"
+                                }
+                        ]
+                },
+                {
+                        "@type": "SoftwareApplication",
+                        "@id": "https://aroido.com/ja/projects/layoutrecall/#app",
+                        "name": "LayoutRecall",
+                        "alternateName": [
+                                "Layout Recall"
+                        ],
+                        "url": "https://aroido.com/ja/projects/layoutrecall/",
+                        "mainEntityOfPage": "https://aroido.com/ja/projects/layoutrecall/",
+                        "description": "スリープやドックの再接続のあと、macOSが同じ型のディスプレイの順番を入れ替えたり、メインディスプレイを移したりすることがあります。望む配置を一度保存しておけば、LayoutRecallが元に戻します。",
+                        "image": "https://aroido.com/assets/layoutrecall/social-card.png",
+                        "applicationCategory": "UtilitiesApplication",
+                        "operatingSystem": "macOS",
+                        "downloadUrl": "https://github.com/aroido/layoutrecall/releases/latest",
+                        "sameAs": [
+                                "https://github.com/aroido/layoutrecall"
+                        ],
+                        "license": "https://github.com/aroido/layoutrecall",
+                        "offers": {
+                                "@type": "Offer",
+                                "price": "0",
+                                "priceCurrency": "USD",
+                                "availability": "https://schema.org/InStock"
+                        },
+                        "publisher": {
+                                "@type": "Organization",
+                                "@id": "https://aroido.com/ja/#organization",
+                                "name": "Aroido",
+                                "url": "https://aroido.com/ja/"
+                        }
+                },
+                {
+                        "@type": "FAQPage",
+                        "@id": "https://aroido.com/ja/projects/layoutrecall/#faq",
+                        "mainEntity": [
+                                {
+                                        "@type": "Question",
+                                        "name": "勝手にディスプレイを動かしますか？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "つながっているディスプレイが保存したプロファイルとはっきり一致するときだけです。自動復元はオフにもできます。それ以外はあなたの操作を待ちます。"
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "なぜdisplayplacerが必要ですか？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "保存した配置を実際に適用するときに使います。入っていなければ、アプリが知らせてインストール手順を案内します。"
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "複数の机を保存できますか？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "はい。机ごとにプロファイルを保存しておけば、つないだディスプレイに合うものを見つけます。"
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "無料ですか？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "はい。無料で、ソースはGitHubで公開しています。"
+                                        }
+                                }
+                        ]
+                }
         ]
 }
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
     <script>
@@ -76,272 +168,81 @@
       gtag("config", "G-WWH8VEQSRM");
     </script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
-    <script async src="https://tally.so/widgets/embed.js"></script>
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">本文へスキップ</a>
-    <main id="main-content" class="site-shell">
-      <header class="topbar reveal" data-reveal>
-        <a class="brand brand-link brand-with-mark" href="/ja/">
-          <img
-            class="brand-mark"
-            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
-            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            alt="Aroido"
-            width="140"
-            height="56"
-            decoding="async"
-          />
-        </a>
-        <nav class="main-nav" aria-label="メインナビゲーション" data-i18n-aria-label="aria_main_nav">
-          <a href="/ja/" data-i18n="nav_home">ホーム</a>
-          <a href="/ja/projects/" data-nav-parent-current="true" data-i18n="nav_projects">製品</a>
-          <a href="/ja/blog/" data-i18n="nav_blog">ブログ</a>
-          <a href="/ja/team/" data-i18n="nav_team">チーム</a>
-          <a href="/ja/contact/" data-i18n="nav_contact" data-track-event="contact_cta_click" data-track-label="nav_open_contact_hub">お問い合わせ</a>
-        </nav>
-        <div class="header-controls">
-          <nav class="header-context" aria-label="パンくずリスト" data-i18n-aria-label="aria_breadcrumb">
-            <span class="header-context-mark" aria-hidden="true"></span>
-            <a href="/ja/projects/" data-i18n="crumb_product">製品</a>
-            <span class="header-context-sep" aria-hidden="true">/</span>
-            <span aria-current="page" data-i18n="crumb_layoutrecall">LayoutRecall 詳細</span>
-          </nav>
-                    <nav class="lang-switch" aria-label="言語切り替え" data-i18n-aria-label="aria_language_switch">
-            <a class="lang-btn" href="/projects/layoutrecall/" data-lang="en" hreflang="en" lang="en-US">EN</a>
-            <a class="lang-btn" href="/ko/projects/layoutrecall/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
-            <a class="lang-btn" href="/ja/projects/layoutrecall/" data-lang="ja" hreflang="ja" lang="ja-JP" aria-current="true" aria-pressed="true">JA</a>
-            <a class="lang-btn" href="/zh-hans/projects/layoutrecall/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简中</a>
-            <a class="lang-btn" href="/zh-hant/projects/layoutrecall/" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-          </nav>
-          <div class="theme-switch" role="group" aria-label="テーマスイッチ" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">自動</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">ライト</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">ダーク</button>
-          </div>
+  <body class="hv2 ap" style="--tint:#4F8BFF">
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">本文へスキップ</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/ja/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill" href="#top"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="32" height="32" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">JA</span><span class="sr" data-i18n="hv2_nav_lang">言語</span></button>
+        <a class="hbtn hide-m" href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">すべてのアプリ</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/projects/layoutrecall/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/projects/layoutrecall/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/projects/layoutrecall/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/projects/layoutrecall/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/projects/layoutrecall/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="すべてのアプリ" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/ja/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">閉じる</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhoneアプリ</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ja/projects/trend-atlas/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">場所に残したメモが、その場所でまた出てきます</small></span></a><a class="mapp" style="--i:1" href="https://photoarrival.aroido.com/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">写真到着</b><small data-i18n="hv2_apps_arrival_line">送った写真が、相手のウィジェットに届きます</small></span></a><a class="mapp" style="--i:2" href="https://aroido.com/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">モングル絵日記</b><small data-i18n="hv2_apps_mongle_line">写真数枚が絵日記になります</small></span></a><a class="mapp" style="--i:3" href="https://aroido.com/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">トコンネ</b><small data-i18n="hv2_apps_ttokeotne_line">写真で振り返る子どもの成長</small></span></a><a class="mapp" style="--i:4" href="/ja/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">捨てられない物を飾る、自分の展示室</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">ブラウザゲーム</h2>
+        <div class="mgrid"><a class="mapp" style="--i:4" href="/ja/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">コチポチャ</b><small data-i18n="hv2_apps_kkochi_line">注文どおりに刺して、焼いて、タレを塗ります</small></span></a><a class="mapp" style="--i:5" href="https://snow.aroido.com/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">雪ふる村</b><small data-i18n="hv2_apps_snow_line">みんなで歩くクリスマスマーケット</small></span></a><a class="mapp" style="--i:6" href="https://gyebo.aroido.com/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行系譜</b><small data-i18n="hv2_apps_gyebo_line">900を超えるオンライン空間の系譜</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Macツール</h2>
+        <div class="mgrid"><a class="mapp" style="--i:7" href="/ja/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AIコーディングの利用量がモンスターになります</small></span></a><a class="mapp" style="--i:8" href="/ja/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">崩れたディスプレイ配置を元に戻します</small></span></a><a class="mapp" style="--i:9" href="/ja/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">リポジトリごとにずれたAIコーディング設定を見つけます</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:10" href="/ja/#news" data-i18n="hv2_nav_news">お知らせ</a><a style="--i:11" href="/ja/#studio" data-i18n="hv2_nav_studio">スタジオ</a><a style="--i:12" href="/ja/projects/" data-i18n="nav_projects">製品</a><a style="--i:13" href="/ja/team/" data-i18n="nav_team">チーム</a><a style="--i:14" href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a style="--i:15" href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a></div>
+      </div>
+    </div>
+    <main id="main">
+        <section class="ap-hero" id="top" aria-labelledby="apTitle">
+        <span class="ap-glow g1" aria-hidden="true"></span><span class="ap-glow g2" aria-hidden="true"></span>
+        <div class="wrap wide"><div>
+        <nav aria-label="パンくずリスト" data-i18n-aria-label="aria_breadcrumb"><ol class="crumbs in" style="--i:0"><li><a href="/ja/">Aroido</a></li><li><a href="/ja/#apps" data-i18n="hv2_nav_apps">アプリ</a></li><li aria-current="page"><span data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</span></li></ol></nav>
+        <div class="ap-id in" style="--i:1"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="60" height="60" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><p data-i18n="lr_kicker">macOSメニューバー · オープンソース</p></div>
+        <h1 class="ap-h1 phr in" id="apTitle" style="--i:2" data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</h1>
+        <p class="ap-lead phr in" style="--i:3" data-i18n="lr_lead">崩れたディスプレイ配置を、保存したとおりに</p>
+        <p class="ap-desc in" style="--i:4" data-i18n="lr_desc">スリープやドックの再接続のあと、macOSが同じ型のディスプレイの順番を入れ替えたり、メインディスプレイを移したりすることがあります。望む配置を一度保存しておけば、LayoutRecallが元に戻します。</p>
+        <div class="ap-ctas in" style="--i:5"><a class="btn primary on-dark" href="#download" data-track-event="product_card_click" data-track-label="app_page_layoutrecall"><span data-i18n="lr_cta_install">インストール</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="btn line" href="https://github.com/aroido/layoutrecall"><span data-i18n="lr_cta_github">GitHubで見る</span></a></div>
+        <ul class="facts in" style="--i:6"><li data-i18n="lr_fact_os">macOSメニューバー</li><li data-i18n="app_free">無料</li><li data-i18n="lr_fact_oss">オープンソース</li><li data-i18n="lr_fact_safe">確信があるときだけ自動復元</li></ul>
         </div>
-      </header>
-
-      <section class="page-hero reveal" data-reveal>
-        <div class="page-hero-grid">
-          <div class="page-hero-copy">
-            <p class="kicker" data-i18n="layout_kicker">LayoutRecall</p>
-            <h1 data-i18n="layout_title">macOSが<wbr>崩してしまう<wbr>ディスプレイ配置を<wbr>元に<wbr>戻す</h1>
-            <p data-i18n="layout_description">LayoutRecallは、MacBook＋ドック＋複数ディスプレイの机向けのオープンソースmacOSメニューバーアプリです。正しい配置を一度保存しておけば、スリープ復帰や再接続のあとに元に戻せます。</p>
-            <p class="hero-hook" data-i18n="layout_hook">自動復元は慎重に行います。確信度が低い場合は、あえて手動に残します。</p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#download" data-i18n="layout_cta_primary" data-track-event="download_cta_click" data-track-label="layout_open_download">リリースとインストール</a>
-              <a class="btn btn-ghost" href="#proof" data-i18n="layout_cta_secondary" data-track-event="hero_cta_click" data-track-label="layout_open_proof">製品画面を見る</a>
-              <a class="btn btn-ghost" href="https://github.com/aroido/layoutrecall" target="_blank" rel="noreferrer" data-i18n="layout_cta_github" data-track-event="hero_cta_click" data-track-label="layout_open_github">GitHubリポジトリを開く</a>
-            </div>
-            <div class="hero-proof-row">
-              <span class="status-pill" data-i18n="layout_status_pill_1">macOSメニューバーアプリ</span>
-              <span class="status-pill" data-i18n="layout_status_pill_2">GitHubリリース＋Homebrew</span>
-              <span class="status-pill" data-i18n="layout_status_pill_3">確信度に応じた復元</span>
-            </div>
-          </div>
-          <aside class="page-hero-proof" aria-label="LayoutRecallの製品プレビュー" data-i18n-aria-label="aria_layout_hero_visual">
-            <p class="mini-label" data-i18n="layout_hero_visual_eyebrow">正しい机の配置</p>
-            <h2 data-i18n="layout_hero_visual_title">信頼できる<wbr>配置を<wbr>一つ<wbr>保存して、<wbr>安全に<wbr>戻す</h2>
-            <p data-i18n="layout_hero_visual_desc">LayoutRecallは、macOSがいつもの複数ディスプレイの配置を順番や位置を間違えて戻したときに、元の状態へ戻すという狭い課題のために作られています。</p>
-            <div class="page-hero-proof-media">
-              <img
-                class="page-hero-proof-image"
-                src="/assets/layoutrecall/readme-hero.png"
-                alt=""
-                width="1714"
-                height="1214"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <ul class="page-hero-proof-list">
-              <li data-i18n="layout_hero_visual_point_1">今の机から正しいレイアウトのプロファイルを保存</li>
-              <li data-i18n="layout_hero_visual_point_2">接続中のディスプレイとの一致度が高いときだけ自動で復元</li>
-              <li data-i18n="layout_hero_visual_point_3">アプリが推測しないときも手動の復元操作は見える場所に</li>
-            </ul>
-            <p class="page-hero-proof-caption" data-i18n="layout_hero_visual_caption">現在公開中のオープンソース版の画面。</p>
-          </aside>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="layout_problem_eyebrow">macOSが間違えるとき</p>
-          <h2 data-i18n="layout_problem_title">LayoutRecallが<wbr>解決する<wbr>こと</h2>
-          <p data-i18n="layout_problem_desc">このアプリはあえて範囲を絞っています。総合的なディスプレイ管理ツールのふりをせず、信頼できる配置を戻すことに集中します。</p>
-        </div>
-        <div class="metric-grid proof-strip-grid">
-          <article class="metric-card proof-strip-card">
-            <p class="mini-label" data-i18n="layout_problem_1_label">スリープ／復帰</p>
-            <h3 data-i18n="layout_problem_1_title">同じ<wbr>型の<wbr>モニターが<wbr>違う<wbr>順番で<wbr>戻る</h3>
-            <p data-i18n="layout_problem_1_body">接続中のディスプレイ構成が保存時とよく一致していれば、保存したプロファイルを復元します。</p>
-          </article>
-          <article class="metric-card proof-strip-card proof-strip-card-accent">
-            <p class="mini-label" data-i18n="layout_problem_2_label">再接続</p>
-            <h3 data-i18n="layout_problem_2_title">ドックを<wbr>再接続すると<wbr>メインディスプレイや<wbr>原点が<wbr>変わる</h3>
-            <p data-i18n="layout_problem_2_body">再接続のたびに手で並べ直す代わりに、いつもの配置に戻します。</p>
-          </article>
-          <article class="metric-card proof-strip-card">
-            <p class="mini-label" data-i18n="layout_problem_3_label">確信度が低い</p>
-            <h3 data-i18n="layout_problem_3_title">自動復元が<wbr>危ない<wbr>とき</h3>
-            <p data-i18n="layout_problem_3_body">一致度が十分でないときは、アプリは途中で止めて診断情報を表示し、復元を手動に残します。</p>
-          </article>
-          <article class="metric-card proof-strip-card proof-strip-card-accent">
-            <p class="mini-label" data-i18n="layout_problem_4_label">今すぐ</p>
-            <h3 data-i18n="layout_problem_4_title">自分で<wbr>直接戻したい<wbr>とき</h3>
-            <p data-i18n="layout_problem_4_body">自分で操作したいときは、メニューバーから「今すぐ復元」「レイアウトを適用」「番号を表示」などを使えます。</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="layout_fit_eyebrow">向いている人</p>
-          <h2 data-i18n="layout_fit_title">この<wbr>製品が<wbr>向いている<wbr>人</h2>
-          <p data-i18n="layout_fit_desc">LayoutRecallがいちばん役立つのは、戻したいモニター配置がすでに決まっている人です。</p>
-        </div>
-        <div class="split-grid">
-          <article class="story-card">
-            <p class="mini-label" data-i18n="layout_fit_1_label">机の構成</p>
-            <h3 data-i18n="layout_fit_1_title">MacBook＋<wbr>ドック＋<wbr>外部ディスプレイ2台以上</h3>
-            <p data-i18n="layout_fit_1_body">配置は決まっているのに、macOSがディスプレイを違う場所に戻してしまう、いつもの机のために作られています。</p>
-          </article>
-          <article class="story-card highlight">
-            <p class="mini-label" data-i18n="layout_fit_2_label">信頼</p>
-            <h3 data-i18n="layout_fit_2_title">当てずっぽうではない<wbr>復元が<wbr>ほしい<wbr>人</h3>
-            <p data-i18n="layout_fit_2_body">自動復元は確信度が高いときだけ動きます。確信度が低いときは状況をそのまま見せ、最後の操作はあなたに任せます。</p>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="layout_fit_3_label">範囲</p>
-            <h3 data-i18n="layout_fit_3_title">巨大な<wbr>ディスプレイ管理ツールではありません</h3>
-            <p data-i18n="layout_fit_3_body">4台以上のディスプレイのあらゆる特殊ケースに魔法のような答えを求めるなら、この製品はあえてそこまで約束していません。</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="proof" class="section section-media reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="layout_media_eyebrow">製品画面</p>
-          <h2 data-i18n="layout_media_title">曖昧な<wbr>宣伝ではなく、<wbr>実際の<wbr>画面</h2>
-          <p data-i18n="layout_media_desc">現在の公開版は、診断情報、プロファイル、復元操作を推測の裏に隠さず、製品の中で直接見せます。</p>
-          <ul class="proof-chip-row" aria-label="LayoutRecallの製品画面" data-i18n-aria-label="aria_layout_media_proof">
-            <li class="proof-chip" data-i18n="layout_media_chip_1">確信度に応じた復元</li>
-            <li class="proof-chip" data-i18n="layout_media_chip_2">診断情報を表示</li>
-            <li class="proof-chip" data-i18n="layout_media_chip_3">プロファイルと手動復元</li>
-          </ul>
-        </div>
-        <div class="media-proof-grid">
-          <figure class="media-card media-card-hero media-live media-proof-hero">
-            <img
-              class="media-visual"
-              src="/assets/layoutrecall/layoutrecall-demo.gif"
-              alt=""
-              width="1548"
-              height="966"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-overlay media-placeholder">
-              <span class="media-tag" data-i18n="layout_media_demo_tag">短いデモ</span>
-              <strong data-i18n="layout_media_demo_title">復元、診断、手動操作までの流れを動画で見る</strong>
-              <p data-i18n="layout_media_demo_desc">デモは実際の使い方どおりに進みます。配置が崩れ、プロファイルが一致し、アプリが安全に復元するか、あえて手動に残すかを示します。</p>
-            </div>
-            <figcaption data-i18n="layout_media_demo_caption">LayoutRecallのリリース素材にある現在の公開デモ。</figcaption>
-          </figure>
-          <figure class="media-card">
-            <img
-              class="media-visual"
-              src="/assets/layoutrecall/readme-feature-trust.png"
-              alt=""
-              width="1714"
-              height="1214"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder">
-              <span class="media-tag" data-i18n="layout_media_trust_tag">復元前の確認</span>
-              <strong data-i18n="layout_media_trust_title">確信度、依存関係の状態、復元の根拠を先に確認</strong>
-            </div>
-            <figcaption data-i18n="layout_media_trust_caption">メニューバーの画面に診断情報をまとめ、何が起きたか、なぜアプリが動かなかったかがわかるようにしています。</figcaption>
-          </figure>
-          <figure class="media-card">
-            <img
-              class="media-visual"
-              src="/assets/layoutrecall/readme-feature-profiles.png"
-              alt=""
-              width="1714"
-              height="1214"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder">
-              <span class="media-tag" data-i18n="layout_media_profiles_tag">プロファイル</span>
-              <strong data-i18n="layout_media_profiles_title">複数の机を保存し、手動復元もすぐそばに</strong>
-            </div>
-            <figcaption data-i18n="layout_media_profiles_caption">プロファイル、起動時の動作、手動操作を一か所にまとめ、手動に切り替えても迷わないようにしています。</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section id="download" class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="layout_download_eyebrow">インストール</p>
-          <h2 data-i18n="layout_download_title">署名付きアプリを<wbr>試すか、<wbr>Homebrewで<wbr>インストール</h2>
-          <p data-i18n="layout_download_desc">GitHubリリースとHomebrew caskがいちばん早い入手方法です。実際の復元にはdisplayplacerが必要なことも隠さずに示しています。</p>
-        </div>
-        <div class="download-grid">
-          <article class="route-card highlight">
-            <h3 data-i18n="layout_download_release_title">方法A. GitHubリリース</h3>
-            <p data-i18n="layout_download_release_desc">署名付きDMGをダウンロードし、LayoutRecallをアプリケーションフォルダに入れたら、メニューバーから基準のレイアウトを保存します。</p>
-            <a class="download-path" href="https://github.com/aroido/layoutrecall/releases" target="_blank" rel="noreferrer">https://github.com/aroido/layoutrecall/releases</a>
-            <div class="hero-actions download-actions">
-              <a class="btn btn-primary" href="https://github.com/aroido/layoutrecall/releases" target="_blank" rel="noreferrer" data-i18n="layout_download_release_cta" data-track-event="download_cta_click" data-track-label="layout_download_release_page">最新のGitHubリリースを開く</a>
-              <a class="btn btn-ghost" href="https://github.com/aroido/layoutrecall" target="_blank" rel="noreferrer" data-i18n="layout_download_repo_cta" data-track-event="hero_cta_click" data-track-label="layout_download_repo">GitHubリポジトリを開く</a>
-            </div>
-            <p class="download-note" data-i18n="layout_download_release_note">displayplacerが入っていない場合、LayoutRecallはその状態を表示し、復元を実行する前にインストール手順を案内します。</p>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="layout_download_brew_title">方法B. Homebrew</h3>
-            <p data-i18n="layout_download_brew_desc">Homebrewを使いたい場合は、公開caskからインストールできます。</p>
-            <div class="download-command-head">
-              <p class="mini-label" data-i18n="layout_download_brew_label">インストールコマンド</p>
-              <button
-                class="copy-command-btn"
-                type="button"
-                data-copy-target="layout-brew-command"
-                data-i18n="copy_command"
-                data-track-event="copy_command_click"
-                data-track-label="layout_copy_brew_command"
-              >コマンドをコピー</button>
-            </div>
-            <pre id="layout-brew-command" class="download-command"><code data-i18n="layout_download_brew_command">brew install --cask aroido/layoutrecall/layoutrecall</code></pre>
-            <p class="download-note" data-i18n="layout_download_brew_note">保存したレイアウトの復元には、引き続きPATH上にdisplayplacerが必要です。</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="contact" class="contact-panel reveal" data-reveal>
-        <h2 data-i18n="layout_contact_title">まずは<wbr>戻したい<wbr>机を<wbr>一つ<wbr>決めてください。</h2>
-        <p data-i18n="layout_contact_desc">LayoutRecallがいちばん効果を発揮するのは、正しい机の配置がすでにあり、macOSが崩したあとにより安全に戻したいときです。</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#download" data-i18n="layout_cta_primary" data-track-event="download_cta_click" data-track-label="layout_contact_open_download">リリースとインストール</a>
-          <a class="btn btn-ghost" href="https://github.com/aroido/layoutrecall" target="_blank" rel="noreferrer" data-i18n="layout_cta_github" data-track-event="hero_cta_click" data-track-label="layout_contact_open_github">GitHubリポジトリを開く</a>
-          <a class="btn btn-ghost" href="/ja/projects/" data-i18n="layout_contact_secondary" data-track-event="hero_cta_click" data-track-label="layout_contact_open_products">製品一覧に戻る</a>
-        </div>
-      </section>
+        <div class="ap-stage mac"><div class="ap-mac"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="scr"><video autoplay muted loop playsinline preload="metadata" poster="/assets/home/v2/media/layoutrecall.jpg" src="/assets/home/v2/media/layoutrecall.mp4"></video></div></div></div>
+        </div></section>
+        <section class="ap-sec" id="how" aria-labelledby="stepsTitle"><div class="wrap">
+        <p class="kicker" data-i18n="app_how_kicker">使い方</p><h2 class="h2 phr rv" id="stepsTitle" data-i18n="lr_how_title">一度<wbr>保存して、<wbr>崩れたら<wbr>戻す</h2>
+        <ol class="steps" style="--n:3"><li class="step rv txt-only" style="transition-delay:0ms"><div><h3><i>01</i><span data-i18n="lr_step_0_t">配置を保存</span></h3><p data-i18n="lr_step_0">ディスプレイを好きなように並べ、メニューバーからプロファイルとして保存します。複数の机も別々に保存できます。</p></div></li><li class="step rv txt-only" style="transition-delay:70ms"><div><h3><i>02</i><span data-i18n="lr_step_1_t">一致を確認</span></h3><p data-i18n="lr_step_1">スリープ・復帰・再接続のあと、つながっているディスプレイが保存したプロファイルと一致するか比べます。</p></div></li><li class="step rv txt-only" style="transition-delay:140ms"><div><h3><i>03</i><span data-i18n="lr_step_2_t">復元するか、任せるか</span></h3><p data-i18n="lr_step_2">はっきり一致すれば自動で復元します。あいまいなときは理由を表示し、Restore Now・Apply Layout・Show Numbersのボタンをすぐ押せるようにしておきます。</p></div></li></ol>
+        <div class="shots"><figure class="shot rv" style="transition-delay:0ms"><div class="ap-plain"><img src="/assets/apps/layoutrecall/hero.jpg" alt="" width="1200" height="750"></div><figcaption data-i18n="lr_shot_hero">メニューバーの画面</figcaption></figure><figure class="shot rv" style="transition-delay:90ms"><div class="ap-plain"><img src="/assets/apps/layoutrecall/trust.jpg" alt="" width="1200" height="675"></div><figcaption data-i18n="lr_shot_trust">復元した理由、しなかった理由</figcaption></figure><figure class="shot rv" style="transition-delay:180ms"><div class="ap-plain"><img src="/assets/apps/layoutrecall/profiles.jpg" alt="" width="1200" height="675"></div><figcaption data-i18n="lr_shot_profiles">プロファイルと手動ボタン</figcaption></figure></div>
+        </div></section>
+        <section class="ap-sec dark" id="fit" aria-labelledby="modesTitle"><div class="wrap">
+        <p class="kicker" data-i18n="lr_modes_kicker">こんな人に</p><h2 class="h2 phr rv" id="modesTitle" data-i18n="lr_modes_title">いつもの<wbr>机の<wbr>ための<wbr>アプリ</h2>
+        <div class="modes" style="--n:3"><article class="mode rv no-pic" style="transition-delay:0ms"><div class="txt"><h3 class="phr" data-i18n="lr_mode_0_t">MacBook + ドック + 2台以上</h3><p data-i18n="lr_mode_0_b">毎日つなぐ机で、配置はいつも同じなのにmacOSがよく間違えて戻す環境です。</p></div></article><article class="mode rv no-pic" style="transition-delay:90ms"><div class="txt"><h3 class="phr" data-i18n="lr_mode_1_t">当て推量なし</h3><p data-i18n="lr_mode_1_b">確信がないときは何も動かしません。理由を伝えて、判断はあなたに任せます。</p></div></article><article class="mode rv no-pic" style="transition-delay:180ms"><div class="txt"><h3 class="phr" data-i18n="lr_mode_2_t">あえて<wbr>小さく</h3><p data-i18n="lr_mode_2_b">保存した配置を戻すことだけをします。ディスプレイ管理のすべてを担うツールではありません。</p></div></article></div>
+        </div></section>
+        
+        <section class="ap-sec" id="download" aria-labelledby="installTitle"><div class="wrap">
+        <p class="kicker" data-i18n="app_install_kicker">インストール</p><h2 class="h2 phr rv" id="installTitle" data-i18n="lr_install_title">インストール方法は<wbr>2つ</h2><p class="ap-sub rv" data-i18n="lr_install_sub">配置の復元にはdisplayplacerを使います。入っていなければ、LayoutRecallが知らせてインストールを手伝います。</p>
+        <div class="inst"><article class="inst-card rv" style="transition-delay:0ms"><p class="tag">01</p><h3 data-i18n="lr_inst_dmg_t">署名済みDMGを<wbr>ダウンロード</h3><p data-i18n="lr_inst_dmg_b">GitHub Releasesから入手してアプリケーションフォルダに移し、メニューバーから最初の配置を保存します。</p><a class="btn line" href="https://github.com/aroido/layoutrecall/releases/latest"><span data-i18n="lr_inst_dmg_cta">GitHubの最新リリース</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></article><article class="inst-card rv" style="transition-delay:90ms"><p class="tag">02</p><h3 data-i18n="lr_inst_brew_t">Homebrewで<wbr>インストール</h3><p data-i18n="lr_inst_brew_b">公開caskをコマンド1行でインストールできます。</p><pre><code>brew install --cask aroido/layoutrecall/layoutrecall</code></pre></article></div>
+        
+        </div></section>
+        <section class="ap-sec" id="info" aria-labelledby="infoTitle"><div class="wrap glance">
+        <div><p class="kicker" data-i18n="app_info_kicker">概要</p><h2 class="h2 phr rv" id="infoTitle" data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</h2></div>
+        <dl><div><dt data-i18n="app_l_platform">対応環境</dt><dd data-i18n="lr_info_platform">macOSメニューバーアプリ</dd></div><div><dt data-i18n="app_l_requires">動作環境</dt><dd data-i18n="lr_info_requires">displayplacer(インストールを手伝います)</dd></div><div><dt data-i18n="app_l_price">価格</dt><dd data-i18n="app_free">無料</dd></div><div><dt data-i18n="app_l_source">ソースコード</dt><dd><a href="https://github.com/aroido/layoutrecall">github.com/aroido/layoutrecall</a></dd></div><div><dt data-i18n="app_l_maker">開発</dt><dd data-i18n="app_maker_v">Aroido（ソウル）</dd></div></dl>
+        </div></section>
+        <section class="ap-sec" id="faq" aria-labelledby="faqTitle" style="padding-top:0"><div class="wrap faq">
+        <div><p class="kicker">FAQ</p><h2 class="h2 phr rv" id="faqTitle" data-i18n="app_faq_title">よく<wbr>ある<wbr>質問</h2></div>
+        <div class="qa"><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa0" id="qb0"><span data-i18n="lr_faq_0_q">勝手にディスプレイを動かしますか？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa0" role="region" aria-labelledby="qb0"><div><p data-i18n="lr_faq_0_a">つながっているディスプレイが保存したプロファイルとはっきり一致するときだけです。自動復元はオフにもできます。それ以外はあなたの操作を待ちます。</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa1" id="qb1"><span data-i18n="lr_faq_1_q">なぜdisplayplacerが必要ですか？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa1" role="region" aria-labelledby="qb1"><div><p data-i18n="lr_faq_1_a">保存した配置を実際に適用するときに使います。入っていなければ、アプリが知らせてインストール手順を案内します。</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa2" id="qb2"><span data-i18n="lr_faq_2_q">複数の机を保存できますか？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa2" role="region" aria-labelledby="qb2"><div><p data-i18n="lr_faq_2_a">はい。机ごとにプロファイルを保存しておけば、つないだディスプレイに合うものを見つけます。</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa3" id="qb3"><span data-i18n="lr_faq_3_q">無料ですか？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa3" role="region" aria-labelledby="qb3"><div><p data-i18n="lr_faq_3_a">はい。無料で、ソースはGitHubで公開しています。</p></div></div></div></div>
+        </div></section>
+        <section class="ap-end" aria-labelledby="endTitle"><div class="wrap"><h2 class="phr rv" id="endTitle" data-i18n="lr_end_title">戻したい<wbr>机を<wbr>保存しておこう</h2><p class="rv" data-i18n="lr_end_sub">次にmacOSが崩しても、ボタン1つで戻せます。</p><a class="btn rv" href="#download" data-track-event="product_card_click" data-track-label="app_page_layoutrecall_end"><span data-i18n="lr_cta_install">インストール</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></section>
+        <section class="ap-sec" id="more" aria-labelledby="moreTitle" style="padding-top:96px"><div class="wrap"><h2 class="h2 phr rv" id="moreTitle" data-i18n="app_more_title">Aroidoの<wbr>ほかの<wbr>アプリ</h2><div class="more"><a href="/ja/projects/trend-atlas/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">場所に残したメモが、その場所でまた出てきます</small></span></a><a href="https://photoarrival.aroido.com/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">写真到着</b><small data-i18n="hv2_apps_arrival_line">送った写真が、相手のウィジェットに届きます</small></span></a><a href="https://aroido.com/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">モングル絵日記</b><small data-i18n="hv2_apps_mongle_line">写真数枚が絵日記になります</small></span></a><a href="https://aroido.com/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">トコンネ</b><small data-i18n="hv2_apps_ttokeotne_line">写真で振り返る子どもの成長</small></span></a><a href="/ja/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">捨てられない物を飾る、自分の展示室</small></span></a><a href="/ja/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">コチポチャ</b><small data-i18n="hv2_apps_kkochi_line">注文どおりに刺して、焼いて、タレを塗ります</small></span></a><a href="https://snow.aroido.com/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">雪ふる村</b><small data-i18n="hv2_apps_snow_line">みんなで歩くクリスマスマーケット</small></span></a><a href="https://gyebo.aroido.com/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行系譜</b><small data-i18n="hv2_apps_gyebo_line">900を超えるオンライン空間の系譜</small></span></a><a href="/ja/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AIコーディングの利用量がモンスターになります</small></span></a><a href="/ja/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">リポジトリごとにずれたAIコーディング設定を見つけます</small></span></a></div></div></section>
     </main>
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <a class="site-footer-brand" href="/ja/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
-        <nav class="site-footer-links" aria-label="Aroido">
-          <a href="/ja/projects/" data-i18n="nav_projects">製品</a><a href="/ja/team/" data-i18n="nav_team">チーム</a><a href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a><a href="/ja/privacy/" data-i18n="hv2_footer_privacy">プライバシーポリシー</a>
-        </nav>
-        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">ソウルで2人が作っています</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="アプリ" data-i18n-aria-label="hv2_nav_apps"><a href="/ja/#apps" data-i18n="hv2_nav_apps">アプリ</a><a href="/ja/projects/" data-i18n="nav_projects">製品</a><a href="/ja/#news" data-i18n="hv2_nav_news">お知らせ</a><a href="/ja/team/" data-i18n="nav_team">チーム</a><a href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a><a href="/ja/privacy/" data-i18n="hv2_footer_privacy">プライバシーポリシー</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/projects/layoutrecall/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/projects/layoutrecall/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/projects/layoutrecall/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/projects/layoutrecall/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/projects/layoutrecall/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">ソウルで2人が作っています</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>
     </footer>
-    <script src="/script.js"></script>
   </body>
 </html>

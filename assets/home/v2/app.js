@@ -68,7 +68,7 @@
     rvs.forEach(function (el) { io.observe(el); });
   }
   // Hero phone follows the pointer a little on desktop.
-  var phone = $(".ap-stage .ap-phone");
+  var phone = $(".ap-stage .ap-phone,.ap-stage .ap-mac,.ap-stage .ap-art");
   if (phone && !rm && matchMedia("(hover:hover) and (pointer:fine)").matches) {
     var mx = 0, my = 0, cx = 0, cy = 0, raf = 0;
     addEventListener("pointermove", function (e) { mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5; if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });

@@ -1,13 +1,14 @@
 <!doctype html>
-<html lang="ko-KR" data-title-key="layout_seo_title" data-description-key="layout_meta_description" data-locale="ko">
+<html lang="ko-KR" data-title-key="lr_seo_title" data-description-key="lr_meta_description" data-locale="ko">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>LayoutRecall | 흐트러진 macOS 모니터 레이아웃 복구</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
+    <title>LayoutRecall · 잠자기·독 재연결 뒤 흐트러진 Mac 모니터 배치 복구 | Aroido</title>
     <meta
       id="metaDescription"
       name="description"
-      content="LayoutRecall은 슬립, 웨이크, 도크 재연결 뒤에 잘못 돌아온 저장된 모니터 레이아웃을 복구하는 macOS 메뉴바 앱입니다."
+      content="LayoutRecall은 MacBook, 독, 모니터 여러 대를 쓰는 책상을 위한 무료 오픈소스 macOS 메뉴 막대 앱이에요. 믿을 만한 배치를 저장해 두고, 잠자기·깨우기·독 재연결 뒤에 되돌려요. 확신할 때만 자동으로 복구해요."
     />
     <link rel="canonical" href="https://aroido.com/ko/projects/layoutrecall/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/projects/layoutrecall/" />
@@ -19,51 +20,142 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="ko_KR" />
-    <meta property="og:title" content="LayoutRecall | 흐트러진 macOS 모니터 레이아웃 복구" />
+    <meta property="og:title" content="LayoutRecall · 잠자기·독 재연결 뒤 흐트러진 Mac 모니터 배치 복구 | Aroido" />
     <meta
       property="og:description"
-      content="LayoutRecall은 슬립, 웨이크, 도크 재연결 뒤에 잘못 돌아온 저장된 모니터 레이아웃을 복구하는 macOS 메뉴바 앱입니다."
+      content="LayoutRecall은 MacBook, 독, 모니터 여러 대를 쓰는 책상을 위한 무료 오픈소스 macOS 메뉴 막대 앱이에요. 믿을 만한 배치를 저장해 두고, 잠자기·깨우기·독 재연결 뒤에 되돌려요. 확신할 때만 자동으로 복구해요."
     />
     <meta property="og:url" content="https://aroido.com/ko/projects/layoutrecall/" />
     <meta property="og:image" content="https://aroido.com/assets/layoutrecall/social-card.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="LayoutRecall | 흐트러진 macOS 모니터 레이아웃 복구" />
+    <meta name="twitter:title" content="LayoutRecall · 잠자기·독 재연결 뒤 흐트러진 Mac 모니터 배치 복구 | Aroido" />
     <meta
       name="twitter:description"
-      content="LayoutRecall은 슬립, 웨이크, 도크 재연결 뒤에 잘못 돌아온 저장된 모니터 레이아웃을 복구하는 macOS 메뉴바 앱입니다."
+      content="LayoutRecall은 MacBook, 독, 모니터 여러 대를 쓰는 책상을 위한 무료 오픈소스 macOS 메뉴 막대 앱이에요. 믿을 만한 배치를 저장해 두고, 잠자기·깨우기·독 재연결 뒤에 되돌려요. 확신할 때만 자동으로 복구해요."
     />
     <meta name="twitter:image" content="https://aroido.com/assets/layoutrecall/social-card.png" />
+    <meta name="theme-color" content="#171815" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
     <script type="application/ld+json">
-      {
+{
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "LayoutRecall",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "macOS",
-        "url": "https://aroido.com/ko/projects/layoutrecall/",
-        "codeRepository": "https://github.com/aroido/layoutrecall",
-        "downloadUrl": "https://github.com/aroido/layoutrecall/releases",
-        "inLanguage": "ko-KR",
-        "description": "A macOS menu bar app that restores saved monitor layouts after sleep, wake, or reconnect when the display match is confident enough.",
-        "featureList": [
-                "Save one or more monitor layout profiles",
-                "Restore automatically only on strong matches",
-                "Use manual recovery controls when confidence is low",
-                "See diagnostics and dependency state from the menu bar"
+        "@graph": [
+                {
+                        "@type": "WebPage",
+                        "@id": "https://aroido.com/ko/projects/layoutrecall/#webpage",
+                        "url": "https://aroido.com/ko/projects/layoutrecall/",
+                        "name": "LayoutRecall · Restore your Mac monitor layout after sleep or dock reconnect | Aroido",
+                        "description": "LayoutRecall is a free, open-source macOS menu bar app for MacBook, dock, and multi-monitor desks. Save a layout you trust, and bring it back after sleep, wake, or a dock reconnect. It restores on its own only when it's confident.",
+                        "inLanguage": "ko-KR",
+                        "isPartOf": {
+                                "@id": "https://aroido.com/ko/#website"
+                        },
+                        "about": {
+                                "@id": "https://aroido.com/ko/projects/layoutrecall/#app"
+                        },
+                        "breadcrumb": {
+                                "@id": "https://aroido.com/ko/projects/layoutrecall/#breadcrumb"
+                        }
+                },
+                {
+                        "@type": "BreadcrumbList",
+                        "@id": "https://aroido.com/ko/projects/layoutrecall/#breadcrumb",
+                        "itemListElement": [
+                                {
+                                        "@type": "ListItem",
+                                        "position": 1,
+                                        "name": "Aroido",
+                                        "item": "https://aroido.com/"
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 2,
+                                        "name": "앱",
+                                        "item": "https://aroido.com/#apps"
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 3,
+                                        "name": "LayoutRecall",
+                                        "item": "https://aroido.com/projects/layoutrecall/"
+                                }
+                        ]
+                },
+                {
+                        "@type": "SoftwareApplication",
+                        "@id": "https://aroido.com/ko/projects/layoutrecall/#app",
+                        "name": "LayoutRecall",
+                        "alternateName": [
+                                "Layout Recall"
+                        ],
+                        "url": "https://aroido.com/ko/projects/layoutrecall/",
+                        "mainEntityOfPage": "https://aroido.com/ko/projects/layoutrecall/",
+                        "description": "잠자기나 독 재연결 뒤 macOS가 같은 모니터 순서를 바꾸거나 주 모니터를 옮겨 놓을 때가 있어요. 원하는 배치를 한 번 저장해 두면 LayoutRecall이 되돌려요.",
+                        "image": "https://aroido.com/assets/layoutrecall/social-card.png",
+                        "applicationCategory": "UtilitiesApplication",
+                        "operatingSystem": "macOS",
+                        "downloadUrl": "https://github.com/aroido/layoutrecall/releases/latest",
+                        "sameAs": [
+                                "https://github.com/aroido/layoutrecall"
+                        ],
+                        "license": "https://github.com/aroido/layoutrecall",
+                        "offers": {
+                                "@type": "Offer",
+                                "price": "0",
+                                "priceCurrency": "USD",
+                                "availability": "https://schema.org/InStock"
+                        },
+                        "publisher": {
+                                "@type": "Organization",
+                                "@id": "https://aroido.com/ko/#organization",
+                                "name": "Aroido",
+                                "url": "https://aroido.com/ko/"
+                        }
+                },
+                {
+                        "@type": "FAQPage",
+                        "@id": "https://aroido.com/ko/projects/layoutrecall/#faq",
+                        "mainEntity": [
+                                {
+                                        "@type": "Question",
+                                        "name": "묻지도 않고 모니터를 옮기나요?",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "연결된 모니터가 저장한 프로필과 확실히 맞을 때만 그래요. 자동 복구는 끌 수도 있어요. 그 밖에는 사용자를 기다려요."
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "displayplacer는 왜 필요한가요?",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "저장한 배치를 실제로 적용할 때 써요. 설치돼 있지 않으면 앱이 알려 주고 설치 과정을 안내해요."
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "책상을 여러 개 저장할 수 있나요?",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "네. 책상마다 프로필을 저장해 두면 꽂은 모니터에 맞는 프로필을 찾아요."
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "무료인가요?",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "네. 무료이고 GitHub에 소스가 공개돼 있어요."
+                                        }
+                                }
+                        ]
+                }
         ]
 }
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
     <script>
@@ -76,272 +168,81 @@
       gtag("config", "G-WWH8VEQSRM");
     </script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
-    <script async src="https://tally.so/widgets/embed.js"></script>
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">본문으로 건너뛰기</a>
-    <main id="main-content" class="site-shell">
-      <header class="topbar reveal" data-reveal>
-        <a class="brand brand-link brand-with-mark" href="/ko/">
-          <img
-            class="brand-mark"
-            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
-            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            alt="Aroido"
-            width="140"
-            height="56"
-            decoding="async"
-          />
-        </a>
-        <nav class="main-nav" aria-label="메인 내비게이션" data-i18n-aria-label="aria_main_nav">
-          <a href="/ko/" data-i18n="nav_home">홈</a>
-          <a href="/ko/projects/" data-nav-parent-current="true" data-i18n="nav_projects">제품</a>
-          <a href="/ko/blog/" data-i18n="nav_blog">블로그</a>
-          <a href="/ko/team/" data-i18n="nav_team">팀</a>
-          <a href="/ko/contact/" data-i18n="nav_contact" data-track-event="contact_cta_click" data-track-label="nav_open_contact_hub">문의</a>
-        </nav>
-        <div class="header-controls">
-          <nav class="header-context" aria-label="이동 경로" data-i18n-aria-label="aria_breadcrumb">
-            <span class="header-context-mark" aria-hidden="true"></span>
-            <a href="/ko/projects/" data-i18n="crumb_product">제품</a>
-            <span class="header-context-sep" aria-hidden="true">/</span>
-            <span aria-current="page" data-i18n="crumb_layoutrecall">LayoutRecall 상세</span>
-          </nav>
-                    <nav class="lang-switch" aria-label="언어 전환" data-i18n-aria-label="aria_language_switch">
-            <a class="lang-btn" href="/projects/layoutrecall/" data-lang="en" hreflang="en" lang="en-US">EN</a>
-            <a class="lang-btn" href="/ko/projects/layoutrecall/" data-lang="ko" hreflang="ko" lang="ko-KR" aria-current="true" aria-pressed="true">KO</a>
-            <a class="lang-btn" href="/ja/projects/layoutrecall/" data-lang="ja" hreflang="ja" lang="ja-JP">JA</a>
-            <a class="lang-btn" href="/zh-hans/projects/layoutrecall/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简中</a>
-            <a class="lang-btn" href="/zh-hant/projects/layoutrecall/" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-          </nav>
-          <div class="theme-switch" role="group" aria-label="테마 전환" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">시스템</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">라이트</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">다크</button>
-          </div>
+  <body class="hv2 ap" style="--tint:#4F8BFF">
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">본문으로 건너뛰기</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/ko/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill" href="#top"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="32" height="32" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">KO</span><span class="sr" data-i18n="hv2_nav_lang">언어</span></button>
+        <a class="hbtn hide-m" href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">전체 앱</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/projects/layoutrecall/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/projects/layoutrecall/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/projects/layoutrecall/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/projects/layoutrecall/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/projects/layoutrecall/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="전체 앱" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/ko/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">닫기</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhone 앱</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ko/projects/trend-atlas/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">호보코드</b><small data-i18n="hv2_apps_hobocode_line">장소에 남긴 메모가 그곳에서 다시 떠요</small></span></a><a class="mapp" style="--i:1" href="https://photoarrival.aroido.com/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">사진도착</b><small data-i18n="hv2_apps_arrival_line">보낸 사진이 위젯에 도착해요</small></span></a><a class="mapp" style="--i:2" href="https://aroido.com/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">몽글그림일기</b><small data-i18n="hv2_apps_mongle_line">사진 몇 장이 그림일기가 돼요</small></span></a><a class="mapp" style="--i:3" href="https://aroido.com/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">또컸네</b><small data-i18n="hv2_apps_ttokeotne_line">사진첩 속 아이가 자라는 영상</small></span></a><a class="mapp" style="--i:4" href="/ko/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">제3전시실</b><small data-i18n="hv2_apps_gallery3_line">못 버린 물건을 진열하는 내 삶 전시실</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">브라우저 게임</h2>
+        <div class="mgrid"><a class="mapp" style="--i:4" href="/ko/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">꼬치 포차</b><small data-i18n="hv2_apps_kkochi_line">주문서대로 꽂고, 굽고, 내놓아요</small></span></a><a class="mapp" style="--i:5" href="https://snow.aroido.com/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">눈 오는 마을</b><small data-i18n="hv2_apps_snow_line">같이 걷는 크리스마스 마켓</small></span></a><a class="mapp" style="--i:6" href="https://gyebo.aroido.com/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">유행계보</b><small data-i18n="hv2_apps_gyebo_line">온라인 공간 900여 곳의 계보</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Mac 도구</h2>
+        <div class="mgrid"><a class="mapp" style="--i:7" href="/ko/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 코딩 사용량이 몬스터가 돼요</small></span></a><a class="mapp" style="--i:8" href="/ko/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">흐트러진 모니터 배치를 되돌려요</small></span></a><a class="mapp" style="--i:9" href="/ko/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">저장소마다 달라진 AI 코딩 설정을 찾아요</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:10" href="/ko/#news" data-i18n="hv2_nav_news">새 소식</a><a style="--i:11" href="/ko/#studio" data-i18n="hv2_nav_studio">스튜디오</a><a style="--i:12" href="/ko/projects/" data-i18n="nav_projects">제품</a><a style="--i:13" href="/ko/team/" data-i18n="nav_team">팀</a><a style="--i:14" href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a style="--i:15" href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a></div>
+      </div>
+    </div>
+    <main id="main">
+        <section class="ap-hero" id="top" aria-labelledby="apTitle">
+        <span class="ap-glow g1" aria-hidden="true"></span><span class="ap-glow g2" aria-hidden="true"></span>
+        <div class="wrap wide"><div>
+        <nav aria-label="이동 경로" data-i18n-aria-label="aria_breadcrumb"><ol class="crumbs in" style="--i:0"><li><a href="/ko/">Aroido</a></li><li><a href="/ko/#apps" data-i18n="hv2_nav_apps">앱</a></li><li aria-current="page"><span data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</span></li></ol></nav>
+        <div class="ap-id in" style="--i:1"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="60" height="60" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><p data-i18n="lr_kicker">macOS 메뉴 막대 · 오픈소스</p></div>
+        <h1 class="ap-h1 phr in" id="apTitle" style="--i:2" data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</h1>
+        <p class="ap-lead phr in" style="--i:3" data-i18n="lr_lead">흐트러진 모니터 배치를 저장해 둔 대로</p>
+        <p class="ap-desc in" style="--i:4" data-i18n="lr_desc">잠자기나 독 재연결 뒤 macOS가 같은 모니터 순서를 바꾸거나 주 모니터를 옮겨 놓을 때가 있어요. 원하는 배치를 한 번 저장해 두면 LayoutRecall이 되돌려요.</p>
+        <div class="ap-ctas in" style="--i:5"><a class="btn primary on-dark" href="#download" data-track-event="product_card_click" data-track-label="app_page_layoutrecall"><span data-i18n="lr_cta_install">설치하기</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="btn line" href="https://github.com/aroido/layoutrecall"><span data-i18n="lr_cta_github">GitHub에서 보기</span></a></div>
+        <ul class="facts in" style="--i:6"><li data-i18n="lr_fact_os">macOS 메뉴 막대</li><li data-i18n="app_free">무료</li><li data-i18n="lr_fact_oss">오픈소스</li><li data-i18n="lr_fact_safe">확신할 때만 자동 복구</li></ul>
         </div>
-      </header>
-
-      <section class="page-hero reveal" data-reveal>
-        <div class="page-hero-grid">
-          <div class="page-hero-copy">
-            <p class="kicker" data-i18n="layout_kicker">LayoutRecall</p>
-            <h1 data-i18n="layout_title">macOS가 계속 흐트러뜨리는 모니터 레이아웃을 되돌리세요.</h1>
-            <p data-i18n="layout_description">LayoutRecall은 MacBook + dock + 멀티 디스플레이 데스크를 위한 오픈소스 macOS 메뉴바 앱입니다. 믿는 레이아웃을 한 번 저장하고, 슬립, 웨이크, 재연결 뒤에 다시 가져오세요.</p>
-            <p class="hero-hook" data-i18n="layout_hook">자동 복구는 보수적으로만 동작합니다. 신뢰도가 낮은 경우는 의도적으로 수동 복구로 남깁니다.</p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#download" data-i18n="layout_cta_primary" data-track-event="download_cta_click" data-track-label="layout_open_download">릴리즈와 설치 열기</a>
-              <a class="btn btn-ghost" href="#proof" data-i18n="layout_cta_secondary" data-track-event="hero_cta_click" data-track-label="layout_open_proof">시각 증거 보기</a>
-              <a class="btn btn-ghost" href="https://github.com/aroido/layoutrecall" target="_blank" rel="noreferrer" data-i18n="layout_cta_github" data-track-event="hero_cta_click" data-track-label="layout_open_github">GitHub 저장소 열기</a>
-            </div>
-            <div class="hero-proof-row">
-              <span class="status-pill" data-i18n="layout_status_pill_1">macOS 메뉴바 앱</span>
-              <span class="status-pill" data-i18n="layout_status_pill_2">GitHub 릴리즈 + Homebrew</span>
-              <span class="status-pill" data-i18n="layout_status_pill_3">신뢰도 기반 복구</span>
-            </div>
-          </div>
-          <aside class="page-hero-proof" aria-label="LayoutRecall 제품 미리보기" data-i18n-aria-label="aria_layout_hero_visual">
-            <p class="mini-label" data-i18n="layout_hero_visual_eyebrow">믿는 데스크</p>
-            <h2 data-i18n="layout_hero_visual_title">믿는 데스크 하나를 저장하고, 더 안전하게 되돌리세요</h2>
-            <p data-i18n="layout_hero_visual_desc">LayoutRecall은 macOS가 멀티 디스플레이 데스크를 잘못된 순서나 위치로 되돌릴 때, 익숙한 배치를 다시 가져오는 좁고 분명한 문제를 다룹니다.</p>
-            <div class="page-hero-proof-media">
-              <img
-                class="page-hero-proof-image"
-                src="/assets/layoutrecall/readme-hero.png"
-                alt=""
-                width="1714"
-                height="1214"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <ul class="page-hero-proof-list">
-              <li data-i18n="layout_hero_visual_point_1">현재 데스크에서 믿는 레이아웃 프로필을 저장</li>
-              <li data-i18n="layout_hero_visual_point_2">실제 디스플레이 매치가 충분히 강할 때만 자동 복구</li>
-              <li data-i18n="layout_hero_visual_point_3">앱이 추측을 거부할 때도 수동 복구 컨트롤을 눈에 보이게 유지</li>
-            </ul>
-            <p class="page-hero-proof-caption" data-i18n="layout_hero_visual_caption">현재 공개 오픈소스 빌드의 제품 화면입니다.</p>
-          </aside>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="layout_problem_eyebrow">MACOS가 틀릴 때</p>
-          <h2 data-i18n="layout_problem_title">LayoutRecall이 고치려는 문제</h2>
-          <p data-i18n="layout_problem_desc">이 앱은 의도적으로 좁습니다. 거대한 디스플레이 관리 제품인 척하지 않고, 이미 믿는 데스크를 되돌리는 문제에 집중합니다.</p>
-        </div>
-        <div class="metric-grid proof-strip-grid">
-          <article class="metric-card proof-strip-card">
-            <p class="mini-label" data-i18n="layout_problem_1_label">슬립 / 웨이크</p>
-            <h3 data-i18n="layout_problem_1_title">같은 모니터가 잘못된 순서로 돌아옴</h3>
-            <p data-i18n="layout_problem_1_body">연결된 디스플레이 세트가 저장한 상태와 충분히 강하게 매치될 때 저장된 프로필을 복구합니다.</p>
-          </article>
-          <article class="metric-card proof-strip-card proof-strip-card-accent">
-            <p class="mini-label" data-i18n="layout_problem_2_label">재연결</p>
-            <h3 data-i18n="layout_problem_2_title">도크 재연결 후 메인 디스플레이나 원점이 바뀜</h3>
-            <p data-i18n="layout_problem_2_body">재연결 때마다 손으로 다시 맞추는 대신, 알고 있는 배치를 다시 가져옵니다.</p>
-          </article>
-          <article class="metric-card proof-strip-card">
-            <p class="mini-label" data-i18n="layout_problem_3_label">낮은 신뢰도</p>
-            <h3 data-i18n="layout_problem_3_title">자동 복구가 위험할 수 있음</h3>
-            <p data-i18n="layout_problem_3_body">매치가 충분히 강하지 않으면 앱은 멈추고 진단을 보여주며 복구를 수동으로 남깁니다.</p>
-          </article>
-          <article class="metric-card proof-strip-card proof-strip-card-accent">
-            <p class="mini-label" data-i18n="layout_problem_4_label">지금 당장</p>
-            <h3 data-i18n="layout_problem_4_title">직접 복구 컨트롤이 필요함</h3>
-            <p data-i18n="layout_problem_4_body">원할 때 메뉴바에서 Restore Now, Apply Layout, Show Numbers 같은 직접 복구 액션을 쓸 수 있습니다.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="layout_fit_eyebrow">적합성</p>
-          <h2 data-i18n="layout_fit_title">이 제품이 맞는 사람</h2>
-          <p data-i18n="layout_fit_desc">LayoutRecall은 자신이 원하는 정확한 모니터 배치를 이미 알고 있는 사람에게 가장 잘 맞습니다.</p>
-        </div>
-        <div class="split-grid">
-          <article class="story-card">
-            <p class="mini-label" data-i18n="layout_fit_1_label">데스크 구성</p>
-            <h3 data-i18n="layout_fit_1_title">MacBook + dock + 외부 디스플레이 2대 이상</h3>
-            <p data-i18n="layout_fit_1_body">배치 자체는 고정돼 있지만 macOS가 계속 잘못된 자리로 되돌리는 반복적인 데스크 환경을 위한 도구입니다.</p>
-          </article>
-          <article class="story-card highlight">
-            <p class="mini-label" data-i18n="layout_fit_2_label">신뢰</p>
-            <h3 data-i18n="layout_fit_2_title">추측 없는 복구를 원하는 사람</h3>
-            <p data-i18n="layout_fit_2_body">자동 복구는 신뢰도 높은 매치에서만 실행됩니다. 신뢰도가 약하면 앱은 상황을 투명하게 보여주고 최종 선택을 사용자에게 남깁니다.</p>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="layout_fit_3_label">경계</p>
-            <h3 data-i18n="layout_fit_3_title">거대한 디스플레이 관리 제품은 아님</h3>
-            <p data-i18n="layout_fit_3_body">네 대 이상 디스플레이의 모든 엣지 케이스를 마법처럼 해결하길 원한다면, 이 제품은 의도적으로 그 약속보다 좁습니다.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="proof" class="section section-media reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="layout_media_eyebrow">시각 증거</p>
-          <h2 data-i18n="layout_media_title">애매한 유틸리티 주장 대신 실제 UI 증거</h2>
-          <p data-i18n="layout_media_desc">현재 공개 빌드는 진단, 프로필, 복구 컨트롤을 제품 안에서 직접 보여주며, 추측 뒤에 숨기지 않습니다.</p>
-          <ul class="proof-chip-row" aria-label="LayoutRecall 증거 신호" data-i18n-aria-label="aria_layout_media_proof">
-            <li class="proof-chip" data-i18n="layout_media_chip_1">신뢰도 기반 복구</li>
-            <li class="proof-chip" data-i18n="layout_media_chip_2">진단 정보 노출</li>
-            <li class="proof-chip" data-i18n="layout_media_chip_3">프로필과 수동 fallback</li>
-          </ul>
-        </div>
-        <div class="media-proof-grid">
-          <figure class="media-card media-card-hero media-live media-proof-hero">
-            <img
-              class="media-visual"
-              src="/assets/layoutrecall/layoutrecall-demo.gif"
-              alt=""
-              width="1548"
-              height="966"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-overlay media-placeholder">
-              <span class="media-tag" data-i18n="layout_media_demo_tag">짧은 데모</span>
-              <strong data-i18n="layout_media_demo_title">복구, 진단, fallback 컨트롤까지 실제 흐름 보기</strong>
-              <p data-i18n="layout_media_demo_desc">데모는 실제 제품 서사를 따라갑니다. 데스크가 흐트러지고, 프로필이 매치되며, 앱은 안전하게 복구하거나 의도적으로 수동 복구로 남깁니다.</p>
-            </div>
-            <figcaption data-i18n="layout_media_demo_caption">LayoutRecall 릴리즈 자산 세트의 현재 공개 데모입니다.</figcaption>
-          </figure>
-          <figure class="media-card">
-            <img
-              class="media-visual"
-              src="/assets/layoutrecall/readme-feature-trust.png"
-              alt=""
-              width="1714"
-              height="1214"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder">
-              <span class="media-tag" data-i18n="layout_media_trust_tag">복구 전 신뢰</span>
-              <strong data-i18n="layout_media_trust_title">먼저 신뢰도, 의존성 상태, 복구 근거를 확인</strong>
-            </div>
-            <figcaption data-i18n="layout_media_trust_caption">메뉴바 UI는 진단을 가까이 두어 앱이 무엇을 했는지, 왜 멈췄는지 바로 보이게 합니다.</figcaption>
-          </figure>
-          <figure class="media-card">
-            <img
-              class="media-visual"
-              src="/assets/layoutrecall/readme-feature-profiles.png"
-              alt=""
-              width="1714"
-              height="1214"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder">
-              <span class="media-tag" data-i18n="layout_media_profiles_tag">프로필</span>
-              <strong data-i18n="layout_media_profiles_title">여러 데스크를 저장하고 수동 복구도 가까이에 두기</strong>
-            </div>
-            <figcaption data-i18n="layout_media_profiles_caption">프로필, 시작 시 동작, 수동 액션을 함께 배치해 fallback이 예측 가능하게 유지됩니다.</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section id="download" class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="layout_download_eyebrow">설치</p>
-          <h2 data-i18n="layout_download_title">서명된 앱을 쓰거나 Homebrew로 설치하세요</h2>
-          <p data-i18n="layout_download_desc">가장 빠른 공개 경로는 GitHub Releases와 Homebrew cask입니다. 실제 복구 명령에는 displayplacer가 필요하다는 점도 제품에서 정직하게 드러냅니다.</p>
-        </div>
-        <div class="download-grid">
-          <article class="route-card highlight">
-            <h3 data-i18n="layout_download_release_title">옵션 A. GitHub Releases</h3>
-            <p data-i18n="layout_download_release_desc">서명된 DMG를 내려받아 Applications로 옮긴 뒤, 메뉴바에서 기준이 되는 레이아웃을 저장하면 됩니다.</p>
-            <a class="download-path" href="https://github.com/aroido/layoutrecall/releases" target="_blank" rel="noreferrer">https://github.com/aroido/layoutrecall/releases</a>
-            <div class="hero-actions download-actions">
-              <a class="btn btn-primary" href="https://github.com/aroido/layoutrecall/releases" target="_blank" rel="noreferrer" data-i18n="layout_download_release_cta" data-track-event="download_cta_click" data-track-label="layout_download_release_page">최신 GitHub 릴리즈 열기</a>
-              <a class="btn btn-ghost" href="https://github.com/aroido/layoutrecall" target="_blank" rel="noreferrer" data-i18n="layout_download_repo_cta" data-track-event="hero_cta_click" data-track-label="layout_download_repo">GitHub 저장소 열기</a>
-            </div>
-            <p class="download-note" data-i18n="layout_download_release_note">displayplacer가 없으면 LayoutRecall이 그 의존성 상태를 보여주고, 복구 명령이 실행되기 전에 설치 흐름을 안내할 수 있습니다.</p>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="layout_download_brew_title">옵션 B. Homebrew</h3>
-            <p data-i18n="layout_download_brew_desc">Homebrew 경로를 선호한다면 공개 cask로 설치할 수 있습니다.</p>
-            <div class="download-command-head">
-              <p class="mini-label" data-i18n="layout_download_brew_label">설치 명령</p>
-              <button
-                class="copy-command-btn"
-                type="button"
-                data-copy-target="layout-brew-command"
-                data-i18n="copy_command"
-                data-track-event="copy_command_click"
-                data-track-label="layout_copy_brew_command"
-              >명령 복사</button>
-            </div>
-            <pre id="layout-brew-command" class="download-command"><code data-i18n="layout_download_brew_command">brew install --cask aroido/layoutrecall/layoutrecall</code></pre>
-            <p class="download-note" data-i18n="layout_download_brew_note">저장된 레이아웃을 실제로 복구하려면 displayplacer가 PATH에 있어야 합니다.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="contact" class="contact-panel reveal" data-reveal>
-        <h2 data-i18n="layout_contact_title">되찾고 싶은 데스크 하나부터 시작하세요.</h2>
-        <p data-i18n="layout_contact_desc">LayoutRecall은 이미 믿는 데스크 배치가 있고, macOS가 흐트린 뒤 더 안전하게 복구하고 싶은 경우에 가장 설득력이 있습니다.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#download" data-i18n="layout_cta_primary" data-track-event="download_cta_click" data-track-label="layout_contact_open_download">릴리즈와 설치 열기</a>
-          <a class="btn btn-ghost" href="https://github.com/aroido/layoutrecall" target="_blank" rel="noreferrer" data-i18n="layout_cta_github" data-track-event="hero_cta_click" data-track-label="layout_contact_open_github">GitHub 저장소 열기</a>
-          <a class="btn btn-ghost" href="/ko/projects/" data-i18n="layout_contact_secondary" data-track-event="hero_cta_click" data-track-label="layout_contact_open_products">제품으로 돌아가기</a>
-        </div>
-      </section>
+        <div class="ap-stage mac"><div class="ap-mac"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="scr"><video autoplay muted loop playsinline preload="metadata" poster="/assets/home/v2/media/layoutrecall.jpg" src="/assets/home/v2/media/layoutrecall.mp4"></video></div></div></div>
+        </div></section>
+        <section class="ap-sec" id="how" aria-labelledby="stepsTitle"><div class="wrap">
+        <p class="kicker" data-i18n="app_how_kicker">이렇게 써요</p><h2 class="h2 phr rv" id="stepsTitle" data-i18n="lr_how_title">한 번 저장하고, 흐트러지면 되돌려요</h2>
+        <ol class="steps" style="--n:3"><li class="step rv txt-only" style="transition-delay:0ms"><div><h3><i>01</i><span data-i18n="lr_step_0_t">배치 저장</span></h3><p data-i18n="lr_step_0">모니터를 원하는 대로 놓고 메뉴 막대에서 프로필로 저장해요. 책상 여러 개도 따로 저장할 수 있어요.</p></div></li><li class="step rv txt-only" style="transition-delay:70ms"><div><h3><i>02</i><span data-i18n="lr_step_1_t">맞는지 확인</span></h3><p data-i18n="lr_step_1">잠자기, 깨우기, 재연결 뒤에 연결된 모니터가 저장한 프로필과 맞는지 비교해요.</p></div></li><li class="step rv txt-only" style="transition-delay:140ms"><div><h3><i>03</i><span data-i18n="lr_step_2_t">복구하거나 맡기거나</span></h3><p data-i18n="lr_step_2">확실히 맞으면 저절로 복구해요. 애매하면 이유를 보여 주고 Restore Now, Apply Layout, Show Numbers 버튼을 꺼내 둬요.</p></div></li></ol>
+        <div class="shots"><figure class="shot rv" style="transition-delay:0ms"><div class="ap-plain"><img src="/assets/apps/layoutrecall/hero.jpg" alt="" width="1200" height="750"></div><figcaption data-i18n="lr_shot_hero">메뉴 막대 화면</figcaption></figure><figure class="shot rv" style="transition-delay:90ms"><div class="ap-plain"><img src="/assets/apps/layoutrecall/trust.jpg" alt="" width="1200" height="675"></div><figcaption data-i18n="lr_shot_trust">복구했는지, 왜 안 했는지</figcaption></figure><figure class="shot rv" style="transition-delay:180ms"><div class="ap-plain"><img src="/assets/apps/layoutrecall/profiles.jpg" alt="" width="1200" height="675"></div><figcaption data-i18n="lr_shot_profiles">프로필과 수동 버튼</figcaption></figure></div>
+        </div></section>
+        <section class="ap-sec dark" id="fit" aria-labelledby="modesTitle"><div class="wrap">
+        <p class="kicker" data-i18n="lr_modes_kicker">이런 분께 맞아요</p><h2 class="h2 phr rv" id="modesTitle" data-i18n="lr_modes_title">이미 익숙한 책상을 위한 앱</h2>
+        <div class="modes" style="--n:3"><article class="mode rv no-pic" style="transition-delay:0ms"><div class="txt"><h3 class="phr" data-i18n="lr_mode_0_t">MacBook + 독 + 모니터 2대 이상</h3><p data-i18n="lr_mode_0_b">매일 꽂는 책상, 배치는 늘 같은데 macOS가 자꾸 틀리게 돌려놓는 환경이요.</p></div></article><article class="mode rv no-pic" style="transition-delay:90ms"><div class="txt"><h3 class="phr" data-i18n="lr_mode_1_t">어림짐작 없이</h3><p data-i18n="lr_mode_1_b">확신이 없으면 아무것도 옮기지 않아요. 이유를 알려 주고 판단은 맡겨요.</p></div></article><article class="mode rv no-pic" style="transition-delay:180ms"><div class="txt"><h3 class="phr" data-i18n="lr_mode_2_t">일부러 작게</h3><p data-i18n="lr_mode_2_b">저장한 배치를 되돌리는 일 하나만 해요. 모니터 관리 도구 전부를 대신하진 않아요.</p></div></article></div>
+        </div></section>
+        
+        <section class="ap-sec" id="download" aria-labelledby="installTitle"><div class="wrap">
+        <p class="kicker" data-i18n="app_install_kicker">설치</p><h2 class="h2 phr rv" id="installTitle" data-i18n="lr_install_title">설치하는 방법 두 가지</h2><p class="ap-sub rv" data-i18n="lr_install_sub">배치 복구에는 displayplacer가 필요해요. 없으면 LayoutRecall이 알려 주고 설치를 도와요.</p>
+        <div class="inst"><article class="inst-card rv" style="transition-delay:0ms"><p class="tag">01</p><h3 data-i18n="lr_inst_dmg_t">서명된 DMG 받기</h3><p data-i18n="lr_inst_dmg_b">GitHub 릴리스에서 받아 응용 프로그램 폴더로 옮긴 뒤, 메뉴 막대에서 첫 배치를 저장해요.</p><a class="btn line" href="https://github.com/aroido/layoutrecall/releases/latest"><span data-i18n="lr_inst_dmg_cta">GitHub 최신 릴리스</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></article><article class="inst-card rv" style="transition-delay:90ms"><p class="tag">02</p><h3 data-i18n="lr_inst_brew_t">Homebrew로 설치</h3><p data-i18n="lr_inst_brew_b">공개 cask를 명령 한 줄로 설치해요.</p><pre><code>brew install --cask aroido/layoutrecall/layoutrecall</code></pre></article></div>
+        
+        </div></section>
+        <section class="ap-sec" id="info" aria-labelledby="infoTitle"><div class="wrap glance">
+        <div><p class="kicker" data-i18n="app_info_kicker">한눈에 보기</p><h2 class="h2 phr rv" id="infoTitle" data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</h2></div>
+        <dl><div><dt data-i18n="app_l_platform">플랫폼</dt><dd data-i18n="lr_info_platform">macOS 메뉴 막대 앱</dd></div><div><dt data-i18n="app_l_requires">필요 환경</dt><dd data-i18n="lr_info_requires">displayplacer(설치를 도와줘요)</dd></div><div><dt data-i18n="app_l_price">가격</dt><dd data-i18n="app_free">무료</dd></div><div><dt data-i18n="app_l_source">소스 코드</dt><dd><a href="https://github.com/aroido/layoutrecall">github.com/aroido/layoutrecall</a></dd></div><div><dt data-i18n="app_l_maker">만든 곳</dt><dd data-i18n="app_maker_v">Aroido, 서울</dd></div></dl>
+        </div></section>
+        <section class="ap-sec" id="faq" aria-labelledby="faqTitle" style="padding-top:0"><div class="wrap faq">
+        <div><p class="kicker">FAQ</p><h2 class="h2 phr rv" id="faqTitle" data-i18n="app_faq_title">자주 묻는 질문</h2></div>
+        <div class="qa"><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa0" id="qb0"><span data-i18n="lr_faq_0_q">묻지도 않고 모니터를 옮기나요?</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa0" role="region" aria-labelledby="qb0"><div><p data-i18n="lr_faq_0_a">연결된 모니터가 저장한 프로필과 확실히 맞을 때만 그래요. 자동 복구는 끌 수도 있어요. 그 밖에는 사용자를 기다려요.</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa1" id="qb1"><span data-i18n="lr_faq_1_q">displayplacer는 왜 필요한가요?</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa1" role="region" aria-labelledby="qb1"><div><p data-i18n="lr_faq_1_a">저장한 배치를 실제로 적용할 때 써요. 설치돼 있지 않으면 앱이 알려 주고 설치 과정을 안내해요.</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa2" id="qb2"><span data-i18n="lr_faq_2_q">책상을 여러 개 저장할 수 있나요?</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa2" role="region" aria-labelledby="qb2"><div><p data-i18n="lr_faq_2_a">네. 책상마다 프로필을 저장해 두면 꽂은 모니터에 맞는 프로필을 찾아요.</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa3" id="qb3"><span data-i18n="lr_faq_3_q">무료인가요?</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa3" role="region" aria-labelledby="qb3"><div><p data-i18n="lr_faq_3_a">네. 무료이고 GitHub에 소스가 공개돼 있어요.</p></div></div></div></div>
+        </div></section>
+        <section class="ap-end" aria-labelledby="endTitle"><div class="wrap"><h2 class="phr rv" id="endTitle" data-i18n="lr_end_title">되찾고 싶은 책상을 저장해 두세요</h2><p class="rv" data-i18n="lr_end_sub">다음에 macOS가 섞어 놓아도 버튼 하나면 돼요.</p><a class="btn rv" href="#download" data-track-event="product_card_click" data-track-label="app_page_layoutrecall_end"><span data-i18n="lr_cta_install">설치하기</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></section>
+        <section class="ap-sec" id="more" aria-labelledby="moreTitle" style="padding-top:96px"><div class="wrap"><h2 class="h2 phr rv" id="moreTitle" data-i18n="app_more_title">Aroido의 다른 앱</h2><div class="more"><a href="/ko/projects/trend-atlas/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">호보코드</b><small data-i18n="hv2_apps_hobocode_line">장소에 남긴 메모가 그곳에서 다시 떠요</small></span></a><a href="https://photoarrival.aroido.com/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">사진도착</b><small data-i18n="hv2_apps_arrival_line">보낸 사진이 위젯에 도착해요</small></span></a><a href="https://aroido.com/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">몽글그림일기</b><small data-i18n="hv2_apps_mongle_line">사진 몇 장이 그림일기가 돼요</small></span></a><a href="https://aroido.com/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">또컸네</b><small data-i18n="hv2_apps_ttokeotne_line">사진첩 속 아이가 자라는 영상</small></span></a><a href="/ko/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">제3전시실</b><small data-i18n="hv2_apps_gallery3_line">못 버린 물건을 진열하는 내 삶 전시실</small></span></a><a href="/ko/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">꼬치 포차</b><small data-i18n="hv2_apps_kkochi_line">주문서대로 꽂고, 굽고, 내놓아요</small></span></a><a href="https://snow.aroido.com/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">눈 오는 마을</b><small data-i18n="hv2_apps_snow_line">같이 걷는 크리스마스 마켓</small></span></a><a href="https://gyebo.aroido.com/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">유행계보</b><small data-i18n="hv2_apps_gyebo_line">온라인 공간 900여 곳의 계보</small></span></a><a href="/ko/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 코딩 사용량이 몬스터가 돼요</small></span></a><a href="/ko/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">저장소마다 달라진 AI 코딩 설정을 찾아요</small></span></a></div></div></section>
     </main>
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <a class="site-footer-brand" href="/ko/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
-        <nav class="site-footer-links" aria-label="Aroido">
-          <a href="/ko/projects/" data-i18n="nav_projects">제품</a><a href="/ko/team/" data-i18n="nav_team">팀</a><a href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a><a href="/ko/privacy/" data-i18n="hv2_footer_privacy">개인정보 처리방침</a>
-        </nav>
-        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">서울에서 두 사람이 만들어요</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="앱" data-i18n-aria-label="hv2_nav_apps"><a href="/ko/#apps" data-i18n="hv2_nav_apps">앱</a><a href="/ko/projects/" data-i18n="nav_projects">제품</a><a href="/ko/#news" data-i18n="hv2_nav_news">새 소식</a><a href="/ko/team/" data-i18n="nav_team">팀</a><a href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a><a href="/ko/privacy/" data-i18n="hv2_footer_privacy">개인정보 처리방침</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/projects/layoutrecall/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/projects/layoutrecall/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/projects/layoutrecall/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/projects/layoutrecall/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/projects/layoutrecall/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">서울에서 두 사람이 만들어요</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>
     </footer>
-    <script src="/script.js"></script>
   </body>
 </html>

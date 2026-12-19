@@ -1,0 +1,483 @@
+{
+ "slug": "mongle",
+ "app": "mongle",
+ "order": 6,
+ "tint": "#6E9BD6",
+ "nameKey": "hv2_apps_mongle_name",
+ "titleKey": "mg_seo_title",
+ "descriptionKey": "mg_meta_description",
+ "play": {
+  "url": "https://apps.apple.com/kr/app/id6795733917",
+  "labelKey": "mg_cta_store"
+ },
+ "ogImage": "https://aroido.com/mongle/img/og.jpg",
+ "alternateName": [
+  "몽글그림일기",
+  "モングル絵日記",
+  "Mongle 图画日记",
+  "Mongle 圖畫日記",
+  "Mongle Picture Diary"
+ ],
+ "ld": {
+  "type": "MobileApplication",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "iOS 18.0 or later",
+  "inLanguage": [
+   "ko"
+  ],
+  "price": "0"
+ },
+ "hero": {
+  "kickerKey": "mg_kicker",
+  "leadKey": "mg_lead",
+  "descKey": "mg_desc",
+  "secondary": {
+   "href": "/mongle/",
+   "labelKey": "mg_more"
+  },
+  "facts": [
+   "mg_fact_device",
+   "app_free",
+   "mg_fact_store",
+   "mg_fact_local"
+  ],
+  "media": {
+   "kind": "phone",
+   "src": "/mongle/img/screens/diary.jpg",
+   "w": 600,
+   "h": 1303,
+   "ar": "600/1303"
+  }
+ },
+ "steps": {
+  "id": "how",
+  "kickerKey": "app_how_kicker",
+  "titleKey": "mg_how_title",
+  "items": [
+   {
+    "t": "mg_step_0_t",
+    "b": "mg_step_0",
+    "media": {
+     "src": "/mongle/img/screens/photos.jpg",
+     "w": 600,
+     "h": 1303
+    }
+   },
+   {
+    "t": "mg_step_1_t",
+    "b": "mg_step_1",
+    "media": {
+     "src": "/mongle/img/screens/theme.jpg",
+     "w": 600,
+     "h": 1303
+    }
+   },
+   {
+    "t": "mg_step_2_t",
+    "b": "mg_step_2",
+    "media": {
+     "src": "/mongle/img/screens/editor.jpg",
+     "w": 600,
+     "h": 1303
+    }
+   }
+  ]
+ },
+ "modes": {
+  "id": "features",
+  "kickerKey": "mg_modes_kicker",
+  "titleKey": "mg_modes_title",
+  "subKey": "mg_modes_sub",
+  "items": [
+   {
+    "t": "mg_mode_0_t",
+    "b": "mg_mode_0_b"
+   },
+   {
+    "t": "mg_mode_1_t",
+    "b": "mg_mode_1_b"
+   },
+   {
+    "t": "mg_mode_2_t",
+    "b": "mg_mode_2_b"
+   },
+   {
+    "t": "mg_mode_3_t",
+    "b": "mg_mode_3_b"
+   }
+  ]
+ },
+ "info": {
+  "rows": [
+   [
+    "app_l_platform",
+    {
+     "key": "mg_info_platform"
+    }
+   ],
+   [
+    "app_l_price",
+    {
+     "key": "mg_info_price"
+    }
+   ],
+   [
+    "app_l_store",
+    {
+     "key": "mg_fact_store"
+    }
+   ],
+   [
+    "app_l_langs",
+    {
+     "key": "mg_info_langs"
+    }
+   ],
+   [
+    "app_l_account",
+    {
+     "key": "mg_info_account"
+    }
+   ],
+   [
+    "mg_info_size_l",
+    {
+     "text": "1080 × 1440"
+    }
+   ],
+   [
+    "app_l_maker",
+    {
+     "key": "app_maker_v"
+    }
+   ]
+  ]
+ },
+ "faq": {
+  "items": [
+   [
+    "mg_faq_0_q",
+    "mg_faq_0_a"
+   ],
+   [
+    "mg_faq_1_q",
+    "mg_faq_1_a"
+   ],
+   [
+    "mg_faq_2_q",
+    "mg_faq_2_a"
+   ],
+   [
+    "mg_faq_3_q",
+    "mg_faq_3_a"
+   ]
+  ]
+ },
+ "end": {
+  "titleKey": "mg_end_title",
+  "subKey": "mg_end_sub"
+ },
+ "strings": {
+  "mg_seo_title": {
+   "en": "Mongle Picture Diary · Turn a week of photos into a picture diary | Aroido",
+   "ko": "몽글그림일기 · 사진 몇 장으로 만드는 그림일기 앱 | Aroido",
+   "ja": "モングル絵日記 · 写真数枚で絵日記を作るアプリ | Aroido",
+   "zh-Hans": "Mongle 图画日记 · 用几张照片做成图画日记 | Aroido",
+   "zh-Hant": "Mongle 圖畫日記 · 用幾張照片做成圖畫日記 | Aroido"
+  },
+  "mg_meta_description": {
+   "en": "Mongle Picture Diary gathers photos from the past day, week, or month into a collage of up to 9 and turns it into a picture diary. Pick a theme, add the weather and a line or two, and share it as a 1080×1440 image. Free, no ads, no account.",
+   "ko": "몽글그림일기는 지난 하루·한 주·한 달의 사진을 최대 9장 콜라주로 모아 그림일기로 만들어요. 테마를 고르고 날씨와 한두 줄을 더해 1080×1440 이미지로 공유해요. 무료이고 광고와 계정이 없어요.",
+   "ja": "モングル絵日記は、過去1日・1週間・1か月の写真を最大9枚のコラージュにまとめ、絵日記にします。テーマを選び、天気とひとことを足して、1080×1440の画像で共有できます。無料で、広告もアカウントもありません。",
+   "zh-Hans": "Mongle 图画日记会把过去一天、一周或一个月的照片拼成最多 9 张的拼贴，做成一篇图画日记。选好主题，加上天气和一两句话，就能以 1080×1440 图片分享。免费，无广告，无需账号。",
+   "zh-Hant": "Mongle 圖畫日記會把過去一天、一週或一個月的照片拼成最多 9 張的拼貼，做成一篇圖畫日記。選好主題，加上天氣和一兩句話，就能以 1080×1440 圖片分享。免費，無廣告，無需帳號。"
+  },
+  "mg_kicker": {
+   "en": "iPhone app · Free · No account",
+   "ko": "iPhone 앱 · 무료 · 계정 없이",
+   "ja": "iPhoneアプリ · 無料 · アカウント不要",
+   "zh-Hans": "iPhone App · 免费 · 无需账号",
+   "zh-Hant": "iPhone App · 免費 · 無需帳號"
+  },
+  "mg_lead": {
+   "en": "A few photos become a picture diary",
+   "ko": "사진 몇 장이 그림일기가 돼요",
+   "ja": "写真数枚が、絵日記になります",
+   "zh-Hans": "几张照片，变成一篇图画日记",
+   "zh-Hant": "幾張照片，變成一篇圖畫日記"
+  },
+  "mg_desc": {
+   "en": "Choose a day, a week, or a month, and Mongle picks up to 9 photos spread across that time. Add the weather and a line or two, and the diary is done.",
+   "ko": "하루, 한 주, 한 달 중에 고르면 그 기간에 고르게 퍼진 사진을 최대 9장 골라 줘요. 날씨와 한두 줄만 더하면 일기가 완성돼요.",
+   "ja": "1日・1週間・1か月から選ぶと、その期間にまんべんなく散らばった写真を最大9枚選んでくれます。天気とひとことを足せば、日記のできあがりです。",
+   "zh-Hans": "选一天、一周或一个月，它会从这段时间里均匀挑出最多 9 张照片。加上天气和一两句话，日记就完成了。",
+   "zh-Hant": "選一天、一週或一個月，它會從這段時間裡均勻挑出最多 9 張照片。加上天氣和一兩句話，日記就完成了。"
+  },
+  "mg_cta_store": {
+   "en": "Get it on the App Store",
+   "ko": "App Store에서 받기",
+   "ja": "App Storeで入手",
+   "zh-Hans": "前往 App Store 下载",
+   "zh-Hant": "前往 App Store 下載"
+  },
+  "mg_more": {
+   "en": "Korean intro page",
+   "ko": "몽글그림일기 소개 페이지",
+   "ja": "韓国語の紹介ページ",
+   "zh-Hans": "韩语介绍页",
+   "zh-Hant": "韓語介紹頁"
+  },
+  "mg_fact_device": {
+   "en": "iPhone · iOS 18+",
+   "ko": "iPhone · iOS 18 이상",
+   "ja": "iPhone · iOS 18以降",
+   "zh-Hans": "iPhone · iOS 18 及以上",
+   "zh-Hant": "iPhone · iOS 18 及以上"
+  },
+  "mg_fact_store": {
+   "en": "Korean App Store",
+   "ko": "한국 App Store",
+   "ja": "韓国App Store",
+   "zh-Hans": "韩国 App Store",
+   "zh-Hant": "韓國 App Store"
+  },
+  "mg_fact_local": {
+   "en": "Stays on your iPhone",
+   "ko": "iPhone 안에서만",
+   "ja": "iPhoneの中だけで",
+   "zh-Hans": "只在 iPhone 里处理",
+   "zh-Hant": "只在 iPhone 裡處理"
+  },
+  "mg_how_title": {
+   "en": "Pick a period, a theme, then write a line",
+   "ko": "기간, 테마, 한 줄이면 끝",
+   "ja": "期間とテーマを選んで、ひとこと書くだけ",
+   "zh-Hans": "选时间段、选主题、写一句",
+   "zh-Hant": "選時間段、選主題、寫一句"
+  },
+  "mg_step_0_t": {
+   "en": "Gather the photos",
+   "ko": "사진 모으기",
+   "ja": "写真を集める",
+   "zh-Hans": "收集照片",
+   "zh-Hant": "收集照片"
+  },
+  "mg_step_0": {
+   "en": "Pick a day, week, or month. Up to 9 photos are chosen so one busy day doesn't crowd out the rest.",
+   "ko": "하루·한 주·한 달 중에 골라요. 한 날의 사진만 몰리지 않게 기간 전체에서 최대 9장을 골라요.",
+   "ja": "1日・1週間・1か月から選びます。1日の写真ばかりにならないよう、期間全体から最大9枚を選びます。",
+   "zh-Hans": "选一天、一周或一个月。为了不让照片都挤在同一天，会从整个时间段里挑出最多 9 张。",
+   "zh-Hant": "選一天、一週或一個月。為了不讓照片都擠在同一天，會從整個時間段裡挑出最多 9 張。"
+  },
+  "mg_step_1_t": {
+   "en": "Choose a theme",
+   "ko": "테마 고르기",
+   "ja": "テーマを選ぶ",
+   "zh-Hans": "选主题",
+   "zh-Hant": "選主題"
+  },
+  "mg_step_1": {
+   "en": "Pick one of four themes, and tap a photo to change which scene goes on the cover.",
+   "ko": "네 가지 테마 중 하나를 고르고, 사진을 눌러 표지에 담을 장면을 바꿔요.",
+   "ja": "4つのテーマから1つ選び、写真をタップして表紙に入れる場面を変えられます。",
+   "zh-Hans": "从四种主题中选一个，点照片就能换掉封面上的画面。",
+   "zh-Hant": "從四種主題中選一個，點照片就能換掉封面上的畫面。"
+  },
+  "mg_step_2_t": {
+   "en": "Add weather and a line",
+   "ko": "날씨와 한 줄",
+   "ja": "天気とひとこと",
+   "zh-Hans": "加上天气和一句话",
+   "zh-Hant": "加上天氣和一句話"
+  },
+  "mg_step_2": {
+   "en": "Pick the weather you remember, write a line or two, and save. Share it as a 1080×1440 image.",
+   "ko": "기억나는 날씨를 고르고 한두 줄 적어 저장해요. 1080×1440 이미지로 바로 공유할 수 있어요.",
+   "ja": "覚えている天気を選んで、ひとこと書いて保存します。1080×1440の画像としてすぐ共有できます。",
+   "zh-Hans": "选上记得的天气，写一两句话保存，就能以 1080×1440 图片直接分享。",
+   "zh-Hant": "選上記得的天氣，寫一兩句話儲存，就能以 1080×1440 圖片直接分享。"
+  },
+  "mg_modes_kicker": {
+   "en": "What's different",
+   "ko": "이런 점이 달라요",
+   "ja": "ここが違います",
+   "zh-Hans": "不一样的地方",
+   "zh-Hant": "不一樣的地方"
+  },
+  "mg_modes_title": {
+   "en": "Made so you actually finish the diary",
+   "ko": "끝까지 쓰게 되는 일기",
+   "ja": "最後まで書ける日記",
+   "zh-Hans": "让你真的能写完的日记",
+   "zh-Hant": "讓你真的能寫完的日記"
+  },
+  "mg_modes_sub": {
+   "en": "Most of the work is done before you write a word.",
+   "ko": "글을 쓰기 전에 대부분이 준비돼 있어요.",
+   "ja": "書きはじめる前に、ほとんど準備ができています。",
+   "zh-Hans": "动笔之前，大部分已经准备好了。",
+   "zh-Hant": "動筆之前，大部分已經準備好了。"
+  },
+  "mg_mode_0_t": {
+   "en": "9 photos, spread out",
+   "ko": "고르게 퍼진 9장",
+   "ja": "まんべんなく9枚",
+   "zh-Hans": "均匀挑出 9 张",
+   "zh-Hant": "均勻挑出 9 張"
+  },
+  "mg_mode_0_b": {
+   "en": "Photos are picked across the whole period, so one busy day doesn't fill the page.",
+   "ko": "한 날의 사진만 몰리지 않게 기간 전체에서 사진을 골라 한 장에 담아요.",
+   "ja": "1日の写真に偏らないよう、期間全体から選んで1枚にまとめます。",
+   "zh-Hans": "从整个时间段里挑照片，不会被某一天占满。",
+   "zh-Hant": "從整個時間段裡挑照片，不會被某一天佔滿。"
+  },
+  "mg_mode_1_t": {
+   "en": "Four themes",
+   "ko": "테마 네 가지",
+   "ja": "4つのテーマ",
+   "zh-Hans": "四种主题",
+   "zh-Hant": "四種主題"
+  },
+  "mg_mode_1_b": {
+   "en": "Vacation diary, Calm, Map, and Scrapbook. Each one uses its own paper and way of writing.",
+   "ko": "방학 그림일기, 차분한 일기, 지도, 다꾸. 테마마다 종이와 기록 방식이 달라요.",
+   "ja": "夏休みの絵日記、落ち着いた日記、地図、デコ日記。テーマごとに紙と書き方が違います。",
+   "zh-Hans": "假期图画日记、安静日记、地图、手帐风。每种主题的纸张和记录方式都不一样。",
+   "zh-Hant": "假期圖畫日記、安靜日記、地圖、手帳風。每種主題的紙張和記錄方式都不一樣。"
+  },
+  "mg_mode_2_t": {
+   "en": "One image to share",
+   "ko": "공유하기 좋은 한 장",
+   "ja": "共有しやすい1枚",
+   "zh-Hans": "方便分享的一张图",
+   "zh-Hant": "方便分享的一張圖"
+  },
+  "mg_mode_2_b": {
+   "en": "The finished diary becomes a 1080×1440 image you can send in a messenger or post.",
+   "ko": "완성한 일기를 1080×1440 이미지로 만들어 메신저나 SNS로 보내요.",
+   "ja": "完成した日記は1080×1440の画像になり、メッセンジャーやSNSで送れます。",
+   "zh-Hans": "完成的日记会变成 1080×1440 的图片，可以发到聊天软件或社交平台。",
+   "zh-Hant": "完成的日記會變成 1080×1440 的圖片，可以發到聊天軟體或社交平臺。"
+  },
+  "mg_mode_3_t": {
+   "en": "No account, no server",
+   "ko": "계정도 서버도 없이",
+   "ja": "アカウントもサーバーもなし",
+   "zh-Hans": "无账号，无服务器",
+   "zh-Hant": "無帳號，無伺服器"
+  },
+  "mg_mode_3_b": {
+   "en": "Photos and entries are handled on your iPhone. No ads or tracking.",
+   "ko": "사진과 일기 내용은 iPhone 안에서 처리돼요. 광고와 추적도 없어요.",
+   "ja": "写真と日記はiPhoneの中で処理されます。広告もトラッキングもありません。",
+   "zh-Hans": "照片和日记都在 iPhone 里处理，没有广告和追踪。",
+   "zh-Hant": "照片和日記都在 iPhone 裡處理，沒有廣告和追蹤。"
+  },
+  "mg_info_platform": {
+   "en": "iPhone with iOS 18 or later",
+   "ko": "iPhone, iOS 18 이상",
+   "ja": "iPhone(iOS 18以降)",
+   "zh-Hans": "iPhone，iOS 18 及以上",
+   "zh-Hant": "iPhone，iOS 18 及以上"
+  },
+  "mg_info_price": {
+   "en": "Free, no ads",
+   "ko": "무료, 광고 없음",
+   "ja": "無料・広告なし",
+   "zh-Hans": "免费，无广告",
+   "zh-Hant": "免費，無廣告"
+  },
+  "mg_info_langs": {
+   "en": "Korean",
+   "ko": "한국어",
+   "ja": "韓国語",
+   "zh-Hans": "韩语",
+   "zh-Hant": "韓語"
+  },
+  "mg_info_account": {
+   "en": "None. No Aroido server either",
+   "ko": "없어요. Aroido 서버도 없어요",
+   "ja": "なし(Aroidoのサーバーもなし)",
+   "zh-Hans": "无需账号，也没有 Aroido 服务器",
+   "zh-Hant": "無需帳號，也沒有 Aroido 伺服器"
+  },
+  "mg_info_size_l": {
+   "en": "Image size",
+   "ko": "이미지 크기",
+   "ja": "画像サイズ",
+   "zh-Hans": "图片尺寸",
+   "zh-Hant": "圖片尺寸"
+  },
+  "mg_faq_0_q": {
+   "en": "Is it free?",
+   "ko": "무료인가요?",
+   "ja": "無料ですか？",
+   "zh-Hans": "免费吗？",
+   "zh-Hant": "免費嗎？"
+  },
+  "mg_faq_0_a": {
+   "en": "Yes. It's free on the App Store and has no ads.",
+   "ko": "네. App Store에서 무료로 받을 수 있고 광고도 없어요.",
+   "ja": "はい。App Storeで無料で入手でき、広告もありません。",
+   "zh-Hans": "是的。在 App Store 免费下载，也没有广告。",
+   "zh-Hant": "是的。在 App Store 免費下載，也沒有廣告。"
+  },
+  "mg_faq_1_q": {
+   "en": "Are my photos uploaded anywhere?",
+   "ko": "사진이 서버로 올라가나요?",
+   "ja": "写真はサーバーにアップロードされますか？",
+   "zh-Hans": "照片会上传到服务器吗？",
+   "zh-Hant": "照片會上傳到伺服器嗎？"
+  },
+  "mg_faq_1_a": {
+   "en": "No. There's no account and no Aroido server, so photos and diaries are handled only on your iPhone. Photos stay in the Photos app, and Mongle only remembers which ones you picked.",
+   "ko": "아니요. 계정과 자체 서버가 없어서 사진과 일기는 iPhone 안에서만 처리돼요. 사진은 사진 앱에 그대로 두고 앱은 어떤 사진인지만 기억해요.",
+   "ja": "いいえ。アカウントも独自のサーバーもないので、写真と日記はiPhoneの中だけで処理されます。写真は写真アプリに置いたままで、アプリはどの写真かだけを覚えています。",
+   "zh-Hans": "不会。没有账号也没有自家服务器，照片和日记只在 iPhone 里处理。照片留在“照片”App 里，应用只记住选了哪些。",
+   "zh-Hant": "不會。沒有帳號也沒有自家伺服器，照片和日記只在 iPhone 裡處理。照片留在「照片」App 裡，應用只記住選了哪些。"
+  },
+  "mg_faq_2_q": {
+   "en": "How many photos go into one diary?",
+   "ko": "일기 하나에 사진이 몇 장 들어가나요?",
+   "ja": "1つの日記に写真は何枚入りますか？",
+   "zh-Hans": "一篇日记放几张照片？",
+   "zh-Hant": "一篇日記放幾張照片？"
+  },
+  "mg_faq_2_a": {
+   "en": "Up to 9, chosen evenly across the period you picked.",
+   "ko": "고른 기간 전체에서 고르게 뽑아 최대 9장까지 들어가요.",
+   "ja": "選んだ期間全体からまんべんなく、最大9枚まで入ります。",
+   "zh-Hans": "最多 9 张，从你选的时间段里均匀挑选。",
+   "zh-Hant": "最多 9 張，從你選的時間段裡均勻挑選。"
+  },
+  "mg_faq_3_q": {
+   "en": "Can I use it outside Korea?",
+   "ko": "한국 밖에서도 받을 수 있나요?",
+   "ja": "韓国以外でも使えますか？",
+   "zh-Hans": "韩国以外能用吗？",
+   "zh-Hant": "韓國以外能用嗎？"
+  },
+  "mg_faq_3_a": {
+   "en": "For now it's on the Korean App Store only, and the app is in Korean.",
+   "ko": "지금은 한국 App Store에만 있고, 앱도 한국어예요.",
+   "ja": "今は韓国のApp Storeだけで配信していて、アプリも韓国語です。",
+   "zh-Hans": "目前只在韩国 App Store 上架，App 也只有韩语。",
+   "zh-Hant": "目前只在韓國 App Store 上架，App 也只有韓語。"
+  },
+  "mg_end_title": {
+   "en": "Look back on this week",
+   "ko": "이번 주를 일기 한 장으로",
+   "ja": "今週を、1枚の日記に",
+   "zh-Hans": "把这一周做成一页日记",
+   "zh-Hant": "把這一週做成一頁日記"
+  },
+  "mg_end_sub": {
+   "en": "The photos are already in your library.",
+   "ko": "사진은 이미 사진첩에 있어요.",
+   "ja": "写真はもう、写真ライブラリにあります。",
+   "zh-Hans": "照片早就在你的相册里了。",
+   "zh-Hant": "照片早就在你的相簿裡了。"
+  }
+ }
+}

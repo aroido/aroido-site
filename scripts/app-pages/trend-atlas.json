@@ -1,0 +1,467 @@
+{
+ "slug": "trend-atlas",
+ "app": "gyebo",
+ "order": 3,
+ "tint": "#D2463A",
+ "nameKey": "hv2_apps_gyebo_name",
+ "titleKey": "ga_seo_title",
+ "descriptionKey": "ga_meta_description",
+ "play": {
+  "url": "https://gyebo.aroido.com/",
+  "labelKey": "hv2_apps_gyebo_cta"
+ },
+ "ogImage": "https://aroido.com/assets/home/v2/media/gyebo-en.jpg",
+ "alternateName": [
+  "유행계보",
+  "流行系譜",
+  "流行谱系",
+  "流行譜系"
+ ],
+ "ld": {
+  "type": "WebApplication",
+  "applicationCategory": "ReferenceApplication",
+  "operatingSystem": "Web browser",
+  "inLanguage": [
+   "ko",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "vi"
+  ],
+  "price": "0"
+ },
+ "hero": {
+  "kickerKey": "ga_kicker",
+  "leadKey": "ga_lead",
+  "descKey": "ga_desc",
+  "secondary": {
+   "href": "#how",
+   "labelKey": "ga_cta_how"
+  },
+  "facts": [
+   "ga_fact_count",
+   "ga_fact_cat",
+   "app_free",
+   "ga_fact_langs"
+  ],
+  "media": {
+   "kind": "phone",
+   "video": "/assets/home/v2/media/gyebo-{k}.mp4",
+   "poster": "/assets/home/v2/media/gyebo-{k}.jpg",
+   "keys": [
+    "en",
+    "ko",
+    "zh-hans"
+   ],
+   "ar": "540/1168"
+  }
+ },
+ "steps": {
+  "id": "how",
+  "kickerKey": "ga_how_kicker",
+  "titleKey": "ga_how_title",
+  "items": [
+   {
+    "t": "ga_step_0_t",
+    "b": "ga_step_0",
+    "media": {
+     "src": "/assets/apps/gyebo/dice-{k}.jpg",
+     "keys": [
+      "en",
+      "ko",
+      "zh-hans"
+     ],
+     "w": 540,
+     "h": 1168
+    }
+   },
+   {
+    "t": "ga_step_1_t",
+    "b": "ga_step_1",
+    "media": {
+     "src": "/assets/apps/gyebo/origin-{k}.jpg",
+     "keys": [
+      "en",
+      "ko",
+      "zh-hans"
+     ],
+     "w": 540,
+     "h": 1168
+    }
+   },
+   {
+    "t": "ga_step_2_t",
+    "b": "ga_step_2",
+    "media": {
+     "src": "/assets/apps/gyebo/tree-{k}.jpg",
+     "keys": [
+      "en",
+      "ko",
+      "zh-hans"
+     ],
+     "w": 540,
+     "h": 1168
+    }
+   }
+  ]
+ },
+ "modes": {
+  "id": "more-detail",
+  "kickerKey": "ga_modes_kicker",
+  "titleKey": "ga_modes_title",
+  "items": [
+   {
+    "t": "ga_mode_0_t",
+    "b": "ga_mode_0_b"
+   },
+   {
+    "t": "ga_mode_1_t",
+    "b": "ga_mode_1_b"
+   },
+   {
+    "t": "ga_mode_2_t",
+    "b": "ga_mode_2_b"
+   }
+  ]
+ },
+ "info": {
+  "rows": [
+   [
+    "app_l_platform",
+    {
+     "key": "ga_info_platform"
+    }
+   ],
+   [
+    "app_l_price",
+    {
+     "key": "app_free"
+    }
+   ],
+   [
+    "app_l_account",
+    {
+     "key": "ga_info_account"
+    }
+   ],
+   [
+    "app_l_langs",
+    {
+     "text": "한국어 · English · 简体中文 · 繁體中文 · Tiếng Việt"
+    }
+   ],
+   [
+    "ga_info_news",
+    {
+     "link": "https://www.threads.com/@aroido_bigcat",
+     "text": "Threads @aroido_bigcat"
+    }
+   ],
+   [
+    "app_l_maker",
+    {
+     "key": "app_maker_v"
+    }
+   ],
+   [
+    "app_l_link",
+    {
+     "link": "https://gyebo.aroido.com/",
+     "text": "gyebo.aroido.com"
+    }
+   ]
+  ]
+ },
+ "faq": {
+  "items": [
+   [
+    "ga_faq_0_q",
+    "ga_faq_0_a"
+   ],
+   [
+    "ga_faq_1_q",
+    "ga_faq_1_a"
+   ],
+   [
+    "ga_faq_2_q",
+    "ga_faq_2_a"
+   ],
+   [
+    "ga_faq_3_q",
+    "ga_faq_3_a"
+   ]
+  ]
+ },
+ "end": {
+  "titleKey": "ga_end_title",
+  "subKey": "ga_end_sub"
+ },
+ "strings": {
+  "ga_seo_title": {
+   "en": "Trend Atlas · A family tree of 900+ online spaces from Threads | Aroido",
+   "ko": "유행계보 · 스레드에서 갈라진 온라인 공간 900여 곳의 계보 | Aroido",
+   "ja": "流行系譜 · Threadsから枝分かれした900超のオンライン空間 | Aroido",
+   "zh-Hans": "流行谱系 · 从 Threads 分出的 900 多个线上空间 | Aroido",
+   "zh-Hant": "流行譜系 · 從 Threads 分出的 900 多個線上空間 | Aroido"
+  },
+  "ga_meta_description": {
+   "en": "Trend Atlas records the online spaces that spread on Threads, starting from Sansa, an online temple that opened on October 27. Roll the dice to visit one, browse the full list, or follow the tree by date.",
+   "ko": "유행계보는 10월 27일 문을 연 온라인 절 '산사'에서 시작해 스레드에서 퍼진 온라인 공간들을 기록해요. 주사위를 굴려 한 곳에 들르거나, 전체 목록을 보거나, 날짜별 계보를 따라가 보세요.",
+   "ja": "流行系譜は、10月27日に開かれたオンライン寺院「山寺(サンサ)」から始まり、Threadsで広がったオンライン空間を記録しています。サイコロを振って1つ訪ねたり、一覧を見たり、日付ごとの系譜をたどったりできます。",
+   "zh-Hans": "流行谱系记录了从 10 月 27 日开张的线上寺庙“山寺”开始、在 Threads 上扩散开来的线上空间。可以掷骰子随机去一个、浏览完整列表，或按日期追溯谱系。",
+   "zh-Hant": "流行譜系記錄了從 10 月 27 日開張的線上寺廟「山寺」開始、在 Threads 上擴散開來的線上空間。可以擲骰子隨機去一個、瀏覽完整列表，或按日期追溯譜系。"
+  },
+  "ga_kicker": {
+   "en": "Web archive · Free",
+   "ko": "웹 기록관 · 무료",
+   "ja": "Webアーカイブ · 無料",
+   "zh-Hans": "网页档案 · 免费",
+   "zh-Hant": "網頁檔案 · 免費"
+  },
+  "ga_lead": {
+   "en": "One online temple on Threads became 900+ spaces",
+   "ko": "스레드의 온라인 절 하나가 900곳 넘는 공간이 됐어요",
+   "ja": "Threadsのオンライン寺院1つが、900を超える空間に",
+   "zh-Hans": "Threads 上的一座线上寺庙，分出了 900 多个空间",
+   "zh-Hant": "Threads 上的一座線上寺廟，分出了 900 多個空間"
+  },
+  "ga_desc": {
+   "en": "On October 27, Sansa opened: an online temple you enter in the browser and share with other visitors. People started making spaces of their own after it, and Trend Atlas records how they branched out, day by day.",
+   "ko": "10월 27일, 브라우저로 들어가 다른 사람들과 같이 머무는 온라인 절 '산사'가 열렸어요. 그 뒤로 사람들이 저마다 공간을 만들기 시작했고, 유행계보는 그 공간들이 날마다 어떻게 갈라졌는지 기록해요.",
+   "ja": "10月27日、ブラウザで入ってほかの人と一緒に過ごすオンライン寺院「山寺(サンサ)」が開かれました。その後、多くの人が自分の空間を作りはじめ、流行系譜はそれらが日ごとにどう枝分かれしたかを記録しています。",
+   "zh-Hans": "10 月 27 日，一座用浏览器就能进去、和其他访客待在一起的线上寺庙“山寺”开张了。之后大家纷纷做起自己的空间，流行谱系记录了它们每天是怎样分支出去的。",
+   "zh-Hant": "10 月 27 日，一座用瀏覽器就能進去、和其他訪客待在一起的線上寺廟「山寺」開張了。之後大家紛紛做起自己的空間，流行譜系記錄了它們每天是怎樣分支出去的。"
+  },
+  "ga_cta_how": {
+   "en": "What's inside",
+   "ko": "둘러보기",
+   "ja": "中を見る",
+   "zh-Hans": "看看里面",
+   "zh-Hant": "看看裡面"
+  },
+  "ga_fact_count": {
+   "en": "900+ spaces",
+   "ko": "900곳 넘는 공간",
+   "ja": "900を超える空間",
+   "zh-Hans": "900 多个空间",
+   "zh-Hant": "900 多個空間"
+  },
+  "ga_fact_cat": {
+   "en": "5 categories",
+   "ko": "분류 다섯 가지",
+   "ja": "5つのカテゴリ",
+   "zh-Hans": "5 个分类",
+   "zh-Hant": "5 個分類"
+  },
+  "ga_fact_langs": {
+   "en": "Korean · English · Chinese · Vietnamese",
+   "ko": "한국어·영어·중국어·베트남어",
+   "ja": "韓国語・英語・中国語・ベトナム語",
+   "zh-Hans": "韩语、英语、中文、越南语",
+   "zh-Hant": "韓語、英語、中文、越南語"
+  },
+  "ga_how_kicker": {
+   "en": "Three ways in",
+   "ko": "둘러보는 법",
+   "ja": "見て回る方法",
+   "zh-Hans": "三种逛法",
+   "zh-Hant": "三種逛法"
+  },
+  "ga_how_title": {
+   "en": "Roll the dice, open a space, follow the tree",
+   "ko": "주사위를 굴리고, 공간을 열고, 계보를 따라가요",
+   "ja": "サイコロを振って、空間を開いて、系譜をたどる",
+   "zh-Hans": "掷骰子、打开空间、追溯谱系",
+   "zh-Hant": "擲骰子、開啟空間、追溯譜系"
+  },
+  "ga_step_0_t": {
+   "en": "Roll the dice",
+   "ko": "주사위 굴리기",
+   "ja": "サイコロを振る",
+   "zh-Hans": "掷骰子",
+   "zh-Hant": "擲骰子"
+  },
+  "ga_step_0": {
+   "en": "In \"One lap of the tree,\" you move as many squares as you roll and open the space you land on.",
+   "ko": "'계보 한 바퀴'에서 주사위를 굴린 만큼 칸을 옮겨, 멈춘 칸의 공간을 열어 봐요.",
+   "ja": "「系譜ひと回り」でサイコロを振り、出た目の数だけ進んで、止まったマスの空間を開きます。",
+   "zh-Hans": "在“谱系一圈”里掷骰子，走几格就打开停下那一格的空间。",
+   "zh-Hant": "在「譜系一圈」裡擲骰子，走幾格就開啟停下那一格的空間。"
+  },
+  "ga_step_1_t": {
+   "en": "Read about each space",
+   "ko": "공간마다 읽기",
+   "ja": "空間ごとに読む",
+   "zh-Hans": "逐个了解空间",
+   "zh-Hant": "逐個瞭解空間"
+  },
+  "ga_step_1": {
+   "en": "Every space has its own page with who made it, when it opened, its category, and a link to go in.",
+   "ko": "공간마다 만든 사람, 연 날짜, 분류, 들어가는 링크를 한 쪽에 정리했어요.",
+   "ja": "空間ごとに、作った人、開いた日、カテゴリ、入り口のリンクを1ページにまとめています。",
+   "zh-Hans": "每个空间都有自己的页面，写着制作者、开张日期、分类和进入链接。",
+   "zh-Hant": "每個空間都有自己的頁面，寫著製作者、開張日期、分類和進入連結。"
+  },
+  "ga_step_2_t": {
+   "en": "Follow the tree by date",
+   "ko": "날짜별 계보",
+   "ja": "日付ごとの系譜",
+   "zh-Hans": "按日期看谱系",
+   "zh-Hant": "按日期看譜系"
+  },
+  "ga_step_2": {
+   "en": "See how many new spaces appeared each day after the first one.",
+   "ko": "첫 공간 뒤로 날마다 몇 곳이 새로 생겼는지 한눈에 봐요.",
+   "ja": "最初の空間のあと、毎日いくつ新しい空間が生まれたかがひと目でわかります。",
+   "zh-Hans": "一眼看出第一个空间之后，每天新冒出了多少个空间。",
+   "zh-Hant": "一眼看出第一個空間之後，每天新冒出了多少個空間。"
+  },
+  "ga_modes_kicker": {
+   "en": "More to it",
+   "ko": "그 밖에",
+   "ja": "ほかにも",
+   "zh-Hans": "还有这些",
+   "zh-Hant": "還有這些"
+  },
+  "ga_modes_title": {
+   "en": "Kept up to date with the people who make the spaces",
+   "ko": "공간을 만든 사람들과 같이 채워 가요",
+   "ja": "空間を作った人たちと一緒に更新しています",
+   "zh-Hans": "和做空间的人一起不断补充",
+   "zh-Hant": "和做空間的人一起不斷補充"
+  },
+  "ga_mode_0_t": {
+   "en": "Five categories",
+   "ko": "분류 다섯 가지",
+   "ja": "5つのカテゴリ",
+   "zh-Hans": "五个分类",
+   "zh-Hant": "五個分類"
+  },
+  "ga_mode_0_b": {
+   "en": "Play, religion, rest, travel, and study & exercise. Filter the list by the one you want.",
+   "ko": "놀이, 종교, 휴식, 여행, 공부·운동으로 나눠서 골라 볼 수 있어요.",
+   "ja": "遊び、宗教、休息、旅行、勉強・運動に分けて、見たいものだけ選べます。",
+   "zh-Hans": "分成娱乐、宗教、休息、旅行、学习·运动，可以按分类筛选。",
+   "zh-Hant": "分成娛樂、宗教、休息、旅行、學習·運動，可以按分類篩選。"
+  },
+  "ga_mode_1_t": {
+   "en": "Report a missing space",
+   "ko": "빠진 공간 제보",
+   "ja": "未掲載の空間を報告",
+   "zh-Hans": "提交遗漏的空间",
+   "zh-Hant": "提交遺漏的空間"
+  },
+  "ga_mode_1_b": {
+   "en": "Found a space that isn't listed? Send it with the report button.",
+   "ko": "목록에 없는 공간을 찾으면 제보하기로 알려 주세요.",
+   "ja": "一覧にない空間を見つけたら、報告ボタンから送ってください。",
+   "zh-Hans": "发现列表里没有的空间，可以用“提交”按钮告诉我们。",
+   "zh-Hant": "發現列表裡沒有的空間，可以用「提交」按鈕告訴我們。"
+  },
+  "ga_mode_2_t": {
+   "en": "News on Threads",
+   "ko": "소식은 스레드에서",
+   "ja": "お知らせはThreadsで",
+   "zh-Hans": "消息在 Threads 发布",
+   "zh-Hant": "訊息在 Threads 發布"
+  },
+  "ga_mode_2_b": {
+   "en": "New spaces and updates are posted on Threads at @aroido_bigcat.",
+   "ko": "새로 생긴 공간과 소식은 스레드 @aroido_bigcat에 올려요.",
+   "ja": "新しい空間やお知らせは、Threadsの@aroido_bigcatで投稿しています。",
+   "zh-Hans": "新空间和更新会发布在 Threads 账号 @aroido_bigcat。",
+   "zh-Hant": "新空間和更新會發布在 Threads 帳號 @aroido_bigcat。"
+  },
+  "ga_info_platform": {
+   "en": "Web browser",
+   "ko": "웹 브라우저",
+   "ja": "Webブラウザ",
+   "zh-Hans": "网页浏览器",
+   "zh-Hant": "網頁瀏覽器"
+  },
+  "ga_info_account": {
+   "en": "No sign-up needed",
+   "ko": "가입 없이 볼 수 있어요",
+   "ja": "登録不要",
+   "zh-Hans": "无需注册",
+   "zh-Hant": "無需註冊"
+  },
+  "ga_info_news": {
+   "en": "News",
+   "ko": "소식",
+   "ja": "お知らせ",
+   "zh-Hans": "消息",
+   "zh-Hant": "訊息"
+  },
+  "ga_faq_0_q": {
+   "en": "What is Trend Atlas?",
+   "ko": "유행계보는 뭔가요?",
+   "ja": "流行系譜とは？",
+   "zh-Hans": "流行谱系是什么？",
+   "zh-Hant": "流行譜系是什麼？"
+  },
+  "ga_faq_0_a": {
+   "en": "A record of the online spaces that spread on Threads, starting with the online temple Sansa on October 27. Each one is a place you enter in the browser and spend time in with other people.",
+   "ko": "10월 27일 온라인 절 '산사'에서 시작해 스레드에서 퍼진 온라인 공간들의 기록이에요. 하나하나가 브라우저로 들어가 다른 사람들과 같이 머무는 곳이에요.",
+   "ja": "10月27日のオンライン寺院「山寺(サンサ)」から始まり、Threadsで広がったオンライン空間の記録です。どれもブラウザで入って、ほかの人と一緒に過ごせる場所です。",
+   "zh-Hans": "这是一份记录，收录了从 10 月 27 日的线上寺庙“山寺”开始、在 Threads 上扩散开来的线上空间。每一个都是用浏览器进去、和其他人待在一起的地方。",
+   "zh-Hant": "這是一份記錄，收錄了從 10 月 27 日的線上寺廟「山寺」開始、在 Threads 上擴散開來的線上空間。每一個都是用瀏覽器進去、和其他人待在一起的地方。"
+  },
+  "ga_faq_1_q": {
+   "en": "Did Aroido make all of these spaces?",
+   "ko": "공간들은 Aroido가 만들었나요?",
+   "ja": "空間はAroidoが作ったのですか？",
+   "zh-Hans": "这些空间都是 Aroido 做的吗？",
+   "zh-Hant": "這些空間都是 Aroido 做的嗎？"
+  },
+  "ga_faq_1_a": {
+   "en": "No. Each space was made by its own creator, who is listed on its page. Trend Atlas collects and organizes them.",
+   "ko": "아니요. 공간마다 만든 사람이 따로 있고, 각 공간 쪽에 이름을 적어 두었어요. 유행계보는 모으고 정리하는 일을 해요.",
+   "ja": "いいえ。空間はそれぞれ別の人が作ったもので、各ページに作った人を載せています。流行系譜は集めて整理しているだけです。",
+   "zh-Hans": "不是。每个空间都有各自的制作者，页面上写着是谁做的。流行谱系负责收集和整理。",
+   "zh-Hant": "不是。每個空間都有各自的製作者，頁面上寫著是誰做的。流行譜系負責收集和整理。"
+  },
+  "ga_faq_2_q": {
+   "en": "How do I add a space that's missing?",
+   "ko": "빠진 공간은 어떻게 알리나요?",
+   "ja": "載っていない空間はどう知らせればいいですか？",
+   "zh-Hans": "怎么提交遗漏的空间？",
+   "zh-Hant": "怎麼提交遺漏的空間？"
+  },
+  "ga_faq_2_a": {
+   "en": "Use the report button on the site and send the space's link.",
+   "ko": "사이트의 제보하기 버튼으로 공간 링크를 보내 주세요.",
+   "ja": "サイトの報告ボタンから、空間のリンクを送ってください。",
+   "zh-Hans": "在网站上点“提交”按钮，把空间链接发给我们。",
+   "zh-Hant": "在網站上點「提交」按鈕，把空間連結發給我們。"
+  },
+  "ga_faq_3_q": {
+   "en": "Which languages does it support?",
+   "ko": "어떤 언어로 볼 수 있나요?",
+   "ja": "どの言語で見られますか？",
+   "zh-Hans": "支持哪些语言？",
+   "zh-Hant": "支援哪些語言？"
+  },
+  "ga_faq_3_a": {
+   "en": "Korean, English, Simplified Chinese, Traditional Chinese, and Vietnamese.",
+   "ko": "한국어, 영어, 중국어 간체·번체, 베트남어로 볼 수 있어요.",
+   "ja": "韓国語、英語、中国語(簡体字・繁体字)、ベトナム語に対応しています。",
+   "zh-Hans": "支持韩语、英语、简体中文、繁体中文和越南语。",
+   "zh-Hant": "支援韓語、英語、簡體中文、繁體中文和越南語。"
+  },
+  "ga_end_title": {
+   "en": "Roll the dice once",
+   "ko": "주사위 한 번 굴려 보세요",
+   "ja": "サイコロを一度振ってみて",
+   "zh-Hans": "掷一次骰子试试",
+   "zh-Hant": "擲一次骰子試試"
+  },
+  "ga_end_sub": {
+   "en": "You might land in a space you've never seen.",
+   "ko": "처음 보는 공간에 도착할지도 몰라요.",
+   "ja": "見たことのない空間にたどり着くかもしれません。",
+   "zh-Hans": "说不定会走进一个从没见过的空间。",
+   "zh-Hant": "說不定會走進一個從沒見過的空間。"
+  }
+ }
+}

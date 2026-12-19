@@ -1,0 +1,431 @@
+{
+ "slug": "gallery3",
+ "app": "gallery3",
+ "order": 11,
+ "tint": "#9A6B47",
+ "nameKey": "hv2_apps_gallery3_name",
+ "titleKey": "g3_seo_title",
+ "descriptionKey": "g3_meta_description",
+ "play": {
+  "labelKey": "app_soon"
+ },
+ "ogImage": "https://aroido.com/assets/apps/gallery3/og.jpg",
+ "alternateName": [
+  "제3전시실",
+  "Gallery 3"
+ ],
+ "ld": {
+  "type": "MobileApplication",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "iOS"
+ },
+ "hero": {
+  "kickerKey": "g3_kicker",
+  "leadKey": "g3_lead",
+  "descKey": "g3_desc",
+  "secondary": {
+   "href": "#how",
+   "labelKey": "g3_cta_how"
+  },
+  "facts": [
+   "g3_fact_device",
+   "app_soon",
+   "g3_fact_sub"
+  ],
+  "media": {
+   "kind": "art",
+   "src": "/assets/apps/gallery3/hero.jpg",
+   "w": 1080,
+   "h": 1080
+  }
+ },
+ "steps": {
+  "id": "how",
+  "kickerKey": "app_how_kicker",
+  "titleKey": "g3_how_title",
+  "subKey": "g3_how_sub",
+  "items": [
+   {
+    "t": "g3_step_0_t",
+    "b": "g3_step_0"
+   },
+   {
+    "t": "g3_step_1_t",
+    "b": "g3_step_1"
+   },
+   {
+    "t": "g3_step_2_t",
+    "b": "g3_step_2"
+   }
+  ]
+ },
+ "modes": {
+  "id": "features",
+  "kickerKey": "g3_modes_kicker",
+  "titleKey": "g3_modes_title",
+  "items": [
+   {
+    "t": "g3_mode_0_t",
+    "b": "g3_mode_0_b"
+   },
+   {
+    "t": "g3_mode_1_t",
+    "b": "g3_mode_1_b"
+   },
+   {
+    "t": "g3_mode_2_t",
+    "b": "g3_mode_2_b"
+   }
+  ]
+ },
+ "info": {
+  "rows": [
+   [
+    "app_l_platform",
+    {
+     "key": "g3_info_platform"
+    }
+   ],
+   [
+    "app_l_status",
+    {
+     "key": "g3_info_status"
+    }
+   ],
+   [
+    "g3_info_sub_l",
+    {
+     "key": "g3_fact_sub"
+    }
+   ],
+   [
+    "app_l_langs",
+    {
+     "key": "g3_info_langs"
+    }
+   ],
+   [
+    "app_l_maker",
+    {
+     "key": "app_maker_v"
+    }
+   ]
+  ]
+ },
+ "faq": {
+  "items": [
+   [
+    "g3_faq_0_q",
+    "g3_faq_0_a"
+   ],
+   [
+    "g3_faq_1_q",
+    "g3_faq_1_a"
+   ],
+   [
+    "g3_faq_2_q",
+    "g3_faq_2_a"
+   ]
+  ]
+ },
+ "end": {
+  "titleKey": "g3_end_title",
+  "subKey": "g3_end_sub"
+ },
+ "strings": {
+  "hv2_apps_gallery3_name": {
+   "en": "Gallery 3",
+   "ko": "제3전시실",
+   "ja": "Gallery 3",
+   "zh-Hans": "Gallery 3",
+   "zh-Hant": "Gallery 3"
+  },
+  "hv2_apps_gallery3_line": {
+   "en": "A display case for things you can't throw away",
+   "ko": "못 버린 물건을 진열하는 내 삶 전시실",
+   "ja": "捨てられない物を飾る、自分の展示室",
+   "zh-Hans": "陈列舍不得丢的东西的个人展室",
+   "zh-Hant": "陳列捨不得丟的東西的個人展室"
+  },
+  "hv2_apps_gallery3_desc": {
+   "en": "Photograph a keepsake, pin it to the day it came from, and display it in your own cabinet. Getting ready for launch.",
+   "ko": "추억이 든 물건을 찍어 그날 날짜에 붙이고, 내 장식장에 진열해요. 출시를 준비하고 있어요.",
+   "ja": "思い出の物を撮って、その日の日付に貼り、自分の飾り棚に並べます。公開に向けて準備中です。",
+   "zh-Hans": "拍下有回忆的物品，贴到那一天的日期上，再摆进自己的展示柜。正在准备上线。",
+   "zh-Hant": "拍下有回憶的物品，貼到那一天的日期上，再擺進自己的展示櫃。正在準備上線。"
+  },
+  "hv2_apps_gallery3_meta": {
+   "en": "iPhone · Coming soon",
+   "ko": "iPhone · 출시 준비 중",
+   "ja": "iPhone · 公開準備中",
+   "zh-Hans": "iPhone · 即将推出",
+   "zh-Hant": "iPhone · 即將推出"
+  },
+  "hv2_apps_gallery3_cta": {
+   "en": "Learn more",
+   "ko": "자세히 보기",
+   "ja": "詳しく見る",
+   "zh-Hans": "了解详情",
+   "zh-Hant": "瞭解詳情"
+  },
+  "hv2_apps_gallery3_badge": {
+   "en": "Soon",
+   "ko": "준비 중",
+   "ja": "準備中",
+   "zh-Hans": "即将推出",
+   "zh-Hant": "即將推出"
+  },
+  "g3_seo_title": {
+   "en": "Gallery 3 · A display case for your keepsakes on iPhone | Aroido",
+   "ko": "제3전시실 · 추억 든 물건을 진열하는 내 삶 전시실 | Aroido",
+   "ja": "Gallery 3 · 思い出の物を飾るiPhoneの展示室 | Aroido",
+   "zh-Hans": "Gallery 3 · 在 iPhone 上陈列有回忆的物品 | Aroido",
+   "zh-Hant": "Gallery 3 · 在 iPhone 上陳列有回憶的物品 | Aroido"
+  },
+  "g3_meta_description": {
+   "en": "Gallery 3 is an iPhone app Aroido is getting ready to launch. Photograph a child's artwork, a ticket, or any keepsake, pin it to the date it came from, and display it in your own cabinet.",
+   "ko": "제3전시실은 Aroido가 출시를 준비 중인 iPhone 앱이에요. 아이 작품, 티켓처럼 추억이 든 물건을 찍어 그날 날짜에 붙이고 내 장식장에 진열해요.",
+   "ja": "Gallery 3は、Aroidoが公開に向けて準備しているiPhoneアプリです。子どもの作品やチケットなど、思い出の物を撮って、その日の日付に貼り、自分の飾り棚に並べます。",
+   "zh-Hans": "Gallery 3 是 Aroido 正在准备上线的 iPhone App。把孩子的作品、票根等有回忆的物品拍下来，贴到当天的日期上，摆进自己的展示柜。",
+   "zh-Hant": "Gallery 3 是 Aroido 正在準備上線的 iPhone App。把孩子的作品、票根等有回憶的物品拍下來，貼到當天的日期上，擺進自己的展示櫃。"
+  },
+  "g3_kicker": {
+   "en": "iPhone app · Coming soon",
+   "ko": "iPhone 앱 · 출시 준비 중",
+   "ja": "iPhoneアプリ · 公開準備中",
+   "zh-Hans": "iPhone App · 即将推出",
+   "zh-Hant": "iPhone App · 即將推出"
+  },
+  "g3_lead": {
+   "en": "A gallery for the things you couldn't throw away",
+   "ko": "못 버린 물건들을 위한 전시실",
+   "ja": "捨てられなかった物のための展示室",
+   "zh-Hans": "为舍不得丢的东西，开一间展室",
+   "zh-Hant": "為捨不得丟的東西，開一間展室"
+  },
+  "g3_desc": {
+   "en": "Daycare artwork, ticket stubs, a first something. Photograph it, pin it to the day it came from, and put it on a shelf in your own cabinet.",
+   "ko": "어린이집에서 만들어 온 작품, 영화표, 처음 산 무언가. 찍어서 그날 날짜에 붙이고, 내 장식장에 올려 둬요.",
+   "ja": "保育園で作ってきた作品、映画の半券、初めての何か。撮って、その日の日付に貼り、自分の飾り棚に置いておきます。",
+   "zh-Hans": "幼儿园带回来的作品、电影票根、第一次买的东西。拍下来，贴到那一天的日期上，放进自己的展示柜。",
+   "zh-Hant": "幼兒園帶回來的作品、電影票根、第一次買的東西。拍下來，貼到那一天的日期上，放進自己的展示櫃。"
+  },
+  "g3_cta_how": {
+   "en": "How it works",
+   "ko": "이렇게 써요",
+   "ja": "使い方",
+   "zh-Hans": "使用方法",
+   "zh-Hant": "使用方法"
+  },
+  "g3_fact_device": {
+   "en": "iPhone",
+   "ko": "iPhone",
+   "ja": "iPhone",
+   "zh-Hans": "iPhone",
+   "zh-Hant": "iPhone"
+  },
+  "g3_fact_sub": {
+   "en": "A third place for my life",
+   "ko": "내 삶 전시실",
+   "ja": "A third place for my life",
+   "zh-Hans": "A third place for my life",
+   "zh-Hant": "A third place for my life"
+  },
+  "g3_how_title": {
+   "en": "Snap it, date it, display it",
+   "ko": "찍고, 날짜에 붙이고, 진열해요",
+   "ja": "撮って、日付に貼って、飾る",
+   "zh-Hans": "拍下、贴上日期、摆出来",
+   "zh-Hant": "拍下、貼上日期、擺出來"
+  },
+  "g3_how_sub": {
+   "en": "The thing can go back in the box. The memory stays on the shelf.",
+   "ko": "물건은 상자에 넣어 둬도, 추억은 장식장에 남아요.",
+   "ja": "物は箱にしまっても、思い出は棚に残ります。",
+   "zh-Hans": "东西可以收进箱子，回忆留在展示柜里。",
+   "zh-Hant": "東西可以收進箱子，回憶留在展示櫃裡。"
+  },
+  "g3_step_0_t": {
+   "en": "Take a photo",
+   "ko": "찍기",
+   "ja": "撮る",
+   "zh-Hans": "拍照",
+   "zh-Hant": "拍照"
+  },
+  "g3_step_0": {
+   "en": "Photograph the artwork or keepsake. Keep the original, or flatten paper and remove the background.",
+   "ko": "작품이나 물건을 찍어요. 원본 그대로 두거나, 종이를 반듯하게 펴거나, 배경을 지울 수 있어요.",
+   "ja": "作品や物を撮ります。そのままでも、紙をまっすぐに整えても、背景を消してもかまいません。",
+   "zh-Hans": "拍下作品或物品。可以保留原图，也可以把纸张拉平、去掉背景。",
+   "zh-Hant": "拍下作品或物品。可以保留原圖，也可以把紙張拉平、去掉背景。"
+  },
+  "g3_step_1_t": {
+   "en": "Pin it to a date",
+   "ko": "날짜에 붙이기",
+   "ja": "日付に貼る",
+   "zh-Hans": "贴到日期上",
+   "zh-Hant": "貼到日期上"
+  },
+  "g3_step_1": {
+   "en": "Put it on the day it came from, so the calendar fills up with what happened.",
+   "ko": "그 물건이 생긴 날에 붙여 두면 달력이 그날의 일로 채워져요.",
+   "ja": "その物が生まれた日に貼っておけば、カレンダーがその日の出来事で埋まっていきます。",
+   "zh-Hans": "贴在它出现的那一天，日历就会被那些日子的事填满。",
+   "zh-Hant": "貼在它出現的那一天，日曆就會被那些日子的事填滿。"
+  },
+  "g3_step_2_t": {
+   "en": "Display it",
+   "ko": "장식장에 진열",
+   "ja": "飾り棚に並べる",
+   "zh-Hans": "摆进展示柜",
+   "zh-Hant": "擺進展示櫃"
+  },
+  "g3_step_2": {
+   "en": "What you've added appears in your cabinet, like a small exhibition of your own.",
+   "ko": "붙인 것들이 장식장에 진열돼요. 나만의 작은 전시처럼요.",
+   "ja": "貼ったものが飾り棚に並びます。自分だけの小さな展示のように。",
+   "zh-Hans": "贴上的东西会陈列在展示柜里，像一场属于自己的小展览。",
+   "zh-Hant": "貼上的東西會陳列在展示櫃裡，像一場屬於自己的小展覽。"
+  },
+  "g3_modes_kicker": {
+   "en": "Why we're making it",
+   "ko": "만드는 이유",
+   "ja": "作っている理由",
+   "zh-Hans": "为什么做",
+   "zh-Hant": "為什麼做"
+  },
+  "g3_modes_title": {
+   "en": "Made by someone who can't throw things away",
+   "ko": "물건을 못 버리는 사람이 만들어요",
+   "ja": "物を捨てられない人が作っています",
+   "zh-Hans": "由舍不得丢东西的人来做",
+   "zh-Hant": "由捨不得丟東西的人來做"
+  },
+  "g3_mode_0_t": {
+   "en": "Not only kids' art",
+   "ko": "아이 작품만이 아니에요",
+   "ja": "子どもの作品だけじゃない",
+   "zh-Hans": "不只是孩子的作品",
+   "zh-Hant": "不只是孩子的作品"
+  },
+  "g3_mode_0_b": {
+   "en": "Movie tickets, a gift from years ago, a school project. Anything with a memory attached.",
+   "ko": "영화표, 오래전에 받은 선물, 학교 과제까지. 추억이 붙은 건 뭐든 올려요.",
+   "ja": "映画の半券、昔もらった贈り物、学校の課題まで。思い出があるものなら何でも。",
+   "zh-Hans": "电影票、多年前收到的礼物、学校作业。只要有回忆，什么都可以。",
+   "zh-Hant": "電影票、多年前收到的禮物、學校作業。只要有回憶，什麼都可以。"
+  },
+  "g3_mode_1_t": {
+   "en": "A cabinet for each collection",
+   "ko": "전시장마다 다른 장식장",
+   "ja": "展示ごとに違う飾り棚",
+   "zh-Hans": "每个展厅一种展示柜",
+   "zh-Hant": "每個展廳一種展示櫃"
+  },
+  "g3_mode_1_b": {
+   "en": "Pick a theme for each gallery. It sets the cabinet's look and the background color.",
+   "ko": "전시장마다 테마를 골라요. 테마가 장식장 모양과 배경색을 정해요.",
+   "ja": "展示ごとにテーマを選びます。テーマで飾り棚の形と背景色が決まります。",
+   "zh-Hans": "每个展厅都能选主题，主题决定展示柜的样子和背景色。",
+   "zh-Hant": "每個展廳都能選主題，主題決定展示櫃的樣子和背景色。"
+  },
+  "g3_mode_2_t": {
+   "en": "Less clutter, same memories",
+   "ko": "물건은 줄이고 추억은 그대로",
+   "ja": "物は減らして、思い出はそのまま",
+   "zh-Hans": "东西少一点，回忆不减",
+   "zh-Hant": "東西少一點，回憶不減"
+  },
+  "g3_mode_2_b": {
+   "en": "Keeping everything can make a room look like a storage closet. A photo on a shelf keeps the memory without the pile.",
+   "ko": "다 모아 두면 방이 창고처럼 보여요. 사진으로 진열해 두면 쌓아 두지 않아도 추억이 남아요.",
+   "ja": "全部取っておくと、部屋が物置のようになります。写真で飾っておけば、積み上げなくても思い出が残ります。",
+   "zh-Hans": "什么都留着，房间就像储物间。拍照陈列，不用堆着也能留住回忆。",
+   "zh-Hant": "什麼都留著，房間就像儲物間。拍照陳列，不用堆著也能留住回憶。"
+  },
+  "g3_info_platform": {
+   "en": "iPhone",
+   "ko": "iPhone",
+   "ja": "iPhone",
+   "zh-Hans": "iPhone",
+   "zh-Hant": "iPhone"
+  },
+  "g3_info_status": {
+   "en": "Getting ready for launch",
+   "ko": "출시 준비 중",
+   "ja": "公開準備中",
+   "zh-Hans": "正在准备上线",
+   "zh-Hant": "正在準備上線"
+  },
+  "g3_info_langs": {
+   "en": "Korean",
+   "ko": "한국어",
+   "ja": "韓国語",
+   "zh-Hans": "韩语",
+   "zh-Hant": "韓語"
+  },
+  "g3_info_sub_l": {
+   "en": "Subtitle",
+   "ko": "부제",
+   "ja": "サブタイトル",
+   "zh-Hans": "副标题",
+   "zh-Hant": "副標題"
+  },
+  "g3_faq_0_q": {
+   "en": "When can I get it?",
+   "ko": "언제 쓸 수 있나요?",
+   "ja": "いつ使えますか？",
+   "zh-Hans": "什么时候能用？",
+   "zh-Hant": "什麼時候能用？"
+  },
+  "g3_faq_0_a": {
+   "en": "It isn't out yet. We'll announce it on this site when it's ready.",
+   "ko": "아직 나오지 않았어요. 준비되면 이 사이트에서 알려 드릴게요.",
+   "ja": "まだ公開していません。準備ができたら、このサイトでお知らせします。",
+   "zh-Hans": "还没有上线。准备好后会在本网站通知。",
+   "zh-Hant": "還沒有上線。準備好後會在本網站通知。"
+  },
+  "g3_faq_1_q": {
+   "en": "Is it only for children's artwork?",
+   "ko": "아이 작품만 올리는 앱인가요?",
+   "ja": "子どもの作品専用ですか？",
+   "zh-Hans": "只能放孩子的作品吗？",
+   "zh-Hant": "只能放孩子的作品嗎？"
+  },
+  "g3_faq_1_a": {
+   "en": "No. It's for any keepsake: tickets, gifts, projects, anything you'd rather not throw away.",
+   "ko": "아니요. 티켓, 선물, 과제처럼 버리기 아까운 물건이면 뭐든 올려요.",
+   "ja": "いいえ。チケット、贈り物、課題など、捨てたくない物なら何でも。",
+   "zh-Hans": "不是。票根、礼物、作业，只要是舍不得丢的东西都可以。",
+   "zh-Hant": "不是。票根、禮物、作業，只要是捨不得丟的東西都可以。"
+  },
+  "g3_faq_2_q": {
+   "en": "Why is it called Gallery 3?",
+   "ko": "왜 이름이 제3전시실인가요?",
+   "ja": "なぜGallery 3という名前なのですか？",
+   "zh-Hans": "为什么叫 Gallery 3？",
+   "zh-Hant": "為什麼叫 Gallery 3？"
+  },
+  "g3_faq_2_a": {
+   "en": "The 3 means a third place. Keep things at home and one day they get thrown out. Keep memories only in your head and they fade. Gallery 3 is the place that's neither.",
+   "ko": "3은 '세 번째 자리'라는 뜻이에요. 물건은 집에 두면 언젠가 버리게 되고, 기억은 머릿속에만 두면 흐려져요. 그 둘이 아닌 세 번째 자리라는 뜻이에요.",
+   "ja": "3は「3つ目の場所」という意味です。物は家に置けばいつか捨ててしまい、記憶は頭の中だけでは薄れていきます。そのどちらでもない、3つ目の場所です。",
+   "zh-Hans": "3 的意思是“第三个地方”。东西放在家里，总有一天会被丢掉；回忆只留在脑子里，会慢慢模糊。这里是这两者之外的第三个地方。",
+   "zh-Hant": "3 的意思是「第三個地方」。東西放在家裡，總有一天會被丟掉；回憶只留在腦子裡，會慢慢模糊。這裡是這兩者之外的第三個地方。"
+  },
+  "g3_end_title": {
+   "en": "Opening soon",
+   "ko": "곧 문을 열어요",
+   "ja": "まもなくオープン",
+   "zh-Hans": "即将开馆",
+   "zh-Hant": "即將開館"
+  },
+  "g3_end_sub": {
+   "en": "Until then, keep the things you couldn't throw away.",
+   "ko": "그때까지 못 버린 물건들은 잘 두세요.",
+   "ja": "それまで、捨てられなかった物は大切にとっておいてください。",
+   "zh-Hans": "在那之前，那些舍不得丢的东西，先好好收着。",
+   "zh-Hant": "在那之前，那些捨不得丟的東西，先好好收著。"
+  }
+ }
+}

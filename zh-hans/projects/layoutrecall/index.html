@@ -1,13 +1,14 @@
 <!doctype html>
-<html lang="zh-Hans" data-title-key="layout_seo_title" data-description-key="layout_meta_description" data-locale="zh-Hans">
+<html lang="zh-Hans" data-title-key="lr_seo_title" data-description-key="lr_meta_description" data-locale="zh-Hans">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>LayoutRecall | 恢复被打乱的 macOS 显示器布局</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
+    <title>LayoutRecall · 睡眠或重连扩展坞后恢复 Mac 显示器排列 | Aroido</title>
     <meta
       id="metaDescription"
       name="description"
-      content="LayoutRecall 是一款 macOS 菜单栏应用，在睡眠、唤醒或重新连接扩展坞把显示器布局打乱后，恢复已保存的布局。"
+      content="LayoutRecall 是一款免费开源的 macOS 菜单栏 App，适合 MacBook 接扩展坞和多台显示器的桌面。保存一个可靠的排列，在睡眠、唤醒或重新连接扩展坞后恢复。只有在有把握时才会自动恢复。"
     />
     <link rel="canonical" href="https://aroido.com/zh-hans/projects/layoutrecall/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/projects/layoutrecall/" />
@@ -19,51 +20,142 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="zh_CN" />
-    <meta property="og:title" content="LayoutRecall | 恢复被打乱的 macOS 显示器布局" />
+    <meta property="og:title" content="LayoutRecall · 睡眠或重连扩展坞后恢复 Mac 显示器排列 | Aroido" />
     <meta
       property="og:description"
-      content="LayoutRecall 是一款 macOS 菜单栏应用，在睡眠、唤醒或重新连接扩展坞把显示器布局打乱后，恢复已保存的布局。"
+      content="LayoutRecall 是一款免费开源的 macOS 菜单栏 App，适合 MacBook 接扩展坞和多台显示器的桌面。保存一个可靠的排列，在睡眠、唤醒或重新连接扩展坞后恢复。只有在有把握时才会自动恢复。"
     />
     <meta property="og:url" content="https://aroido.com/zh-hans/projects/layoutrecall/" />
     <meta property="og:image" content="https://aroido.com/assets/layoutrecall/social-card.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="LayoutRecall | 恢复被打乱的 macOS 显示器布局" />
+    <meta name="twitter:title" content="LayoutRecall · 睡眠或重连扩展坞后恢复 Mac 显示器排列 | Aroido" />
     <meta
       name="twitter:description"
-      content="LayoutRecall 是一款 macOS 菜单栏应用，在睡眠、唤醒或重新连接扩展坞把显示器布局打乱后，恢复已保存的布局。"
+      content="LayoutRecall 是一款免费开源的 macOS 菜单栏 App，适合 MacBook 接扩展坞和多台显示器的桌面。保存一个可靠的排列，在睡眠、唤醒或重新连接扩展坞后恢复。只有在有把握时才会自动恢复。"
     />
     <meta name="twitter:image" content="https://aroido.com/assets/layoutrecall/social-card.png" />
+    <meta name="theme-color" content="#171815" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
     <script type="application/ld+json">
-      {
+{
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "LayoutRecall",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "macOS",
-        "url": "https://aroido.com/zh-hans/projects/layoutrecall/",
-        "codeRepository": "https://github.com/aroido/layoutrecall",
-        "downloadUrl": "https://github.com/aroido/layoutrecall/releases",
-        "inLanguage": "zh-Hans",
-        "description": "A macOS menu bar app that restores saved monitor layouts after sleep, wake, or reconnect when the display match is confident enough.",
-        "featureList": [
-                "Save one or more monitor layout profiles",
-                "Restore automatically only on strong matches",
-                "Use manual recovery controls when confidence is low",
-                "See diagnostics and dependency state from the menu bar"
+        "@graph": [
+                {
+                        "@type": "WebPage",
+                        "@id": "https://aroido.com/zh-hans/projects/layoutrecall/#webpage",
+                        "url": "https://aroido.com/zh-hans/projects/layoutrecall/",
+                        "name": "LayoutRecall · Restore your Mac monitor layout after sleep or dock reconnect | Aroido",
+                        "description": "LayoutRecall is a free, open-source macOS menu bar app for MacBook, dock, and multi-monitor desks. Save a layout you trust, and bring it back after sleep, wake, or a dock reconnect. It restores on its own only when it's confident.",
+                        "inLanguage": "zh-Hans",
+                        "isPartOf": {
+                                "@id": "https://aroido.com/zh-hans/#website"
+                        },
+                        "about": {
+                                "@id": "https://aroido.com/zh-hans/projects/layoutrecall/#app"
+                        },
+                        "breadcrumb": {
+                                "@id": "https://aroido.com/zh-hans/projects/layoutrecall/#breadcrumb"
+                        }
+                },
+                {
+                        "@type": "BreadcrumbList",
+                        "@id": "https://aroido.com/zh-hans/projects/layoutrecall/#breadcrumb",
+                        "itemListElement": [
+                                {
+                                        "@type": "ListItem",
+                                        "position": 1,
+                                        "name": "Aroido",
+                                        "item": "https://aroido.com/"
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 2,
+                                        "name": "应用",
+                                        "item": "https://aroido.com/#apps"
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 3,
+                                        "name": "LayoutRecall",
+                                        "item": "https://aroido.com/projects/layoutrecall/"
+                                }
+                        ]
+                },
+                {
+                        "@type": "SoftwareApplication",
+                        "@id": "https://aroido.com/zh-hans/projects/layoutrecall/#app",
+                        "name": "LayoutRecall",
+                        "alternateName": [
+                                "Layout Recall"
+                        ],
+                        "url": "https://aroido.com/zh-hans/projects/layoutrecall/",
+                        "mainEntityOfPage": "https://aroido.com/zh-hans/projects/layoutrecall/",
+                        "description": "睡眠或重新连接扩展坞之后，macOS 有时会把同型号显示器的顺序弄反，或是换掉主显示器。只要保存一次想要的排列，LayoutRecall 就会帮你恢复。",
+                        "image": "https://aroido.com/assets/layoutrecall/social-card.png",
+                        "applicationCategory": "UtilitiesApplication",
+                        "operatingSystem": "macOS",
+                        "downloadUrl": "https://github.com/aroido/layoutrecall/releases/latest",
+                        "sameAs": [
+                                "https://github.com/aroido/layoutrecall"
+                        ],
+                        "license": "https://github.com/aroido/layoutrecall",
+                        "offers": {
+                                "@type": "Offer",
+                                "price": "0",
+                                "priceCurrency": "USD",
+                                "availability": "https://schema.org/InStock"
+                        },
+                        "publisher": {
+                                "@type": "Organization",
+                                "@id": "https://aroido.com/zh-hans/#organization",
+                                "name": "Aroido",
+                                "url": "https://aroido.com/zh-hans/"
+                        }
+                },
+                {
+                        "@type": "FAQPage",
+                        "@id": "https://aroido.com/zh-hans/projects/layoutrecall/#faq",
+                        "mainEntity": [
+                                {
+                                        "@type": "Question",
+                                        "name": "会不打招呼就移动显示器吗？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "只有当前显示器和保存的配置明确匹配时才会。自动恢复也可以关掉。其他情况都会等你操作。"
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "为什么需要 displayplacer？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "实际套用保存的排列时要用到它。如果没装，App 会提示并一步步引导安装。"
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "能保存多张桌子吗？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "可以。每张桌子保存一个配置文件，它会找到和当前显示器相符的那个。"
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "免费吗？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "是的。免费，源代码在 GitHub 上公开。"
+                                        }
+                                }
+                        ]
+                }
         ]
 }
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
     <script>
@@ -76,272 +168,81 @@
       gtag("config", "G-WWH8VEQSRM");
     </script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
-    <script async src="https://tally.so/widgets/embed.js"></script>
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">跳到正文</a>
-    <main id="main-content" class="site-shell">
-      <header class="topbar reveal" data-reveal>
-        <a class="brand brand-link brand-with-mark" href="/zh-hans/">
-          <img
-            class="brand-mark"
-            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
-            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            alt="Aroido"
-            width="140"
-            height="56"
-            decoding="async"
-          />
-        </a>
-        <nav class="main-nav" aria-label="主导航" data-i18n-aria-label="aria_main_nav">
-          <a href="/zh-hans/" data-i18n="nav_home">首页</a>
-          <a href="/zh-hans/projects/" data-nav-parent-current="true" data-i18n="nav_projects">产品</a>
-          <a href="/zh-hans/blog/" data-i18n="nav_blog">博客</a>
-          <a href="/zh-hans/team/" data-i18n="nav_team">团队</a>
-          <a href="/zh-hans/contact/" data-i18n="nav_contact" data-track-event="contact_cta_click" data-track-label="nav_open_contact_hub">联系</a>
-        </nav>
-        <div class="header-controls">
-          <nav class="header-context" aria-label="面包屑导航" data-i18n-aria-label="aria_breadcrumb">
-            <span class="header-context-mark" aria-hidden="true"></span>
-            <a href="/zh-hans/projects/" data-i18n="crumb_product">产品</a>
-            <span class="header-context-sep" aria-hidden="true">/</span>
-            <span aria-current="page" data-i18n="crumb_layoutrecall">LayoutRecall 详情</span>
-          </nav>
-                    <nav class="lang-switch" aria-label="语言切换" data-i18n-aria-label="aria_language_switch">
-            <a class="lang-btn" href="/projects/layoutrecall/" data-lang="en" hreflang="en" lang="en-US">EN</a>
-            <a class="lang-btn" href="/ko/projects/layoutrecall/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
-            <a class="lang-btn" href="/ja/projects/layoutrecall/" data-lang="ja" hreflang="ja" lang="ja-JP">JA</a>
-            <a class="lang-btn" href="/zh-hans/projects/layoutrecall/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans" aria-current="true" aria-pressed="true">简中</a>
-            <a class="lang-btn" href="/zh-hant/projects/layoutrecall/" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-          </nav>
-          <div class="theme-switch" role="group" aria-label="主题切换" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">自动</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">浅色</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">深色</button>
-          </div>
+  <body class="hv2 ap" style="--tint:#4F8BFF">
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">跳到主要内容</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/zh-hans/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill" href="#top"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="32" height="32" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">简中</span><span class="sr" data-i18n="hv2_nav_lang">语言</span></button>
+        <a class="hbtn hide-m" href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">所有应用</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/projects/layoutrecall/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/projects/layoutrecall/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/projects/layoutrecall/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/projects/layoutrecall/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/projects/layoutrecall/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="所有应用" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/zh-hans/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">关闭</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhone <wbr>应用</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/zh-hans/projects/trend-atlas/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">回到附近时，地点笔记会提醒你</small></span></a><a class="mapp" style="--i:1" href="https://photoarrival.aroido.com/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">照片到达</b><small data-i18n="hv2_apps_arrival_line">照片直接送到对方的小组件</small></span></a><a class="mapp" style="--i:2" href="https://aroido.com/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">Mongle 图画日记</b><small data-i18n="hv2_apps_mongle_line">几张照片，变成一篇图画日记</small></span></a><a class="mapp" style="--i:3" href="https://aroido.com/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">又长大了</b><small data-i18n="hv2_apps_ttokeotne_line">用相册里的照片，看孩子长大</small></span></a><a class="mapp" style="--i:4" href="/zh-hans/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">陈列舍不得丢的东西的个人展室</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">网页<wbr>游戏</h2>
+        <div class="mgrid"><a class="mapp" style="--i:4" href="/zh-hans/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">韩摊串串</b><small data-i18n="hv2_apps_kkochi_line">照订单串好、烤好、刷酱</small></span></a><a class="mapp" style="--i:5" href="https://snow.aroido.com/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">下雪的小镇</b><small data-i18n="hv2_apps_snow_line">大家一起逛的圣诞市集</small></span></a><a class="mapp" style="--i:6" href="https://gyebo.aroido.com/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行谱系</b><small data-i18n="hv2_apps_gyebo_line">900 多个线上空间的族谱</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Mac <wbr>工具</h2>
+        <div class="mgrid"><a class="mapp" style="--i:7" href="/zh-hans/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 编程的用量，变成怪物</small></span></a><a class="mapp" style="--i:8" href="/zh-hans/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">把乱掉的显示器排列恢复原样</small></span></a><a class="mapp" style="--i:9" href="/zh-hans/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">找出各仓库之间不一致的 AI 编程配置</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:10" href="/zh-hans/#news" data-i18n="hv2_nav_news">新动态</a><a style="--i:11" href="/zh-hans/#studio" data-i18n="hv2_nav_studio">工作室</a><a style="--i:12" href="/zh-hans/projects/" data-i18n="nav_projects">产品</a><a style="--i:13" href="/zh-hans/team/" data-i18n="nav_team">团队</a><a style="--i:14" href="/zh-hans/blog/" data-i18n="hv2_nav_blog">博客</a><a style="--i:15" href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a></div>
+      </div>
+    </div>
+    <main id="main">
+        <section class="ap-hero" id="top" aria-labelledby="apTitle">
+        <span class="ap-glow g1" aria-hidden="true"></span><span class="ap-glow g2" aria-hidden="true"></span>
+        <div class="wrap wide"><div>
+        <nav aria-label="面包屑导航" data-i18n-aria-label="aria_breadcrumb"><ol class="crumbs in" style="--i:0"><li><a href="/zh-hans/">Aroido</a></li><li><a href="/zh-hans/#apps" data-i18n="hv2_nav_apps">应用</a></li><li aria-current="page"><span data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</span></li></ol></nav>
+        <div class="ap-id in" style="--i:1"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="60" height="60" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><p data-i18n="lr_kicker">macOS 菜单栏 · 开源</p></div>
+        <h1 class="ap-h1 phr in" id="apTitle" style="--i:2" data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</h1>
+        <p class="ap-lead phr in" style="--i:3" data-i18n="lr_lead">把乱掉的显示器排列恢复成保存的样子</p>
+        <p class="ap-desc in" style="--i:4" data-i18n="lr_desc">睡眠或重新连接扩展坞之后，macOS 有时会把同型号显示器的顺序弄反，或是换掉主显示器。只要保存一次想要的排列，LayoutRecall 就会帮你恢复。</p>
+        <div class="ap-ctas in" style="--i:5"><a class="btn primary on-dark" href="#download" data-track-event="product_card_click" data-track-label="app_page_layoutrecall"><span data-i18n="lr_cta_install">安装</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="btn line" href="https://github.com/aroido/layoutrecall"><span data-i18n="lr_cta_github">在 GitHub 查看</span></a></div>
+        <ul class="facts in" style="--i:6"><li data-i18n="lr_fact_os">macOS 菜单栏</li><li data-i18n="app_free">免费</li><li data-i18n="lr_fact_oss">开源</li><li data-i18n="lr_fact_safe">有把握才自动恢复</li></ul>
         </div>
-      </header>
-
-      <section class="page-hero reveal" data-reveal>
-        <div class="page-hero-grid">
-          <div class="page-hero-copy">
-            <p class="kicker" data-i18n="layout_kicker">LayoutRecall</p>
-            <h1 data-i18n="layout_title">恢复<wbr>被 <wbr>macOS <wbr>一再打乱的<wbr>显示器布局</h1>
-            <p data-i18n="layout_description">LayoutRecall 是一款开源 macOS 菜单栏应用，适合 MacBook + 扩展坞 + 多显示器的桌面。保存一次正确的布局，之后在睡眠、唤醒或重新连接后就能恢复。</p>
-            <p class="hero-hook" data-i18n="layout_hook">自动恢复保持谨慎，置信度较低时会有意保留为手动操作。</p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#download" data-i18n="layout_cta_primary" data-track-event="download_cta_click" data-track-label="layout_open_download">查看发布与安装</a>
-              <a class="btn btn-ghost" href="#proof" data-i18n="layout_cta_secondary" data-track-event="hero_cta_click" data-track-label="layout_open_proof">查看产品截图</a>
-              <a class="btn btn-ghost" href="https://github.com/aroido/layoutrecall" target="_blank" rel="noreferrer" data-i18n="layout_cta_github" data-track-event="hero_cta_click" data-track-label="layout_open_github">打开 GitHub 仓库</a>
-            </div>
-            <div class="hero-proof-row">
-              <span class="status-pill" data-i18n="layout_status_pill_1">macOS 菜单栏应用</span>
-              <span class="status-pill" data-i18n="layout_status_pill_2">GitHub Releases + Homebrew</span>
-              <span class="status-pill" data-i18n="layout_status_pill_3">按置信度恢复</span>
-            </div>
-          </div>
-          <aside class="page-hero-proof" aria-label="LayoutRecall 产品预览" data-i18n-aria-label="aria_layout_hero_visual">
-            <p class="mini-label" data-i18n="layout_hero_visual_eyebrow">可信的桌面布局</p>
-            <h2 data-i18n="layout_hero_visual_title">保存<wbr>一个<wbr>可信的<wbr>布局，<wbr>安全地<wbr>恢复</h2>
-            <p data-i18n="layout_hero_visual_desc">LayoutRecall 专注于一个具体问题：当 macOS 把熟悉的多显示器桌面以错误的顺序或位置恢复时，把它恢复原样。</p>
-            <div class="page-hero-proof-media">
-              <img
-                class="page-hero-proof-image"
-                src="/assets/layoutrecall/readme-hero.png"
-                alt=""
-                width="1714"
-                height="1214"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <ul class="page-hero-proof-list">
-              <li data-i18n="layout_hero_visual_point_1">从当前桌面保存一个正确的布局配置</li>
-              <li data-i18n="layout_hero_visual_point_2">只有在当前显示器高度匹配时才自动恢复</li>
-              <li data-i18n="layout_hero_visual_point_3">应用不做猜测时，手动恢复控件依然随手可用</li>
-            </ul>
-            <p class="page-hero-proof-caption" data-i18n="layout_hero_visual_caption">当前公开开源版本的产品界面。</p>
-          </aside>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="layout_problem_eyebrow">当 macOS 出错时</p>
-          <h2 data-i18n="layout_problem_title">LayoutRecall 要<wbr>解决的<wbr>问题</h2>
-          <p data-i18n="layout_problem_desc">这款应用有意保持专注：恢复你已信任的桌面布局，而不是假装成全能的显示器管理套件。</p>
-        </div>
-        <div class="metric-grid proof-strip-grid">
-          <article class="metric-card proof-strip-card">
-            <p class="mini-label" data-i18n="layout_problem_1_label">睡眠／唤醒</p>
-            <h3 data-i18n="layout_problem_1_title">同型号<wbr>显示器以错误顺序恢复</h3>
-            <p data-i18n="layout_problem_1_body">当前连接的显示器组合与保存时高度一致时，恢复已保存的配置。</p>
-          </article>
-          <article class="metric-card proof-strip-card proof-strip-card-accent">
-            <p class="mini-label" data-i18n="layout_problem_2_label">重新连接</p>
-            <h3 data-i18n="layout_problem_2_title">重新<wbr>连接<wbr>扩展坞<wbr>后主<wbr>显示器或<wbr>原点<wbr>改变</h3>
-            <p data-i18n="layout_problem_2_body">不必每次重新连接后手动重排，直接恢复熟悉的布局。</p>
-          </article>
-          <article class="metric-card proof-strip-card">
-            <p class="mini-label" data-i18n="layout_problem_3_label">置信度低</p>
-            <h3 data-i18n="layout_problem_3_title">自动<wbr>恢复有<wbr>风险时</h3>
-            <p data-i18n="layout_problem_3_body">匹配度不够时，应用会停下来显示诊断信息，并把恢复留给手动操作。</p>
-          </article>
-          <article class="metric-card proof-strip-card proof-strip-card-accent">
-            <p class="mini-label" data-i18n="layout_problem_4_label">立即</p>
-            <h3 data-i18n="layout_problem_4_title">想<wbr>直接<wbr>手动<wbr>恢复时</h3>
-            <p data-i18n="layout_problem_4_body">需要自己掌控时，可以在菜单栏使用“立即恢复”“应用布局”“显示编号”等控件。</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="layout_fit_eyebrow">适合人群</p>
-          <h2 data-i18n="layout_fit_title">这款<wbr>产品<wbr>适合谁</h2>
-          <p data-i18n="layout_fit_desc">LayoutRecall 最适合已经清楚自己想恢复哪种显示器布局的人。</p>
-        </div>
-        <div class="split-grid">
-          <article class="story-card">
-            <p class="mini-label" data-i18n="layout_fit_1_label">桌面配置</p>
-            <h3 data-i18n="layout_fit_1_title">MacBook <wbr>+ <wbr>扩展坞 <wbr>+ <wbr>2 <wbr>台以上<wbr>外接<wbr>显示器</h3>
-            <p data-i18n="layout_fit_1_body">专为布局固定、但 macOS 总把显示器放错位置的常用桌面而设计。</p>
-          </article>
-          <article class="story-card highlight">
-            <p class="mini-label" data-i18n="layout_fit_2_label">可信</p>
-            <h3 data-i18n="layout_fit_2_title">想要<wbr>不靠<wbr>盲猜的<wbr>恢复的人</h3>
-            <p data-i18n="layout_fit_2_body">自动恢复只在高置信度匹配时运行。置信度不足时，应用会如实显示情况，把最后一步交给你。</p>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="layout_fit_3_label">边界</p>
-            <h3 data-i18n="layout_fit_3_title">不是<wbr>庞大的<wbr>显示器管理套件</h3>
-            <p data-i18n="layout_fit_3_body">如果你想为四台以上显示器的所有特殊情况找到万能答案，这款产品有意没有做出那样的承诺。</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="proof" class="section section-media reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="layout_media_eyebrow">产品截图</p>
-          <h2 data-i18n="layout_media_title">真实<wbr>界面，<wbr>而不是<wbr>空泛的<wbr>工具<wbr>宣传</h2>
-          <p data-i18n="layout_media_desc">当前公开版本把诊断信息、配置和恢复控件直接呈现在产品里，而不是藏在猜测背后。</p>
-          <ul class="proof-chip-row" aria-label="LayoutRecall 产品截图" data-i18n-aria-label="aria_layout_media_proof">
-            <li class="proof-chip" data-i18n="layout_media_chip_1">按置信度恢复</li>
-            <li class="proof-chip" data-i18n="layout_media_chip_2">诊断信息可见</li>
-            <li class="proof-chip" data-i18n="layout_media_chip_3">配置与手动后备</li>
-          </ul>
-        </div>
-        <div class="media-proof-grid">
-          <figure class="media-card media-card-hero media-live media-proof-hero">
-            <img
-              class="media-visual"
-              src="/assets/layoutrecall/layoutrecall-demo.gif"
-              alt=""
-              width="1548"
-              height="966"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-overlay media-placeholder">
-              <span class="media-tag" data-i18n="layout_media_demo_tag">简短演示</span>
-              <strong data-i18n="layout_media_demo_title">观看恢复、诊断和手动后备的完整流程</strong>
-              <p data-i18n="layout_media_demo_desc">演示按真实使用场景进行：布局被打乱、配置匹配，应用要么安全恢复，要么有意留给手动处理。</p>
-            </div>
-            <figcaption data-i18n="layout_media_demo_caption">来自 LayoutRecall 发布素材的当前公开演示。</figcaption>
-          </figure>
-          <figure class="media-card">
-            <img
-              class="media-visual"
-              src="/assets/layoutrecall/readme-feature-trust.png"
-              alt=""
-              width="1714"
-              height="1214"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder">
-              <span class="media-tag" data-i18n="layout_media_trust_tag">恢复前先确认</span>
-              <strong data-i18n="layout_media_trust_title">先看置信度、依赖状态和恢复依据</strong>
-            </div>
-            <figcaption data-i18n="layout_media_trust_caption">菜单栏界面把诊断信息放在手边，让用户看清发生了什么，或应用为何拒绝执行。</figcaption>
-          </figure>
-          <figure class="media-card">
-            <img
-              class="media-visual"
-              src="/assets/layoutrecall/readme-feature-profiles.png"
-              alt=""
-              width="1714"
-              height="1214"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder">
-              <span class="media-tag" data-i18n="layout_media_profiles_tag">配置</span>
-              <strong data-i18n="layout_media_profiles_title">保存多个桌面配置，手动恢复也随手可用</strong>
-            </div>
-            <figcaption data-i18n="layout_media_profiles_caption">配置、启动行为和手动操作集中在一起，让后备操作始终可预期。</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section id="download" class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="layout_download_eyebrow">安装</p>
-          <h2 data-i18n="layout_download_title">试用已<wbr>签名应用，或<wbr>通过 <wbr>Homebrew <wbr>安装</h2>
-          <p data-i18n="layout_download_desc">GitHub Releases 和 Homebrew cask 是最快的公开获取方式。实际恢复命令依赖 displayplacer，这一点我们如实说明。</p>
-        </div>
-        <div class="download-grid">
-          <article class="route-card highlight">
-            <h3 data-i18n="layout_download_release_title">方式 <wbr>A：GitHub <wbr>Releases</h3>
-            <p data-i18n="layout_download_release_desc">下载已签名的 DMG，把 LayoutRecall 拖入“应用程序”文件夹，然后在菜单栏保存一个基准布局。</p>
-            <a class="download-path" href="https://github.com/aroido/layoutrecall/releases" target="_blank" rel="noreferrer">https://github.com/aroido/layoutrecall/releases</a>
-            <div class="hero-actions download-actions">
-              <a class="btn btn-primary" href="https://github.com/aroido/layoutrecall/releases" target="_blank" rel="noreferrer" data-i18n="layout_download_release_cta" data-track-event="download_cta_click" data-track-label="layout_download_release_page">打开最新 GitHub 发布</a>
-              <a class="btn btn-ghost" href="https://github.com/aroido/layoutrecall" target="_blank" rel="noreferrer" data-i18n="layout_download_repo_cta" data-track-event="hero_cta_click" data-track-label="layout_download_repo">打开 GitHub 仓库</a>
-            </div>
-            <p class="download-note" data-i18n="layout_download_release_note">如果缺少 displayplacer，LayoutRecall 会显示依赖状态，并在执行恢复命令前引导安装。</p>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="layout_download_brew_title">方式 <wbr>B：Homebrew</h3>
-            <p data-i18n="layout_download_brew_desc">如果你更喜欢 Homebrew，可以从公开的 cask 安装。</p>
-            <div class="download-command-head">
-              <p class="mini-label" data-i18n="layout_download_brew_label">安装命令</p>
-              <button
-                class="copy-command-btn"
-                type="button"
-                data-copy-target="layout-brew-command"
-                data-i18n="copy_command"
-                data-track-event="copy_command_click"
-                data-track-label="layout_copy_brew_command"
-              >复制命令</button>
-            </div>
-            <pre id="layout-brew-command" class="download-command"><code data-i18n="layout_download_brew_command">brew install --cask aroido/layoutrecall/layoutrecall</code></pre>
-            <p class="download-note" data-i18n="layout_download_brew_note">恢复已保存的布局仍需要 PATH 中有 displayplacer。</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="contact" class="contact-panel reveal" data-reveal>
-        <h2 data-i18n="layout_contact_title">先从<wbr>一个想<wbr>恢复的<wbr>桌面<wbr>开始。</h2>
-        <p data-i18n="layout_contact_desc">当你已经有一个可信的桌面布局，并希望在 macOS 打乱后更安全地恢复时，LayoutRecall 最能发挥作用。</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#download" data-i18n="layout_cta_primary" data-track-event="download_cta_click" data-track-label="layout_contact_open_download">查看发布与安装</a>
-          <a class="btn btn-ghost" href="https://github.com/aroido/layoutrecall" target="_blank" rel="noreferrer" data-i18n="layout_cta_github" data-track-event="hero_cta_click" data-track-label="layout_contact_open_github">打开 GitHub 仓库</a>
-          <a class="btn btn-ghost" href="/zh-hans/projects/" data-i18n="layout_contact_secondary" data-track-event="hero_cta_click" data-track-label="layout_contact_open_products">返回产品列表</a>
-        </div>
-      </section>
+        <div class="ap-stage mac"><div class="ap-mac"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="scr"><video autoplay muted loop playsinline preload="metadata" poster="/assets/home/v2/media/layoutrecall.jpg" src="/assets/home/v2/media/layoutrecall.mp4"></video></div></div></div>
+        </div></section>
+        <section class="ap-sec" id="how" aria-labelledby="stepsTitle"><div class="wrap">
+        <p class="kicker" data-i18n="app_how_kicker">使用方法</p><h2 class="h2 phr rv" id="stepsTitle" data-i18n="lr_how_title">保存<wbr>一次，<wbr>乱了就<wbr>恢复</h2>
+        <ol class="steps" style="--n:3"><li class="step rv txt-only" style="transition-delay:0ms"><div><h3><i>01</i><span data-i18n="lr_step_0_t">保存排列</span></h3><p data-i18n="lr_step_0">把显示器摆成你想要的样子，在菜单栏里保存为配置文件。多张桌子也可以分别保存。</p></div></li><li class="step rv txt-only" style="transition-delay:70ms"><div><h3><i>02</i><span data-i18n="lr_step_1_t">检查是否匹配</span></h3><p data-i18n="lr_step_1">睡眠、唤醒或重新连接后，比较当前连接的显示器和保存的配置是否一致。</p></div></li><li class="step rv txt-only" style="transition-delay:140ms"><div><h3><i>03</i><span data-i18n="lr_step_2_t">恢复，或交给你</span></h3><p data-i18n="lr_step_2">匹配明确就自动恢复。不确定时会说明原因，并把 Restore Now、Apply Layout、Show Numbers 按钮放在手边。</p></div></li></ol>
+        <div class="shots"><figure class="shot rv" style="transition-delay:0ms"><div class="ap-plain"><img src="/assets/apps/layoutrecall/hero.jpg" alt="" width="1200" height="750"></div><figcaption data-i18n="lr_shot_hero">菜单栏面板</figcaption></figure><figure class="shot rv" style="transition-delay:90ms"><div class="ap-plain"><img src="/assets/apps/layoutrecall/trust.jpg" alt="" width="1200" height="675"></div><figcaption data-i18n="lr_shot_trust">恢复了没有，为什么</figcaption></figure><figure class="shot rv" style="transition-delay:180ms"><div class="ap-plain"><img src="/assets/apps/layoutrecall/profiles.jpg" alt="" width="1200" height="675"></div><figcaption data-i18n="lr_shot_profiles">配置文件和手动按钮</figcaption></figure></div>
+        </div></section>
+        <section class="ap-sec dark" id="fit" aria-labelledby="modesTitle"><div class="wrap">
+        <p class="kicker" data-i18n="lr_modes_kicker">适合谁</p><h2 class="h2 phr rv" id="modesTitle" data-i18n="lr_modes_title">为你<wbr>熟悉的<wbr>那张<wbr>桌子而做</h2>
+        <div class="modes" style="--n:3"><article class="mode rv no-pic" style="transition-delay:0ms"><div class="txt"><h3 class="phr" data-i18n="lr_mode_0_t">MacBook <wbr>+ <wbr>扩展坞 <wbr>+ <wbr>2 <wbr>台以上<wbr>显示器</h3><p data-i18n="lr_mode_0_b">每天插上的那张桌子，排列一直一样，macOS 却老是弄错。</p></div></article><article class="mode rv no-pic" style="transition-delay:90ms"><div class="txt"><h3 class="phr" data-i18n="lr_mode_1_t">不瞎猜</h3><p data-i18n="lr_mode_1_b">没把握时什么都不动，告诉你原因，让你自己决定。</p></div></article><article class="mode rv no-pic" style="transition-delay:180ms"><div class="txt"><h3 class="phr" data-i18n="lr_mode_2_t">刻意做小</h3><p data-i18n="lr_mode_2_b">只做一件事：恢复你保存的排列。它不是全能的显示器管理工具。</p></div></article></div>
+        </div></section>
+        
+        <section class="ap-sec" id="download" aria-labelledby="installTitle"><div class="wrap">
+        <p class="kicker" data-i18n="app_install_kicker">安装</p><h2 class="h2 phr rv" id="installTitle" data-i18n="lr_install_title">两种<wbr>安装<wbr>方式</h2><p class="ap-sub rv" data-i18n="lr_install_sub">恢复排列需要用到 displayplacer。如果没装，LayoutRecall 会提示并帮你安装。</p>
+        <div class="inst"><article class="inst-card rv" style="transition-delay:0ms"><p class="tag">01</p><h3 data-i18n="lr_inst_dmg_t">下载已<wbr>签名<wbr>的 <wbr>DMG</h3><p data-i18n="lr_inst_dmg_b">从 GitHub Releases 下载，拖到“应用程序”文件夹，再从菜单栏保存第一个排列。</p><a class="btn line" href="https://github.com/aroido/layoutrecall/releases/latest"><span data-i18n="lr_inst_dmg_cta">GitHub 最新版本</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></article><article class="inst-card rv" style="transition-delay:90ms"><p class="tag">02</p><h3 data-i18n="lr_inst_brew_t">用 <wbr>Homebrew <wbr>安装</h3><p data-i18n="lr_inst_brew_b">一行命令安装公开的 cask。</p><pre><code>brew install --cask aroido/layoutrecall/layoutrecall</code></pre></article></div>
+        
+        </div></section>
+        <section class="ap-sec" id="info" aria-labelledby="infoTitle"><div class="wrap glance">
+        <div><p class="kicker" data-i18n="app_info_kicker">一览</p><h2 class="h2 phr rv" id="infoTitle" data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</h2></div>
+        <dl><div><dt data-i18n="app_l_platform">平台</dt><dd data-i18n="lr_info_platform">macOS 菜单栏 App</dd></div><div><dt data-i18n="app_l_requires">系统要求</dt><dd data-i18n="lr_info_requires">displayplacer（会协助安装）</dd></div><div><dt data-i18n="app_l_price">价格</dt><dd data-i18n="app_free">免费</dd></div><div><dt data-i18n="app_l_source">源代码</dt><dd><a href="https://github.com/aroido/layoutrecall">github.com/aroido/layoutrecall</a></dd></div><div><dt data-i18n="app_l_maker">开发</dt><dd data-i18n="app_maker_v">Aroido（首尔）</dd></div></dl>
+        </div></section>
+        <section class="ap-sec" id="faq" aria-labelledby="faqTitle" style="padding-top:0"><div class="wrap faq">
+        <div><p class="kicker">FAQ</p><h2 class="h2 phr rv" id="faqTitle" data-i18n="app_faq_title">常见问题</h2></div>
+        <div class="qa"><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa0" id="qb0"><span data-i18n="lr_faq_0_q">会不打招呼就移动显示器吗？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa0" role="region" aria-labelledby="qb0"><div><p data-i18n="lr_faq_0_a">只有当前显示器和保存的配置明确匹配时才会。自动恢复也可以关掉。其他情况都会等你操作。</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa1" id="qb1"><span data-i18n="lr_faq_1_q">为什么需要 displayplacer？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa1" role="region" aria-labelledby="qb1"><div><p data-i18n="lr_faq_1_a">实际套用保存的排列时要用到它。如果没装，App 会提示并一步步引导安装。</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa2" id="qb2"><span data-i18n="lr_faq_2_q">能保存多张桌子吗？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa2" role="region" aria-labelledby="qb2"><div><p data-i18n="lr_faq_2_a">可以。每张桌子保存一个配置文件，它会找到和当前显示器相符的那个。</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa3" id="qb3"><span data-i18n="lr_faq_3_q">免费吗？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa3" role="region" aria-labelledby="qb3"><div><p data-i18n="lr_faq_3_a">是的。免费，源代码在 GitHub 上公开。</p></div></div></div></div>
+        </div></section>
+        <section class="ap-end" aria-labelledby="endTitle"><div class="wrap"><h2 class="phr rv" id="endTitle" data-i18n="lr_end_title">把想<wbr>找回的<wbr>桌面<wbr>布局存<wbr>下来</h2><p class="rv" data-i18n="lr_end_sub">下次 macOS 再打乱，点一下就回来。</p><a class="btn rv" href="#download" data-track-event="product_card_click" data-track-label="app_page_layoutrecall_end"><span data-i18n="lr_cta_install">安装</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></section>
+        <section class="ap-sec" id="more" aria-labelledby="moreTitle" style="padding-top:96px"><div class="wrap"><h2 class="h2 phr rv" id="moreTitle" data-i18n="app_more_title">Aroido 的<wbr>其他<wbr>应用</h2><div class="more"><a href="/zh-hans/projects/trend-atlas/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">回到附近时，地点笔记会提醒你</small></span></a><a href="https://photoarrival.aroido.com/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">照片到达</b><small data-i18n="hv2_apps_arrival_line">照片直接送到对方的小组件</small></span></a><a href="https://aroido.com/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">Mongle 图画日记</b><small data-i18n="hv2_apps_mongle_line">几张照片，变成一篇图画日记</small></span></a><a href="https://aroido.com/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">又长大了</b><small data-i18n="hv2_apps_ttokeotne_line">用相册里的照片，看孩子长大</small></span></a><a href="/zh-hans/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">陈列舍不得丢的东西的个人展室</small></span></a><a href="/zh-hans/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">韩摊串串</b><small data-i18n="hv2_apps_kkochi_line">照订单串好、烤好、刷酱</small></span></a><a href="https://snow.aroido.com/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">下雪的小镇</b><small data-i18n="hv2_apps_snow_line">大家一起逛的圣诞市集</small></span></a><a href="https://gyebo.aroido.com/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行谱系</b><small data-i18n="hv2_apps_gyebo_line">900 多个线上空间的族谱</small></span></a><a href="/zh-hans/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 编程的用量，变成怪物</small></span></a><a href="/zh-hans/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">找出各仓库之间不一致的 AI 编程配置</small></span></a></div></div></section>
     </main>
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <a class="site-footer-brand" href="/zh-hans/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
-        <nav class="site-footer-links" aria-label="Aroido">
-          <a href="/zh-hans/projects/" data-i18n="nav_projects">产品</a><a href="/zh-hans/team/" data-i18n="nav_team">团队</a><a href="/zh-hans/blog/" data-i18n="hv2_nav_blog">博客</a><a href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a><a href="/zh-hans/privacy/" data-i18n="hv2_footer_privacy">隐私政策</a>
-        </nav>
-        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">两个人在首尔制作</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="应用" data-i18n-aria-label="hv2_nav_apps"><a href="/zh-hans/#apps" data-i18n="hv2_nav_apps">应用</a><a href="/zh-hans/projects/" data-i18n="nav_projects">产品</a><a href="/zh-hans/#news" data-i18n="hv2_nav_news">新动态</a><a href="/zh-hans/team/" data-i18n="nav_team">团队</a><a href="/zh-hans/blog/" data-i18n="hv2_nav_blog">博客</a><a href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a><a href="/zh-hans/privacy/" data-i18n="hv2_footer_privacy">隐私政策</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/projects/layoutrecall/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/projects/layoutrecall/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/projects/layoutrecall/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/projects/layoutrecall/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/projects/layoutrecall/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">两个人在首尔制作</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>
     </footer>
-    <script src="/script.js"></script>
   </body>
 </html>
