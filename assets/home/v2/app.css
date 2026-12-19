@@ -221,3 +221,5 @@ html.rm .ap-mac,html.rm .ap-art{animation:none}
 .step.txt-only h3{margin-top:0}
 @media (max-width:639px){.step.txt-only{display:block;padding:20px 20px 22px}}
 .inst-card pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.glance dl>div>*{min-width:0}
+.glance dd{overflow-wrap:anywhere}

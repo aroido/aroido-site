@@ -80,8 +80,12 @@ export function addPhraseBreaks(html, localeCode) {
   }
 
   return html.replace(
-    /<(h[1-4])\b([^>]*)>([^<]+)<\/\1>/gi,
+    /<(h[1-4]|p)\b([^>]*)>([^<]+)<\/\1>/gi,
     (match, tagName, attrs, text) => {
+      // Paragraphs only when styled as phrase-wrapped text (.phr keeps CJK at keep-all).
+      if (tagName.toLowerCase() === "p" && !/class="[^"]*\bphr\b/.test(attrs)) {
+        return match;
+      }
       const decoded = decodeEntities(text);
       if (!/[\u3040-\u30ff\u3400-\u9fff]/.test(decoded)) {
         return match;
