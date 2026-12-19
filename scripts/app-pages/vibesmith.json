@@ -1,0 +1,584 @@
+{
+ "slug": "vibesmith",
+ "app": "vibesmith",
+ "order": 10,
+ "tint": "#9A7BFF",
+ "nameKey": "hv2_apps_vibesmith_name",
+ "titleKey": "vs_seo_title",
+ "descriptionKey": "vs_meta_description",
+ "play": {
+  "url": "#download",
+  "labelKey": "vs_cta_install"
+ },
+ "ogImage": "https://aroido.com/assets/home/v2/media/vibesmith.jpg",
+ "alternateName": [
+  "Vibe Smith"
+ ],
+ "ld": {
+  "type": "SoftwareApplication",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "macOS",
+  "downloadUrl": "https://github.com/aroido/vibesmith/releases/latest",
+  "sameAs": [
+   "https://github.com/aroido/vibesmith",
+   "https://youtu.be/Nt6I_bM_gx8"
+  ],
+  "price": "0"
+ },
+ "hero": {
+  "kickerKey": "vs_kicker",
+  "leadKey": "vs_lead",
+  "descKey": "vs_desc",
+  "secondary": {
+   "href": "https://github.com/aroido/vibesmith",
+   "labelKey": "vs_cta_github"
+  },
+  "facts": [
+   "vs_fact_os",
+   "app_free",
+   "vs_fact_oss",
+   "vs_fact_tools"
+  ],
+  "media": {
+   "kind": "mac",
+   "video": "/assets/home/v2/media/vibesmith.mp4",
+   "poster": "/assets/home/v2/media/vibesmith.jpg",
+   "w": 1200,
+   "h": 900
+  }
+ },
+ "steps": {
+  "id": "how",
+  "kickerKey": "app_how_kicker",
+  "titleKey": "vs_how_title",
+  "items": [
+   {
+    "t": "vs_step_0_t",
+    "b": "vs_step_0"
+   },
+   {
+    "t": "vs_step_1_t",
+    "b": "vs_step_1"
+   },
+   {
+    "t": "vs_step_2_t",
+    "b": "vs_step_2"
+   }
+  ],
+  "shots": [
+   {
+    "src": "/assets/vibesmith-community/01-dashboard-{k}-light.jpg",
+    "keys": [
+     "en",
+     "ko"
+    ],
+    "w": 1400,
+    "h": 1555,
+    "kind": "plain",
+    "caption": "vs_shot_dash"
+   },
+   {
+    "src": "/assets/vibesmith-community/03-dependencies-{k}-light.jpg",
+    "keys": [
+     "en",
+     "ko"
+    ],
+    "w": 1400,
+    "h": 1555,
+    "kind": "plain",
+    "caption": "vs_shot_deps"
+   },
+   {
+    "src": "/assets/vibesmith-community/05-component-detail-{k}-light.jpg",
+    "keys": [
+     "en",
+     "ko"
+    ],
+    "w": 1400,
+    "h": 1555,
+    "kind": "plain",
+    "caption": "vs_shot_detail"
+   }
+  ]
+ },
+ "modes": {
+  "id": "fit",
+  "kickerKey": "vs_modes_kicker",
+  "titleKey": "vs_modes_title",
+  "items": [
+   {
+    "t": "vs_mode_0_t",
+    "b": "vs_mode_0_b"
+   },
+   {
+    "t": "vs_mode_1_t",
+    "b": "vs_mode_1_b"
+   },
+   {
+    "t": "vs_mode_2_t",
+    "b": "vs_mode_2_b"
+   }
+  ]
+ },
+ "install": {
+  "id": "download",
+  "kickerKey": "app_install_kicker",
+  "titleKey": "vs_install_title",
+  "subKey": "vs_install_sub",
+  "noteKey": "vibe_download_release_status_fallback",
+  "noteAttr": "data-community-release-status",
+  "items": [
+   {
+    "t": "vs_inst_dmg_t",
+    "b": "vs_inst_dmg_b",
+    "link": {
+     "href": "https://github.com/aroido/vibesmith/releases/latest",
+     "labelKey": "vs_inst_dmg_cta"
+    }
+   },
+   {
+    "t": "vs_inst_brew_t",
+    "b": "vs_inst_brew_b",
+    "codeId": "vibe-brew-command",
+    "code": [
+     "brew update",
+     "brew tap aroido/vibesmith https://github.com/aroido/homebrew-vibesmith.git",
+     "brew install --cask aroido/vibesmith/vibesmith"
+    ]
+   },
+   {
+    "t": "vs_inst_up_t",
+    "b": "vs_inst_up_b",
+    "code": [
+     "brew update",
+     "brew upgrade --cask --greedy aroido/vibesmith/vibesmith"
+    ]
+   }
+  ]
+ },
+ "info": {
+  "rows": [
+   [
+    "app_l_platform",
+    {
+     "key": "vs_info_platform"
+    }
+   ],
+   [
+    "vs_info_tools_l",
+    {
+     "text": "Cursor · Claude Code"
+    }
+   ],
+   [
+    "app_l_price",
+    {
+     "key": "app_free"
+    }
+   ],
+   [
+    "app_l_source",
+    {
+     "link": "https://github.com/aroido/vibesmith",
+     "text": "github.com/aroido/vibesmith"
+    }
+   ],
+   [
+    "vs_info_video_l",
+    {
+     "link": "https://youtu.be/Nt6I_bM_gx8",
+     "textKey": "vs_info_video"
+    }
+   ],
+   [
+    "app_l_maker",
+    {
+     "key": "app_maker_v"
+    }
+   ]
+  ]
+ },
+ "faq": {
+  "items": [
+   [
+    "vs_faq_0_q",
+    "vs_faq_0_a"
+   ],
+   [
+    "vs_faq_1_q",
+    "vs_faq_1_a"
+   ],
+   [
+    "vs_faq_2_q",
+    "vs_faq_2_a"
+   ],
+   [
+    "vs_faq_3_q",
+    "vs_faq_3_a"
+   ]
+  ]
+ },
+ "end": {
+  "titleKey": "vs_end_title",
+  "subKey": "vs_end_sub"
+ },
+ "strings": {
+  "vs_seo_title": {
+   "en": "VibeSmith · See where AI coding setups drift across repos | Aroido",
+   "ko": "VibeSmith · 저장소마다 달라진 AI 코딩 설정을 찾는 Mac 앱 | Aroido",
+   "ja": "VibeSmith · リポジトリごとにずれたAIコーディング設定を見つけるMacアプリ | Aroido",
+   "zh-Hans": "VibeSmith · 找出各仓库之间不一致的 AI 编程配置 | Aroido",
+   "zh-Hant": "VibeSmith · 找出各儲存庫之間不一致的 AI 程式設計配置 | Aroido"
+  },
+  "vs_meta_description": {
+   "en": "VibeSmith is a free, open-source macOS app for teams using Cursor or Claude Code across many repositories. See which setup is active in each repo, hidden dependencies between pieces, and context files that grew too big.",
+   "ko": "VibeSmith는 Cursor나 Claude Code를 여러 저장소에서 쓰는 팀을 위한 무료 오픈소스 macOS 앱이에요. 저장소마다 어떤 설정이 살아 있는지, 조각 사이의 숨은 의존성, 너무 커진 컨텍스트 파일을 보여 줘요.",
+   "ja": "VibeSmithは、CursorやClaude Codeを複数のリポジトリで使うチームのための、無料でオープンソースのmacOSアプリです。リポジトリごとに有効な設定、部品どうしの隠れた依存関係、大きくなりすぎたコンテキストファイルがわかります。",
+   "zh-Hans": "VibeSmith 是一款免费开源的 macOS App，面向在多个仓库中使用 Cursor 或 Claude Code 的团队。可以看到每个仓库实际生效的配置、组件之间隐藏的依赖，以及变得过大的上下文文件。",
+   "zh-Hant": "VibeSmith 是一款免費開源的 macOS App，面向在多個儲存庫中使用 Cursor 或 Claude Code 的團隊。可以看到每個儲存庫實際生效的配置、元件之間隱藏的依賴，以及變得過大的上下文檔案。"
+  },
+  "vs_kicker": {
+   "en": "macOS app · Open source",
+   "ko": "macOS 앱 · 오픈소스",
+   "ja": "macOSアプリ · オープンソース",
+   "zh-Hans": "macOS App · 开源",
+   "zh-Hant": "macOS App · 開源"
+  },
+  "vs_lead": {
+   "en": "Find where your AI coding setups drifted apart",
+   "ko": "저장소마다 달라진 AI 코딩 설정을 찾아요",
+   "ja": "リポジトリごとにずれたAIコーディング設定を見つける",
+   "zh-Hans": "找出各仓库之间走样的 AI 编程配置",
+   "zh-Hant": "找出各儲存庫之間走樣的 AI 程式設計配置"
+  },
+  "vs_desc": {
+   "en": "Rules, commands, and context files get copied from repo to repo and slowly change. VibeSmith puts them on one dashboard so you can see what's active where, what depends on what, and what's grown too big.",
+   "ko": "규칙, 명령, 컨텍스트 파일은 저장소에서 저장소로 복사되면서 조금씩 달라져요. VibeSmith는 이걸 한 화면에 모아 어디에 뭐가 살아 있는지, 뭐가 뭐에 기대는지, 뭐가 너무 커졌는지 보여 줘요.",
+   "ja": "ルール、コマンド、コンテキストファイルは、リポジトリからリポジトリへコピーされるうちに少しずつ変わっていきます。VibeSmithはそれを1つの画面にまとめ、どこで何が有効か、何が何に依存しているか、何が大きくなりすぎたかを見せます。",
+   "zh-Hans": "规则、命令和上下文文件在仓库之间复制来复制去，慢慢就不一样了。VibeSmith 把它们放到一个仪表盘上，让你看清哪里启用了什么、谁依赖谁、哪些变得太大。",
+   "zh-Hant": "規則、命令和上下文檔案在儲存庫之間複製來復制去，慢慢就不一樣了。VibeSmith 把它們放到一個儀表盤上，讓你看清哪裡啟用了什麼、誰依賴誰、哪些變得太大。"
+  },
+  "vs_cta_install": {
+   "en": "Install",
+   "ko": "설치하기",
+   "ja": "インストール",
+   "zh-Hans": "安装",
+   "zh-Hant": "安裝"
+  },
+  "vs_cta_github": {
+   "en": "View on GitHub",
+   "ko": "GitHub에서 보기",
+   "ja": "GitHubで見る",
+   "zh-Hans": "在 GitHub 查看",
+   "zh-Hant": "在 GitHub 檢視"
+  },
+  "vs_fact_os": {
+   "en": "macOS app",
+   "ko": "macOS 앱",
+   "ja": "macOSアプリ",
+   "zh-Hans": "macOS App",
+   "zh-Hant": "macOS App"
+  },
+  "vs_fact_oss": {
+   "en": "Open source",
+   "ko": "오픈소스",
+   "ja": "オープンソース",
+   "zh-Hans": "开源",
+   "zh-Hant": "開源"
+  },
+  "vs_fact_tools": {
+   "en": "Cursor · Claude Code",
+   "ko": "Cursor·Claude Code",
+   "ja": "Cursor・Claude Code",
+   "zh-Hans": "Cursor · Claude Code",
+   "zh-Hant": "Cursor · Claude Code"
+  },
+  "vs_how_title": {
+   "en": "Start with one repo, then compare",
+   "ko": "저장소 하나로 시작해서 비교해요",
+   "ja": "1つのリポジトリから始めて比べる",
+   "zh-Hans": "从一个仓库开始，再做比较",
+   "zh-Hant": "從一個儲存庫開始，再做比較"
+  },
+  "vs_step_0_t": {
+   "en": "Connect a repo",
+   "ko": "저장소 연결",
+   "ja": "リポジトリをつなぐ",
+   "zh-Hans": "连接仓库",
+   "zh-Hant": "連線儲存庫"
+  },
+  "vs_step_0": {
+   "en": "Point VibeSmith at a repository you work in. It maps the setup that's already there without rewriting anything.",
+   "ko": "작업 중인 저장소를 연결해요. 아무것도 고쳐 쓰지 않고 지금 있는 설정부터 정리해요.",
+   "ja": "作業中のリポジトリをつなぎます。何も書き換えず、今ある設定をまず整理します。",
+   "zh-Hans": "连接你正在用的仓库。它不会改写任何东西，先把现有配置整理出来。",
+   "zh-Hant": "連線你正在用的儲存庫。它不會改寫任何東西，先把現有配置整理出來。"
+  },
+  "vs_step_1_t": {
+   "en": "See what's active",
+   "ko": "살아 있는 설정 보기",
+   "ja": "有効な設定を見る",
+   "zh-Hans": "查看生效的配置",
+   "zh-Hant": "檢視生效的配置"
+  },
+  "vs_step_1": {
+   "en": "See which rules and components are actually in use, and which ones are bloating the context.",
+   "ko": "실제로 쓰이는 규칙과 구성 요소, 컨텍스트를 부풀리는 것들을 봐요.",
+   "ja": "実際に使われているルールや部品、コンテキストを膨らませているものがわかります。",
+   "zh-Hans": "看清实际在用的规则和组件，以及让上下文膨胀的部分。",
+   "zh-Hant": "看清實際在用的規則和元件，以及讓上下文膨脹的部分。"
+  },
+  "vs_step_2_t": {
+   "en": "Check before reusing",
+   "ko": "재사용 전에 확인",
+   "ja": "使い回す前に確認",
+   "zh-Hans": "复用前先检查",
+   "zh-Hant": "複用前先檢查"
+  },
+  "vs_step_2": {
+   "en": "Before copying a piece to another repo, see what it depends on so nothing linked gets left behind.",
+   "ko": "다른 저장소로 옮기기 전에 그 조각이 뭐에 기대는지 보고, 딸린 것을 빠뜨리지 않아요.",
+   "ja": "別のリポジトリにコピーする前に、その部品が何に依存しているかを見て、関連するものを置き忘れないようにします。",
+   "zh-Hans": "复制到别的仓库前，先看它依赖什么，免得漏掉关联的部分。",
+   "zh-Hant": "複製到別的儲存庫前，先看它依賴什麼，免得漏掉關聯的部分。"
+  },
+  "vs_shot_dash": {
+   "en": "One dashboard per workspace",
+   "ko": "작업 공간별 대시보드",
+   "ja": "ワークスペースごとのダッシュボード",
+   "zh-Hans": "每个工作区一个仪表盘",
+   "zh-Hant": "每個工作區一個儀表盤"
+  },
+  "vs_shot_deps": {
+   "en": "Dependencies between pieces",
+   "ko": "조각 사이의 의존성",
+   "ja": "部品どうしの依存関係",
+   "zh-Hans": "组件之间的依赖",
+   "zh-Hant": "元件之間的依賴"
+  },
+  "vs_shot_detail": {
+   "en": "Details for each component",
+   "ko": "구성 요소별 자세히 보기",
+   "ja": "部品ごとの詳細",
+   "zh-Hans": "每个组件的详情",
+   "zh-Hant": "每個元件的詳情"
+  },
+  "vs_modes_kicker": {
+   "en": "Who it's for",
+   "ko": "이런 팀에 맞아요",
+   "ja": "こんなチームに",
+   "zh-Hans": "适合哪些团队",
+   "zh-Hant": "適合哪些團隊"
+  },
+  "vs_modes_title": {
+   "en": "For teams already feeling the drift",
+   "ko": "설정이 어긋나기 시작한 팀을 위해",
+   "ja": "設定のずれを感じはじめたチームに",
+   "zh-Hans": "为已经感到配置走样的团队",
+   "zh-Hant": "為已經感到配置走樣的團隊"
+  },
+  "vs_mode_0_t": {
+   "en": "Many repos, one team",
+   "ko": "저장소는 여럿, 팀은 하나",
+   "ja": "リポジトリは複数、チームは1つ",
+   "zh-Hans": "仓库很多，团队只有一个",
+   "zh-Hant": "儲存庫很多，團隊只有一個"
+  },
+  "vs_mode_0_b": {
+   "en": "Teams using Cursor or Claude Code in several repositories at once.",
+   "ko": "Cursor나 Claude Code를 여러 저장소에서 같이 쓰는 팀이요.",
+   "ja": "CursorやClaude Codeを複数のリポジトリで同時に使っているチーム。",
+   "zh-Hans": "同时在多个仓库里使用 Cursor 或 Claude Code 的团队。",
+   "zh-Hant": "同時在多個儲存庫裡使用 Cursor 或 Claude Code 的團隊。"
+  },
+  "vs_mode_1_t": {
+   "en": "No forced rewrite",
+   "ko": "억지로 고치지 않아요",
+   "ja": "無理に書き換えない",
+   "zh-Hans": "不强制改写",
+   "zh-Hant": "不強制改寫"
+  },
+  "vs_mode_1_b": {
+   "en": "It maps your existing structure first. Nothing is changed until you decide.",
+   "ko": "지금 구조를 먼저 보여 줘요. 직접 정하기 전에는 아무것도 바꾸지 않아요.",
+   "ja": "まず今の構造を見せます。自分で決めるまで、何も変更しません。",
+   "zh-Hans": "先呈现现有结构。在你决定之前，什么都不会改。",
+   "zh-Hant": "先呈現現有結構。在你決定之前，什麼都不會改。"
+  },
+  "vs_mode_2_t": {
+   "en": "Narrow on purpose",
+   "ko": "일부러 좁게",
+   "ja": "あえて狭く",
+   "zh-Hans": "刻意聚焦",
+   "zh-Hant": "刻意聚焦"
+  },
+  "vs_mode_2_b": {
+   "en": "If you have one repo with stable rules, you may not need it yet.",
+   "ko": "저장소가 하나이고 규칙이 잘 안 바뀐다면 아직은 필요 없을 수도 있어요.",
+   "ja": "リポジトリが1つで、ルールがあまり変わらないなら、まだ必要ないかもしれません。",
+   "zh-Hans": "如果只有一个仓库、规则也很少变，可能暂时还用不上。",
+   "zh-Hant": "如果只有一個儲存庫、規則也很少變，可能暫時還用不上。"
+  },
+  "vs_install_title": {
+   "en": "Install the open-source build",
+   "ko": "오픈소스 빌드 설치",
+   "ja": "オープンソース版をインストール",
+   "zh-Hans": "安装开源版本",
+   "zh-Hant": "安裝開源版本"
+  },
+  "vs_install_sub": {
+   "en": "GitHub is the public release channel, including prereleases.",
+   "ko": "GitHub가 공개 배포 채널이에요. 프리릴리스도 함께 올라가요.",
+   "ja": "GitHubが公開リリースのチャンネルです。プレリリースも含みます。",
+   "zh-Hans": "GitHub 是公开发布渠道，也包括预发布版本。",
+   "zh-Hant": "GitHub 是公開發布渠道，也包括預發布版本。"
+  },
+  "vs_inst_dmg_t": {
+   "en": "Download from GitHub",
+   "ko": "GitHub에서 받기",
+   "ja": "GitHubからダウンロード",
+   "zh-Hans": "从 GitHub 下载",
+   "zh-Hant": "從 GitHub 下載"
+  },
+  "vs_inst_dmg_b": {
+   "en": "Open the latest release for the signed DMG and release notes.",
+   "ko": "최신 릴리스에서 서명된 DMG와 릴리스 노트를 받아요.",
+   "ja": "最新リリースから、署名済みDMGとリリースノートを入手できます。",
+   "zh-Hans": "在最新版本页面下载已签名的 DMG，查看更新说明。",
+   "zh-Hant": "在最新版本頁面下載已簽名的 DMG，檢視更新說明。"
+  },
+  "vs_inst_dmg_cta": {
+   "en": "Latest release on GitHub",
+   "ko": "GitHub 최신 릴리스",
+   "ja": "GitHubの最新リリース",
+   "zh-Hans": "GitHub 最新版本",
+   "zh-Hant": "GitHub 最新版本"
+  },
+  "vs_inst_brew_t": {
+   "en": "Install with Homebrew",
+   "ko": "Homebrew로 설치",
+   "ja": "Homebrewでインストール",
+   "zh-Hans": "用 Homebrew 安装",
+   "zh-Hant": "用 Homebrew 安裝"
+  },
+  "vs_inst_brew_b": {
+   "en": "The Homebrew tap follows the same release channel.",
+   "ko": "Homebrew tap도 같은 배포 채널을 따라가요.",
+   "ja": "Homebrew tapも同じリリースチャンネルに沿っています。",
+   "zh-Hans": "Homebrew tap 跟随同一个发布渠道。",
+   "zh-Hant": "Homebrew tap 跟隨同一個發布管道。"
+  },
+  "vs_inst_up_t": {
+   "en": "Upgrade",
+   "ko": "업데이트",
+   "ja": "アップデート",
+   "zh-Hans": "升级",
+   "zh-Hant": "升級"
+  },
+  "vs_inst_up_b": {
+   "en": "Already installed? Upgrade with these. If you used the old GitLab tap, run brew untap aroido/vibesmith first.",
+   "ko": "이미 설치했다면 이렇게 업데이트해요. 예전 GitLab tap을 썼다면 먼저 brew untap aroido/vibesmith를 실행해요.",
+   "ja": "インストール済みならこちらでアップデートします。以前のGitLab tapを使っていた場合は、先にbrew untap aroido/vibesmithを実行してください。",
+   "zh-Hans": "已经装过的话，用这几行升级。如果用过旧的 GitLab tap，请先运行 brew untap aroido/vibesmith。",
+   "zh-Hant": "已經裝過的話，用這幾行升級。如果用過舊的 GitLab tap，請先執行 brew untap aroido/vibesmith。"
+  },
+  "vs_info_platform": {
+   "en": "macOS app",
+   "ko": "macOS 앱",
+   "ja": "macOSアプリ",
+   "zh-Hans": "macOS App",
+   "zh-Hant": "macOS App"
+  },
+  "vs_info_tools_l": {
+   "en": "Works with",
+   "ko": "함께 쓰는 도구",
+   "ja": "対応ツール",
+   "zh-Hans": "适用工具",
+   "zh-Hant": "適用工具"
+  },
+  "vs_info_video_l": {
+   "en": "Intro video",
+   "ko": "소개 영상",
+   "ja": "紹介動画",
+   "zh-Hans": "介绍视频",
+   "zh-Hant": "介紹影片"
+  },
+  "vs_info_video": {
+   "en": "Watch on YouTube",
+   "ko": "YouTube에서 보기",
+   "ja": "YouTubeで見る",
+   "zh-Hans": "在 YouTube 观看",
+   "zh-Hant": "在 YouTube 觀看"
+  },
+  "vs_faq_0_q": {
+   "en": "Does VibeSmith change my repositories?",
+   "ko": "VibeSmith가 저장소를 고치나요?",
+   "ja": "VibeSmithはリポジトリを書き換えますか？",
+   "zh-Hans": "VibeSmith 会改动我的仓库吗？",
+   "zh-Hant": "VibeSmith 會改動我的儲存庫嗎？"
+  },
+  "vs_faq_0_a": {
+   "en": "No. It maps what's already there first and doesn't rewrite your repository structure.",
+   "ko": "아니요. 지금 있는 것을 먼저 보여 주고, 저장소 구조를 고쳐 쓰지 않아요.",
+   "ja": "いいえ。今あるものをまず見せるだけで、リポジトリの構造は書き換えません。",
+   "zh-Hans": "不会。它先呈现现有内容，不会改写仓库结构。",
+   "zh-Hant": "不會。它先呈現現有內容，不會改寫儲存庫結構。"
+  },
+  "vs_faq_1_q": {
+   "en": "Which tools does it support?",
+   "ko": "어떤 도구를 지원하나요?",
+   "ja": "どのツールに対応していますか？",
+   "zh-Hans": "支持哪些工具？",
+   "zh-Hant": "支援哪些工具？"
+  },
+  "vs_faq_1_a": {
+   "en": "Setups for Cursor and Claude Code.",
+   "ko": "Cursor와 Claude Code 설정이에요.",
+   "ja": "CursorとClaude Codeの設定です。",
+   "zh-Hans": "Cursor 和 Claude Code 的配置。",
+   "zh-Hant": "Cursor 和 Claude Code 的配置。"
+  },
+  "vs_faq_2_q": {
+   "en": "Is it free?",
+   "ko": "무료인가요?",
+   "ja": "無料ですか？",
+   "zh-Hans": "免费吗？",
+   "zh-Hant": "免費嗎？"
+  },
+  "vs_faq_2_a": {
+   "en": "Yes. It's open source on GitHub, and the builds there include prereleases.",
+   "ko": "네. GitHub에 소스가 공개돼 있고, 프리릴리스 빌드도 거기서 받아요.",
+   "ja": "はい。GitHubでソースを公開していて、プレリリース版もそこから入手できます。",
+   "zh-Hans": "是的。源代码在 GitHub 公开，预发布版本也在那里下载。",
+   "zh-Hant": "是的。原始碼在 GitHub 公開，預發布版本也在那裡下載。"
+  },
+  "vs_faq_3_q": {
+   "en": "I used the old GitLab tap. What do I do?",
+   "ko": "예전 GitLab tap을 썼는데요?",
+   "ja": "以前のGitLab tapを使っていました",
+   "zh-Hans": "以前用的是 GitLab tap，怎么办？",
+   "zh-Hant": "以前用的是 GitLab tap，怎麼辦？"
+  },
+  "vs_faq_3_a": {
+   "en": "Run brew untap aroido/vibesmith, then tap the GitHub repository with the commands above.",
+   "ko": "brew untap aroido/vibesmith를 실행한 뒤 위의 명령으로 GitHub 저장소를 다시 tap해요.",
+   "ja": "brew untap aroido/vibesmithを実行してから、上のコマンドでGitHubリポジトリをtapし直してください。",
+   "zh-Hans": "先运行 brew untap aroido/vibesmith，再用上面的命令重新 tap GitHub 仓库。",
+   "zh-Hant": "先執行 brew untap aroido/vibesmith，再用上面的命令重新 tap GitHub 儲存庫。"
+  },
+  "vs_end_title": {
+   "en": "Audit one repo first",
+   "ko": "저장소 하나부터 살펴보세요",
+   "ja": "まずは1つのリポジトリから",
+   "zh-Hans": "先从一个仓库看起",
+   "zh-Hant": "先從一個儲存庫看起"
+  },
+  "vs_end_sub": {
+   "en": "Expand once one workflow feels cleaner.",
+   "ko": "한 군데가 깔끔해지면 그때 넓혀요.",
+   "ja": "1つがすっきりしたら、そこから広げましょう。",
+   "zh-Hans": "一个理顺了，再推广到其他仓库。",
+   "zh-Hant": "一個理順了，再推廣到其他儲存庫。"
+  }
+ }
+}

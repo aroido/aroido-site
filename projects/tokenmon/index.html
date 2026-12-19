@@ -1,13 +1,14 @@
 <!doctype html>
-<html lang="en-US" data-title-key="tokenmon_seo_title" data-description-key="tokenmon_meta_description" data-locale="en">
+<html lang="en-US" data-title-key="tm_seo_title" data-description-key="tm_meta_description" data-locale="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tokenmon | AI Coding Collection in the Mac Menu Bar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
+    <title>Tokenmon · A creature-collecting game in your Mac menu bar | Aroido</title>
     <meta
       id="metaDescription"
       name="description"
-      content="Tokenmon is a local-first macOS menu bar app that turns Claude Code and Codex usage into passive encounters, automatic results, and local Dex progress."
+      content="Tokenmon is a free macOS menu bar app. As you use Claude Code and Codex, creatures appear, encounters resolve on their own, and your Dex fills up on your Mac. No account, and no prompt text needed for the game."
     />
     <link rel="canonical" href="https://aroido.com/projects/tokenmon/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/projects/tokenmon/" />
@@ -19,50 +20,143 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="en_US" />
-    <meta property="og:title" content="Tokenmon | AI Coding Collection in the Mac Menu Bar" />
+    <meta property="og:title" content="Tokenmon · A creature-collecting game in your Mac menu bar | Aroido" />
     <meta
       property="og:description"
-      content="Tokenmon is a local-first macOS menu bar app that turns Claude Code and Codex usage into passive encounters, automatic results, and local Dex progress."
+      content="Tokenmon is a free macOS menu bar app. As you use Claude Code and Codex, creatures appear, encounters resolve on their own, and your Dex fills up on your Mac. No account, and no prompt text needed for the game."
     />
     <meta property="og:url" content="https://aroido.com/projects/tokenmon/" />
-    <meta property="og:image" content="https://aroido.com/assets/og/tokenmon-og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image" content="https://aroido.com/assets/tokenmon/tokenmon-site-hero.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Tokenmon | AI Coding Collection in the Mac Menu Bar" />
+    <meta name="twitter:title" content="Tokenmon · A creature-collecting game in your Mac menu bar | Aroido" />
     <meta
       name="twitter:description"
-      content="Tokenmon is a local-first macOS menu bar app that turns Claude Code and Codex usage into passive encounters, automatic results, and local Dex progress."
+      content="Tokenmon is a free macOS menu bar app. As you use Claude Code and Codex, creatures appear, encounters resolve on their own, and your Dex fills up on your Mac. No account, and no prompt text needed for the game."
     />
-    <meta name="twitter:image" content="https://aroido.com/assets/og/tokenmon-og.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/assets/tokenmon/tokenmon-icon-1024.png" />
+    <meta name="twitter:image" content="https://aroido.com/assets/tokenmon/tokenmon-site-hero.png" />
+    <meta name="theme-color" content="#171815" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Tokenmon",
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "macOS",
-        "url": "https://aroido.com/projects/tokenmon/",
-        "codeRepository": "https://github.com/aroido/tokenmon",
-        "downloadUrl": "https://github.com/aroido/tokenmon/releases/latest",
-        "inLanguage": "en-US",
-        "description": "A local-first macOS menu bar app that turns Claude Code and Codex usage into passive encounters, automatic results, and local Dex progress.",
-        "featureList": [
-                "Passive creature encounters from normal AI coding usage",
-                "Automatic capture or escape resolution",
-                "Local Seen and Captured Dex state",
-                "Gameplay designed to work without storing prompt or response text"
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://aroido.com/projects/tokenmon/#webpage",
+      "url": "https://aroido.com/projects/tokenmon/",
+      "name": "Tokenmon · A creature-collecting game in your Mac menu bar | Aroido",
+      "description": "Tokenmon is a free macOS menu bar app. As you use Claude Code and Codex, creatures appear, encounters resolve on their own, and your Dex fills up on your Mac. No account, and no prompt text needed for the game.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://aroido.com/#website"
+      },
+      "about": {
+        "@id": "https://aroido.com/projects/tokenmon/#app"
+      },
+      "breadcrumb": {
+        "@id": "https://aroido.com/projects/tokenmon/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://aroido.com/projects/tokenmon/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Aroido",
+          "item": "https://aroido.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Apps",
+          "item": "https://aroido.com/#apps"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Tokenmon",
+          "item": "https://aroido.com/projects/tokenmon/"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://aroido.com/projects/tokenmon/#app",
+      "name": "Tokenmon",
+      "alternateName": [
+        "토큰몬"
+      ],
+      "url": "https://aroido.com/projects/tokenmon/",
+      "mainEntityOfPage": "https://aroido.com/projects/tokenmon/",
+      "description": "As you use Claude Code and Codex, exploration builds up in your menu bar. A creature appears, the encounter ends as captured or escaped on its own, and your Dex grows on your Mac.",
+      "image": "https://aroido.com/assets/tokenmon/tokenmon-site-hero.png",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "macOS 15.0 or later",
+      "downloadUrl": "https://github.com/aroido/tokenmon/releases/latest",
+      "installUrl": "https://github.com/aroido/tokenmon/releases/latest",
+      "sameAs": [
+        "https://github.com/aroido/tokenmon",
+        "https://youtu.be/d49hy6cjauk"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://aroido.com/#organization",
+        "name": "Aroido",
+        "url": "https://aroido.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://aroido.com/projects/tokenmon/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Tokenmon read my prompts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The game doesn't need prompt or response text. Encounters come from how much you use the tools."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which tools does it work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Claude Code and Codex."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to play it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Encounters resolve on their own. Open the menu bar panel whenever you want to check progress or the Dex."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Macs are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Macs with macOS 15 Sequoia or later, on both Intel and Apple silicon."
+          }
+        }
+      ]
+    }
+  ]
 }
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
     <script>
@@ -75,372 +169,81 @@
       gtag("config", "G-WWH8VEQSRM");
     </script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
-    <script async src="https://tally.so/widgets/embed.js"></script>
-    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">Skip to content</a>
-    <main id="main-content" class="site-shell">
-      <header class="topbar reveal" data-reveal>
-        <a class="brand brand-link brand-with-mark" href="/">
-          <img
-            class="brand-mark"
-            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
-            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            alt="Aroido"
-            width="140"
-            height="56"
-            decoding="async"
-          />
-        </a>
-        <nav class="main-nav" aria-label="Main navigation" data-i18n-aria-label="aria_main_nav">
-          <a href="/" data-i18n="nav_home">Home</a>
-          <a href="/projects/" data-nav-parent-current="true" data-i18n="nav_projects">Products</a>
-          <a href="/blog/" data-i18n="nav_blog">Blog</a>
-          <a href="/team/" data-i18n="nav_team">Team</a>
-          <a href="/contact/" data-i18n="nav_contact" data-track-event="contact_cta_click" data-track-label="nav_open_contact_hub">Contact</a>
-        </nav>
-        <div class="header-controls">
-          <nav class="header-context" aria-label="Breadcrumb" data-i18n-aria-label="aria_breadcrumb">
-            <span class="header-context-mark" aria-hidden="true"></span>
-            <a href="/projects/" data-i18n="crumb_product">Products</a>
-            <span class="header-context-sep" aria-hidden="true">/</span>
-            <span aria-current="page" data-i18n="crumb_tokenmon">Tokenmon detail</span>
-          </nav>
-                    <nav class="lang-switch" aria-label="Language switch" data-i18n-aria-label="aria_language_switch">
-            <a class="lang-btn" href="/projects/tokenmon/" data-lang="en" hreflang="en" lang="en-US" aria-current="true" aria-pressed="true">EN</a>
-            <a class="lang-btn" href="/ko/projects/tokenmon/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
-            <a class="lang-btn" href="/ja/projects/tokenmon/" data-lang="ja" hreflang="ja" lang="ja-JP">JA</a>
-            <a class="lang-btn" href="/zh-hans/projects/tokenmon/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">中文</a>
-          </nav>
-          <div class="theme-switch" role="group" aria-label="Theme switch" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">Auto</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">Light</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">Dark</button>
-          </div>
+  <body class="hv2 ap" style="--tint:#8FD694">
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">Skip to content</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill" href="#top"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="32" height="32"><span data-i18n="hv2_apps_tokenmon_name">Tokenmon</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">EN</span><span class="sr" data-i18n="hv2_nav_lang">Language</span></button>
+        <a class="hbtn hide-m" href="/contact/" data-i18n="hv2_nav_contact">Contact</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">All apps</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/projects/tokenmon/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/projects/tokenmon/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/projects/tokenmon/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/projects/tokenmon/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/projects/tokenmon/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="All apps" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">Close</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhone apps</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/projects/trend-atlas/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">Notes that remind you when you’re nearby</small></span></a><a class="mapp" style="--i:1" href="https://photoarrival.aroido.com/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">Photo Arrival</b><small data-i18n="hv2_apps_arrival_line">Photos land right on their widget</small></span></a><a class="mapp" style="--i:2" href="https://aroido.com/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">Mongle Picture Diary</b><small data-i18n="hv2_apps_mongle_line">A few photos become a picture diary</small></span></a><a class="mapp" style="--i:3" href="https://aroido.com/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">Ttokeotne</b><small data-i18n="hv2_apps_ttokeotne_line">Watch your child grow up in your own photos</small></span></a><a class="mapp" style="--i:4" href="/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">A display case for things you can&#39;t throw away</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">Browser games</h2>
+        <div class="mgrid"><a class="mapp" style="--i:4" href="/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">Kkochi Pocha</b><small data-i18n="hv2_apps_kkochi_line">Skewer, grill, and sauce every order</small></span></a><a class="mapp" style="--i:5" href="https://snow.aroido.com/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">Snow Village</b><small data-i18n="hv2_apps_snow_line">A Christmas market you walk through together</small></span></a><a class="mapp" style="--i:6" href="https://gyebo.aroido.com/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">Trend Atlas</b><small data-i18n="hv2_apps_gyebo_line">A family tree of 900+ online spaces</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Mac tools</h2>
+        <div class="mgrid"><a class="mapp" style="--i:7" href="/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">Your AI coding usage, turned into monsters</small></span></a><a class="mapp" style="--i:8" href="/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">Puts your displays back where they were</small></span></a><a class="mapp" style="--i:9" href="/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">Find where AI coding setups drift apart</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:10" href="/#news" data-i18n="hv2_nav_news">News</a><a style="--i:11" href="/#studio" data-i18n="hv2_nav_studio">Studio</a><a style="--i:12" href="/projects/" data-i18n="nav_projects">Products</a><a style="--i:13" href="/team/" data-i18n="nav_team">Team</a><a style="--i:14" href="/blog/" data-i18n="hv2_nav_blog">Blog</a><a style="--i:15" href="/contact/" data-i18n="hv2_nav_contact">Contact</a></div>
+      </div>
+    </div>
+    <main id="main">
+        <section class="ap-hero" id="top" aria-labelledby="apTitle">
+        <span class="ap-glow g1" aria-hidden="true"></span><span class="ap-glow g2" aria-hidden="true"></span>
+        <div class="wrap wide"><div>
+        <nav aria-label="Breadcrumb" data-i18n-aria-label="aria_breadcrumb"><ol class="crumbs in" style="--i:0"><li><a href="/">Aroido</a></li><li><a href="/#apps" data-i18n="hv2_nav_apps">Apps</a></li><li aria-current="page"><span data-i18n="hv2_apps_tokenmon_name">Tokenmon</span></li></ol></nav>
+        <div class="ap-id in" style="--i:1"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="60" height="60"><p data-i18n="tm_kicker">macOS menu bar · Free</p></div>
+        <h1 class="ap-h1 phr in" id="apTitle" style="--i:2" data-i18n="hv2_apps_tokenmon_name">Tokenmon</h1>
+        <p class="ap-lead phr in" style="--i:3" data-i18n="tm_lead">Keep coding. Tokenmon collects quietly</p>
+        <p class="ap-desc in" style="--i:4" data-i18n="tm_desc">As you use Claude Code and Codex, exploration builds up in your menu bar. A creature appears, the encounter ends as captured or escaped on its own, and your Dex grows on your Mac.</p>
+        <div class="ap-ctas in" style="--i:5"><a class="btn primary on-dark" href="#download" data-track-event="product_card_click" data-track-label="app_page_tokenmon"><span data-i18n="tm_cta_install">Install</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="btn line" href="https://github.com/aroido/tokenmon"><span data-i18n="tm_cta_github">View on GitHub</span></a></div>
+        <ul class="facts in" style="--i:6"><li data-i18n="tm_fact_os">macOS 15 Sequoia+</li><li data-i18n="app_free">Free</li><li data-i18n="tm_fact_account">No account</li><li data-i18n="tm_fact_prompt">No prompt text needed</li></ul>
         </div>
-      </header>
-
-      <section class="page-hero tokenmon-hero reveal" data-reveal>
-        <div class="page-hero-grid">
-          <div class="page-hero-copy">
-            <div class="kicker-row">
-              <img
-                class="product-app-icon product-app-icon-sm"
-                src="/assets/tokenmon/tokenmon-icon-1024.png"
-                alt=""
-                aria-hidden="true"
-                width="44"
-                height="44"
-                loading="lazy"
-                decoding="async"
-              />
-              <p class="kicker" data-i18n="tokenmon_kicker">Tokenmon</p>
-            </div>
-            <h1 data-i18n="tokenmon_title">Keep coding. Tokenmon collects quietly.</h1>
-            <p data-i18n="tokenmon_description">Claude Code and Codex usage becomes passive encounters, automatic results, and local Dex progress in your Mac menu bar.</p>
-            <p class="hero-hook" data-i18n="tokenmon_hook">No account, local-first, and no prompt text needed for gameplay.</p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="https://github.com/aroido/tokenmon/releases/latest" target="_blank" rel="noreferrer" data-i18n="tokenmon_cta_primary" data-track-event="download_cta_click" data-track-label="tokenmon_open_download">Download DMG</a>
-              <a class="btn btn-ghost" href="#download" data-i18n="tokenmon_cta_secondary" data-track-event="download_cta_click" data-track-label="tokenmon_open_homebrew">Install with Homebrew</a>
-              <a class="btn btn-ghost" href="https://github.com/aroido/tokenmon" target="_blank" rel="noreferrer" data-i18n="tokenmon_cta_github" data-track-event="hero_cta_click" data-track-label="tokenmon_open_github">View GitHub</a>
-            </div>
-            <div class="hero-proof-row">
-              <span class="status-pill" data-i18n="tokenmon_status_pill_1">No account</span>
-              <span class="status-pill" data-i18n="tokenmon_status_pill_2">Local-first Dex</span>
-              <span class="status-pill" data-i18n="tokenmon_status_pill_3">No prompt text for gameplay</span>
-            </div>
-          </div>
-          <aside class="page-hero-proof tokenmon-promo-proof" aria-label="Tokenmon install preview" data-i18n-aria-label="aria_tokenmon_hero_visual">
-            <img
-              class="tokenmon-promo-hero-image"
-              src="/assets/tokenmon/tokenmon-site-hero.png"
-              alt=""
-              width="2400"
-              height="1350"
-              loading="eager"
-              decoding="async"
-            />
-            <p class="page-hero-proof-caption" data-i18n="tokenmon_hero_visual_caption">Screenshot-based public preview of the install path and collection loop.</p>
-          </aside>
-        </div>
-      </section>
-
-      <section id="intro-video" class="section section-media reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="tokenmon_video_eyebrow">INTRO VIDEO</p>
-          <h2 data-i18n="tokenmon_video_title">See the collection loop before you install it</h2>
-          <p data-i18n="tokenmon_video_desc">The short public intro shows Tokenmon as a tiny menu bar game powered by normal AI coding usage.</p>
-        </div>
-        <div class="single-grid">
-          <div class="media-card media-card-hero media-live media-video" data-video-embed data-video-id="d49hy6cjauk">
-            <button
-              class="video-embed-trigger"
-              type="button"
-              data-video-trigger
-              aria-label="Play the Tokenmon intro video on this page"
-              data-i18n-aria-label="aria_video_tokenmon_play"
-              data-track-event="video_demo_play"
-              data-track-label="tokenmon_intro_inline"
-            >
-              <img
-                class="video-embed-poster"
-                src="/assets/tokenmon/tokenmon-site-hero.png"
-                alt=""
-                width="2400"
-                height="1350"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="video-embed-scrim" aria-hidden="true"></span>
-              <span class="video-embed-content">
-                <span class="media-tag" data-i18n="tokenmon_video_tag">Product intro</span>
-                <strong data-i18n="tokenmon_video_card_title">A tiny menu bar game powered by your AI usage</strong>
-                <span class="video-embed-copy" data-i18n="tokenmon_video_card_desc">Watch the real intro first, then use the screenshots below to inspect the menu bar, Dex, and setup surfaces.</span>
-                <span class="video-embed-cta" data-i18n="video_demo_cta">Play demo</span>
-              </span>
-            </button>
-            <noscript>
-              <iframe
-                class="video-embed-frame"
-                src="https://www.youtube-nocookie.com/embed/d49hy6cjauk?rel=0"
-                title="Tokenmon intro video"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen
-              ></iframe>
-            </noscript>
-          </div>
-        </div>
-        <p class="video-note" data-i18n="tokenmon_video_note">The player loads only after you press play, keeping the page light while still showing the public intro.</p>
-        <div class="media-inline-actions">
-          <a
-            class="inline-link"
-            href="https://youtu.be/d49hy6cjauk"
-            target="_blank"
-            rel="noreferrer"
-            data-i18n="tokenmon_video_watch_youtube"
-            data-track-event="video_demo_open_external"
-            data-track-label="tokenmon_intro_youtube"
-          >Watch on YouTube</a>
-          <a class="inline-link" href="#download" data-i18n="tokenmon_video_cta_secondary" data-track-event="hero_cta_click" data-track-label="tokenmon_intro_open_download">Go to install options</a>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="tokenmon_keep_eyebrow">WHY PEOPLE KEEP IT OPEN</p>
-          <h2 data-i18n="tokenmon_keep_title">A playful companion that stays out of the way</h2>
-          <p data-i18n="tokenmon_keep_desc">Tokenmon is strongest when it turns work that already happens into a small background reward loop.</p>
-        </div>
-        <div class="split-grid">
-          <article class="story-card">
-            <p class="mini-label" data-i18n="tokenmon_keep_1_label">PASSIVE</p>
-            <h3 data-i18n="tokenmon_keep_1_title">No manual battle flow</h3>
-            <p data-i18n="tokenmon_keep_1_body">The app does not ask you to stop coding and tap through encounters. It resolves them automatically.</p>
-          </article>
-          <article class="story-card highlight">
-            <p class="mini-label" data-i18n="tokenmon_keep_2_label">AMBIENT</p>
-            <h3 data-i18n="tokenmon_keep_2_title">The menu bar stays glanceable</h3>
-            <p data-i18n="tokenmon_keep_2_body">Open it when you want the current state, progress, recent encounter, or Dex view without turning work into a dashboard session.</p>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="tokenmon_keep_3_label">LOCAL</p>
-            <h3 data-i18n="tokenmon_keep_3_title">Collection state lives on your Mac</h3>
-            <p data-i18n="tokenmon_keep_3_body">The current public build does not require an account or cloud sync. The product story starts with local state and low-friction install paths.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="tokenmon_loop_eyebrow">CORE LOOP</p>
-          <h2 data-i18n="tokenmon_loop_title">How the collection loop feels</h2>
-          <p data-i18n="tokenmon_loop_desc">The product turns AI coding activity into exploration, then lets the app handle the encounter result.</p>
-        </div>
-        <div class="metric-grid proof-strip-grid">
-          <article class="metric-card proof-strip-card">
-            <p class="mini-label" data-i18n="tokenmon_loop_1_label">STEP 01</p>
-            <h3 data-i18n="tokenmon_loop_1_title">Use Claude Code or Codex like usual</h3>
-            <p data-i18n="tokenmon_loop_1_body">Tokenmon is designed around existing coding flow rather than a separate play session.</p>
-          </article>
-          <article class="metric-card proof-strip-card proof-strip-card-accent">
-            <p class="mini-label" data-i18n="tokenmon_loop_2_label">STEP 02</p>
-            <h3 data-i18n="tokenmon_loop_2_title">Exploration progress builds</h3>
-            <p data-i18n="tokenmon_loop_2_body">Normal usage becomes progress toward the next encounter without requiring prompt or response text for gameplay.</p>
-          </article>
-          <article class="metric-card proof-strip-card">
-            <p class="mini-label" data-i18n="tokenmon_loop_3_label">STEP 03</p>
-            <h3 data-i18n="tokenmon_loop_3_title">A creature appears and resolves</h3>
-            <p data-i18n="tokenmon_loop_3_body">Each encounter automatically ends as captured or escaped, keeping the interaction lightweight.</p>
-          </article>
-          <article class="metric-card proof-strip-card proof-strip-card-accent">
-            <p class="mini-label" data-i18n="tokenmon_loop_4_label">STEP 04</p>
-            <h3 data-i18n="tokenmon_loop_4_title">Your Dex fills locally</h3>
-            <p data-i18n="tokenmon_loop_4_body">Seen and Captured progress accumulates on the Mac so the collection can grow over time.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="tokenmon_privacy_eyebrow">TRUST BOUNDARY</p>
-          <h2 data-i18n="tokenmon_privacy_title">Playful does not mean invasive</h2>
-          <p data-i18n="tokenmon_privacy_desc">The current public story is intentionally narrow: local-first collection, no account requirement, and no prompt text needed for gameplay.</p>
-        </div>
-        <div class="split-grid">
-          <article class="story-card highlight">
-            <p class="mini-label" data-i18n="tokenmon_privacy_1_label">PROMPTS</p>
-            <h3 data-i18n="tokenmon_privacy_1_title">Gameplay does not require storing prompt text</h3>
-            <p data-i18n="tokenmon_privacy_1_body">Tokenmon should be judged as an ambient companion, not a tool that reads or ranks what you typed.</p>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="tokenmon_privacy_2_label">ACCOUNT</p>
-            <h3 data-i18n="tokenmon_privacy_2_title">No account required today</h3>
-            <p data-i18n="tokenmon_privacy_2_body">Trying the app starts with a Mac install path, not a hosted dashboard or signup flow.</p>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="tokenmon_privacy_3_label">SOURCE</p>
-            <h3 data-i18n="tokenmon_privacy_3_title">Source-available public mirror</h3>
-            <p data-i18n="tokenmon_privacy_3_body">The public repository carries shipped snapshots, release assets, and the install channel while day-to-day maintainer workflow stays separate.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="proof" class="section section-media reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="tokenmon_media_eyebrow">VISUAL PROOF</p>
-          <h2 data-i18n="tokenmon_media_title">The real product surface is small, visible, and inspectable</h2>
-          <p data-i18n="tokenmon_media_desc">Start with the menu bar loop, then inspect the Dex and settings views that make the collection and setup visible.</p>
-          <ul class="proof-chip-row" aria-label="Tokenmon proof signals" data-i18n-aria-label="aria_tokenmon_media_proof">
-            <li class="proof-chip" data-i18n="tokenmon_media_chip_1">Animated menu bar strip</li>
-            <li class="proof-chip" data-i18n="tokenmon_media_chip_2">Seen and Captured Dex</li>
-            <li class="proof-chip" data-i18n="tokenmon_media_chip_3">Settings and provider setup</li>
-          </ul>
-        </div>
-        <div class="media-proof-grid">
-          <figure class="media-card media-card-hero media-live media-proof-hero">
-            <img
-              class="media-visual media-pixel-preview"
-              src="/assets/tokenmon/menu-hero-en-dark.gif"
-              alt=""
-              data-media-src-en-light="/assets/tokenmon/menu-hero-en-light.gif"
-              data-media-src-en-dark="/assets/tokenmon/menu-hero-en-dark.gif"
-              data-media-src-ko-light="/assets/tokenmon/menu-hero-ko-light.gif"
-              data-media-src-ko-dark="/assets/tokenmon/menu-hero-ko-dark.gif"
-              width="88"
-              height="44"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-overlay media-placeholder">
-              <span class="media-tag" data-i18n="tokenmon_media_demo_tag">Menu bar loop</span>
-              <strong data-i18n="tokenmon_media_demo_title">A tiny strip shows field motion and encounter state while you work</strong>
-              <p data-i18n="tokenmon_media_demo_desc">The loop is intentionally small: it should feel like a companion beside coding, not a new command center.</p>
-            </div>
-            <figcaption data-i18n="tokenmon_media_demo_caption">Current public Tokenmon menu bar animation.</figcaption>
-          </figure>
-          <figure class="media-card">
-            <img
-              class="media-visual"
-              src="/assets/tokenmon/seen-dex-en-dark.png"
-              alt=""
-              data-media-src-en-light="/assets/tokenmon/seen-dex-en-light.png"
-              data-media-src-en-dark="/assets/tokenmon/seen-dex-en-dark.png"
-              data-media-src-ko-light="/assets/tokenmon/seen-dex-ko-light.png"
-              data-media-src-ko-dark="/assets/tokenmon/seen-dex-ko-dark.png"
-              width="2240"
-              height="1942"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder">
-              <span class="media-tag" data-i18n="tokenmon_media_dex_tag">Dex</span>
-              <strong data-i18n="tokenmon_media_dex_title">Seen and Captured states make progress concrete</strong>
-            </div>
-            <figcaption data-i18n="tokenmon_media_dex_caption">The Dex view turns the passive loop into a collection you can inspect later.</figcaption>
-          </figure>
-          <figure class="media-card">
-            <img
-              class="media-visual"
-              src="/assets/tokenmon/settings-en-dark.png"
-              alt=""
-              data-media-src-en-light="/assets/tokenmon/settings-en-light.png"
-              data-media-src-en-dark="/assets/tokenmon/settings-en-dark.png"
-              data-media-src-ko-light="/assets/tokenmon/settings-ko-light.png"
-              data-media-src-ko-dark="/assets/tokenmon/settings-ko-dark.png"
-              width="1520"
-              height="1688"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder">
-              <span class="media-tag" data-i18n="tokenmon_media_settings_tag">Settings</span>
-              <strong data-i18n="tokenmon_media_settings_title">Provider setup and preferences stay visible</strong>
-            </div>
-            <figcaption data-i18n="tokenmon_media_settings_caption">Settings keep setup and presentation choices inspectable instead of hiding them behind magic.</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section id="download" class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="tokenmon_download_eyebrow">INSTALL</p>
-          <h2 data-i18n="tokenmon_download_title">Install the public Tokenmon build</h2>
-          <p data-i18n="tokenmon_download_desc">GitHub Releases and Homebrew are the current public paths. Tokenmon requires macOS Sequoia or later.</p>
-        </div>
-        <div class="download-grid">
-          <article class="route-card highlight">
-            <h3 data-i18n="tokenmon_download_release_title">Option A. Download DMG</h3>
-            <p data-i18n="tokenmon_download_release_desc">Open the latest GitHub release for the DMG, release notes, checksums, and Sparkle update metadata.</p>
-            <a class="download-path" href="https://github.com/aroido/tokenmon/releases/latest" target="_blank" rel="noreferrer">https://github.com/aroido/tokenmon/releases/latest</a>
-            <div class="hero-actions download-actions">
-              <a class="btn btn-primary" href="https://github.com/aroido/tokenmon/releases/latest" target="_blank" rel="noreferrer" data-i18n="tokenmon_download_release_cta" data-track-event="download_cta_click" data-track-label="tokenmon_download_release_page">Download DMG from GitHub Releases</a>
-              <a class="btn btn-ghost" href="https://github.com/aroido/tokenmon" target="_blank" rel="noreferrer" data-i18n="tokenmon_download_repo_cta" data-track-event="hero_cta_click" data-track-label="tokenmon_download_repo">View GitHub</a>
-            </div>
-            <p class="download-note" data-i18n="tokenmon_download_release_note">The public repo is source-available and acts as the release mirror for shipped snapshots.</p>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="tokenmon_download_brew_title">Option B. Install with Homebrew</h3>
-            <p data-i18n="tokenmon_download_brew_desc">Use the cask path if you prefer installing and upgrading from the terminal.</p>
-            <div class="download-command-head">
-              <p class="mini-label" data-i18n="tokenmon_download_brew_label">Install command</p>
-              <button
-                class="copy-command-btn"
-                type="button"
-                data-copy-target="tokenmon-brew-command"
-                data-i18n="copy_command"
-                data-track-event="copy_command_click"
-                data-track-label="tokenmon_copy_brew_command"
-              >Copy command</button>
-            </div>
-            <pre id="tokenmon-brew-command" class="download-command"><code data-i18n="tokenmon_download_brew_command">brew install --cask aroido/tokenmon/tokenmon</code></pre>
-            <p class="download-note" data-i18n="tokenmon_download_brew_note">Release builds can update in-app, so the Homebrew path is mainly for initial install and terminal-driven upgrades.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="contact" class="contact-panel reveal" data-reveal>
-        <h2 data-i18n="tokenmon_contact_title">Start by keeping it open during one normal AI coding session.</h2>
-        <p data-i18n="tokenmon_contact_desc">Tokenmon makes sense when the loop feels quiet enough to live beside work. Try one session, then decide if the collection is worth keeping.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="https://github.com/aroido/tokenmon/releases/latest" target="_blank" rel="noreferrer" data-i18n="tokenmon_cta_primary" data-track-event="download_cta_click" data-track-label="tokenmon_contact_open_download">Download DMG</a>
-          <a class="btn btn-ghost" href="https://github.com/aroido/tokenmon" target="_blank" rel="noreferrer" data-i18n="tokenmon_cta_github" data-track-event="hero_cta_click" data-track-label="tokenmon_contact_open_github">View GitHub</a>
-          <a class="btn btn-ghost" href="/projects/" data-i18n="tokenmon_contact_secondary" data-track-event="hero_cta_click" data-track-label="tokenmon_contact_open_products">Back to products</a>
-        </div>
-      </section>
+        <div class="ap-stage mac"><div class="ap-mac"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="scr"><video autoplay muted loop playsinline preload="metadata" poster="/assets/home/v2/media/tokenmon-en.jpg" data-media-poster-ko="/assets/home/v2/media/tokenmon-ko.jpg" src="/assets/home/v2/media/tokenmon-en.mp4" data-media-src-ko="/assets/home/v2/media/tokenmon-ko.mp4"></video></div></div></div>
+        </div></section>
+        <section class="ap-sec" id="how" aria-labelledby="stepsTitle"><div class="wrap">
+        <p class="kicker" data-i18n="app_how_kicker">How it works</p><h2 class="h2 phr rv" id="stepsTitle" data-i18n="tm_how_title">A tiny game that runs beside your work</h2><p class="ap-sub rv" data-i18n="tm_how_sub">You never have to stop coding to play.</p>
+        <ol class="steps" style="--n:4"><li class="step rv txt-only" style="transition-delay:0ms"><div><h3><i>01</i><span data-i18n="tm_step_0_t">Code as usual</span></h3><p data-i18n="tm_step_0">Use Claude Code or Codex the way you already do.</p></div></li><li class="step rv txt-only" style="transition-delay:70ms"><div><h3><i>02</i><span data-i18n="tm_step_1_t">Exploration builds</span></h3><p data-i18n="tm_step_1">Your usage turns into progress toward the next encounter.</p></div></li><li class="step rv txt-only" style="transition-delay:140ms"><div><h3><i>03</i><span data-i18n="tm_step_2_t">A creature appears</span></h3><p data-i18n="tm_step_2">Each encounter ends as captured or escaped on its own. No tapping through battles.</p></div></li><li class="step rv txt-only" style="transition-delay:210ms"><div><h3><i>04</i><span data-i18n="tm_step_3_t">Your Dex fills up</span></h3><p data-i18n="tm_step_3">Seen and Captured records build up on your Mac over time.</p></div></li></ol>
+        <div class="shots"><figure class="shot rv" style="transition-delay:0ms"><div class="ap-plain cut"><img src="/assets/apps/tokenmon/menu-en.webp" data-media-src-ko="/assets/apps/tokenmon/menu-ko.webp" alt="" width="720" height="960"></div><figcaption data-i18n="tm_shot_menu">The menu bar panel</figcaption></figure><figure class="shot rv" style="transition-delay:90ms"><div class="ap-plain cut"><img src="/assets/apps/tokenmon/dex-en.webp" data-media-src-ko="/assets/apps/tokenmon/dex-ko.webp" alt="" width="1100" height="954"></div><figcaption data-i18n="tm_shot_dex">Seen and Captured in the Dex</figcaption></figure><figure class="shot rv" style="transition-delay:180ms"><div class="ap-plain cut"><img src="/assets/apps/tokenmon/settings-en.webp" data-media-src-ko="/assets/apps/tokenmon/settings-ko.webp" alt="" width="1000" height="1111"></div><figcaption data-i18n="tm_shot_settings">Settings you can check anytime</figcaption></figure></div>
+        </div></section>
+        <section class="ap-sec dark" id="privacy" aria-labelledby="modesTitle"><div class="wrap">
+        <p class="kicker" data-i18n="tm_modes_kicker">Privacy</p><h2 class="h2 phr rv" id="modesTitle" data-i18n="tm_modes_title">Playful, without reading what you type</h2>
+        <div class="modes" style="--n:3"><article class="mode rv no-pic" style="transition-delay:0ms"><div class="txt"><h3 class="phr" data-i18n="tm_mode_0_t">No prompt text</h3><p data-i18n="tm_mode_0_b">The game doesn&#39;t need to store what you typed or what the AI answered.</p></div></article><article class="mode rv no-pic" style="transition-delay:90ms"><div class="txt"><h3 class="phr" data-i18n="tm_mode_1_t">No account</h3><p data-i18n="tm_mode_1_b">Install it and it runs. There&#39;s no sign-up and no cloud dashboard.</p></div></article><article class="mode rv no-pic" style="transition-delay:180ms"><div class="txt"><h3 class="phr" data-i18n="tm_mode_2_t">Dex stays on your Mac</h3><p data-i18n="tm_mode_2_b">Your collection is kept locally. The public GitHub repository carries released snapshots and release files.</p></div></article></div>
+        </div></section>
+        
+        <section class="ap-sec" id="download" aria-labelledby="installTitle"><div class="wrap">
+        <p class="kicker" data-i18n="app_install_kicker">Install</p><h2 class="h2 phr rv" id="installTitle" data-i18n="tm_install_title">Two ways to install</h2><p class="ap-sub rv" data-i18n="tm_install_sub">Requires macOS 15 Sequoia or later. Release builds can update themselves in the app.</p>
+        <div class="inst"><article class="inst-card rv" style="transition-delay:0ms"><p class="tag">01</p><h3 data-i18n="tm_inst_dmg_t">Download the DMG</h3><p data-i18n="tm_inst_dmg_b">Get the latest DMG from GitHub Releases and drag Tokenmon into Applications.</p><a class="btn line" href="https://github.com/aroido/tokenmon/releases/latest"><span data-i18n="tm_inst_dmg_cta">Latest release on GitHub</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></article><article class="inst-card rv" style="transition-delay:90ms"><p class="tag">02</p><h3 data-i18n="tm_inst_brew_t">Install with Homebrew</h3><p data-i18n="tm_inst_brew_b">If you prefer the terminal, install the cask with one command.</p><pre><code>brew install --cask aroido/tokenmon/tokenmon</code></pre></article></div>
+        
+        </div></section>
+        <section class="ap-sec" id="info" aria-labelledby="infoTitle"><div class="wrap glance">
+        <div><p class="kicker" data-i18n="app_info_kicker">At a glance</p><h2 class="h2 phr rv" id="infoTitle" data-i18n="hv2_apps_tokenmon_name">Tokenmon</h2></div>
+        <dl><div><dt data-i18n="app_l_platform">Platform</dt><dd data-i18n="tm_info_platform">macOS menu bar app (Intel and Apple silicon)</dd></div><div><dt data-i18n="app_l_requires">Requires</dt><dd data-i18n="tm_info_requires">macOS 15 Sequoia or later</dd></div><div><dt data-i18n="app_l_price">Price</dt><dd data-i18n="app_free">Free</dd></div><div><dt data-i18n="app_l_account">Account</dt><dd data-i18n="tm_info_account">Not needed</dd></div><div><dt data-i18n="app_l_source">Source code</dt><dd><a href="https://github.com/aroido/tokenmon">github.com/aroido/tokenmon</a></dd></div><div><dt data-i18n="tm_info_video_l">Intro video</dt><dd><a href="https://youtu.be/d49hy6cjauk"><span data-i18n="tm_info_video">Watch on YouTube</span></a></dd></div><div><dt data-i18n="app_l_maker">Made by</dt><dd data-i18n="app_maker_v">Aroido, Seoul</dd></div></dl>
+        </div></section>
+        <section class="ap-sec" id="faq" aria-labelledby="faqTitle" style="padding-top:0"><div class="wrap faq">
+        <div><p class="kicker">FAQ</p><h2 class="h2 phr rv" id="faqTitle" data-i18n="app_faq_title">Common questions</h2></div>
+        <div class="qa"><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa0" id="qb0"><span data-i18n="tm_faq_0_q">Does Tokenmon read my prompts?</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa0" role="region" aria-labelledby="qb0"><div><p data-i18n="tm_faq_0_a">The game doesn&#39;t need prompt or response text. Encounters come from how much you use the tools.</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa1" id="qb1"><span data-i18n="tm_faq_1_q">Which tools does it work with?</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa1" role="region" aria-labelledby="qb1"><div><p data-i18n="tm_faq_1_a">Claude Code and Codex.</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa2" id="qb2"><span data-i18n="tm_faq_2_q">Do I have to play it?</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa2" role="region" aria-labelledby="qb2"><div><p data-i18n="tm_faq_2_a">No. Encounters resolve on their own. Open the menu bar panel whenever you want to check progress or the Dex.</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa3" id="qb3"><span data-i18n="tm_faq_3_q">Which Macs are supported?</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa3" role="region" aria-labelledby="qb3"><div><p data-i18n="tm_faq_3_a">Macs with macOS 15 Sequoia or later, on both Intel and Apple silicon.</p></div></div></div></div>
+        </div></section>
+        <section class="ap-end" aria-labelledby="endTitle"><div class="wrap"><h2 class="phr rv" id="endTitle" data-i18n="tm_end_title">Leave it open for one coding session</h2><p class="rv" data-i18n="tm_end_sub">See what shows up in your menu bar.</p><a class="btn rv" href="#download" data-track-event="product_card_click" data-track-label="app_page_tokenmon_end"><span data-i18n="tm_cta_install">Install</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></section>
+        <section class="ap-sec" id="more" aria-labelledby="moreTitle" style="padding-top:96px"><div class="wrap"><h2 class="h2 phr rv" id="moreTitle" data-i18n="app_more_title">More from Aroido</h2><div class="more"><a href="/projects/trend-atlas/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">Notes that remind you when you’re nearby</small></span></a><a href="https://photoarrival.aroido.com/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">Photo Arrival</b><small data-i18n="hv2_apps_arrival_line">Photos land right on their widget</small></span></a><a href="https://aroido.com/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">Mongle Picture Diary</b><small data-i18n="hv2_apps_mongle_line">A few photos become a picture diary</small></span></a><a href="https://aroido.com/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">Ttokeotne</b><small data-i18n="hv2_apps_ttokeotne_line">Watch your child grow up in your own photos</small></span></a><a href="/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">A display case for things you can&#39;t throw away</small></span></a><a href="/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">Kkochi Pocha</b><small data-i18n="hv2_apps_kkochi_line">Skewer, grill, and sauce every order</small></span></a><a href="https://snow.aroido.com/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">Snow Village</b><small data-i18n="hv2_apps_snow_line">A Christmas market you walk through together</small></span></a><a href="https://gyebo.aroido.com/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">Trend Atlas</b><small data-i18n="hv2_apps_gyebo_line">A family tree of 900+ online spaces</small></span></a><a href="/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">Puts your displays back where they were</small></span></a><a href="/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">Find where AI coding setups drift apart</small></span></a></div></div></section>
     </main>
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <a class="site-footer-brand" href="/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
-        <nav class="site-footer-links" aria-label="Aroido">
-          <a href="/projects/" data-i18n="nav_projects">Products</a><a href="/team/" data-i18n="nav_team">Team</a><a href="/blog/" data-i18n="hv2_nav_blog">Blog</a><a href="/contact/" data-i18n="hv2_nav_contact">Contact</a><a href="/privacy/" data-i18n="hv2_footer_privacy">Privacy</a>
-        </nav>
-        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">Made by two people in Seoul</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="Apps" data-i18n-aria-label="hv2_nav_apps"><a href="/#apps" data-i18n="hv2_nav_apps">Apps</a><a href="/projects/" data-i18n="nav_projects">Products</a><a href="/#news" data-i18n="hv2_nav_news">News</a><a href="/team/" data-i18n="nav_team">Team</a><a href="/blog/" data-i18n="hv2_nav_blog">Blog</a><a href="/contact/" data-i18n="hv2_nav_contact">Contact</a><a href="/privacy/" data-i18n="hv2_footer_privacy">Privacy</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/projects/tokenmon/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/projects/tokenmon/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/projects/tokenmon/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/projects/tokenmon/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/projects/tokenmon/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">Made by two people in Seoul</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>
     </footer>
-    <script src="../../script.js"></script>
   </body>
 </html>

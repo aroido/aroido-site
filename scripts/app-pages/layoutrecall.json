@@ -1,0 +1,524 @@
+{
+ "slug": "layoutrecall",
+ "app": "layoutrecall",
+ "order": 9,
+ "tint": "#4F8BFF",
+ "nameKey": "hv2_apps_layoutrecall_name",
+ "titleKey": "lr_seo_title",
+ "descriptionKey": "lr_meta_description",
+ "play": {
+  "url": "#download",
+  "labelKey": "lr_cta_install"
+ },
+ "ogImage": "https://aroido.com/assets/layoutrecall/social-card.png",
+ "alternateName": [
+  "Layout Recall"
+ ],
+ "ld": {
+  "type": "SoftwareApplication",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "macOS",
+  "downloadUrl": "https://github.com/aroido/layoutrecall/releases/latest",
+  "sameAs": [
+   "https://github.com/aroido/layoutrecall"
+  ],
+  "license": "https://github.com/aroido/layoutrecall",
+  "price": "0"
+ },
+ "hero": {
+  "kickerKey": "lr_kicker",
+  "leadKey": "lr_lead",
+  "descKey": "lr_desc",
+  "secondary": {
+   "href": "https://github.com/aroido/layoutrecall",
+   "labelKey": "lr_cta_github"
+  },
+  "facts": [
+   "lr_fact_os",
+   "app_free",
+   "lr_fact_oss",
+   "lr_fact_safe"
+  ],
+  "media": {
+   "kind": "mac",
+   "video": "/assets/home/v2/media/layoutrecall.mp4",
+   "poster": "/assets/home/v2/media/layoutrecall.jpg",
+   "w": 1200,
+   "h": 676
+  }
+ },
+ "steps": {
+  "id": "how",
+  "kickerKey": "app_how_kicker",
+  "titleKey": "lr_how_title",
+  "items": [
+   {
+    "t": "lr_step_0_t",
+    "b": "lr_step_0"
+   },
+   {
+    "t": "lr_step_1_t",
+    "b": "lr_step_1"
+   },
+   {
+    "t": "lr_step_2_t",
+    "b": "lr_step_2"
+   }
+  ],
+  "shots": [
+   {
+    "src": "/assets/apps/layoutrecall/hero.jpg",
+    "w": 1200,
+    "h": 750,
+    "kind": "plain",
+    "caption": "lr_shot_hero"
+   },
+   {
+    "src": "/assets/apps/layoutrecall/trust.jpg",
+    "w": 1200,
+    "h": 675,
+    "kind": "plain",
+    "caption": "lr_shot_trust"
+   },
+   {
+    "src": "/assets/apps/layoutrecall/profiles.jpg",
+    "w": 1200,
+    "h": 675,
+    "kind": "plain",
+    "caption": "lr_shot_profiles"
+   }
+  ]
+ },
+ "modes": {
+  "id": "fit",
+  "kickerKey": "lr_modes_kicker",
+  "titleKey": "lr_modes_title",
+  "items": [
+   {
+    "t": "lr_mode_0_t",
+    "b": "lr_mode_0_b"
+   },
+   {
+    "t": "lr_mode_1_t",
+    "b": "lr_mode_1_b"
+   },
+   {
+    "t": "lr_mode_2_t",
+    "b": "lr_mode_2_b"
+   }
+  ]
+ },
+ "install": {
+  "id": "download",
+  "kickerKey": "app_install_kicker",
+  "titleKey": "lr_install_title",
+  "subKey": "lr_install_sub",
+  "items": [
+   {
+    "t": "lr_inst_dmg_t",
+    "b": "lr_inst_dmg_b",
+    "link": {
+     "href": "https://github.com/aroido/layoutrecall/releases/latest",
+     "labelKey": "lr_inst_dmg_cta"
+    }
+   },
+   {
+    "t": "lr_inst_brew_t",
+    "b": "lr_inst_brew_b",
+    "code": [
+     "brew install --cask aroido/layoutrecall/layoutrecall"
+    ]
+   }
+  ]
+ },
+ "info": {
+  "rows": [
+   [
+    "app_l_platform",
+    {
+     "key": "lr_info_platform"
+    }
+   ],
+   [
+    "app_l_requires",
+    {
+     "key": "lr_info_requires"
+    }
+   ],
+   [
+    "app_l_price",
+    {
+     "key": "app_free"
+    }
+   ],
+   [
+    "app_l_source",
+    {
+     "link": "https://github.com/aroido/layoutrecall",
+     "text": "github.com/aroido/layoutrecall"
+    }
+   ],
+   [
+    "app_l_maker",
+    {
+     "key": "app_maker_v"
+    }
+   ]
+  ]
+ },
+ "faq": {
+  "items": [
+   [
+    "lr_faq_0_q",
+    "lr_faq_0_a"
+   ],
+   [
+    "lr_faq_1_q",
+    "lr_faq_1_a"
+   ],
+   [
+    "lr_faq_2_q",
+    "lr_faq_2_a"
+   ],
+   [
+    "lr_faq_3_q",
+    "lr_faq_3_a"
+   ]
+  ]
+ },
+ "end": {
+  "titleKey": "lr_end_title",
+  "subKey": "lr_end_sub"
+ },
+ "strings": {
+  "lr_seo_title": {
+   "en": "LayoutRecall · Restore your Mac monitor layout after sleep or dock reconnect | Aroido",
+   "ko": "LayoutRecall · 잠자기·독 재연결 뒤 흐트러진 Mac 모니터 배치 복구 | Aroido",
+   "ja": "LayoutRecall · スリープやドック再接続で崩れたMacのディスプレイ配置を復元 | Aroido",
+   "zh-Hans": "LayoutRecall · 睡眠或重连扩展坞后恢复 Mac 显示器排列 | Aroido",
+   "zh-Hant": "LayoutRecall · 睡眠或重連擴充基座後恢復 Mac 顯示器排列 | Aroido"
+  },
+  "lr_meta_description": {
+   "en": "LayoutRecall is a free, open-source macOS menu bar app for MacBook, dock, and multi-monitor desks. Save a layout you trust, and bring it back after sleep, wake, or a dock reconnect. It restores on its own only when it's confident.",
+   "ko": "LayoutRecall은 MacBook, 독, 모니터 여러 대를 쓰는 책상을 위한 무료 오픈소스 macOS 메뉴 막대 앱이에요. 믿을 만한 배치를 저장해 두고, 잠자기·깨우기·독 재연결 뒤에 되돌려요. 확신할 때만 자동으로 복구해요.",
+   "ja": "LayoutRecallは、MacBook・ドック・複数ディスプレイの机のための、無料でオープンソースのmacOSメニューバーアプリです。信頼できる配置を保存しておき、スリープ・復帰・ドック再接続のあとに元に戻します。自動復元は確信があるときだけです。",
+   "zh-Hans": "LayoutRecall 是一款免费开源的 macOS 菜单栏 App，适合 MacBook 接扩展坞和多台显示器的桌面。保存一个可靠的排列，在睡眠、唤醒或重新连接扩展坞后恢复。只有在有把握时才会自动恢复。",
+   "zh-Hant": "LayoutRecall 是一款免費開源的 macOS 選單欄 App，適合 MacBook 接擴充基座和多臺顯示器的桌面。儲存一個可靠的排列，在睡眠、喚醒或重新連線擴充基座後恢復。只有在有把握時才會自動恢復。"
+  },
+  "lr_kicker": {
+   "en": "macOS menu bar · Open source",
+   "ko": "macOS 메뉴 막대 · 오픈소스",
+   "ja": "macOSメニューバー · オープンソース",
+   "zh-Hans": "macOS 菜单栏 · 开源",
+   "zh-Hant": "macOS 選單欄 · 開源"
+  },
+  "lr_lead": {
+   "en": "Put your monitors back where they were",
+   "ko": "흐트러진 모니터 배치를 저장해 둔 대로",
+   "ja": "崩れたディスプレイ配置を、保存したとおりに",
+   "zh-Hans": "把乱掉的显示器排列恢复成保存的样子",
+   "zh-Hant": "把亂掉的顯示器排列恢復成儲存的樣子"
+  },
+  "lr_desc": {
+   "en": "After sleep or a dock reconnect, macOS sometimes swaps identical monitors or moves the main display. Save the layout you want once, and LayoutRecall brings it back.",
+   "ko": "잠자기나 독 재연결 뒤 macOS가 같은 모니터 순서를 바꾸거나 주 모니터를 옮겨 놓을 때가 있어요. 원하는 배치를 한 번 저장해 두면 LayoutRecall이 되돌려요.",
+   "ja": "スリープやドックの再接続のあと、macOSが同じ型のディスプレイの順番を入れ替えたり、メインディスプレイを移したりすることがあります。望む配置を一度保存しておけば、LayoutRecallが元に戻します。",
+   "zh-Hans": "睡眠或重新连接扩展坞之后，macOS 有时会把同型号显示器的顺序弄反，或是换掉主显示器。只要保存一次想要的排列，LayoutRecall 就会帮你恢复。",
+   "zh-Hant": "睡眠或重新連線擴充基座之後，macOS 有時會把同型號顯示器的順序弄反，或是換掉主顯示器。只要儲存一次想要的排列，LayoutRecall 就會幫你恢復。"
+  },
+  "lr_cta_install": {
+   "en": "Install",
+   "ko": "설치하기",
+   "ja": "インストール",
+   "zh-Hans": "安装",
+   "zh-Hant": "安裝"
+  },
+  "lr_cta_github": {
+   "en": "View on GitHub",
+   "ko": "GitHub에서 보기",
+   "ja": "GitHubで見る",
+   "zh-Hans": "在 GitHub 查看",
+   "zh-Hant": "在 GitHub 檢視"
+  },
+  "lr_fact_os": {
+   "en": "macOS menu bar",
+   "ko": "macOS 메뉴 막대",
+   "ja": "macOSメニューバー",
+   "zh-Hans": "macOS 菜单栏",
+   "zh-Hant": "macOS 選單欄"
+  },
+  "lr_fact_oss": {
+   "en": "Open source",
+   "ko": "오픈소스",
+   "ja": "オープンソース",
+   "zh-Hans": "开源",
+   "zh-Hant": "開源"
+  },
+  "lr_fact_safe": {
+   "en": "Restores only when sure",
+   "ko": "확신할 때만 자동 복구",
+   "ja": "確信があるときだけ自動復元",
+   "zh-Hans": "有把握才自动恢复",
+   "zh-Hant": "有把握才自動恢復"
+  },
+  "lr_how_title": {
+   "en": "Save once, restore when it drifts",
+   "ko": "한 번 저장하고, 흐트러지면 되돌려요",
+   "ja": "一度保存して、崩れたら戻す",
+   "zh-Hans": "保存一次，乱了就恢复",
+   "zh-Hant": "儲存一次，亂了就恢復"
+  },
+  "lr_step_0_t": {
+   "en": "Save a layout",
+   "ko": "배치 저장",
+   "ja": "配置を保存",
+   "zh-Hans": "保存排列",
+   "zh-Hant": "儲存排列"
+  },
+  "lr_step_0": {
+   "en": "Arrange your displays the way you like, then save it as a profile from the menu bar. You can keep several desks.",
+   "ko": "모니터를 원하는 대로 놓고 메뉴 막대에서 프로필로 저장해요. 책상 여러 개도 따로 저장할 수 있어요.",
+   "ja": "ディスプレイを好きなように並べ、メニューバーからプロファイルとして保存します。複数の机も別々に保存できます。",
+   "zh-Hans": "把显示器摆成你想要的样子，在菜单栏里保存为配置文件。多张桌子也可以分别保存。",
+   "zh-Hant": "把顯示器擺成你想要的樣子，在選單欄裡儲存為配置檔案。多張桌子也可以分別儲存。"
+  },
+  "lr_step_1_t": {
+   "en": "It checks the match",
+   "ko": "맞는지 확인",
+   "ja": "一致を確認",
+   "zh-Hans": "检查是否匹配",
+   "zh-Hant": "檢查是否匹配"
+  },
+  "lr_step_1": {
+   "en": "After sleep, wake, or a reconnect, it compares the connected displays with your saved profile.",
+   "ko": "잠자기, 깨우기, 재연결 뒤에 연결된 모니터가 저장한 프로필과 맞는지 비교해요.",
+   "ja": "スリープ・復帰・再接続のあと、つながっているディスプレイが保存したプロファイルと一致するか比べます。",
+   "zh-Hans": "睡眠、唤醒或重新连接后，比较当前连接的显示器和保存的配置是否一致。",
+   "zh-Hant": "睡眠、喚醒或重新連線後，比較當前連線的顯示器和儲存的配置是否一致。"
+  },
+  "lr_step_2_t": {
+   "en": "Restore, or leave it to you",
+   "ko": "복구하거나 맡기거나",
+   "ja": "復元するか、任せるか",
+   "zh-Hans": "恢复，或交给你",
+   "zh-Hant": "恢復，或交給你"
+  },
+  "lr_step_2": {
+   "en": "If the match is strong, it restores on its own. If not, it shows why and keeps Restore Now, Apply Layout, and Show Numbers close at hand.",
+   "ko": "확실히 맞으면 저절로 복구해요. 애매하면 이유를 보여 주고 Restore Now, Apply Layout, Show Numbers 버튼을 꺼내 둬요.",
+   "ja": "はっきり一致すれば自動で復元します。あいまいなときは理由を表示し、Restore Now・Apply Layout・Show Numbersのボタンをすぐ押せるようにしておきます。",
+   "zh-Hans": "匹配明确就自动恢复。不确定时会说明原因，并把 Restore Now、Apply Layout、Show Numbers 按钮放在手边。",
+   "zh-Hant": "匹配明確就自動恢復。不確定時會說明原因，並把 Restore Now、Apply Layout、Show Numbers 按鈕放在手邊。"
+  },
+  "lr_shot_hero": {
+   "en": "The menu bar panel",
+   "ko": "메뉴 막대 화면",
+   "ja": "メニューバーの画面",
+   "zh-Hans": "菜单栏面板",
+   "zh-Hant": "選單欄面板"
+  },
+  "lr_shot_trust": {
+   "en": "Why it did or didn't restore",
+   "ko": "복구했는지, 왜 안 했는지",
+   "ja": "復元した理由、しなかった理由",
+   "zh-Hans": "恢复了没有，为什么",
+   "zh-Hant": "恢復了沒有，為什麼"
+  },
+  "lr_shot_profiles": {
+   "en": "Profiles and manual controls",
+   "ko": "프로필과 수동 버튼",
+   "ja": "プロファイルと手動ボタン",
+   "zh-Hans": "配置文件和手动按钮",
+   "zh-Hant": "配置檔案和手動按鈕"
+  },
+  "lr_modes_kicker": {
+   "en": "Who it's for",
+   "ko": "이런 분께 맞아요",
+   "ja": "こんな人に",
+   "zh-Hans": "适合谁",
+   "zh-Hant": "適合誰"
+  },
+  "lr_modes_title": {
+   "en": "Made for a desk you already know",
+   "ko": "이미 익숙한 책상을 위한 앱",
+   "ja": "いつもの机のためのアプリ",
+   "zh-Hans": "为你熟悉的那张桌子而做",
+   "zh-Hant": "為你熟悉的那張桌子而做"
+  },
+  "lr_mode_0_t": {
+   "en": "MacBook, dock, 2+ monitors",
+   "ko": "MacBook + 독 + 모니터 2대 이상",
+   "ja": "MacBook + ドック + 2台以上",
+   "zh-Hans": "MacBook + 扩展坞 + 2 台以上显示器",
+   "zh-Hant": "MacBook + 擴充基座 + 2 臺以上顯示器"
+  },
+  "lr_mode_0_b": {
+   "en": "Desks you plug into every day, where the layout stays the same but macOS keeps getting it wrong.",
+   "ko": "매일 꽂는 책상, 배치는 늘 같은데 macOS가 자꾸 틀리게 돌려놓는 환경이요.",
+   "ja": "毎日つなぐ机で、配置はいつも同じなのにmacOSがよく間違えて戻す環境です。",
+   "zh-Hans": "每天插上的那张桌子，排列一直一样，macOS 却老是弄错。",
+   "zh-Hant": "每天插上的那張桌子，排列一直一樣，macOS 卻老是弄錯。"
+  },
+  "lr_mode_1_t": {
+   "en": "No blind guesses",
+   "ko": "어림짐작 없이",
+   "ja": "当て推量なし",
+   "zh-Hans": "不瞎猜",
+   "zh-Hant": "不瞎猜"
+  },
+  "lr_mode_1_b": {
+   "en": "When it isn't sure, it doesn't move anything. It tells you why and leaves the call to you.",
+   "ko": "확신이 없으면 아무것도 옮기지 않아요. 이유를 알려 주고 판단은 맡겨요.",
+   "ja": "確信がないときは何も動かしません。理由を伝えて、判断はあなたに任せます。",
+   "zh-Hans": "没把握时什么都不动，告诉你原因，让你自己决定。",
+   "zh-Hant": "沒把握時什麼都不動，告訴你原因，讓你自己決定。"
+  },
+  "lr_mode_2_t": {
+   "en": "Deliberately small",
+   "ko": "일부러 작게",
+   "ja": "あえて小さく",
+   "zh-Hans": "刻意做小",
+   "zh-Hant": "刻意做小"
+  },
+  "lr_mode_2_b": {
+   "en": "It does one job: bringing back a layout you saved. It's not a full display-management suite.",
+   "ko": "저장한 배치를 되돌리는 일 하나만 해요. 모니터 관리 도구 전부를 대신하진 않아요.",
+   "ja": "保存した配置を戻すことだけをします。ディスプレイ管理のすべてを担うツールではありません。",
+   "zh-Hans": "只做一件事：恢复你保存的排列。它不是全能的显示器管理工具。",
+   "zh-Hant": "只做一件事：恢復你儲存的排列。它不是全能的顯示器管理工具。"
+  },
+  "lr_install_title": {
+   "en": "Two ways to install",
+   "ko": "설치하는 방법 두 가지",
+   "ja": "インストール方法は2つ",
+   "zh-Hans": "两种安装方式",
+   "zh-Hant": "兩種安裝方式"
+  },
+  "lr_install_sub": {
+   "en": "Restoring a layout uses displayplacer. If it's missing, LayoutRecall tells you and helps you install it.",
+   "ko": "배치 복구에는 displayplacer가 필요해요. 없으면 LayoutRecall이 알려 주고 설치를 도와요.",
+   "ja": "配置の復元にはdisplayplacerを使います。入っていなければ、LayoutRecallが知らせてインストールを手伝います。",
+   "zh-Hans": "恢复排列需要用到 displayplacer。如果没装，LayoutRecall 会提示并帮你安装。",
+   "zh-Hant": "恢復排列需要用到 displayplacer。如果沒裝，LayoutRecall 會提示並幫你安裝。"
+  },
+  "lr_inst_dmg_t": {
+   "en": "Download the signed DMG",
+   "ko": "서명된 DMG 받기",
+   "ja": "署名済みDMGをダウンロード",
+   "zh-Hans": "下载已签名的 DMG",
+   "zh-Hant": "下載已簽名的 DMG"
+  },
+  "lr_inst_dmg_b": {
+   "en": "Get it from GitHub Releases, drag LayoutRecall into Applications, then save your first layout from the menu bar.",
+   "ko": "GitHub 릴리스에서 받아 응용 프로그램 폴더로 옮긴 뒤, 메뉴 막대에서 첫 배치를 저장해요.",
+   "ja": "GitHub Releasesから入手してアプリケーションフォルダに移し、メニューバーから最初の配置を保存します。",
+   "zh-Hans": "从 GitHub Releases 下载，拖到“应用程序”文件夹，再从菜单栏保存第一个排列。",
+   "zh-Hant": "從 GitHub Releases 下載，拖到「應用程式」資料夾，再從選單欄儲存第一個排列。"
+  },
+  "lr_inst_dmg_cta": {
+   "en": "Latest release on GitHub",
+   "ko": "GitHub 최신 릴리스",
+   "ja": "GitHubの最新リリース",
+   "zh-Hans": "GitHub 最新版本",
+   "zh-Hant": "GitHub 最新版本"
+  },
+  "lr_inst_brew_t": {
+   "en": "Install with Homebrew",
+   "ko": "Homebrew로 설치",
+   "ja": "Homebrewでインストール",
+   "zh-Hans": "用 Homebrew 安装",
+   "zh-Hant": "用 Homebrew 安裝"
+  },
+  "lr_inst_brew_b": {
+   "en": "Install the public cask with one command.",
+   "ko": "공개 cask를 명령 한 줄로 설치해요.",
+   "ja": "公開caskをコマンド1行でインストールできます。",
+   "zh-Hans": "一行命令安装公开的 cask。",
+   "zh-Hant": "一行命令安裝公開的 cask。"
+  },
+  "lr_info_platform": {
+   "en": "macOS menu bar app",
+   "ko": "macOS 메뉴 막대 앱",
+   "ja": "macOSメニューバーアプリ",
+   "zh-Hans": "macOS 菜单栏 App",
+   "zh-Hant": "macOS 選單欄 App"
+  },
+  "lr_info_requires": {
+   "en": "displayplacer (it helps you install it)",
+   "ko": "displayplacer(설치를 도와줘요)",
+   "ja": "displayplacer(インストールを手伝います)",
+   "zh-Hans": "displayplacer（会协助安装）",
+   "zh-Hant": "displayplacer（會協助安裝）"
+  },
+  "lr_faq_0_q": {
+   "en": "Will it move my displays without asking?",
+   "ko": "묻지도 않고 모니터를 옮기나요?",
+   "ja": "勝手にディスプレイを動かしますか？",
+   "zh-Hans": "会不打招呼就移动显示器吗？",
+   "zh-Hant": "會不打招呼就移動顯示器嗎？"
+  },
+  "lr_faq_0_a": {
+   "en": "Only when the connected displays clearly match a saved profile, and you can turn automatic restore off. Otherwise it waits for you.",
+   "ko": "연결된 모니터가 저장한 프로필과 확실히 맞을 때만 그래요. 자동 복구는 끌 수도 있어요. 그 밖에는 사용자를 기다려요.",
+   "ja": "つながっているディスプレイが保存したプロファイルとはっきり一致するときだけです。自動復元はオフにもできます。それ以外はあなたの操作を待ちます。",
+   "zh-Hans": "只有当前显示器和保存的配置明确匹配时才会。自动恢复也可以关掉。其他情况都会等你操作。",
+   "zh-Hant": "只有當前顯示器和儲存的配置明確匹配時才會。自動恢復也可以關掉。其他情況都會等你操作。"
+  },
+  "lr_faq_1_q": {
+   "en": "Why does it need displayplacer?",
+   "ko": "displayplacer는 왜 필요한가요?",
+   "ja": "なぜdisplayplacerが必要ですか？",
+   "zh-Hans": "为什么需要 displayplacer？",
+   "zh-Hant": "為什麼需要 displayplacer？"
+  },
+  "lr_faq_1_a": {
+   "en": "LayoutRecall uses it to apply the saved arrangement. If it isn't installed, the app shows that and walks you through installing it.",
+   "ko": "저장한 배치를 실제로 적용할 때 써요. 설치돼 있지 않으면 앱이 알려 주고 설치 과정을 안내해요.",
+   "ja": "保存した配置を実際に適用するときに使います。入っていなければ、アプリが知らせてインストール手順を案内します。",
+   "zh-Hans": "实际套用保存的排列时要用到它。如果没装，App 会提示并一步步引导安装。",
+   "zh-Hant": "實際套用儲存的排列時要用到它。如果沒裝，App 會提示並一步步引導安裝。"
+  },
+  "lr_faq_2_q": {
+   "en": "Can I save more than one desk?",
+   "ko": "책상을 여러 개 저장할 수 있나요?",
+   "ja": "複数の机を保存できますか？",
+   "zh-Hans": "能保存多张桌子吗？",
+   "zh-Hant": "能儲存多張桌子嗎？"
+  },
+  "lr_faq_2_a": {
+   "en": "Yes. Save a profile for each desk, and it matches the one that fits the displays you plug into.",
+   "ko": "네. 책상마다 프로필을 저장해 두면 꽂은 모니터에 맞는 프로필을 찾아요.",
+   "ja": "はい。机ごとにプロファイルを保存しておけば、つないだディスプレイに合うものを見つけます。",
+   "zh-Hans": "可以。每张桌子保存一个配置文件，它会找到和当前显示器相符的那个。",
+   "zh-Hant": "可以。每張桌子儲存一個配置檔案，它會找到和當前顯示器相符的那個。"
+  },
+  "lr_faq_3_q": {
+   "en": "Is it free?",
+   "ko": "무료인가요?",
+   "ja": "無料ですか？",
+   "zh-Hans": "免费吗？",
+   "zh-Hant": "免費嗎？"
+  },
+  "lr_faq_3_a": {
+   "en": "Yes. It's free and open source on GitHub.",
+   "ko": "네. 무료이고 GitHub에 소스가 공개돼 있어요.",
+   "ja": "はい。無料で、ソースはGitHubで公開しています。",
+   "zh-Hans": "是的。免费，源代码在 GitHub 上公开。",
+   "zh-Hant": "是的。免費，原始碼在 GitHub 上公開。"
+  },
+  "lr_end_title": {
+   "en": "Save the desk you want back",
+   "ko": "되찾고 싶은 책상을 저장해 두세요",
+   "ja": "戻したい机を保存しておこう",
+   "zh-Hans": "把想找回的桌面布局存下来",
+   "zh-Hant": "把想找回的桌面佈局存下來"
+  },
+  "lr_end_sub": {
+   "en": "Next time macOS scrambles it, it's one click away.",
+   "ko": "다음에 macOS가 섞어 놓아도 버튼 하나면 돼요.",
+   "ja": "次にmacOSが崩しても、ボタン1つで戻せます。",
+   "zh-Hans": "下次 macOS 再打乱，点一下就回来。",
+   "zh-Hant": "下次 macOS 再打亂，點一下就回來。"
+  }
+ }
+}

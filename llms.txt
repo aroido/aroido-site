@@ -6,10 +6,11 @@ Product availability and language support differ by product. Some iPhone apps ar
 
 ## iPhone apps
 
-- [Hobocode](https://aroido.com/hobocode/): Location notes app for iPhone. Save notes and photos at a place and find them on the map when you return. App Store, iOS 18+, Korean, English, Japanese.
-- [Photo Arrival (사진도착)](https://photoarrival.aroido.com/): Send a photo with a short note and it appears on the other person's iPhone, iPad, or Mac widget, even with notifications off. Korean App Store.
-- [Mongle Picture Diary (몽글그림일기)](https://aroido.com/mongle/): Turns photos from a day, week, or month into a picture-diary draft. Processed on device, no account, free. Korean App Store: https://apps.apple.com/kr/app/id6795733917. Support: https://aroido.com/mongle/support/
-- [Ttokeotne (또컸네)](https://aroido.com/ttokeotne/): Finds a child's face across the photo library, aligns it, and plays the photos in date order as a growing-up video. Coming soon to the App Store (Korea).
+- [Hobocode](https://aroido.com/projects/hobocode/): Full guide: https://aroido.com/hobocode/. Location notes app for iPhone. Save notes and photos at a place and find them on the map when you return. App Store, iOS 18+, Korean, English, Japanese.
+- [Photo Arrival (사진도착)](https://aroido.com/projects/photo-arrival/): Site: https://photoarrival.aroido.com/. Send a photo with a short note and it appears on the other person's iPhone, iPad, or Mac widget, even with notifications off. Korean App Store.
+- [Mongle Picture Diary (몽글그림일기)](https://aroido.com/projects/mongle/): Korean page: https://aroido.com/mongle/. Turns photos from a day, week, or month into a picture-diary draft. Processed on device, no account, free. Korean App Store: https://apps.apple.com/kr/app/id6795733917. Support: https://aroido.com/mongle/support/
+- [Ttokeotne (또컸네)](https://aroido.com/projects/ttokeotne/): Korean preview: https://aroido.com/ttokeotne/. Finds a child's face across the photo library, aligns it, and plays the photos in date order as a growing-up video. Coming soon to the App Store (Korea).
+- [Gallery 3 (제3전시실)](https://aroido.com/projects/gallery3/): iPhone app in development. Photograph a child's artwork or any keepsake, pin it to the date it came from, and display it in your own cabinet. Not yet released.
 
 ## Mac and AI coding tools
 
@@ -19,9 +20,9 @@ Product availability and language support differ by product. Some iPhone apps ar
 
 ## Web games and experiments
 
-- [Kkochi Pocha (꼬치 포차)](https://kkochi.aroido.com/): Browser game for phones and computers, played solo or with 2–8 players. Skewer, grill, and season each order to match. Grow your own stall from a handcart to a tavern, or share one room link and race friends to serve first. No sign-up.
-- [Snow Village (눈 오는 마을)](https://snow.aroido.com/): Shared winter village with a Christmas market. Walk with other visitors, browse the stalls, hunt for gift boxes, and go sledding. No login. Korean, English, and Japanese.
-- [Trend Atlas (유행계보)](https://gyebo.aroido.com/): Maps how more than 900 online spaces branched from one online temple on Threads. Korean, English, Traditional Chinese, Simplified Chinese, and Vietnamese.
+- [Kkochi Pocha (꼬치 포차)](https://aroido.com/projects/kkochi-pocha/): Play at https://kkochi.aroido.com/. Browser game for phones and computers, played solo or with 2–8 players. Skewer, grill, and season each order to match. Grow your own stall from a handcart to a tavern, or share one room link and race friends to serve first. No sign-up.
+- [Snow Village (눈 오는 마을)](https://aroido.com/projects/snow-village/): Play at https://snow.aroido.com/. Up to 40 people per room. Shared winter village with a Christmas market. Walk with other visitors, browse the stalls, hunt for gift boxes, and go sledding. No login. Korean, English, and Japanese.
+- [Trend Atlas (유행계보)](https://aroido.com/projects/trend-atlas/): Open at https://gyebo.aroido.com/. Maps how more than 900 online spaces branched from one online temple on Threads. Korean, English, Traditional Chinese, Simplified Chinese, and Vietnamese.
 
 ## Company pages
 

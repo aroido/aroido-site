@@ -1,13 +1,14 @@
 <!doctype html>
-<html lang="ja-JP" data-title-key="tokenmon_seo_title" data-description-key="tokenmon_meta_description" data-locale="ja">
+<html lang="ja-JP" data-title-key="tm_seo_title" data-description-key="tm_meta_description" data-locale="ja">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tokenmon | MacメニューバーでAIコーディングをコレクション</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
+    <title>Tokenmon · AIコーディングでモンスターが出るMacメニューバーゲーム | Aroido</title>
     <meta
       id="metaDescription"
       name="description"
-      content="Tokenmonは、Claude CodeとCodexの利用を、自動で決着する出会いとローカルの図鑑に変えるローカルファーストのmacOSメニューバーアプリです。"
+      content="Tokenmonは無料のmacOSメニューバーアプリです。Claude CodeやCodexを使っているあいだにモンスターが現れ、遭遇の結果は自動で決まり、図鑑は自分のMacにたまっていきます。アカウントは不要で、ゲームにプロンプトの本文は使いません。"
     />
     <link rel="canonical" href="https://aroido.com/ja/projects/tokenmon/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/projects/tokenmon/" />
@@ -19,50 +20,143 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="ja_JP" />
-    <meta property="og:title" content="Tokenmon | MacメニューバーでAIコーディングをコレクション" />
+    <meta property="og:title" content="Tokenmon · AIコーディングでモンスターが出るMacメニューバーゲーム | Aroido" />
     <meta
       property="og:description"
-      content="Tokenmonは、Claude CodeとCodexの利用を、自動で決着する出会いとローカルの図鑑に変えるローカルファーストのmacOSメニューバーアプリです。"
+      content="Tokenmonは無料のmacOSメニューバーアプリです。Claude CodeやCodexを使っているあいだにモンスターが現れ、遭遇の結果は自動で決まり、図鑑は自分のMacにたまっていきます。アカウントは不要で、ゲームにプロンプトの本文は使いません。"
     />
     <meta property="og:url" content="https://aroido.com/ja/projects/tokenmon/" />
-    <meta property="og:image" content="https://aroido.com/assets/og/tokenmon-og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image" content="https://aroido.com/assets/tokenmon/tokenmon-site-hero.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Tokenmon | MacメニューバーでAIコーディングをコレクション" />
+    <meta name="twitter:title" content="Tokenmon · AIコーディングでモンスターが出るMacメニューバーゲーム | Aroido" />
     <meta
       name="twitter:description"
-      content="Tokenmonは、Claude CodeとCodexの利用を、自動で決着する出会いとローカルの図鑑に変えるローカルファーストのmacOSメニューバーアプリです。"
+      content="Tokenmonは無料のmacOSメニューバーアプリです。Claude CodeやCodexを使っているあいだにモンスターが現れ、遭遇の結果は自動で決まり、図鑑は自分のMacにたまっていきます。アカウントは不要で、ゲームにプロンプトの本文は使いません。"
     />
-    <meta name="twitter:image" content="https://aroido.com/assets/og/tokenmon-og.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/assets/tokenmon/tokenmon-icon-1024.png" />
+    <meta name="twitter:image" content="https://aroido.com/assets/tokenmon/tokenmon-site-hero.png" />
+    <meta name="theme-color" content="#171815" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
     <script type="application/ld+json">
-      {
+{
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Tokenmon",
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "macOS",
-        "url": "https://aroido.com/ja/projects/tokenmon/",
-        "codeRepository": "https://github.com/aroido/tokenmon",
-        "downloadUrl": "https://github.com/aroido/tokenmon/releases/latest",
-        "inLanguage": "ja-JP",
-        "description": "A local-first macOS menu bar app that turns Claude Code and Codex usage into passive encounters, automatic results, and local Dex progress.",
-        "featureList": [
-                "Passive creature encounters from normal AI coding usage",
-                "Automatic capture or escape resolution",
-                "Local Seen and Captured Dex state",
-                "Gameplay designed to work without storing prompt or response text"
+        "@graph": [
+                {
+                        "@type": "WebPage",
+                        "@id": "https://aroido.com/ja/projects/tokenmon/#webpage",
+                        "url": "https://aroido.com/ja/projects/tokenmon/",
+                        "name": "Tokenmon · A creature-collecting game in your Mac menu bar | Aroido",
+                        "description": "Tokenmon is a free macOS menu bar app. As you use Claude Code and Codex, creatures appear, encounters resolve on their own, and your Dex fills up on your Mac. No account, and no prompt text needed for the game.",
+                        "inLanguage": "ja-JP",
+                        "isPartOf": {
+                                "@id": "https://aroido.com/ja/#website"
+                        },
+                        "about": {
+                                "@id": "https://aroido.com/ja/projects/tokenmon/#app"
+                        },
+                        "breadcrumb": {
+                                "@id": "https://aroido.com/ja/projects/tokenmon/#breadcrumb"
+                        }
+                },
+                {
+                        "@type": "BreadcrumbList",
+                        "@id": "https://aroido.com/ja/projects/tokenmon/#breadcrumb",
+                        "itemListElement": [
+                                {
+                                        "@type": "ListItem",
+                                        "position": 1,
+                                        "name": "Aroido",
+                                        "item": "https://aroido.com/"
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 2,
+                                        "name": "アプリ",
+                                        "item": "https://aroido.com/#apps"
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 3,
+                                        "name": "Tokenmon",
+                                        "item": "https://aroido.com/projects/tokenmon/"
+                                }
+                        ]
+                },
+                {
+                        "@type": "SoftwareApplication",
+                        "@id": "https://aroido.com/ja/projects/tokenmon/#app",
+                        "name": "Tokenmon",
+                        "alternateName": [
+                                "토큰몬"
+                        ],
+                        "url": "https://aroido.com/ja/projects/tokenmon/",
+                        "mainEntityOfPage": "https://aroido.com/ja/projects/tokenmon/",
+                        "description": "Claude CodeやCodexを使っているあいだに、メニューバーで探索が進みます。モンスターが現れると、捕まえたか逃げたかは自動で決まり、図鑑は自分のMacにたまっていきます。",
+                        "image": "https://aroido.com/assets/tokenmon/tokenmon-site-hero.png",
+                        "applicationCategory": "GameApplication",
+                        "operatingSystem": "macOS 15.0 or later",
+                        "downloadUrl": "https://github.com/aroido/tokenmon/releases/latest",
+                        "installUrl": "https://github.com/aroido/tokenmon/releases/latest",
+                        "sameAs": [
+                                "https://github.com/aroido/tokenmon",
+                                "https://youtu.be/d49hy6cjauk"
+                        ],
+                        "offers": {
+                                "@type": "Offer",
+                                "price": "0",
+                                "priceCurrency": "USD",
+                                "availability": "https://schema.org/InStock"
+                        },
+                        "publisher": {
+                                "@type": "Organization",
+                                "@id": "https://aroido.com/ja/#organization",
+                                "name": "Aroido",
+                                "url": "https://aroido.com/ja/"
+                        }
+                },
+                {
+                        "@type": "FAQPage",
+                        "@id": "https://aroido.com/ja/projects/tokenmon/#faq",
+                        "mainEntity": [
+                                {
+                                        "@type": "Question",
+                                        "name": "Tokenmonはプロンプトを読みますか？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "ゲームにプロンプトや返答の本文は必要ありません。遭遇はツールの利用量で決まります。"
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "どのツールで使えますか？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "Claude CodeとCodexです。"
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "自分で操作する必要はありますか？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "いいえ。遭遇は自動で終わります。進み具合や図鑑が気になったときに、メニューバーを開くだけです。"
+                                        }
+                                },
+                                {
+                                        "@type": "Question",
+                                        "name": "対応しているMacは？",
+                                        "acceptedAnswer": {
+                                                "@type": "Answer",
+                                                "text": "macOS 15 Sequoia以降なら、IntelとAppleシリコンのどちらのMacでも動きます。"
+                                        }
+                                }
+                        ]
+                }
         ]
 }
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
     <script>
@@ -75,373 +169,81 @@
       gtag("config", "G-WWH8VEQSRM");
     </script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
-    <script async src="https://tally.so/widgets/embed.js"></script>
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">本文へスキップ</a>
-    <main id="main-content" class="site-shell">
-      <header class="topbar reveal" data-reveal>
-        <a class="brand brand-link brand-with-mark" href="/ja/">
-          <img
-            class="brand-mark"
-            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
-            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            alt="Aroido"
-            width="140"
-            height="56"
-            decoding="async"
-          />
-        </a>
-        <nav class="main-nav" aria-label="メインナビゲーション" data-i18n-aria-label="aria_main_nav">
-          <a href="/ja/" data-i18n="nav_home">ホーム</a>
-          <a href="/ja/projects/" data-nav-parent-current="true" data-i18n="nav_projects">製品</a>
-          <a href="/ja/blog/" data-i18n="nav_blog">ブログ</a>
-          <a href="/ja/team/" data-i18n="nav_team">チーム</a>
-          <a href="/ja/contact/" data-i18n="nav_contact" data-track-event="contact_cta_click" data-track-label="nav_open_contact_hub">お問い合わせ</a>
-        </nav>
-        <div class="header-controls">
-          <nav class="header-context" aria-label="パンくずリスト" data-i18n-aria-label="aria_breadcrumb">
-            <span class="header-context-mark" aria-hidden="true"></span>
-            <a href="/ja/projects/" data-i18n="crumb_product">製品</a>
-            <span class="header-context-sep" aria-hidden="true">/</span>
-            <span aria-current="page" data-i18n="crumb_tokenmon">Tokenmon 詳細</span>
-          </nav>
-                    <nav class="lang-switch" aria-label="言語切り替え" data-i18n-aria-label="aria_language_switch">
-            <a class="lang-btn" href="/projects/tokenmon/" data-lang="en" hreflang="en" lang="en-US">EN</a>
-            <a class="lang-btn" href="/ko/projects/tokenmon/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
-            <a class="lang-btn" href="/ja/projects/tokenmon/" data-lang="ja" hreflang="ja" lang="ja-JP" aria-current="true" aria-pressed="true">JA</a>
-            <a class="lang-btn" href="/zh-hans/projects/tokenmon/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简中</a>
-            <a class="lang-btn" href="/zh-hant/projects/tokenmon/" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-          </nav>
-          <div class="theme-switch" role="group" aria-label="テーマスイッチ" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">自動</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">ライト</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">ダーク</button>
-          </div>
+  <body class="hv2 ap" style="--tint:#8FD694">
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">本文へスキップ</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/ja/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill" href="#top"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="32" height="32"><span data-i18n="hv2_apps_tokenmon_name">Tokenmon</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">JA</span><span class="sr" data-i18n="hv2_nav_lang">言語</span></button>
+        <a class="hbtn hide-m" href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">すべてのアプリ</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/projects/tokenmon/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/projects/tokenmon/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/projects/tokenmon/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/projects/tokenmon/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/projects/tokenmon/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="すべてのアプリ" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/ja/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">閉じる</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhoneアプリ</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ja/projects/trend-atlas/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">場所に残したメモが、その場所でまた出てきます</small></span></a><a class="mapp" style="--i:1" href="https://photoarrival.aroido.com/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">写真到着</b><small data-i18n="hv2_apps_arrival_line">送った写真が、相手のウィジェットに届きます</small></span></a><a class="mapp" style="--i:2" href="https://aroido.com/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">モングル絵日記</b><small data-i18n="hv2_apps_mongle_line">写真数枚が絵日記になります</small></span></a><a class="mapp" style="--i:3" href="https://aroido.com/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">トコンネ</b><small data-i18n="hv2_apps_ttokeotne_line">写真で振り返る子どもの成長</small></span></a><a class="mapp" style="--i:4" href="/ja/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">捨てられない物を飾る、自分の展示室</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">ブラウザゲーム</h2>
+        <div class="mgrid"><a class="mapp" style="--i:4" href="/ja/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">コチポチャ</b><small data-i18n="hv2_apps_kkochi_line">注文どおりに刺して、焼いて、タレを塗ります</small></span></a><a class="mapp" style="--i:5" href="https://snow.aroido.com/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">雪ふる村</b><small data-i18n="hv2_apps_snow_line">みんなで歩くクリスマスマーケット</small></span></a><a class="mapp" style="--i:6" href="https://gyebo.aroido.com/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行系譜</b><small data-i18n="hv2_apps_gyebo_line">900を超えるオンライン空間の系譜</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Macツール</h2>
+        <div class="mgrid"><a class="mapp" style="--i:7" href="/ja/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AIコーディングの利用量がモンスターになります</small></span></a><a class="mapp" style="--i:8" href="/ja/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">崩れたディスプレイ配置を元に戻します</small></span></a><a class="mapp" style="--i:9" href="/ja/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">リポジトリごとにずれたAIコーディング設定を見つけます</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:10" href="/ja/#news" data-i18n="hv2_nav_news">お知らせ</a><a style="--i:11" href="/ja/#studio" data-i18n="hv2_nav_studio">スタジオ</a><a style="--i:12" href="/ja/projects/" data-i18n="nav_projects">製品</a><a style="--i:13" href="/ja/team/" data-i18n="nav_team">チーム</a><a style="--i:14" href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a style="--i:15" href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a></div>
+      </div>
+    </div>
+    <main id="main">
+        <section class="ap-hero" id="top" aria-labelledby="apTitle">
+        <span class="ap-glow g1" aria-hidden="true"></span><span class="ap-glow g2" aria-hidden="true"></span>
+        <div class="wrap wide"><div>
+        <nav aria-label="パンくずリスト" data-i18n-aria-label="aria_breadcrumb"><ol class="crumbs in" style="--i:0"><li><a href="/ja/">Aroido</a></li><li><a href="/ja/#apps" data-i18n="hv2_nav_apps">アプリ</a></li><li aria-current="page"><span data-i18n="hv2_apps_tokenmon_name">Tokenmon</span></li></ol></nav>
+        <div class="ap-id in" style="--i:1"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="60" height="60"><p data-i18n="tm_kicker">macOSメニューバー · 無料</p></div>
+        <h1 class="ap-h1 phr in" id="apTitle" style="--i:2" data-i18n="hv2_apps_tokenmon_name">Tokenmon</h1>
+        <p class="ap-lead phr in" style="--i:3" data-i18n="tm_lead">コーディングはいつもどおり、図鑑は勝手に埋まる</p>
+        <p class="ap-desc in" style="--i:4" data-i18n="tm_desc">Claude CodeやCodexを使っているあいだに、メニューバーで探索が進みます。モンスターが現れると、捕まえたか逃げたかは自動で決まり、図鑑は自分のMacにたまっていきます。</p>
+        <div class="ap-ctas in" style="--i:5"><a class="btn primary on-dark" href="#download" data-track-event="product_card_click" data-track-label="app_page_tokenmon"><span data-i18n="tm_cta_install">インストール</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="btn line" href="https://github.com/aroido/tokenmon"><span data-i18n="tm_cta_github">GitHubで見る</span></a></div>
+        <ul class="facts in" style="--i:6"><li data-i18n="tm_fact_os">macOS 15 Sequoia以降</li><li data-i18n="app_free">無料</li><li data-i18n="tm_fact_account">アカウント不要</li><li data-i18n="tm_fact_prompt">プロンプト本文は不要</li></ul>
         </div>
-      </header>
-
-      <section class="page-hero tokenmon-hero reveal" data-reveal>
-        <div class="page-hero-grid">
-          <div class="page-hero-copy">
-            <div class="kicker-row">
-              <img
-                class="product-app-icon product-app-icon-sm"
-                src="/assets/tokenmon/tokenmon-icon-1024.png"
-                alt=""
-                aria-hidden="true"
-                width="44"
-                height="44"
-                loading="lazy"
-                decoding="async"
-              />
-              <p class="kicker" data-i18n="tokenmon_kicker">Tokenmon</p>
-            </div>
-            <h1 data-i18n="tokenmon_title">コーディングは<wbr>そのまま。<wbr>Tokenmonが<wbr>静かに<wbr>集めます。</h1>
-            <p data-i18n="tokenmon_description">Claude CodeとCodexの利用が、Macのメニューバーでの出会い、自動の結果、ローカルの図鑑の進み具合に変わります。</p>
-            <p class="hero-hook" data-i18n="tokenmon_hook">アカウント不要、データはローカル保存、ゲームの進行にプロンプトの内容は使いません。</p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="https://github.com/aroido/tokenmon/releases/latest" target="_blank" rel="noreferrer" data-i18n="tokenmon_cta_primary" data-track-event="download_cta_click" data-track-label="tokenmon_open_download">DMGをダウンロード</a>
-              <a class="btn btn-ghost" href="#download" data-i18n="tokenmon_cta_secondary" data-track-event="download_cta_click" data-track-label="tokenmon_open_homebrew">Homebrewでインストール</a>
-              <a class="btn btn-ghost" href="https://github.com/aroido/tokenmon" target="_blank" rel="noreferrer" data-i18n="tokenmon_cta_github" data-track-event="hero_cta_click" data-track-label="tokenmon_open_github">GitHubを見る</a>
-            </div>
-            <div class="hero-proof-row">
-              <span class="status-pill" data-i18n="tokenmon_status_pill_1">アカウント不要</span>
-              <span class="status-pill" data-i18n="tokenmon_status_pill_2">ローカルの図鑑</span>
-              <span class="status-pill" data-i18n="tokenmon_status_pill_3">プロンプト内容は不要</span>
-            </div>
-          </div>
-          <aside class="page-hero-proof tokenmon-promo-proof" aria-label="Tokenmonのインストールプレビュー" data-i18n-aria-label="aria_tokenmon_hero_visual">
-            <img
-              class="tokenmon-promo-hero-image"
-              src="/assets/tokenmon/tokenmon-site-hero.png"
-              alt=""
-              width="2400"
-              height="1350"
-              loading="eager"
-              decoding="async"
-            />
-            <p class="page-hero-proof-caption" data-i18n="tokenmon_hero_visual_caption">インストール方法とコレクションの流れを示す、スクリーンショットによる公開プレビュー。</p>
-          </aside>
-        </div>
-      </section>
-
-      <section id="intro-video" class="section section-media reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="tokenmon_video_eyebrow">紹介動画</p>
-          <h2 data-i18n="tokenmon_video_title">インストール前に<wbr>コレクションの<wbr>流れを<wbr>見る</h2>
-          <p data-i18n="tokenmon_video_desc">短い公開紹介動画で、ふだんのAIコーディングで動く小さなメニューバーゲームとしてのTokenmonを紹介します。</p>
-        </div>
-        <div class="single-grid">
-          <div class="media-card media-card-hero media-live media-video" data-video-embed data-video-id="d49hy6cjauk">
-            <button
-              class="video-embed-trigger"
-              type="button"
-              data-video-trigger
-              aria-label="このページでTokenmonの紹介動画を再生"
-              data-i18n-aria-label="aria_video_tokenmon_play"
-              data-track-event="video_demo_play"
-              data-track-label="tokenmon_intro_inline"
-            >
-              <img
-                class="video-embed-poster"
-                src="/assets/tokenmon/tokenmon-site-hero.png"
-                alt=""
-                width="2400"
-                height="1350"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="video-embed-scrim" aria-hidden="true"></span>
-              <span class="video-embed-content">
-                <span class="media-tag" data-i18n="tokenmon_video_tag">製品紹介</span>
-                <strong data-i18n="tokenmon_video_card_title">AIの利用で動く、小さなメニューバーゲーム</strong>
-                <span class="video-embed-copy" data-i18n="tokenmon_video_card_desc">まず実際の紹介動画を見てから、下のスクリーンショットでメニューバー、図鑑、設定画面を確認してください。</span>
-                <span class="video-embed-cta" data-i18n="video_demo_cta">デモを再生</span>
-              </span>
-            </button>
-            <noscript>
-              <iframe
-                class="video-embed-frame"
-                src="https://www.youtube-nocookie.com/embed/d49hy6cjauk?rel=0"
-                title="Tokenmon intro video"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen
-              ></iframe>
-            </noscript>
-          </div>
-        </div>
-        <p class="video-note" data-i18n="tokenmon_video_note">プレーヤーは再生ボタンを押したときだけ読み込まれるので、ページを軽く保ちながら公開紹介動画を見られます。</p>
-        <div class="media-inline-actions">
-          <a
-            class="inline-link"
-            href="https://youtu.be/d49hy6cjauk"
-            target="_blank"
-            rel="noreferrer"
-            data-i18n="tokenmon_video_watch_youtube"
-            data-track-event="video_demo_open_external"
-            data-track-label="tokenmon_intro_youtube"
-          >YouTubeで見る</a>
-          <a class="inline-link" href="#download" data-i18n="tokenmon_video_cta_secondary" data-track-event="hero_cta_click" data-track-label="tokenmon_intro_open_download">インストール方法へ</a>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="tokenmon_keep_eyebrow">開いたままにしたくなる理由</p>
-          <h2 data-i18n="tokenmon_keep_title">邪魔に<wbr>ならない、<wbr>遊び心の<wbr>ある<wbr>相棒</h2>
-          <p data-i18n="tokenmon_keep_desc">Tokenmonがいちばん生きるのは、すでにしている作業を、裏で小さなごほうびの流れに変えるときです。</p>
-        </div>
-        <div class="split-grid">
-          <article class="story-card">
-            <p class="mini-label" data-i18n="tokenmon_keep_1_label">自動</p>
-            <h3 data-i18n="tokenmon_keep_1_title">手動の<wbr>バトルは<wbr>なし</h3>
-            <p data-i18n="tokenmon_keep_1_body">コーディングを止めて出会いをタップする必要はありません。アプリが自動で決着させます。</p>
-          </article>
-          <article class="story-card highlight">
-            <p class="mini-label" data-i18n="tokenmon_keep_2_label">さりげなく</p>
-            <h3 data-i18n="tokenmon_keep_2_title">メニューバーで<wbr>ひと目で<wbr>確認</h3>
-            <p data-i18n="tokenmon_keep_2_body">今の状態、進み具合、最近の出会い、図鑑を見たいときだけ開けばよく、作業がダッシュボード巡りになりません。</p>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="tokenmon_keep_3_label">ローカル</p>
-            <h3 data-i18n="tokenmon_keep_3_title">コレクションは<wbr>Macの<wbr>中に</h3>
-            <p data-i18n="tokenmon_keep_3_body">現在の公開版はアカウントもクラウド同期も必要ありません。ローカルの状態と手軽なインストールから始まります。</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="tokenmon_loop_eyebrow">基本の流れ</p>
-          <h2 data-i18n="tokenmon_loop_title">コレクションの<wbr>流れ</h2>
-          <p data-i18n="tokenmon_loop_desc">AIコーディングの活動が探索になり、出会いの結果はアプリが処理します。</p>
-        </div>
-        <div class="metric-grid proof-strip-grid">
-          <article class="metric-card proof-strip-card">
-            <p class="mini-label" data-i18n="tokenmon_loop_1_label">ステップ 01</p>
-            <h3 data-i18n="tokenmon_loop_1_title">いつも<wbr>どおりClaude Codeや<wbr>Codexを<wbr>使う</h3>
-            <p data-i18n="tokenmon_loop_1_body">Tokenmonは、別のプレイ時間ではなく、今のコーディングの流れに合わせて作られています。</p>
-          </article>
-          <article class="metric-card proof-strip-card proof-strip-card-accent">
-            <p class="mini-label" data-i18n="tokenmon_loop_2_label">ステップ 02</p>
-            <h3 data-i18n="tokenmon_loop_2_title">探索が<wbr>進む</h3>
-            <p data-i18n="tokenmon_loop_2_body">ふだんの利用が次の出会いへの進み具合になります。ゲームのためにプロンプトや応答の内容は使いません。</p>
-          </article>
-          <article class="metric-card proof-strip-card">
-            <p class="mini-label" data-i18n="tokenmon_loop_3_label">ステップ 03</p>
-            <h3 data-i18n="tokenmon_loop_3_title">モンスターが<wbr>現れて<wbr>決着</h3>
-            <p data-i18n="tokenmon_loop_3_body">出会いはそれぞれ自動で「捕獲」か「逃走」で終わるので、やり取りは軽いままです。</p>
-          </article>
-          <article class="metric-card proof-strip-card proof-strip-card-accent">
-            <p class="mini-label" data-i18n="tokenmon_loop_4_label">ステップ 04</p>
-            <h3 data-i18n="tokenmon_loop_4_title">図鑑が<wbr>ローカルで<wbr>埋まっていく</h3>
-            <p data-i18n="tokenmon_loop_4_body">「見つけた」「捕まえた」の記録がMacにたまり、コレクションが少しずつ育ちます。</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="tokenmon_privacy_eyebrow">信頼の範囲</p>
-          <h2 data-i18n="tokenmon_privacy_title">遊び心が<wbr>あっても、<wbr>踏み込みすぎない</h2>
-          <p data-i18n="tokenmon_privacy_desc">現在の公開版は、あえて範囲を絞っています。ローカルファーストのコレクション、アカウント不要、ゲームの進行にプロンプトの内容は使いません。</p>
-        </div>
-        <div class="split-grid">
-          <article class="story-card highlight">
-            <p class="mini-label" data-i18n="tokenmon_privacy_1_label">プロンプト</p>
-            <h3 data-i18n="tokenmon_privacy_1_title">ゲームの<wbr>ために<wbr>プロンプトの<wbr>内容を<wbr>保存しない</h3>
-            <p data-i18n="tokenmon_privacy_1_body">Tokenmonは、入力した内容を読んだり評価したりするツールではなく、そばにいる相棒として見てください。</p>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="tokenmon_privacy_2_label">アカウント</p>
-            <h3 data-i18n="tokenmon_privacy_2_title">現在アカウントは<wbr>不要</h3>
-            <p data-i18n="tokenmon_privacy_2_body">試すときは、クラウド上のダッシュボードや会員登録ではなく、Macへのインストールから始まります。</p>
-          </article>
-          <article class="story-card">
-            <p class="mini-label" data-i18n="tokenmon_privacy_3_label">ソース</p>
-            <h3 data-i18n="tokenmon_privacy_3_title">ソース公開の<wbr>ミラー</h3>
-            <p data-i18n="tokenmon_privacy_3_body">公開リポジトリには、リリース済みのスナップショット、リリース素材、インストール経路があります。日々の開発作業は別で行っています。</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="proof" class="section section-media reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="tokenmon_media_eyebrow">製品画面</p>
-          <h2 data-i18n="tokenmon_media_title">実際の<wbr>画面は<wbr>小さく、<wbr>見やすく、<wbr>確かめやすい</h2>
-          <p data-i18n="tokenmon_media_desc">まずメニューバーの動きを見てから、コレクションと設定がわかる図鑑と設定画面を確認してください。</p>
-          <ul class="proof-chip-row" aria-label="Tokenmonの製品画面" data-i18n-aria-label="aria_tokenmon_media_proof">
-            <li class="proof-chip" data-i18n="tokenmon_media_chip_1">動くメニューバー</li>
-            <li class="proof-chip" data-i18n="tokenmon_media_chip_2">「見つけた」「捕まえた」の図鑑</li>
-            <li class="proof-chip" data-i18n="tokenmon_media_chip_3">設定とプロバイダーの準備</li>
-          </ul>
-        </div>
-        <div class="media-proof-grid">
-          <figure class="media-card media-card-hero media-live media-proof-hero">
-            <img
-              class="media-visual media-pixel-preview"
-              src="/assets/tokenmon/menu-hero-en-dark.gif"
-              alt=""
-              data-media-src-en-light="/assets/tokenmon/menu-hero-en-light.gif"
-              data-media-src-en-dark="/assets/tokenmon/menu-hero-en-dark.gif"
-              data-media-src-ko-light="/assets/tokenmon/menu-hero-ko-light.gif"
-              data-media-src-ko-dark="/assets/tokenmon/menu-hero-ko-dark.gif"
-              width="88"
-              height="44"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-overlay media-placeholder">
-              <span class="media-tag" data-i18n="tokenmon_media_demo_tag">メニューバー</span>
-              <strong data-i18n="tokenmon_media_demo_title">作業中、小さな帯にフィールドの動きと出会いの状態が表示される</strong>
-              <p data-i18n="tokenmon_media_demo_desc">あえて小さくしています。新しい司令塔ではなく、コーディングのそばにいる相棒のように感じてもらいたいからです。</p>
-            </div>
-            <figcaption data-i18n="tokenmon_media_demo_caption">現在公開中のTokenmonメニューバーのアニメーション。</figcaption>
-          </figure>
-          <figure class="media-card">
-            <img
-              class="media-visual"
-              src="/assets/tokenmon/seen-dex-en-dark.png"
-              alt=""
-              data-media-src-en-light="/assets/tokenmon/seen-dex-en-light.png"
-              data-media-src-en-dark="/assets/tokenmon/seen-dex-en-dark.png"
-              data-media-src-ko-light="/assets/tokenmon/seen-dex-ko-light.png"
-              data-media-src-ko-dark="/assets/tokenmon/seen-dex-ko-dark.png"
-              width="2240"
-              height="1942"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder">
-              <span class="media-tag" data-i18n="tokenmon_media_dex_tag">図鑑</span>
-              <strong data-i18n="tokenmon_media_dex_title">「見つけた」「捕まえた」で進み具合がはっきりする</strong>
-            </div>
-            <figcaption data-i18n="tokenmon_media_dex_caption">図鑑画面で、自動で進む流れがあとから見返せるコレクションになります。</figcaption>
-          </figure>
-          <figure class="media-card">
-            <img
-              class="media-visual"
-              src="/assets/tokenmon/settings-en-dark.png"
-              alt=""
-              data-media-src-en-light="/assets/tokenmon/settings-en-light.png"
-              data-media-src-en-dark="/assets/tokenmon/settings-en-dark.png"
-              data-media-src-ko-light="/assets/tokenmon/settings-ko-light.png"
-              data-media-src-ko-dark="/assets/tokenmon/settings-ko-dark.png"
-              width="1520"
-              height="1688"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="media-placeholder">
-              <span class="media-tag" data-i18n="tokenmon_media_settings_tag">設定</span>
-              <strong data-i18n="tokenmon_media_settings_title">プロバイダーの準備と好みの設定が見える</strong>
-            </div>
-            <figcaption data-i18n="tokenmon_media_settings_caption">設定画面では、準備や表示の選択を隠さず、確認できるようにしています。</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section id="download" class="section reveal" data-reveal>
-        <div class="section-head">
-          <p class="section-eyebrow" data-i18n="tokenmon_download_eyebrow">インストール</p>
-          <h2 data-i18n="tokenmon_download_title">公開版Tokenmonを<wbr>インストール</h2>
-          <p data-i18n="tokenmon_download_desc">現在の入手方法はGitHubリリースとHomebrewです。macOS Sequoia以降が必要です。</p>
-        </div>
-        <div class="download-grid">
-          <article class="route-card highlight">
-            <h3 data-i18n="tokenmon_download_release_title">方法A. DMGを<wbr>ダウンロード</h3>
-            <p data-i18n="tokenmon_download_release_desc">最新のGitHubリリースを開くと、DMG、リリースノート、チェックサム、Sparkleのアップデート情報があります。</p>
-            <a class="download-path" href="https://github.com/aroido/tokenmon/releases/latest" target="_blank" rel="noreferrer">https://github.com/aroido/tokenmon/releases/latest</a>
-            <div class="hero-actions download-actions">
-              <a class="btn btn-primary" href="https://github.com/aroido/tokenmon/releases/latest" target="_blank" rel="noreferrer" data-i18n="tokenmon_download_release_cta" data-track-event="download_cta_click" data-track-label="tokenmon_download_release_page">GitHubリリースからDMGをダウンロード</a>
-              <a class="btn btn-ghost" href="https://github.com/aroido/tokenmon" target="_blank" rel="noreferrer" data-i18n="tokenmon_download_repo_cta" data-track-event="hero_cta_click" data-track-label="tokenmon_download_repo">GitHubを見る</a>
-            </div>
-            <p class="download-note" data-i18n="tokenmon_download_release_note">公開リポジトリはソースを閲覧でき、リリース済みスナップショットの配布元として使っています。</p>
-          </article>
-          <article class="route-card">
-            <h3 data-i18n="tokenmon_download_brew_title">方法B. Homebrewで<wbr>インストール</h3>
-            <p data-i18n="tokenmon_download_brew_desc">ターミナルからインストールやアップグレードをしたい場合はcaskを使ってください。</p>
-            <div class="download-command-head">
-              <p class="mini-label" data-i18n="tokenmon_download_brew_label">インストールコマンド</p>
-              <button
-                class="copy-command-btn"
-                type="button"
-                data-copy-target="tokenmon-brew-command"
-                data-i18n="copy_command"
-                data-track-event="copy_command_click"
-                data-track-label="tokenmon_copy_brew_command"
-              >コマンドをコピー</button>
-            </div>
-            <pre id="tokenmon-brew-command" class="download-command"><code data-i18n="tokenmon_download_brew_command">brew install --cask aroido/tokenmon/tokenmon</code></pre>
-            <p class="download-note" data-i18n="tokenmon_download_brew_note">リリース版はアプリ内でアップデートできるので、Homebrewは主に最初のインストールとターミナルからのアップグレード用です。</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="contact" class="contact-panel reveal" data-reveal>
-        <h2 data-i18n="tokenmon_contact_title">まずは、<wbr>ふだんの<wbr>AIコーディングの<wbr>間に<wbr>一度<wbr>開いたままに<wbr>してみてください。</h2>
-        <p data-i18n="tokenmon_contact_desc">Tokenmonは、仕事のそばに置いておけるくらい静かだと感じられるときに意味があります。一度試してから、続けるか決めてください。</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="https://github.com/aroido/tokenmon/releases/latest" target="_blank" rel="noreferrer" data-i18n="tokenmon_cta_primary" data-track-event="download_cta_click" data-track-label="tokenmon_contact_open_download">DMGをダウンロード</a>
-          <a class="btn btn-ghost" href="https://github.com/aroido/tokenmon" target="_blank" rel="noreferrer" data-i18n="tokenmon_cta_github" data-track-event="hero_cta_click" data-track-label="tokenmon_contact_open_github">GitHubを見る</a>
-          <a class="btn btn-ghost" href="/ja/projects/" data-i18n="tokenmon_contact_secondary" data-track-event="hero_cta_click" data-track-label="tokenmon_contact_open_products">製品一覧に戻る</a>
-        </div>
-      </section>
+        <div class="ap-stage mac"><div class="ap-mac"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="scr"><video autoplay muted loop playsinline preload="metadata" poster="/assets/home/v2/media/tokenmon-en.jpg" data-media-poster-ko="/assets/home/v2/media/tokenmon-ko.jpg" src="/assets/home/v2/media/tokenmon-en.mp4" data-media-src-ko="/assets/home/v2/media/tokenmon-ko.mp4"></video></div></div></div>
+        </div></section>
+        <section class="ap-sec" id="how" aria-labelledby="stepsTitle"><div class="wrap">
+        <p class="kicker" data-i18n="app_how_kicker">使い方</p><h2 class="h2 phr rv" id="stepsTitle" data-i18n="tm_how_title">仕事の<wbr>横で<wbr>静かに<wbr>動く<wbr>小さな<wbr>ゲーム</h2><p class="ap-sub rv" data-i18n="tm_how_sub">遊ぶためにコーディングを止める必要はありません。</p>
+        <ol class="steps" style="--n:4"><li class="step rv txt-only" style="transition-delay:0ms"><div><h3><i>01</i><span data-i18n="tm_step_0_t">いつもどおりコーディング</span></h3><p data-i18n="tm_step_0">Claude CodeやCodexを、今までどおり使います。</p></div></li><li class="step rv txt-only" style="transition-delay:70ms"><div><h3><i>02</i><span data-i18n="tm_step_1_t">探索が進む</span></h3><p data-i18n="tm_step_1">使った分だけ、次の遭遇までの進み具合が上がります。</p></div></li><li class="step rv txt-only" style="transition-delay:140ms"><div><h3><i>03</i><span data-i18n="tm_step_2_t">モンスター出現</span></h3><p data-i18n="tm_step_2">遭遇は、捕まえるか逃げられるかで自動的に終わります。いちいち操作する必要はありません。</p></div></li><li class="step rv txt-only" style="transition-delay:210ms"><div><h3><i>04</i><span data-i18n="tm_step_3_t">図鑑が埋まる</span></h3><p data-i18n="tm_step_3">見たもの・捕まえたものが、自分のMacに少しずつたまります。</p></div></li></ol>
+        <div class="shots"><figure class="shot rv" style="transition-delay:0ms"><div class="ap-plain cut"><img src="/assets/apps/tokenmon/menu-en.webp" data-media-src-ko="/assets/apps/tokenmon/menu-ko.webp" alt="" width="720" height="960"></div><figcaption data-i18n="tm_shot_menu">メニューバーの画面</figcaption></figure><figure class="shot rv" style="transition-delay:90ms"><div class="ap-plain cut"><img src="/assets/apps/tokenmon/dex-en.webp" data-media-src-ko="/assets/apps/tokenmon/dex-ko.webp" alt="" width="1100" height="954"></div><figcaption data-i18n="tm_shot_dex">見た・捕まえたがわかる図鑑</figcaption></figure><figure class="shot rv" style="transition-delay:180ms"><div class="ap-plain cut"><img src="/assets/apps/tokenmon/settings-en.webp" data-media-src-ko="/assets/apps/tokenmon/settings-ko.webp" alt="" width="1000" height="1111"></div><figcaption data-i18n="tm_shot_settings">いつでも確認できる設定</figcaption></figure></div>
+        </div></section>
+        <section class="ap-sec dark" id="privacy" aria-labelledby="modesTitle"><div class="wrap">
+        <p class="kicker" data-i18n="tm_modes_kicker">プライバシー</p><h2 class="h2 phr rv" id="modesTitle" data-i18n="tm_modes_title">楽しく、<wbr>でも<wbr>入力した<wbr>内容は<wbr>読まない</h2>
+        <div class="modes" style="--n:3"><article class="mode rv no-pic" style="transition-delay:0ms"><div class="txt"><h3 class="phr" data-i18n="tm_mode_0_t">プロンプト本文なし</h3><p data-i18n="tm_mode_0_b">ゲームのために、入力した内容やAIの返答を保存する必要はありません。</p></div></article><article class="mode rv no-pic" style="transition-delay:90ms"><div class="txt"><h3 class="phr" data-i18n="tm_mode_1_t">アカウント不要</h3><p data-i18n="tm_mode_1_b">インストールすればすぐ動きます。登録もクラウドのダッシュボードもありません。</p></div></article><article class="mode rv no-pic" style="transition-delay:180ms"><div class="txt"><h3 class="phr" data-i18n="tm_mode_2_t">図鑑は<wbr>自分の<wbr>Macに</h3><p data-i18n="tm_mode_2_b">集めた記録はMacの中に残ります。公開GitHubリポジトリには、リリースしたバージョンのコードとインストールファイルを置いています。</p></div></article></div>
+        </div></section>
+        
+        <section class="ap-sec" id="download" aria-labelledby="installTitle"><div class="wrap">
+        <p class="kicker" data-i18n="app_install_kicker">インストール</p><h2 class="h2 phr rv" id="installTitle" data-i18n="tm_install_title">インストール方法は<wbr>2つ</h2><p class="ap-sub rv" data-i18n="tm_install_sub">macOS 15 Sequoia以降が必要です。リリース版はアプリ内でアップデートできます。</p>
+        <div class="inst"><article class="inst-card rv" style="transition-delay:0ms"><p class="tag">01</p><h3 data-i18n="tm_inst_dmg_t">DMGを<wbr>ダウンロード</h3><p data-i18n="tm_inst_dmg_b">GitHub Releasesから最新のDMGを入手し、Tokenmonをアプリケーションフォルダに移します。</p><a class="btn line" href="https://github.com/aroido/tokenmon/releases/latest"><span data-i18n="tm_inst_dmg_cta">GitHubの最新リリース</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></article><article class="inst-card rv" style="transition-delay:90ms"><p class="tag">02</p><h3 data-i18n="tm_inst_brew_t">Homebrewで<wbr>インストール</h3><p data-i18n="tm_inst_brew_b">ターミナル派なら、コマンド1行でインストールできます。</p><pre><code>brew install --cask aroido/tokenmon/tokenmon</code></pre></article></div>
+        
+        </div></section>
+        <section class="ap-sec" id="info" aria-labelledby="infoTitle"><div class="wrap glance">
+        <div><p class="kicker" data-i18n="app_info_kicker">概要</p><h2 class="h2 phr rv" id="infoTitle" data-i18n="hv2_apps_tokenmon_name">Tokenmon</h2></div>
+        <dl><div><dt data-i18n="app_l_platform">対応環境</dt><dd data-i18n="tm_info_platform">macOSメニューバーアプリ(Intel・Appleシリコン)</dd></div><div><dt data-i18n="app_l_requires">動作環境</dt><dd data-i18n="tm_info_requires">macOS 15 Sequoia以降</dd></div><div><dt data-i18n="app_l_price">価格</dt><dd data-i18n="app_free">無料</dd></div><div><dt data-i18n="app_l_account">アカウント</dt><dd data-i18n="tm_info_account">不要</dd></div><div><dt data-i18n="app_l_source">ソースコード</dt><dd><a href="https://github.com/aroido/tokenmon">github.com/aroido/tokenmon</a></dd></div><div><dt data-i18n="tm_info_video_l">紹介動画</dt><dd><a href="https://youtu.be/d49hy6cjauk"><span data-i18n="tm_info_video">YouTubeで見る</span></a></dd></div><div><dt data-i18n="app_l_maker">開発</dt><dd data-i18n="app_maker_v">Aroido（ソウル）</dd></div></dl>
+        </div></section>
+        <section class="ap-sec" id="faq" aria-labelledby="faqTitle" style="padding-top:0"><div class="wrap faq">
+        <div><p class="kicker">FAQ</p><h2 class="h2 phr rv" id="faqTitle" data-i18n="app_faq_title">よく<wbr>ある<wbr>質問</h2></div>
+        <div class="qa"><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa0" id="qb0"><span data-i18n="tm_faq_0_q">Tokenmonはプロンプトを読みますか？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa0" role="region" aria-labelledby="qb0"><div><p data-i18n="tm_faq_0_a">ゲームにプロンプトや返答の本文は必要ありません。遭遇はツールの利用量で決まります。</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa1" id="qb1"><span data-i18n="tm_faq_1_q">どのツールで使えますか？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa1" role="region" aria-labelledby="qb1"><div><p data-i18n="tm_faq_1_a">Claude CodeとCodexです。</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa2" id="qb2"><span data-i18n="tm_faq_2_q">自分で操作する必要はありますか？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa2" role="region" aria-labelledby="qb2"><div><p data-i18n="tm_faq_2_a">いいえ。遭遇は自動で終わります。進み具合や図鑑が気になったときに、メニューバーを開くだけです。</p></div></div></div><div class="q" data-open="false"><h3><button type="button" aria-expanded="false" aria-controls="qa3" id="qb3"><span data-i18n="tm_faq_3_q">対応しているMacは？</span><span class="pm" aria-hidden="true"></span></button></h3><div class="qa-body" id="qa3" role="region" aria-labelledby="qb3"><div><p data-i18n="tm_faq_3_a">macOS 15 Sequoia以降なら、IntelとAppleシリコンのどちらのMacでも動きます。</p></div></div></div></div>
+        </div></section>
+        <section class="ap-end" aria-labelledby="endTitle"><div class="wrap"><h2 class="phr rv" id="endTitle" data-i18n="tm_end_title">1回の<wbr>コーディングの<wbr>あいだ、<wbr>開いて<wbr>おいて</h2><p class="rv" data-i18n="tm_end_sub">メニューバーに何が出てくるか見てみて。</p><a class="btn rv" href="#download" data-track-event="product_card_click" data-track-label="app_page_tokenmon_end"><span data-i18n="tm_cta_install">インストール</span> <span class="arr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></section>
+        <section class="ap-sec" id="more" aria-labelledby="moreTitle" style="padding-top:96px"><div class="wrap"><h2 class="h2 phr rv" id="moreTitle" data-i18n="app_more_title">Aroidoの<wbr>ほかの<wbr>アプリ</h2><div class="more"><a href="/ja/projects/trend-atlas/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">場所に残したメモが、その場所でまた出てきます</small></span></a><a href="https://photoarrival.aroido.com/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">写真到着</b><small data-i18n="hv2_apps_arrival_line">送った写真が、相手のウィジェットに届きます</small></span></a><a href="https://aroido.com/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">モングル絵日記</b><small data-i18n="hv2_apps_mongle_line">写真数枚が絵日記になります</small></span></a><a href="https://aroido.com/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">トコンネ</b><small data-i18n="hv2_apps_ttokeotne_line">写真で振り返る子どもの成長</small></span></a><a href="/ja/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">捨てられない物を飾る、自分の展示室</small></span></a><a href="/ja/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">コチポチャ</b><small data-i18n="hv2_apps_kkochi_line">注文どおりに刺して、焼いて、タレを塗ります</small></span></a><a href="https://snow.aroido.com/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">雪ふる村</b><small data-i18n="hv2_apps_snow_line">みんなで歩くクリスマスマーケット</small></span></a><a href="https://gyebo.aroido.com/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行系譜</b><small data-i18n="hv2_apps_gyebo_line">900を超えるオンライン空間の系譜</small></span></a><a href="/ja/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">崩れたディスプレイ配置を元に戻します</small></span></a><a href="/ja/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">リポジトリごとにずれたAIコーディング設定を見つけます</small></span></a></div></div></section>
     </main>
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <a class="site-footer-brand" href="/ja/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
-        <nav class="site-footer-links" aria-label="Aroido">
-          <a href="/ja/projects/" data-i18n="nav_projects">製品</a><a href="/ja/team/" data-i18n="nav_team">チーム</a><a href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a><a href="/ja/privacy/" data-i18n="hv2_footer_privacy">プライバシーポリシー</a>
-        </nav>
-        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">ソウルで2人が作っています</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="アプリ" data-i18n-aria-label="hv2_nav_apps"><a href="/ja/#apps" data-i18n="hv2_nav_apps">アプリ</a><a href="/ja/projects/" data-i18n="nav_projects">製品</a><a href="/ja/#news" data-i18n="hv2_nav_news">お知らせ</a><a href="/ja/team/" data-i18n="nav_team">チーム</a><a href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a><a href="/ja/privacy/" data-i18n="hv2_footer_privacy">プライバシーポリシー</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/projects/tokenmon/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/projects/tokenmon/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/projects/tokenmon/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/projects/tokenmon/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/projects/tokenmon/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">ソウルで2人が作っています</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>
     </footer>
-    <script src="/script.js"></script>
   </body>
 </html>

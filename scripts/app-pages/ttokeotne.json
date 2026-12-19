@@ -1,0 +1,602 @@
+{
+ "slug": "ttokeotne",
+ "app": "ttokeotne",
+ "order": 7,
+ "tint": "#7ED6A5",
+ "nameKey": "hv2_apps_ttokeotne_name",
+ "titleKey": "tt_seo_title",
+ "descriptionKey": "tt_meta_description",
+ "play": {
+  "labelKey": "app_soon"
+ },
+ "ogImage": "https://aroido.com/ttokeotne/img/poster-web-720.jpg",
+ "alternateName": [
+  "또컸네",
+  "トコンネ",
+  "又长大了",
+  "又長大了"
+ ],
+ "ld": {
+  "type": "MobileApplication",
+  "applicationCategory": "PhotographyApplication",
+  "operatingSystem": "iOS 18.0 or later",
+  "inLanguage": [
+   "ko"
+  ]
+ },
+ "hero": {
+  "kickerKey": "tt_kicker",
+  "leadKey": "tt_lead",
+  "descKey": "tt_desc",
+  "secondary": {
+   "href": "/ttokeotne/",
+   "labelKey": "tt_more"
+  },
+  "facts": [
+   "tt_fact_device",
+   "app_soon",
+   "tt_fact_local",
+   "tt_fact_kids"
+  ],
+  "media": {
+   "kind": "phone",
+   "video": "/assets/home/v2/media/ttok.mp4",
+   "poster": "/assets/home/v2/media/ttok.jpg",
+   "ar": "540/960"
+  }
+ },
+ "steps": {
+  "id": "how",
+  "kickerKey": "app_how_kicker",
+  "titleKey": "tt_how_title",
+  "subKey": "tt_how_sub",
+  "items": [
+   {
+    "t": "tt_step_0_t",
+    "b": "tt_step_0",
+    "media": {
+     "src": "/ttokeotne/img/screens/today.jpg",
+     "w": 600,
+     "h": 1304
+    }
+   },
+   {
+    "t": "tt_step_1_t",
+    "b": "tt_step_1",
+    "media": {
+     "src": "/ttokeotne/img/screens/make.jpg",
+     "w": 600,
+     "h": 1304
+    }
+   },
+   {
+    "t": "tt_step_2_t",
+    "b": "tt_step_2",
+    "media": {
+     "src": "/ttokeotne/img/screens/share.jpg",
+     "w": 600,
+     "h": 1304
+    }
+   }
+  ]
+ },
+ "marquee": {
+  "id": "kinds",
+  "kickerKey": "tt_kinds_kicker",
+  "titleKey": "tt_kinds_title",
+  "subKey": "tt_kinds_sub",
+  "items": [
+   [
+    "tt_kind_0_n",
+    "tt_kind_0_note"
+   ],
+   [
+    "tt_kind_1_n",
+    "tt_kind_1_note"
+   ],
+   [
+    "tt_kind_2_n",
+    "tt_kind_2_note"
+   ],
+   [
+    "tt_kind_3_n",
+    "tt_kind_3_note"
+   ],
+   [
+    "tt_kind_4_n",
+    "tt_kind_4_note"
+   ],
+   [
+    "tt_kind_5_n",
+    "tt_kind_5_note"
+   ],
+   [
+    "tt_kind_6_n",
+    "tt_kind_6_note"
+   ]
+  ]
+ },
+ "modes": {
+  "id": "features",
+  "kickerKey": "tt_modes_kicker",
+  "titleKey": "tt_modes_title",
+  "items": [
+   {
+    "t": "tt_mode_0_t",
+    "b": "tt_mode_0_b",
+    "media": {
+     "src": "/ttokeotne/img/screens/privacy.jpg",
+     "w": 540,
+     "h": 1174
+    }
+   },
+   {
+    "t": "tt_mode_1_t",
+    "b": "tt_mode_1_b",
+    "media": {
+     "src": "/ttokeotne/img/screens/edit.jpg",
+     "w": 540,
+     "h": 1174
+    }
+   }
+  ]
+ },
+ "info": {
+  "rows": [
+   [
+    "app_l_platform",
+    {
+     "key": "tt_info_platform"
+    }
+   ],
+   [
+    "app_l_status",
+    {
+     "key": "tt_info_status"
+    }
+   ],
+   [
+    "app_l_langs",
+    {
+     "key": "tt_info_langs"
+    }
+   ],
+   [
+    "app_l_account",
+    {
+     "key": "tt_info_account"
+    }
+   ],
+   [
+    "tt_info_share_l",
+    {
+     "key": "tt_info_share"
+    }
+   ],
+   [
+    "app_l_maker",
+    {
+     "key": "app_maker_v"
+    }
+   ]
+  ]
+ },
+ "faq": {
+  "items": [
+   [
+    "tt_faq_0_q",
+    "tt_faq_0_a"
+   ],
+   [
+    "tt_faq_1_q",
+    "tt_faq_1_a"
+   ],
+   [
+    "tt_faq_2_q",
+    "tt_faq_2_a"
+   ],
+   [
+    "tt_faq_3_q",
+    "tt_faq_3_a"
+   ]
+  ]
+ },
+ "end": {
+  "titleKey": "tt_end_title",
+  "subKey": "tt_end_sub"
+ },
+ "strings": {
+  "tt_seo_title": {
+   "en": "Ttokeotne · Watch your child's face grow, from your own photos | Aroido",
+   "ko": "또컸네 · 사진첩 속 아이 얼굴이 자라는 영상 앱 | Aroido",
+   "ja": "トコンネ · 写真ライブラリから子どもの成長動画を作るアプリ | Aroido",
+   "zh-Hans": "又长大了 · 用相册照片看孩子的脸慢慢长大 | Aroido",
+   "zh-Hant": "又長大了 · 用相簿照片看孩子的臉慢慢長大 | Aroido"
+  },
+  "tt_meta_description": {
+   "en": "Ttokeotne is an upcoming iPhone app. It finds your child's face in your photo library, lines up the eyes, nose, and mouth, and plays them in date order. Everything runs on your iPhone, and you can send the result straight to KakaoTalk or Instagram.",
+   "ko": "또컸네는 출시를 준비 중인 iPhone 앱이에요. 사진첩에서 아이 얼굴을 찾아 눈·코·입 자리를 맞추고 날짜순으로 이어 줘요. 모든 처리는 iPhone 안에서 하고, 만든 영상은 카카오톡과 인스타그램으로 바로 보내요.",
+   "ja": "トコンネは公開準備中のiPhoneアプリです。写真ライブラリから子どもの顔を見つけ、目・鼻・口の位置をそろえて日付順につなげます。処理はすべてiPhoneの中で行い、できた動画はカカオトークやInstagramにそのまま送れます。",
+   "zh-Hans": "又长大了是一款即将推出的 iPhone App。它会从相册里找到孩子的脸，对齐眼睛、鼻子和嘴的位置，再按日期顺序串起来。所有处理都在 iPhone 里完成，做好的视频可以直接发到 KakaoTalk 或 Instagram。",
+   "zh-Hant": "又長大了是一款即將推出的 iPhone App。它會從相簿裡找到孩子的臉，對齊眼睛、鼻子和嘴的位置，再按日期順序串起來。所有處理都在 iPhone 裡完成，做好的影片可以直接發到 KakaoTalk 或 Instagram。"
+  },
+  "tt_kicker": {
+   "en": "iPhone app · Coming soon",
+   "ko": "iPhone 앱 · 곧 출시",
+   "ja": "iPhoneアプリ · 近日公開",
+   "zh-Hans": "iPhone App · 即将推出",
+   "zh-Hant": "iPhone App · 即將推出"
+  },
+  "tt_lead": {
+   "en": "Your child's face, growing up in your own photos",
+   "ko": "사진첩 속 아이 얼굴이 자라는 영상이 돼요",
+   "ja": "写真ライブラリの中の子どもの顔が、成長の動画に",
+   "zh-Hans": "相册里孩子的脸，变成一段长大的视频",
+   "zh-Hant": "相簿裡孩子的臉，變成一段長大的影片"
+  },
+  "tt_desc": {
+   "en": "Ttokeotne finds your child's face across your photo library, lines up the eyes, nose, and mouth, and plays the photos in date order. No picking or cropping by hand.",
+   "ko": "또컸네가 사진첩에서 아이 얼굴을 찾아 눈·코·입 자리를 맞추고 날짜순으로 이어 줘요. 하나하나 고르고 자를 일이 없어요.",
+   "ja": "トコンネが写真ライブラリから子どもの顔を見つけ、目・鼻・口の位置をそろえて日付順につなげます。1枚ずつ選んだり切り抜いたりする必要はありません。",
+   "zh-Hans": "又长大了会从相册里找出孩子的脸，对齐眼睛、鼻子和嘴的位置，按日期顺序串起来。不用一张张挑选、裁剪。",
+   "zh-Hant": "又長大了會從相簿裡找出孩子的臉，對齊眼睛、鼻子和嘴的位置，按日期順序串起來。不用一張張挑選、裁剪。"
+  },
+  "tt_more": {
+   "en": "Korean preview page",
+   "ko": "또컸네 미리 보기",
+   "ja": "韓国語のプレビュー",
+   "zh-Hans": "韩语预览页",
+   "zh-Hant": "韓語預覽頁"
+  },
+  "tt_fact_device": {
+   "en": "iPhone · iOS 18+",
+   "ko": "iPhone · iOS 18 이상",
+   "ja": "iPhone · iOS 18以降",
+   "zh-Hans": "iPhone · iOS 18 及以上",
+   "zh-Hant": "iPhone · iOS 18 及以上"
+  },
+  "tt_fact_local": {
+   "en": "Runs on your iPhone",
+   "ko": "모두 iPhone 안에서",
+   "ja": "すべてiPhoneの中で",
+   "zh-Hans": "全部在 iPhone 里处理",
+   "zh-Hant": "全部在 iPhone 裡處理"
+  },
+  "tt_fact_kids": {
+   "en": "Works for more than one child",
+   "ko": "아이 여럿도 따로",
+   "ja": "きょうだいも別々に",
+   "zh-Hans": "支持多个孩子",
+   "zh-Hant": "支援多個孩子"
+  },
+  "tt_how_title": {
+   "en": "Open it, pick what to make, send it",
+   "ko": "열고, 고르고, 보내요",
+   "ja": "開いて、選んで、送る",
+   "zh-Hans": "打开、选择、发送",
+   "zh-Hant": "開啟、選擇、傳送"
+  },
+  "tt_how_sub": {
+   "en": "The child in these screens, Seoa, is a made-up example.",
+   "ko": "화면 속 아이 '서아'는 가상의 예시예요.",
+   "ja": "画面の子ども「ソア」は架空の例です。",
+   "zh-Hans": "画面里的孩子 Seoa（서아）是虚构的示例。",
+   "zh-Hant": "畫面裡的孩子 Seoa（서아）是虛構的示例。"
+  },
+  "tt_step_0_t": {
+   "en": "See today",
+   "ko": "오늘 보기",
+   "ja": "今日を見る",
+   "zh-Hans": "看看今天",
+   "zh-Hant": "看看今天"
+  },
+  "tt_step_0": {
+   "en": "The first screen shows how many days old your child is today, with this week's faces.",
+   "ko": "첫 화면에서 아이가 오늘 며칠째인지, 이번 주 얼굴이 어땠는지 보여 줘요.",
+   "ja": "最初の画面で、子どもが今日で何日目か、今週の顔がどうだったかを見せてくれます。",
+   "zh-Hans": "首页会显示孩子今天是第几天，还有这一周的样子。",
+   "zh-Hant": "首頁會顯示孩子今天是第幾天，還有這一週的樣子。"
+  },
+  "tt_step_1_t": {
+   "en": "Pick what to make",
+   "ko": "만들 것 고르기",
+   "ja": "作るものを選ぶ",
+   "zh-Hans": "选要做什么",
+   "zh-Hant": "選要做什麼"
+  },
+  "tt_step_1": {
+   "en": "Choose from seven kinds, from a growing-face video to an anniversary card.",
+   "ko": "자라는 얼굴 영상부터 기념일 카드까지 일곱 가지 중에 골라요.",
+   "ja": "成長する顔の動画から記念日カードまで、7種類から選べます。",
+   "zh-Hans": "从长大的脸视频到纪念日卡片，七种里任选。",
+   "zh-Hant": "從長大的臉影片到紀念日卡片，七種裡任選。"
+  },
+  "tt_step_2_t": {
+   "en": "Send it",
+   "ko": "보내기",
+   "ja": "送る",
+   "zh-Hans": "发出去",
+   "zh-Hant": "發出去"
+  },
+  "tt_step_2": {
+   "en": "Send it to KakaoTalk or Instagram Stories, Reels, or posts, or save it to Photos.",
+   "ko": "카카오톡, 인스타그램 스토리·릴스·게시물로 보내거나 사진첩에 저장해요.",
+   "ja": "カカオトーク、Instagramのストーリーズ・リール・投稿に送るか、写真ライブラリに保存します。",
+   "zh-Hans": "可以发到 KakaoTalk、Instagram 快拍、Reels 或帖子，也可以存到相册。",
+   "zh-Hant": "可以發到 KakaoTalk、Instagram 快拍、Reels 或帖子，也可以存到相簿。"
+  },
+  "tt_kinds_kicker": {
+   "en": "Seven kinds",
+   "ko": "일곱 가지",
+   "ja": "7種類",
+   "zh-Hans": "七种作品",
+   "zh-Hant": "七種作品"
+  },
+  "tt_kinds_title": {
+   "en": "What it makes from your photo library",
+   "ko": "사진첩에서 이런 걸 만들어요",
+   "ja": "写真ライブラリから作れるもの",
+   "zh-Hans": "用相册能做出这些",
+   "zh-Hant": "用相簿能做出這些"
+  },
+  "tt_kinds_sub": {
+   "en": "Faces and the photos you take every day, gathered in date order.",
+   "ko": "얼굴과 매일 찍은 사진을 날짜순으로 모아 만들어요.",
+   "ja": "顔と毎日撮った写真を、日付順に集めて作ります。",
+   "zh-Hans": "把脸和每天拍的照片按日期收集起来。",
+   "zh-Hant": "把臉和每天拍的照片按日期收集起來。"
+  },
+  "tt_kind_0_n": {
+   "en": "Growing face",
+   "ko": "자라는 얼굴",
+   "ja": "成長する顔",
+   "zh-Hans": "长大的脸",
+   "zh-Hant": "長大的臉"
+  },
+  "tt_kind_0_note": {
+   "en": "From birth to today, one face after another",
+   "ko": "태어난 날부터 오늘까지 이어지는 얼굴",
+   "ja": "生まれた日から今日まで続く顔",
+   "zh-Hans": "从出生到今天，一张张连起来",
+   "zh-Hant": "從出生到今天，一張張連起來"
+  },
+  "tt_kind_1_n": {
+   "en": "First day and today",
+   "ko": "첫날과 오늘",
+   "ja": "最初の日と今日",
+   "zh-Hans": "第一天和今天",
+   "zh-Hant": "第一天和今天"
+  },
+  "tt_kind_1_note": {
+   "en": "The day you met, next to today",
+   "ko": "처음 만난 날과 오늘을 나란히",
+   "ja": "初めて会った日と今日を並べて",
+   "zh-Hans": "初次见面那天和今天并排",
+   "zh-Hant": "初次見面那天和今天並排"
+  },
+  "tt_kind_2_n": {
+   "en": "A face each month",
+   "ko": "달마다 얼굴",
+   "ja": "毎月の顔",
+   "zh-Hans": "每月一张脸",
+   "zh-Hant": "每月一張臉"
+  },
+  "tt_kind_2_note": {
+   "en": "One photo a month, on one page",
+   "ko": "한 달에 한 장씩, 한 판에",
+   "ja": "1か月に1枚ずつ、1枚にまとめて",
+   "zh-Hans": "一个月一张，排在一页",
+   "zh-Hant": "一個月一張，排在一頁"
+  },
+  "tt_kind_3_n": {
+   "en": "Day by day",
+   "ko": "하루하루",
+   "ja": "毎日の記録",
+   "zh-Hans": "一天又一天",
+   "zh-Hant": "一天又一天"
+  },
+  "tt_kind_3_note": {
+   "en": "Daily outfit photos at the front door, as a video",
+   "ko": "현관 앞 등원룩이 하루하루 이어지는 영상",
+   "ja": "玄関前の登園コーデが毎日つながる動画",
+   "zh-Hans": "门口每天的上学穿搭连成视频",
+   "zh-Hant": "門口每天的上學穿搭連成影片"
+  },
+  "tt_kind_4_n": {
+   "en": "Day calendar",
+   "ko": "하루 달력",
+   "ja": "1日カレンダー",
+   "zh-Hans": "每日日历",
+   "zh-Hant": "每日日曆"
+  },
+  "tt_kind_4_note": {
+   "en": "A month of outfits on one diary page",
+   "ko": "한 달 등원룩을 다이어리처럼 한 장에",
+   "ja": "1か月の登園コーデを日記のように1枚に",
+   "zh-Hans": "一个月的穿搭像手帐一样排在一页",
+   "zh-Hant": "一個月的穿搭像手帳一樣排在一頁"
+  },
+  "tt_kind_5_n": {
+   "en": "Anniversary card",
+   "ko": "기념일 카드",
+   "ja": "記念日カード",
+   "zh-Hans": "纪念日卡片",
+   "zh-Hant": "紀念日卡片"
+  },
+  "tt_kind_5_note": {
+   "en": "Day 100, day 200, the first birthday",
+   "ko": "100일, 200일, 첫돌을 카드 한 장으로",
+   "ja": "100日、200日、1歳の誕生日をカードに",
+   "zh-Hans": "100 天、200 天、一周岁做成一张卡片",
+   "zh-Hant": "100 天、200 天、一週歲做成一張卡片"
+  },
+  "tt_kind_6_n": {
+   "en": "This month",
+   "ko": "이번 달 모음",
+   "ja": "今月のまとめ",
+   "zh-Hans": "本月合集",
+   "zh-Hant": "本月合集"
+  },
+  "tt_kind_6_note": {
+   "en": "This month's photos on one page",
+   "ko": "이번 달 사진을 한 판에",
+   "ja": "今月の写真を1枚に",
+   "zh-Hans": "本月照片排在一页",
+   "zh-Hant": "本月照片排在一頁"
+  },
+  "tt_modes_kicker": {
+   "en": "Inside the app",
+   "ko": "앱 안에서",
+   "ja": "アプリの中",
+   "zh-Hans": "App 里面",
+   "zh-Hant": "App 裡面"
+  },
+  "tt_modes_title": {
+   "en": "Private by design, quick to finish",
+   "ko": "사진은 폰 안에, 손은 덜 가게",
+   "ja": "写真はスマホの中、手間は少なく",
+   "zh-Hans": "照片留在手机里，操作更省事",
+   "zh-Hant": "照片留在手機裡，操作更省事"
+  },
+  "tt_mode_0_t": {
+   "en": "Everything happens on the iPhone",
+   "ko": "전부 iPhone 안에서",
+   "ja": "すべてiPhoneの中で",
+   "zh-Hans": "全部在 iPhone 里完成",
+   "zh-Hant": "全部在 iPhone 裡完成"
+  },
+  "tt_mode_0_b": {
+   "en": "From finding faces to making the video, it all runs on this phone. Nothing is uploaded, so we can't see your child's photos either.",
+   "ko": "얼굴 찾기부터 영상 만들기까지 전부 이 폰 안에서 해요. 어디에도 올리지 않으니 저희도 아이 사진을 볼 수 없어요.",
+   "ja": "顔探しから動画作りまで、すべてこのスマホの中で行います。どこにもアップロードしないので、私たちも子どもの写真を見ることはできません。",
+   "zh-Hans": "从找脸到做视频，全都在这台手机里完成。不会上传到任何地方，所以我们也看不到孩子的照片。",
+   "zh-Hant": "從找臉到做影片，全都在這臺手機裡完成。不會上傳到任何地方，所以我們也看不到孩子的照片。"
+  },
+  "tt_mode_1_t": {
+   "en": "Adjust before you send",
+   "ko": "보내기 전에 손보기",
+   "ja": "送る前に調整",
+   "zh-Hans": "发送前调整",
+   "zh-Hant": "傳送前調整"
+  },
+  "tt_mode_1_b": {
+   "en": "Choose how many photos go into a piece, look it over, and tap Done.",
+   "ko": "몇 장으로 만들지 고르고, 확인한 뒤 '다 했어요'를 눌러요.",
+   "ja": "何枚で作るかを選び、確認してから「完了」をタップします。",
+   "zh-Hans": "选好用几张照片，确认后点“完成”。",
+   "zh-Hant": "選好用幾張照片，確認後點「完成」。"
+  },
+  "tt_info_platform": {
+   "en": "iPhone with iOS 18 or later",
+   "ko": "iPhone, iOS 18 이상",
+   "ja": "iPhone(iOS 18以降)",
+   "zh-Hans": "iPhone，iOS 18 及以上",
+   "zh-Hant": "iPhone，iOS 18 及以上"
+  },
+  "tt_info_status": {
+   "en": "Getting ready for the App Store",
+   "ko": "App Store 출시 준비 중",
+   "ja": "App Storeでの公開準備中",
+   "zh-Hans": "正在准备上架 App Store",
+   "zh-Hant": "正在準備上架 App Store"
+  },
+  "tt_info_langs": {
+   "en": "Korean",
+   "ko": "한국어",
+   "ja": "韓国語",
+   "zh-Hans": "韩语",
+   "zh-Hant": "韓語"
+  },
+  "tt_info_account": {
+   "en": "None. No server, analytics, or ads",
+   "ko": "없어요. 서버·분석·광고도 없어요",
+   "ja": "なし(サーバー・分析・広告もなし)",
+   "zh-Hans": "无需账号，也没有服务器、分析和广告",
+   "zh-Hant": "無需帳號，也沒有伺服器、分析和廣告"
+  },
+  "tt_info_share_l": {
+   "en": "Share to",
+   "ko": "보내는 곳",
+   "ja": "送り先",
+   "zh-Hans": "分享到",
+   "zh-Hant": "分享到"
+  },
+  "tt_info_share": {
+   "en": "KakaoTalk, Instagram, Photos",
+   "ko": "카카오톡, 인스타그램, 사진첩",
+   "ja": "カカオトーク、Instagram、写真",
+   "zh-Hans": "KakaoTalk、Instagram、相册",
+   "zh-Hant": "KakaoTalk、Instagram、相簿"
+  },
+  "tt_faq_0_q": {
+   "en": "Where are the photos processed?",
+   "ko": "사진은 어디에서 처리돼요?",
+   "ja": "写真はどこで処理されますか？",
+   "zh-Hans": "照片在哪里处理？",
+   "zh-Hant": "照片在哪裡處理？"
+  },
+  "tt_faq_0_a": {
+   "en": "All on your iPhone. There's no server and no analytics or ad tools, so photos, face data, and names never leave the phone.",
+   "ko": "전부 기기 안에서 처리해요. 서버가 없고 분석·광고 도구도 쓰지 않아서 사진, 얼굴 정보, 이름이 폰 밖으로 나가지 않아요.",
+   "ja": "すべて端末の中で処理します。サーバーも分析・広告ツールもないので、写真・顔の情報・名前がスマホの外に出ることはありません。",
+   "zh-Hans": "全部在设备里处理。没有服务器，也不用分析和广告工具，照片、面部信息和名字都不会离开手机。",
+   "zh-Hant": "全部在裝置裡處理。沒有伺服器，也不用分析和廣告工具，照片、面部資訊和名字都不會離開手機。"
+  },
+  "tt_faq_1_q": {
+   "en": "Can I use it for more than one child?",
+   "ko": "아이가 여러 명이어도 되나요?",
+   "ja": "子どもが何人いても使えますか？",
+   "zh-Hans": "有好几个孩子也能用吗？",
+   "zh-Hant": "有好幾個孩子也能用嗎？"
+  },
+  "tt_faq_1_a": {
+   "en": "Yes. It supports several children from the start and keeps each child's faces separate.",
+   "ko": "네. 처음부터 아이 여러 명을 지원하고 아이마다 얼굴을 따로 모아요.",
+   "ja": "はい。最初から複数の子どもに対応していて、子どもごとに顔を分けて集めます。",
+   "zh-Hans": "可以。一开始就支持多个孩子，每个孩子的脸分开收集。",
+   "zh-Hant": "可以。一開始就支援多個孩子，每個孩子的臉分開收集。"
+  },
+  "tt_faq_2_q": {
+   "en": "When does it come out?",
+   "ko": "언제 나와요?",
+   "ja": "いつ公開されますか？",
+   "zh-Hans": "什么时候上线？",
+   "zh-Hant": "什麼時候上線？"
+  },
+  "tt_faq_2_a": {
+   "en": "Soon, on the App Store. We'll announce it on this site when it's out.",
+   "ko": "곧 App Store에 올라와요. 출시하면 이 사이트에서 알려 드릴게요.",
+   "ja": "近いうちにApp Storeで公開します。公開したらこのサイトでお知らせします。",
+   "zh-Hans": "很快就会上架 App Store。上线后会在本网站通知。",
+   "zh-Hant": "很快就會上架 App Store。上線後會在本網站通知。"
+  },
+  "tt_faq_3_q": {
+   "en": "What if I have a lot of photos?",
+   "ko": "사진이 아주 많아도 되나요?",
+   "ja": "写真がとても多くても大丈夫ですか？",
+   "zh-Hans": "照片特别多也没关系吗？",
+   "zh-Hant": "照片特別多也沒關係嗎？"
+  },
+  "tt_faq_3_a": {
+   "en": "It looks at the most recent year first and picks one photo per day. In group photos, it crops out just your child's face.",
+   "ko": "최근 1년부터 먼저 찾고 하루 한 장을 골라요. 단체 사진에서는 우리 아이 얼굴만 잘라 써요.",
+   "ja": "まず直近1年から探し、1日1枚を選びます。集合写真では、自分の子どもの顔だけを切り出して使います。",
+   "zh-Hans": "会先从最近一年找起，每天选一张。合照里只裁出自家孩子的脸。",
+   "zh-Hant": "會先從最近一年找起，每天選一張。合照裡只裁出自家孩子的臉。"
+  },
+  "tt_end_title": {
+   "en": "Bigger than yesterday",
+   "ko": "어제보다 또 컸네",
+   "ja": "昨日よりまた大きくなったね",
+   "zh-Hans": "比昨天又长大了",
+   "zh-Hant": "比昨天又長大了"
+  },
+  "tt_end_sub": {
+   "en": "Coming soon to the App Store for iPhone.",
+   "ko": "곧 App Store에서 만나요.",
+   "ja": "まもなくApp Storeで公開します。",
+   "zh-Hans": "即将登陆 App Store。",
+   "zh-Hant": "即將登陸 App Store。"
+  }
+ }
+}

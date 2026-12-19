@@ -1,0 +1,543 @@
+{
+ "slug": "snow-village",
+ "app": "snow",
+ "order": 2,
+ "tint": "#5C78E6",
+ "nameKey": "hv2_apps_snow_name",
+ "titleKey": "sv_seo_title",
+ "descriptionKey": "sv_meta_description",
+ "play": {
+  "url": "https://snow.aroido.com/",
+  "labelKey": "hv2_apps_snow_cta"
+ },
+ "ogImage": "https://aroido.com/assets/home/v2/media/snow.jpg",
+ "alternateName": [
+  "눈 오는 마을",
+  "雪ふる村",
+  "下雪的小镇",
+  "下雪的小鎮"
+ ],
+ "ld": {
+  "type": "VideoGame",
+  "genre": "Social browser game",
+  "gamePlatform": [
+   "Web browser",
+   "Mobile",
+   "PC"
+  ],
+  "operatingSystem": "Web browser",
+  "applicationCategory": "GameApplication",
+  "playMode": [
+   "MultiPlayer"
+  ],
+  "numberOfPlayers": {
+   "@type": "QuantitativeValue",
+   "minValue": 1,
+   "maxValue": 40
+  },
+  "inLanguage": [
+   "ko",
+   "en",
+   "ja"
+  ],
+  "price": "0"
+ },
+ "hero": {
+  "kickerKey": "sv_kicker",
+  "leadKey": "sv_lead",
+  "descKey": "sv_desc",
+  "secondary": {
+   "href": "#how",
+   "labelKey": "sv_cta_how"
+  },
+  "facts": [
+   "sv_fact_device",
+   "sv_fact_room",
+   "app_free",
+   "sv_fact_langs"
+  ],
+  "media": {
+   "kind": "phone",
+   "video": "/assets/home/v2/media/snow.mp4",
+   "poster": "/assets/home/v2/media/snow.jpg",
+   "ar": "540/960"
+  }
+ },
+ "steps": {
+  "id": "how",
+  "kickerKey": "sv_how_kicker",
+  "titleKey": "sv_how_title",
+  "items": [
+   {
+    "t": "sv_step_0_t",
+    "b": "sv_step_0"
+   },
+   {
+    "t": "sv_step_1_t",
+    "b": "sv_step_1"
+   },
+   {
+    "t": "sv_step_2_t",
+    "b": "sv_step_2"
+   }
+  ],
+  "shots": [
+   {
+    "src": "/assets/apps/snow/entry-{k}.jpg",
+    "keys": [
+     "en",
+     "ko",
+     "ja"
+    ],
+    "w": 540,
+    "h": 1169,
+    "caption": "sv_shot_entry"
+   },
+   {
+    "src": "/assets/apps/snow/plaza.jpg",
+    "w": 540,
+    "h": 960,
+    "caption": "sv_shot_plaza"
+   },
+   {
+    "src": "/assets/apps/snow/stalls.jpg",
+    "w": 540,
+    "h": 960,
+    "caption": "sv_shot_stalls"
+   }
+  ]
+ },
+ "modes": {
+  "id": "things",
+  "kickerKey": "sv_modes_kicker",
+  "titleKey": "sv_modes_title",
+  "items": [
+   {
+    "t": "sv_mode_0_t",
+    "b": "sv_mode_0_b"
+   },
+   {
+    "t": "sv_mode_1_t",
+    "b": "sv_mode_1_b"
+   },
+   {
+    "t": "sv_mode_2_t",
+    "b": "sv_mode_2_b"
+   },
+   {
+    "t": "sv_mode_3_t",
+    "b": "sv_mode_3_b"
+   },
+   {
+    "t": "sv_mode_4_t",
+    "b": "sv_mode_4_b"
+   },
+   {
+    "t": "sv_mode_5_t",
+    "b": "sv_mode_5_b"
+   }
+  ]
+ },
+ "info": {
+  "rows": [
+   [
+    "app_l_platform",
+    {
+     "key": "sv_info_platform"
+    }
+   ],
+   [
+    "app_l_price",
+    {
+     "key": "app_free"
+    }
+   ],
+   [
+    "app_l_account",
+    {
+     "key": "sv_info_account"
+    }
+   ],
+   [
+    "sv_info_room_l",
+    {
+     "key": "sv_fact_room"
+    }
+   ],
+   [
+    "app_l_langs",
+    {
+     "text": "한국어 · English · 日本語"
+    }
+   ],
+   [
+    "app_l_maker",
+    {
+     "key": "app_maker_v"
+    }
+   ],
+   [
+    "app_l_link",
+    {
+     "link": "https://snow.aroido.com/",
+     "text": "snow.aroido.com"
+    }
+   ]
+  ]
+ },
+ "faq": {
+  "items": [
+   [
+    "sv_faq_0_q",
+    "sv_faq_0_a"
+   ],
+   [
+    "sv_faq_1_q",
+    "sv_faq_1_a"
+   ],
+   [
+    "sv_faq_2_q",
+    "sv_faq_2_a"
+   ],
+   [
+    "sv_faq_3_q",
+    "sv_faq_3_a"
+   ]
+  ]
+ },
+ "end": {
+  "titleKey": "sv_end_title",
+  "subKey": "sv_end_sub"
+ },
+ "strings": {
+  "sv_seo_title": {
+   "en": "Snow Village · A Christmas market you walk through together | Aroido",
+   "ko": "눈 오는 마을 · 같이 걷는 크리스마스 마켓 웹 게임 | Aroido",
+   "ja": "雪ふる村 · みんなで歩くクリスマスマーケットのWebゲーム | Aroido",
+   "zh-Hans": "下雪的小镇 · 大家一起逛的圣诞市集网页游戏 | Aroido",
+   "zh-Hant": "下雪的小鎮 · 大家一起逛的聖誕市集網頁遊戲 | Aroido"
+  },
+  "sv_meta_description": {
+   "en": "Snow Village is a free browser game set in a snowy Christmas market. Up to 40 people share a room. Browse the stalls, hunt for gift boxes, build a snowman together, and ride a sled. No login, no chat, no payments.",
+   "ko": "눈 오는 마을은 브라우저에서 하는 무료 크리스마스 마켓 게임이에요. 한 방에 최대 40명이 함께 걸어요. 노점을 구경하고, 선물 상자를 찾고, 같이 눈사람을 쌓고, 썰매를 타요. 로그인, 채팅, 결제가 없어요.",
+   "ja": "雪ふる村は、雪のクリスマスマーケットを歩くブラウザ向けの無料ゲームです。1つの部屋に最大40人が集まります。屋台を見て回り、プレゼントの箱を探し、みんなで雪だるまを作り、そりに乗れます。ログイン、チャット、課金はありません。",
+   "zh-Hans": "下雪的小镇是一款在浏览器里玩的免费圣诞市集游戏。一个房间最多 40 人一起逛。可以逛摊位、找礼物盒、一起堆雪人、滑雪橇。不用登录，没有聊天，也没有付费。",
+   "zh-Hant": "下雪的小鎮是一款在瀏覽器裡玩的免費聖誕市集遊戲。一個房間最多 40 人一起逛。可以逛攤位、找禮物盒、一起堆雪人、滑雪橇。不用登入，沒有聊天，也沒有付費。"
+  },
+  "sv_kicker": {
+   "en": "Browser game · Free · No login",
+   "ko": "브라우저 게임 · 무료 · 로그인 없이",
+   "ja": "ブラウザゲーム · 無料 · ログイン不要",
+   "zh-Hans": "浏览器游戏 · 免费 · 无需登录",
+   "zh-Hant": "瀏覽器遊戲 · 免費 · 無需登入"
+  },
+  "sv_lead": {
+   "en": "Walk a snowy Christmas market with whoever is there",
+   "ko": "눈 내리는 크리스마스 마켓을 지금 들어온 사람들과 같이 걸어요",
+   "ja": "雪のクリスマスマーケットを、いま来ている人たちと歩こう",
+   "zh-Hans": "和此刻在线的人一起，逛下雪的圣诞市集",
+   "zh-Hant": "和此刻線上的人一起，逛下雪的聖誕市集"
+  },
+  "sv_desc": {
+   "en": "Open the link, pick a name and colors, and you're in. Up to 40 people share a room, and an invite link brings friends into the same one. There's no chat, so you say hi with one of five reactions.",
+   "ko": "링크를 열고 이름과 색만 고르면 들어가요. 한 방에 최대 40명이 함께 있고, 초대 링크를 보내면 친구와 같은 방에서 만나요. 채팅은 없고 반응 다섯 가지로 인사해요.",
+   "ja": "リンクを開いて名前と色を選べば入れます。1つの部屋に最大40人が集まり、招待リンクを送れば友だちと同じ部屋で会えます。チャットはなく、5種類のリアクションであいさつします。",
+   "zh-Hans": "打开链接，选好名字和颜色就能进去。一个房间最多 40 人，发送邀请链接就能和朋友在同一个房间见面。没有聊天，用五种表情打招呼。",
+   "zh-Hant": "開啟連結，選好名字和顏色就能進去。一個房間最多 40 人，傳送邀請連結就能和朋友在同一個房間見面。沒有聊天，用五種表情打招呼。"
+  },
+  "sv_cta_how": {
+   "en": "How to get in",
+   "ko": "들어가는 법",
+   "ja": "入り方を見る",
+   "zh-Hans": "怎么进去",
+   "zh-Hant": "怎麼進去"
+  },
+  "sv_fact_device": {
+   "en": "Phone or computer browser",
+   "ko": "휴대폰·컴퓨터 브라우저",
+   "ja": "スマホ・PCのブラウザ",
+   "zh-Hans": "手机、电脑浏览器",
+   "zh-Hant": "手機、電腦瀏覽器"
+  },
+  "sv_fact_room": {
+   "en": "Up to 40 per room",
+   "ko": "한 방에 최대 40명",
+   "ja": "1部屋に最大40人",
+   "zh-Hans": "每个房间最多 40 人",
+   "zh-Hant": "每個房間最多 40 人"
+  },
+  "sv_fact_langs": {
+   "en": "Korean · English · Japanese",
+   "ko": "한국어·영어·일본어",
+   "ja": "韓国語・英語・日本語",
+   "zh-Hans": "韩语、英语、日语",
+   "zh-Hant": "韓語、英語、日語"
+  },
+  "sv_how_kicker": {
+   "en": "Getting in",
+   "ko": "들어가는 법",
+   "ja": "入り方",
+   "zh-Hans": "进入方法",
+   "zh-Hant": "進入方法"
+  },
+  "sv_how_title": {
+   "en": "Three steps to the village square",
+   "ko": "세 단계면 마을 광장이에요",
+   "ja": "3ステップで村の広場へ",
+   "zh-Hans": "三步就到小镇广场",
+   "zh-Hant": "三步就到小鎮廣場"
+  },
+  "sv_step_0_t": {
+   "en": "Open the link",
+   "ko": "링크 열기",
+   "ja": "リンクを開く",
+   "zh-Hans": "打开链接",
+   "zh-Hant": "開啟連結"
+  },
+  "sv_step_0": {
+   "en": "Go to snow.aroido.com on your phone or computer. There's nothing to install.",
+   "ko": "휴대폰이나 컴퓨터에서 snow.aroido.com을 열어요. 설치할 건 없어요.",
+   "ja": "スマホかPCで snow.aroido.com を開きます。インストールは不要です。",
+   "zh-Hans": "用手机或电脑打开 snow.aroido.com，不用安装任何东西。",
+   "zh-Hant": "用手機或電腦開啟 snow.aroido.com，不用安裝任何東西。"
+  },
+  "sv_step_1_t": {
+   "en": "Pick a name and colors",
+   "ko": "이름과 색 고르기",
+   "ja": "名前と色を選ぶ",
+   "zh-Hans": "选名字和颜色",
+   "zh-Hant": "選名字和顏色"
+  },
+  "sv_step_1": {
+   "en": "Choose a name, a body color, and a scarf. Leave the name blank and you get a random one.",
+   "ko": "이름, 몸 색, 목도리 색을 골라요. 이름을 비워 두면 아무 이름이나 붙여 줘요.",
+   "ja": "名前、体の色、マフラーの色を選びます。名前を空けておくと、ランダムな名前がつきます。",
+   "zh-Hans": "选好名字、身体颜色和围巾颜色。名字留空的话，会随机给你取一个。",
+   "zh-Hant": "選好名字、身體顏色和圍巾顏色。名字留空的話，會隨機給你取一個。"
+  },
+  "sv_step_2_t": {
+   "en": "Walk around",
+   "ko": "걸어 다니기",
+   "ja": "歩き回る",
+   "zh-Hans": "四处走走",
+   "zh-Hant": "四處走走"
+  },
+  "sv_step_2": {
+   "en": "On a computer, use WASD or the arrow keys. On a phone, tap where you want to go.",
+   "ko": "컴퓨터에서는 WASD나 방향키로, 휴대폰에서는 가고 싶은 곳을 탭해서 움직여요.",
+   "ja": "PCではWASDか矢印キー、スマホでは行きたい場所をタップして動きます。",
+   "zh-Hans": "电脑上用 WASD 或方向键，手机上点一下想去的地方。",
+   "zh-Hant": "電腦上用 WASD 或方向鍵，手機上點一下想去的地方。"
+  },
+  "sv_shot_entry": {
+   "en": "Pick a name and colors, then enter",
+   "ko": "이름과 색을 고르고 입장해요",
+   "ja": "名前と色を選んで入場",
+   "zh-Hans": "选好名字和颜色就能进场",
+   "zh-Hant": "選好名字和顏色就能進場"
+  },
+  "sv_shot_plaza": {
+   "en": "The tree in the middle of the square",
+   "ko": "광장 한가운데 트리",
+   "ja": "広場の真ん中のツリー",
+   "zh-Hans": "广场中央的圣诞树",
+   "zh-Hant": "廣場中央的聖誕樹"
+  },
+  "sv_shot_stalls": {
+   "en": "Stalls along the path",
+   "ko": "길을 따라 늘어선 노점",
+   "ja": "道沿いに並ぶ屋台",
+   "zh-Hans": "沿路排开的摊位",
+   "zh-Hant": "沿路排開的攤位"
+  },
+  "sv_modes_kicker": {
+   "en": "Things to do",
+   "ko": "할 수 있는 것",
+   "ja": "できること",
+   "zh-Hans": "可以做的事",
+   "zh-Hant": "可以做的事"
+  },
+  "sv_modes_title": {
+   "en": "More to do between the stalls",
+   "ko": "노점 사이사이에도 할 게 많아요",
+   "ja": "屋台のあいだにも遊びがいっぱい",
+   "zh-Hans": "摊位之间也有很多好玩的",
+   "zh-Hant": "攤位之間也有很多好玩的"
+  },
+  "sv_mode_0_t": {
+   "en": "Find gift boxes",
+   "ko": "선물 상자 찾기",
+   "ja": "プレゼント探し",
+   "zh-Hans": "找礼物盒",
+   "zh-Hant": "找禮物盒"
+  },
+  "sv_mode_0_b": {
+   "en": "Boxes are hidden around the village. Collect three and you get a star ornament.",
+   "ko": "마을 곳곳에 상자가 숨어 있어요. 세 개를 모으면 별 장식을 받아요.",
+   "ja": "村のあちこちに箱が隠れています。3つ集めると星の飾りがもらえます。",
+   "zh-Hans": "小镇各处藏着礼物盒，集齐三个就能得到星星装饰。",
+   "zh-Hant": "小鎮各處藏著禮物盒，集齊三個就能得到星星裝飾。"
+  },
+  "sv_mode_1_t": {
+   "en": "Build a snowman together",
+   "ko": "같이 눈사람 쌓기",
+   "ja": "みんなで雪だるま",
+   "zh-Hans": "一起堆雪人",
+   "zh-Hant": "一起堆雪人"
+  },
+  "sv_mode_1_b": {
+   "en": "Everyone in the room works on the same three-tier snowman.",
+   "ko": "방에 있는 사람들이 힘을 모아 3단 눈사람을 쌓아요.",
+   "ja": "部屋にいる人たちで、3段の雪だるまを積み上げます。",
+   "zh-Hans": "房间里的人一起堆一个三层雪人。",
+   "zh-Hant": "房間裡的人一起堆一個三層雪人。"
+  },
+  "sv_mode_2_t": {
+   "en": "Snowball fights",
+   "ko": "눈싸움",
+   "ja": "雪合戦",
+   "zh-Hans": "打雪仗",
+   "zh-Hant": "打雪仗"
+  },
+  "sv_mode_2_b": {
+   "en": "The villagers throw snowballs back.",
+   "ko": "마을 주민들과 눈싸움을 할 수 있어요.",
+   "ja": "村人たちと雪合戦ができます。",
+   "zh-Hans": "可以和村民打雪仗。",
+   "zh-Hant": "可以和村民打雪仗。"
+  },
+  "sv_mode_3_t": {
+   "en": "Ride a sled",
+   "ko": "썰매 타기",
+   "ja": "そり遊び",
+   "zh-Hans": "滑雪橇",
+   "zh-Hant": "滑雪橇"
+  },
+  "sv_mode_3_b": {
+   "en": "Hop on a sled and slide across the snow.",
+   "ko": "썰매를 타고 눈길을 미끄러져요.",
+   "ja": "そりに乗って雪の上をすべります。",
+   "zh-Hans": "坐上雪橇，在雪地上滑行。",
+   "zh-Hant": "坐上雪橇，在雪地上滑行。"
+  },
+  "sv_mode_4_t": {
+   "en": "Feed the rabbits",
+   "ko": "토끼에게 당근 주기",
+   "ja": "うさぎにニンジン",
+   "zh-Hans": "给兔子喂胡萝卜",
+   "zh-Hant": "給兔子喂胡蘿蔔"
+  },
+  "sv_mode_4_b": {
+   "en": "Rabbits hop around the village. Hand one a carrot.",
+   "ko": "마을을 뛰어다니는 토끼에게 당근을 줘요.",
+   "ja": "村を跳ね回るうさぎに、ニンジンをあげましょう。",
+   "zh-Hans": "小镇里有蹦来蹦去的兔子，喂它一根胡萝卜吧。",
+   "zh-Hant": "小鎮裡有蹦來蹦去的兔子，餵它一根胡蘿蔔吧。"
+  },
+  "sv_mode_5_t": {
+   "en": "Reactions and photos",
+   "ko": "반응과 사진",
+   "ja": "リアクションと写真",
+   "zh-Hans": "表情和拍照",
+   "zh-Hant": "表情和拍照"
+  },
+  "sv_mode_5_b": {
+   "en": "Wave with one of five reactions, then take a photo of the night.",
+   "ko": "반응 다섯 가지로 인사하고, 사진으로 남겨요.",
+   "ja": "5種類のリアクションであいさつして、写真に残せます。",
+   "zh-Hans": "用五种表情打招呼，再拍张照片留念。",
+   "zh-Hant": "用五種表情打招呼，再拍張照片留念。"
+  },
+  "sv_info_platform": {
+   "en": "Web browser on phone, tablet, or computer",
+   "ko": "휴대폰·태블릿·컴퓨터 웹 브라우저",
+   "ja": "スマホ・タブレット・PCのWebブラウザ",
+   "zh-Hans": "手机、平板、电脑的网页浏览器",
+   "zh-Hant": "手機、平板、電腦的網頁瀏覽器"
+  },
+  "sv_info_account": {
+   "en": "No sign-up or login",
+   "ko": "가입·로그인 없음",
+   "ja": "登録・ログイン不要",
+   "zh-Hans": "无需注册或登录",
+   "zh-Hant": "無需註冊或登入"
+  },
+  "sv_info_room_l": {
+   "en": "Room size",
+   "ko": "방 인원",
+   "ja": "部屋の人数",
+   "zh-Hans": "房间人数",
+   "zh-Hant": "房間人數"
+  },
+  "sv_faq_0_q": {
+   "en": "Do I need to sign up?",
+   "ko": "가입해야 하나요?",
+   "ja": "登録は必要ですか？",
+   "zh-Hans": "需要注册吗？",
+   "zh-Hant": "需要註冊嗎？"
+  },
+  "sv_faq_0_a": {
+   "en": "No. Open the link and pick a name. There's no login and nothing to pay for.",
+   "ko": "아니요. 링크를 열고 이름만 고르면 돼요. 로그인도 결제도 없어요.",
+   "ja": "いいえ。リンクを開いて名前を選ぶだけです。ログインも課金もありません。",
+   "zh-Hans": "不需要。打开链接选个名字就行，不用登录，也没有付费。",
+   "zh-Hant": "不需要。開啟連結選個名字就行，不用登入，也沒有付費。"
+  },
+  "sv_faq_1_q": {
+   "en": "Can I play with friends?",
+   "ko": "친구와 같이 할 수 있나요?",
+   "ja": "友だちと一緒に遊べますか？",
+   "zh-Hans": "可以和朋友一起玩吗？",
+   "zh-Hant": "可以和朋友一起玩嗎？"
+  },
+  "sv_faq_1_a": {
+   "en": "Yes. Send the invite link, and anyone who opens it joins the same room. A room holds up to 40 people.",
+   "ko": "네. 초대 링크를 보내면 그 링크로 들어온 사람은 같은 방에서 만나요. 한 방에 최대 40명까지 들어와요.",
+   "ja": "はい。招待リンクを送ると、そのリンクから入った人は同じ部屋に集まります。1つの部屋には最大40人まで入れます。",
+   "zh-Hans": "可以。发送邀请链接，从链接进来的人都会在同一个房间。一个房间最多 40 人。",
+   "zh-Hant": "可以。傳送邀請連結，從連結進來的人都會在同一個房間。一個房間最多 40 人。"
+  },
+  "sv_faq_2_q": {
+   "en": "Can strangers message me?",
+   "ko": "모르는 사람이 말을 걸 수 있나요?",
+   "ja": "知らない人から話しかけられますか？",
+   "zh-Hans": "陌生人能给我发消息吗？",
+   "zh-Hant": "陌生人能給我發訊息嗎？"
+  },
+  "sv_faq_2_a": {
+   "en": "No. There's no free chat. People can only send one of five reactions.",
+   "ko": "아니요. 자유 채팅이 없어요. 반응 다섯 가지만 주고받을 수 있어요.",
+   "ja": "いいえ。自由なチャットはありません。やりとりできるのは5種類のリアクションだけです。",
+   "zh-Hans": "不能。这里没有自由聊天，只能互相发送五种表情。",
+   "zh-Hant": "不能。這裡沒有自由聊天，只能互相傳送五種表情。"
+  },
+  "sv_faq_3_q": {
+   "en": "Does it work on a phone?",
+   "ko": "휴대폰에서도 되나요?",
+   "ja": "スマホでも遊べますか？",
+   "zh-Hans": "手机上能玩吗？",
+   "zh-Hant": "手機上能玩嗎？"
+  },
+  "sv_faq_3_a": {
+   "en": "Yes. It runs in phone and computer browsers. Tap to walk on a phone, or use WASD or the arrow keys on a computer.",
+   "ko": "네. 휴대폰과 컴퓨터 브라우저에서 돌아가요. 휴대폰에서는 탭해서, 컴퓨터에서는 WASD나 방향키로 걸어요.",
+   "ja": "はい。スマホでもPCでもブラウザで動きます。スマホはタップ、PCはWASDか矢印キーで歩きます。",
+   "zh-Hans": "可以。手机和电脑的浏览器都能玩。手机上点一下就走，电脑上用 WASD 或方向键。",
+   "zh-Hant": "可以。手機和電腦的瀏覽器都能玩。手機上點一下就走，電腦上用 WASD 或方向鍵。"
+  },
+  "sv_end_title": {
+   "en": "Come take a walk",
+   "ko": "한 바퀴 걷고 가요",
+   "ja": "ひと回り歩いていって",
+   "zh-Hans": "来逛一圈吧",
+   "zh-Hant": "來逛一圈吧"
+  },
+  "sv_end_sub": {
+   "en": "Open the link and you're in the square.",
+   "ko": "링크를 열면 바로 광장이에요.",
+   "ja": "リンクを開けば、すぐ広場です。",
+   "zh-Hans": "打开链接，马上就到广场。",
+   "zh-Hant": "開啟連結，馬上就到廣場。"
+  }
+ }
+}

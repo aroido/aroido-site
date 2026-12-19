@@ -1,0 +1,515 @@
+{
+ "slug": "photo-arrival",
+ "app": "arrival",
+ "order": 5,
+ "tint": "#FF9466",
+ "nameKey": "hv2_apps_arrival_name",
+ "titleKey": "pa_seo_title",
+ "descriptionKey": "pa_meta_description",
+ "play": {
+  "url": "https://apps.apple.com/kr/app/id6841218987",
+  "labelKey": "hv2_apps_arrival_cta"
+ },
+ "ogImage": "https://aroido.com/arrival/join/og-v3.jpg",
+ "alternateName": [
+  "사진도착",
+  "写真到着",
+  "照片到达",
+  "照片到達"
+ ],
+ "ld": {
+  "type": "MobileApplication",
+  "applicationCategory": "PhotographyApplication",
+  "operatingSystem": "iOS 18.0, iPadOS 18.0, macOS 15.0 or later",
+  "inLanguage": [
+   "ko"
+  ],
+  "price": "0"
+ },
+ "hero": {
+  "kickerKey": "pa_kicker",
+  "leadKey": "pa_lead",
+  "descKey": "pa_desc",
+  "secondary": {
+   "href": "#how",
+   "labelKey": "pa_cta_how"
+  },
+  "facts": [
+   "pa_fact_device",
+   "app_free",
+   "pa_fact_store",
+   "pa_fact_noads"
+  ],
+  "media": {
+   "kind": "phone",
+   "src": "/assets/home/v2/img/arrival/home.jpg",
+   "w": 482,
+   "h": 1000,
+   "ar": "482/1000"
+  }
+ },
+ "steps": {
+  "id": "how",
+  "kickerKey": "app_how_kicker",
+  "titleKey": "pa_how_title",
+  "items": [
+   {
+    "t": "pa_step_0_t",
+    "b": "pa_step_0"
+   },
+   {
+    "t": "pa_step_1_t",
+    "b": "pa_step_1"
+   },
+   {
+    "t": "pa_step_2_t",
+    "b": "pa_step_2"
+   }
+  ],
+  "shots": [
+   {
+    "src": "/assets/apps/arrival/store-send.jpg",
+    "w": 598,
+    "h": 1300,
+    "kind": "plain",
+    "caption": "pa_shot_send"
+   },
+   {
+    "src": "/assets/apps/arrival/store-widget.jpg",
+    "w": 598,
+    "h": 1300,
+    "kind": "plain",
+    "caption": "pa_shot_widget"
+   },
+   {
+    "src": "/assets/apps/arrival/store-reply.jpg",
+    "w": 598,
+    "h": 1300,
+    "kind": "plain",
+    "caption": "pa_shot_reply"
+   }
+  ]
+ },
+ "modes": {
+  "id": "features",
+  "kickerKey": "pa_modes_kicker",
+  "titleKey": "pa_modes_title",
+  "items": [
+   {
+    "t": "pa_mode_0_t",
+    "b": "pa_mode_0_b"
+   },
+   {
+    "t": "pa_mode_1_t",
+    "b": "pa_mode_1_b"
+   },
+   {
+    "t": "pa_mode_2_t",
+    "b": "pa_mode_2_b"
+   },
+   {
+    "t": "pa_mode_3_t",
+    "b": "pa_mode_3_b"
+   }
+  ]
+ },
+ "info": {
+  "rows": [
+   [
+    "app_l_platform",
+    {
+     "key": "pa_info_platform"
+    }
+   ],
+   [
+    "app_l_price",
+    {
+     "key": "app_free"
+    }
+   ],
+   [
+    "app_l_store",
+    {
+     "key": "pa_info_store"
+    }
+   ],
+   [
+    "app_l_langs",
+    {
+     "key": "pa_info_langs"
+    }
+   ],
+   [
+    "pa_info_storage_l",
+    {
+     "key": "pa_info_storage"
+    }
+   ],
+   [
+    "app_l_maker",
+    {
+     "key": "app_maker_v"
+    }
+   ],
+   [
+    "app_l_link",
+    {
+     "link": "https://photoarrival.aroido.com/",
+     "text": "photoarrival.aroido.com"
+    }
+   ]
+  ]
+ },
+ "faq": {
+  "items": [
+   [
+    "pa_faq_0_q",
+    "pa_faq_0_a"
+   ],
+   [
+    "pa_faq_1_q",
+    "pa_faq_1_a"
+   ],
+   [
+    "pa_faq_2_q",
+    "pa_faq_2_a"
+   ],
+   [
+    "pa_faq_3_q",
+    "pa_faq_3_a"
+   ],
+   [
+    "pa_faq_4_q",
+    "pa_faq_4_a"
+   ]
+  ]
+ },
+ "end": {
+  "titleKey": "pa_end_title",
+  "subKey": "pa_end_sub"
+ },
+ "strings": {
+  "pa_seo_title": {
+   "en": "Photo Arrival · Photos that land on their home screen widget | Aroido",
+   "ko": "사진도착 · 보낸 사진이 상대 위젯에 도착하는 앱 | Aroido",
+   "ja": "写真到着 · 送った写真が相手のウィジェットに届くアプリ | Aroido",
+   "zh-Hans": "照片到达 · 发出的照片直接出现在对方小组件上 | Aroido",
+   "zh-Hant": "照片到達 · 發出的照片直接出現在對方小元件上 | Aroido"
+  },
+  "pa_meta_description": {
+   "en": "Photo Arrival is a free app for iPhone, iPad, and Mac. Add a short note to a photo and send it, and it shows up on the other person's home screen widget, even with notifications off. No ads, no analytics, no tracking. Korean App Store.",
+   "ko": "사진도착은 iPhone, iPad, Mac에서 쓰는 무료 앱이에요. 사진에 한마디를 붙여 보내면 상대 홈 화면 위젯에 떠요. 알림을 꺼 둬도 사진은 와 있어요. 광고, 분석, 추적이 없어요.",
+   "ja": "写真到着は、iPhone・iPad・Macで使える無料アプリです。写真にひとことを添えて送ると、相手のホーム画面のウィジェットに表示されます。通知をオフにしていても届きます。広告・分析・トラッキングはありません。韓国のApp Storeで配信しています。",
+   "zh-Hans": "照片到达是一款可在 iPhone、iPad 和 Mac 上使用的免费 App。给照片配一句话发出去，就会出现在对方主屏幕的小组件上，即使对方关闭了通知。没有广告、分析和追踪。在韩国 App Store 上架。",
+   "zh-Hant": "照片到達是一款可在 iPhone、iPad 和 Mac 上使用的免費 App。給照片配一句話發出去，就會出現在對方主螢幕的小元件上，即使對方關閉了通知。沒有廣告、分析和追蹤。在韓國 App Store 上架。"
+  },
+  "pa_kicker": {
+   "en": "iPhone · iPad · Mac app · Free",
+   "ko": "iPhone·iPad·Mac 앱 · 무료",
+   "ja": "iPhone・iPad・Macアプリ · 無料",
+   "zh-Hans": "iPhone · iPad · Mac App · 免费",
+   "zh-Hant": "iPhone · iPad · Mac App · 免費"
+  },
+  "pa_lead": {
+   "en": "The photo you send lands right on their widget",
+   "ko": "보낸 사진이 상대 위젯에 도착해요",
+   "ja": "送った写真が、相手のウィジェットに届きます",
+   "zh-Hans": "你发的照片，直接出现在对方的小组件上",
+   "zh-Hant": "你發的照片，直接出現在對方的小元件上"
+  },
+  "pa_desc": {
+   "en": "Add a short note to a photo and send it. It appears on the other person's iPhone, iPad, or Mac widget, so they see it without opening the app, even with notifications off. Use it with family, with friends, or just between your own devices.",
+   "ko": "사진에 한마디를 붙여 보내면 상대의 iPhone·iPad·Mac 위젯에 바로 떠요. 앱을 열지 않아도, 알림을 꺼 둬도 사진은 와 있어요. 가족이나 친구와 써도, 내 기기끼리만 써도 돼요.",
+   "ja": "写真にひとことを添えて送ると、相手のiPhone・iPad・Macのウィジェットにすぐ表示されます。アプリを開かなくても、通知をオフにしていても、写真は届いています。家族や友だちと使っても、自分の端末どうしで使ってもかまいません。",
+   "zh-Hans": "给照片配一句话发出去，就会马上出现在对方 iPhone、iPad 或 Mac 的小组件上。不用打开 App，即使关了通知，照片也已经到了。可以和家人、朋友一起用，也可以只在自己的设备之间用。",
+   "zh-Hant": "給照片配一句話發出去，就會馬上出現在對方 iPhone、iPad 或 Mac 的小元件上。不用開啟 App，即使關了通知，照片也已經到了。可以和家人、朋友一起用，也可以只在自己的裝置之間用。"
+  },
+  "pa_cta_how": {
+   "en": "How it works",
+   "ko": "이렇게 써요",
+   "ja": "使い方",
+   "zh-Hans": "使用方法",
+   "zh-Hant": "使用方法"
+  },
+  "pa_fact_device": {
+   "en": "iPhone · iPad · Mac",
+   "ko": "iPhone·iPad·Mac",
+   "ja": "iPhone・iPad・Mac",
+   "zh-Hans": "iPhone · iPad · Mac",
+   "zh-Hant": "iPhone · iPad · Mac"
+  },
+  "pa_fact_store": {
+   "en": "Korean App Store",
+   "ko": "한국 App Store",
+   "ja": "韓国App Store",
+   "zh-Hans": "韩国 App Store",
+   "zh-Hant": "韓國 App Store"
+  },
+  "pa_fact_noads": {
+   "en": "No ads or tracking",
+   "ko": "광고·추적 없음",
+   "ja": "広告・トラッキングなし",
+   "zh-Hans": "无广告、无追踪",
+   "zh-Hant": "無廣告、無追蹤"
+  },
+  "pa_how_title": {
+   "en": "Pick, add a line, send",
+   "ko": "고르고, 한마디 쓰고, 보내요",
+   "ja": "選んで、ひとこと書いて、送る",
+   "zh-Hans": "选照片、写一句、发出去",
+   "zh-Hant": "選照片、寫一句、發出去"
+  },
+  "pa_step_0_t": {
+   "en": "Pick photos",
+   "ko": "사진 고르기",
+   "ja": "写真を選ぶ",
+   "zh-Hans": "选照片",
+   "zh-Hant": "選照片"
+  },
+  "pa_step_0": {
+   "en": "Choose up to 10 photos, videos, or Live Photos at once.",
+   "ko": "사진, 영상, 라이브 포토를 한 번에 10개까지 골라요.",
+   "ja": "写真・動画・Live Photosを一度に10個まで選べます。",
+   "zh-Hans": "一次最多可选 10 张照片、视频或实况照片。",
+   "zh-Hant": "一次最多可選 10 張照片、影片或實況照片。"
+  },
+  "pa_step_1_t": {
+   "en": "Add a short note",
+   "ko": "한마디 붙이기",
+   "ja": "ひとこと添える",
+   "zh-Hans": "配一句话",
+   "zh-Hant": "配一句話"
+  },
+  "pa_step_1": {
+   "en": "Write up to 60 characters. It shows up on the widget along with the photo.",
+   "ko": "60자까지 적을 수 있어요. 위젯에 사진과 함께 떠요.",
+   "ja": "60文字まで書けます。ウィジェットに写真と一緒に表示されます。",
+   "zh-Hans": "最多写 60 个字，会和照片一起显示在小组件上。",
+   "zh-Hant": "最多寫 60 個字，會和照片一起顯示在小元件上。"
+  },
+  "pa_step_2_t": {
+   "en": "It lands on their widget",
+   "ko": "위젯에 도착",
+   "ja": "ウィジェットに到着",
+   "zh-Hans": "出现在小组件上",
+   "zh-Hant": "出現在小元件上"
+  },
+  "pa_step_2": {
+   "en": "New photos stay at the front of the widget for three hours. They can reply with a heart or a comment.",
+   "ko": "새 사진은 3시간 동안 위젯 맨 앞에 떠 있어요. 받은 사람은 하트나 댓글로 답해요.",
+   "ja": "新しい写真は3時間、ウィジェットのいちばん前に表示されます。受け取った人はハートやコメントで返せます。",
+   "zh-Hans": "新照片会在小组件最前面停留 3 小时。收到的人可以用爱心或评论回应。",
+   "zh-Hant": "新照片會在小元件最前面停留 3 小時。收到的人可以用愛心或評論回應。"
+  },
+  "pa_shot_send": {
+   "en": "Pick photos and add a line",
+   "ko": "사진을 고르고 한마디 붙여요",
+   "ja": "写真を選んでひとこと",
+   "zh-Hans": "选照片，配一句话",
+   "zh-Hant": "選照片，配一句話"
+  },
+  "pa_shot_widget": {
+   "en": "It shows up on the home screen",
+   "ko": "홈 화면 위젯에 도착해요",
+   "ja": "ホーム画面のウィジェットに届きます",
+   "zh-Hans": "出现在主屏幕小组件上",
+   "zh-Hant": "出現在主螢幕小元件上"
+  },
+  "pa_shot_reply": {
+   "en": "Reply with a heart or a comment",
+   "ko": "하트나 댓글로 답해요",
+   "ja": "ハートやコメントで返事",
+   "zh-Hans": "用爱心或评论回应",
+   "zh-Hant": "用愛心或評論回應"
+  },
+  "pa_modes_kicker": {
+   "en": "Also in the app",
+   "ko": "그 밖에",
+   "ja": "ほかにも",
+   "zh-Hans": "还有这些",
+   "zh-Hant": "還有這些"
+  },
+  "pa_modes_title": {
+   "en": "Built for photos that don't need a chat",
+   "ko": "대화 없이 사진만 오가도 충분하게",
+   "ja": "会話がなくても、写真だけで伝わるように",
+   "zh-Hans": "不用聊天，照片就够了",
+   "zh-Hant": "不用聊天，照片就夠了"
+  },
+  "pa_mode_0_t": {
+   "en": "Calendar view",
+   "ko": "달력으로 모아 보기",
+   "ja": "カレンダーで見る",
+   "zh-Hans": "日历回顾",
+   "zh-Hant": "日曆回顧"
+  },
+  "pa_mode_0_b": {
+   "en": "Photos you've sent and received are sorted by date, so you can go back to any day.",
+   "ko": "주고받은 사진이 날짜별로 정리돼서 그날 사진을 다시 볼 수 있어요.",
+   "ja": "やりとりした写真は日付ごとに整理され、その日の写真をあとから見返せます。",
+   "zh-Hans": "收发过的照片按日期整理，随时可以翻回某一天。",
+   "zh-Hant": "收發過的照片按日期整理，隨時可以翻回某一天。"
+  },
+  "pa_mode_1_t": {
+   "en": "Notifications per device",
+   "ko": "기기마다 알림 설정",
+   "ja": "端末ごとの通知設定",
+   "zh-Hans": "每台设备分别设置通知",
+   "zh-Hant": "每臺裝置分別設定通知"
+  },
+  "pa_mode_1_b": {
+   "en": "Turn new-photo and comment alerts on or off separately on each device.",
+   "ko": "새 사진과 댓글 알림을 기기마다 따로 켜고 끌 수 있어요.",
+   "ja": "新しい写真とコメントの通知を、端末ごとにオン・オフできます。",
+   "zh-Hans": "新照片和评论的通知，可以在每台设备上单独开关。",
+   "zh-Hant": "新照片和評論的通知，可以在每臺裝置上單獨開關。"
+  },
+  "pa_mode_2_t": {
+   "en": "Works on your own",
+   "ko": "혼자 써도 돼요",
+   "ja": "ひとりでも使えます",
+   "zh-Hans": "一个人也能用",
+   "zh-Hant": "一個人也能用"
+  },
+  "pa_mode_2_b": {
+   "en": "Signed in with the same iCloud, every one of your devices shows the widget.",
+   "ko": "같은 iCloud로 쓰는 내 기기마다 위젯이 떠요.",
+   "ja": "同じiCloudでサインインしている自分の端末ごとに、ウィジェットが表示されます。",
+   "zh-Hans": "用同一个 iCloud 登录的每台设备上，都会显示小组件。",
+   "zh-Hant": "用同一個 iCloud 登入的每臺裝置上，都會顯示小元件。"
+  },
+  "pa_mode_3_t": {
+   "en": "Stored in iCloud",
+   "ko": "iCloud에 보관",
+   "ja": "iCloudに保存",
+   "zh-Hans": "存在 iCloud",
+   "zh-Hant": "存在 iCloud"
+  },
+  "pa_mode_3_b": {
+   "en": "Photos are kept in the iCloud of the person who set up the shared view. There are no ads, analytics, or tracking.",
+   "ko": "사진은 함께 보기를 만든 사람의 iCloud에 보관돼요. 광고, 분석, 추적은 없어요.",
+   "ja": "写真は、共有を作った人のiCloudに保存されます。広告・分析・トラッキングはありません。",
+   "zh-Hans": "照片保存在创建共享的人的 iCloud 里。没有广告、分析和追踪。",
+   "zh-Hant": "照片儲存在建立共享的人的 iCloud 裡。沒有廣告、分析和追蹤。"
+  },
+  "pa_info_platform": {
+   "en": "iPhone and iPad with iOS 18+, Mac with macOS 15+",
+   "ko": "iPhone·iPad(iOS 18 이상), Mac(macOS 15 이상)",
+   "ja": "iPhone・iPad(iOS 18以降)、Mac(macOS 15以降)",
+   "zh-Hans": "iPhone、iPad（iOS 18 及以上），Mac（macOS 15 及以上）",
+   "zh-Hant": "iPhone、iPad（iOS 18 及以上），Mac（macOS 15 及以上）"
+  },
+  "pa_info_store": {
+   "en": "Korean App Store",
+   "ko": "한국 App Store",
+   "ja": "韓国のApp Store",
+   "zh-Hans": "韩国 App Store",
+   "zh-Hant": "韓國 App Store"
+  },
+  "pa_info_langs": {
+   "en": "Korean",
+   "ko": "한국어",
+   "ja": "韓国語",
+   "zh-Hans": "韩语",
+   "zh-Hant": "韓語"
+  },
+  "pa_info_storage_l": {
+   "en": "Where photos go",
+   "ko": "사진 보관",
+   "ja": "写真の保存先",
+   "zh-Hans": "照片存放",
+   "zh-Hant": "照片存放"
+  },
+  "pa_info_storage": {
+   "en": "iCloud of whoever set up the shared view",
+   "ko": "함께 보기를 만든 사람의 iCloud",
+   "ja": "共有を作った人のiCloud",
+   "zh-Hans": "创建共享者的 iCloud",
+   "zh-Hant": "建立共享者的 iCloud"
+  },
+  "pa_faq_0_q": {
+   "en": "Do they see it with notifications off?",
+   "ko": "알림을 꺼 둬도 보이나요?",
+   "ja": "通知をオフにしていても見えますか？",
+   "zh-Hans": "关了通知也能看到吗？",
+   "zh-Hant": "關了通知也能看到嗎？"
+  },
+  "pa_faq_0_a": {
+   "en": "Yes. The photo shows up on the widget whether notifications are on or off.",
+   "ko": "네. 알림을 켜든 끄든 사진은 위젯에 떠요.",
+   "ja": "はい。通知のオン・オフに関係なく、写真はウィジェットに表示されます。",
+   "zh-Hans": "能。不管通知开没开，照片都会出现在小组件上。",
+   "zh-Hant": "能。不管通知開沒開，照片都會出現在小元件上。"
+  },
+  "pa_faq_1_q": {
+   "en": "Is it only for families?",
+   "ko": "가족끼리만 쓰는 앱인가요?",
+   "ja": "家族向けのアプリですか？",
+   "zh-Hans": "只能家人之间用吗？",
+   "zh-Hant": "只能家人之間用嗎？"
+  },
+  "pa_faq_1_a": {
+   "en": "No. You can use it with friends or a partner, or just between your own iPhone, iPad, and Mac.",
+   "ko": "아니요. 친구나 연인과 써도 되고, 내 iPhone·iPad·Mac끼리만 써도 돼요.",
+   "ja": "いいえ。友だちや恋人と使っても、自分のiPhone・iPad・Macどうしで使ってもかまいません。",
+   "zh-Hans": "不是。可以和朋友、伴侣一起用，也可以只在自己的 iPhone、iPad、Mac 之间用。",
+   "zh-Hant": "不是。可以和朋友、伴侶一起用，也可以只在自己的 iPhone、iPad、Mac 之間用。"
+  },
+  "pa_faq_2_q": {
+   "en": "How do I invite someone?",
+   "ko": "상대는 어떻게 초대하나요?",
+   "ja": "相手はどうやって招待しますか？",
+   "zh-Hans": "怎么邀请对方？",
+   "zh-Hant": "怎麼邀請對方？"
+  },
+  "pa_faq_2_a": {
+   "en": "Send them an invite link from the app. Opening it connects them to your shared view.",
+   "ko": "앱에서 초대 링크를 보내요. 상대가 링크를 열면 함께 보기에 연결돼요.",
+   "ja": "アプリから招待リンクを送ります。相手がリンクを開くと、共有につながります。",
+   "zh-Hans": "在 App 里发送邀请链接，对方打开链接就能加入共享。",
+   "zh-Hant": "在 App 裡傳送邀請連結，對方開啟連結就能加入共享。"
+  },
+  "pa_faq_3_q": {
+   "en": "Can I get it outside Korea?",
+   "ko": "한국 밖에서도 받을 수 있나요?",
+   "ja": "韓国以外でも入手できますか？",
+   "zh-Hans": "韩国以外能下载吗？",
+   "zh-Hant": "韓國以外能下載嗎？"
+  },
+  "pa_faq_3_a": {
+   "en": "Not yet. It's on the Korean App Store only, and the app is in Korean.",
+   "ko": "아직은 한국 App Store에만 있고, 앱도 한국어로 돼 있어요.",
+   "ja": "今は韓国のApp Storeだけで配信していて、アプリも韓国語です。",
+   "zh-Hans": "目前只在韩国 App Store 上架，App 也只有韩语。",
+   "zh-Hant": "目前只在韓國 App Store 上架，App 也只有韓語。"
+  },
+  "pa_faq_4_q": {
+   "en": "Where are the photos stored?",
+   "ko": "사진은 어디에 저장되나요?",
+   "ja": "写真はどこに保存されますか？",
+   "zh-Hans": "照片存在哪里？",
+   "zh-Hant": "照片存在哪裡？"
+  },
+  "pa_faq_4_a": {
+   "en": "In the iCloud of the person who set up the shared view.",
+   "ko": "함께 보기를 만든 사람의 iCloud에 저장돼요.",
+   "ja": "共有を作った人のiCloudに保存されます。",
+   "zh-Hans": "存在创建共享的人的 iCloud 里。",
+   "zh-Hant": "存在建立共享的人的 iCloud 裡。"
+  },
+  "pa_end_title": {
+   "en": "Send one photo today",
+   "ko": "오늘 사진 한 장 보내 보세요",
+   "ja": "今日の写真を1枚送ってみて",
+   "zh-Hans": "今天就发一张照片吧",
+   "zh-Hant": "今天就發一張照片吧"
+  },
+  "pa_end_sub": {
+   "en": "It'll be waiting on their home screen.",
+   "ko": "상대 홈 화면에 도착해 있을 거예요.",
+   "ja": "相手のホーム画面に届いています。",
+   "zh-Hans": "它会出现在对方的主屏幕上。",
+   "zh-Hant": "它會出現在對方的主螢幕上。"
+  }
+ }
+}

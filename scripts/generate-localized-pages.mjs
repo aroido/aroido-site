@@ -110,11 +110,29 @@ function replaceSeoLinks(html, routePath, localeCode) {
   return html.replace(/<\/title>\s*/i, `</title>\n${block}\n`);
 }
 
-function transformJsonLdValue(value, localeCode) {
+// Structured data repeats visible copy (names, descriptions, FAQ answers). A JSON-LD string
+// that exactly matches the English text of a key used on the page gets that key's translation.
+function buildJsonLdTranslations(sourceHtml, messages, localeCode) {
+  const translations = new Map();
+  for (const match of sourceHtml.matchAll(/\sdata-i18n(?:-aria-label)?="([^"]+)"/g)) {
+    const english = getMessage(messages, DEFAULT_LOCALE, match[1]);
+    const localized = getMessage(messages, localeCode, match[1]);
+    if (english && localized && english !== localized) {
+      translations.set(english, localized);
+    }
+  }
+  return translations;
+}
+
+function transformJsonLdValue(value, localeCode, translations = new Map()) {
   const locale = getLocale(localeCode);
 
   if (Array.isArray(value)) {
-    return value.map((entry) => transformJsonLdValue(entry, localeCode));
+    return value.map((entry) => transformJsonLdValue(entry, localeCode, translations));
+  }
+
+  if (typeof value === "string" && translations.has(value)) {
+    return translations.get(value);
   }
 
   if (!value || typeof value !== "object") {
@@ -138,19 +156,19 @@ function transformJsonLdValue(value, localeCode) {
       continue;
     }
 
-    nextValue[key] = transformJsonLdValue(entryValue, localeCode);
+    nextValue[key] = transformJsonLdValue(entryValue, localeCode, translations);
   }
 
   return nextValue;
 }
 
-function replaceStructuredData(html, localeCode) {
+function replaceStructuredData(html, localeCode, translations) {
   return html.replace(
     /(<script type="application\/ld\+json">\s*)([\s\S]*?)(\s*<\/script>)/gi,
     (match, openTag, rawJson, closeTag) => {
       try {
         const parsed = JSON.parse(rawJson.trim());
-        const transformed = transformJsonLdValue(parsed, localeCode);
+        const transformed = transformJsonLdValue(parsed, localeCode, translations);
         return `${openTag}${JSON.stringify(transformed, null, 8)}${closeTag}`;
       } catch (_error) {
         return match;
@@ -299,7 +317,7 @@ function localizeStaticPage(sourceHtml, messages, localeCode, routePath) {
   html = replaceMetaContentByAttribute(html, "property", "og:url", localizeUrl(routePath, localeCode));
   html = replaceMetaContentByAttribute(html, "name", "twitter:title", title);
   html = replaceMetaContentByAttribute(html, "name", "twitter:description", description);
-  html = replaceStructuredData(html, localeCode);
+  html = replaceStructuredData(html, localeCode, buildJsonLdTranslations(sourceHtml, messages, localeCode));
   html = replaceDataI18nText(html, messages, localeCode);
   html = addPhraseBreaks(html, localeCode);
   // Match the existing Hobocode landing's default storefront, never a campaign CPP.
