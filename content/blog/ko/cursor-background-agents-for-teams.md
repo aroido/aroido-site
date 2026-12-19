@@ -98,7 +98,7 @@ GitHub 앱으로 읽기·쓰기 권한을 주게 돼요. 그 자체가 나쁜 �
 
 ## 저희가 생각하는 팀 운영 정책
 
-저희라면 Background Agents를 모든 저장소에서 가볍게 켜 두는 기본값으로 다루지 않을 거예요. 명확한 경계가 필요한 능력으로 다룰 거예요.
+저희라면 Background Agents를 모든 저장소에서 가볍게 켜 두는 기본값으로 다루지 않을 거예요. 경계를 분명히 정해 두고 써야 하는 기능으로 다룰 거예요.
 
 제대로 된 팀 정책에는 보통 이런 것들이 들어가요.
 
@@ -109,11 +109,11 @@ GitHub 앱으로 읽기·쓰기 권한을 주게 돼요. 그 자체가 나쁜 �
 - 실행한 명령, 변경한 파일, 해결되지 않은 위험을 담은 필수 요약
 - 저장소 간 워크플로 차이를 비교할 방법
 
-마지막 항목이 바로 VibeSmith가 다루는 문제예요. 팀에 필요한 건 더 빠른 에이전트만이 아니에요. 작업이 더 비동기로 바뀌어도 인수인계를 읽어 낼 수 있도록, 저장소 전체에 일관된 운영 표준이 있어야 해요.
+마지막 항목이 바로 VibeSmith가 다루는 문제예요. 팀에 필요한 건 더 빠른 에이전트만이 아니에요. 비동기로 처리하는 작업이 늘어도 인수인계 내용을 파악할 수 있도록, 저장소 전체에 일관된 운영 표준이 있어야 해요.
 
 ## 함께 읽을 글
 
-- [멀티 저장소 AI 코딩이 세 번째 저장소부터 엉키는 이유](/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/)
+- [멀티 저장소 AI 코딩이 세 번째 저장소부터 지저분해지는 이유](/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/)
 - [Cursor Rules와 AGENTS.md: 팀이 무엇을 어디에 표준화해야 할까](/blog/cursor-rules-vs-agents-md/)
 - [MCP가 AI 코딩 워크플로에서 바꾸는 것과 바꾸지 않는 것](/blog/what-mcp-changes-for-ai-coding-workflows/)
 

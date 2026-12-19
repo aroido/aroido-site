@@ -25,7 +25,7 @@ Claude Code는 '터미널에서 모델에게 코드를 부탁하는 도구' 단�
 
 ![재사용할 수 있는 탐색과 컨텍스트를 보여 주는 VibeSmith 검색 워크플로 애니메이션](/assets/vibesmith-community/01-search-demo.gif "VibeSmith 검색 흐름")
 
-*워크플로가 에이전트에 더 많이 기댈수록, 문서화되지 않은 예외의 비용도 커져요.*
+*워크플로가 에이전트에 더 많이 기댈수록, 문서화되지 않은 예외 때문에 치르는 대가도 커져요.*
 
 ## 지금 Claude Code가 팀에 주는 것
 
@@ -92,9 +92,9 @@ Claude Code는 `CLAUDE.md`를 통한 프로젝트 메모리에도 기대요. 유
 3. 반복되는 워크플로를 담은 커스텀 슬래시 명령
 4. 어떤 명령, 의존성, 지침이 저장소 사이를 함께 옮겨 다니는지 적은 명시적인 인벤토리
 
-Claude Code 덕분에 팀이 할 수 있는 일은 늘지만, 저장소마다 달라지는 문제도 함께 커져요. 에이전트가 강할수록 문서화되지 않은 예외의 비용이 커져요.
+Claude Code 덕분에 팀이 할 수 있는 일은 늘지만, 저장소마다 달라지는 문제도 함께 커져요. 에이전트가 강할수록 문서화되지 않은 예외 때문에 치르는 대가가 커져요.
 
-그래서 저희는 계속 같은 질문으로 돌아와요. 무엇이 표준화돼 있고, 어디에 저장돼 있고, 팀이 여러 저장소에 걸쳐 그것을 어떻게 들여다볼 수 있는가?
+그래서 저희는 늘 같은 질문을 다시 하게 돼요. 무엇이 표준화돼 있고, 어디에 저장돼 있고, 팀이 여러 저장소에 걸쳐 그것을 어떻게 들여다볼 수 있는가?
 
 [VibeSmith](/projects/vibesmith/)가 쓰이는 자리가 여기예요. 저희는 프롬프트 하나로 거둔 단발성 성과보다, 재사용할 표준을 여러 저장소에서 일관되게 유지하는 데 더 관심이 있어요.
 
@@ -102,7 +102,7 @@ Claude Code 덕분에 팀이 할 수 있는 일은 늘지만, 저장소마다 �
 
 - [Cursor Rules와 AGENTS.md: 팀이 무엇을 어디에 표준화해야 할까](/blog/cursor-rules-vs-agents-md/)
 - [MCP가 AI 코딩 워크플로에서 바꾸는 것과 바꾸지 않는 것](/blog/what-mcp-changes-for-ai-coding-workflows/)
-- [멀티 저장소 AI 코딩이 세 번째 저장소부터 엉키는 이유](/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/)
+- [멀티 저장소 AI 코딩이 세 번째 저장소부터 지저분해지는 이유](/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/)
 
 ## 공식 참고 자료
 

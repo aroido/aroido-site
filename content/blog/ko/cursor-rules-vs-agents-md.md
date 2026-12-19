@@ -27,7 +27,7 @@ Cursor 공식 문서는 Rules를 모델 컨텍스트에 포함되는, 계속 유
 
 ![연결된 컨텍스트와 메타데이터를 보여 주는 VibeSmith 컴포넌트 상세 화면](/assets/vibesmith-community/05-component-detail-en-light.png "VibeSmith 컴포넌트 상세")
 
-*컨텍스트가 여러 도구와 저장소에서 살아남아야 하는 순간부터, 파일을 어디에 둘지는 문서 취향이 아닌 시스템 차원의 결정이 돼요.*
+*컨텍스트를 여러 도구와 저장소에서 유지해야 하는 순간부터, 파일을 어디에 둘지는 문서 취향 문제를 넘어 시스템 차원의 결정이 돼요.*
 
 ## Cursor Rules가 잘하는 일
 
@@ -108,7 +108,7 @@ AGENTS.md 공식 사이트는 이를 여러 에이전트 생태계에서 쓰이�
 ## 함께 읽을 글
 
 - [멀티 저장소 AI 코딩이 세 번째 저장소부터 지저분해지는 이유](/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/)
-- [멀티 저장소 팀을 위한 Claude Code Hooks와 슬래시 커맨드](/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/)
+- [멀티 저장소 팀을 위한 Claude Code 훅과 슬래시 명령](/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/)
 - [멀티 저장소 팀을 위한 GitLab Duo Agent Platform: 거버넌스가 시작되는 지점](/blog/gitlab-duo-agent-platform-for-multi-repo-teams/)
 
 ## 공식 참고 자료
