@@ -2,7 +2,8 @@
 <html lang="en-US" data-title-key="hobocode_privacy_seo_title" data-description-key="hobocode_privacy_description" data-locale="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
     <title>Hobocode Privacy Policy | Aroido</title>
     <meta
       id="metaDescription"
@@ -33,6 +34,7 @@
       content="How Hobocode handles notes, photos, location, on-device storage, map search, optional sign-in, public memos, share links and support requests."
     />
     <meta name="twitter:image" content="https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-social-og-dark-1200x630.png" />
+    <meta name="theme-color" content="#171815" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
@@ -48,52 +50,42 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">Skip to content</a>
-    <main id="main-content" class="site-shell">
-      <header class="topbar reveal" data-reveal>
-        <a class="brand brand-link brand-with-mark" href="/">
-          <img
-            class="brand-mark"
-            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
-            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            alt="Aroido"
-            width="140"
-            height="56"
-            decoding="async"
-          />
-        </a>
-        <nav class="main-nav" aria-label="Main navigation" data-i18n-aria-label="aria_main_nav">
-          <a href="/" data-i18n="nav_home">Home</a>
-          <a href="/projects/" data-i18n="nav_projects">Products</a>
-          <a href="/blog/" data-i18n="nav_blog">Blog</a>
-          <a href="/team/" data-i18n="nav_team">Team</a>
-          <a href="/contact/" data-i18n="nav_contact">Contact</a>
-        </nav>
-        <div class="header-controls">
-          <nav class="lang-switch" aria-label="Language switch" data-i18n-aria-label="aria_language_switch">
-            <a class="lang-btn" href="/hobocode/privacy/" data-lang="en" hreflang="en" lang="en-US" aria-current="true" aria-pressed="true">EN</a>
-            <a class="lang-btn" href="/ko/hobocode/privacy/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
-            <a class="lang-btn" href="/ja/hobocode/privacy/" data-lang="ja" hreflang="ja" lang="ja-JP">JA</a>
-            <a class="lang-btn" href="/zh-hans/hobocode/privacy/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">中文</a>
-          </nav>
-          <div class="theme-switch" role="group" aria-label="Theme switch" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">Auto</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">Light</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">Dark</button>
-          </div>
-        </div>
-      </header>
+  <body class="hv2 ap pg pg-doc">
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">Skip to content</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill" href="#main"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="32" height="32"><span data-i18n="hv2_apps_hobocode_name">Hobocode</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">EN</span><span class="sr" data-i18n="hv2_nav_lang">Language</span></button>
+        <a class="hbtn hide-m" href="/contact/" data-i18n="hv2_nav_contact">Contact</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">All apps</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/hobocode/privacy/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/hobocode/privacy/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/hobocode/privacy/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/hobocode/privacy/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/hobocode/privacy/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="All apps" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">Close</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhone apps</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">Notes that remind you when you’re nearby</small></span></a><a class="mapp" style="--i:1" href="/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">Photo Arrival</b><small data-i18n="hv2_apps_arrival_line">Photos land right on their widget</small></span></a><a class="mapp" style="--i:2" href="/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">Mongle Picture Diary</b><small data-i18n="hv2_apps_mongle_line">A few photos become a picture diary</small></span></a><a class="mapp" style="--i:3" href="/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">Ttokeotne</b><small data-i18n="hv2_apps_ttokeotne_line">Watch your child grow up in your own photos</small></span></a><a class="mapp" style="--i:4" href="/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">A display case for things you can&#39;t throw away</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">Browser games</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">Kkochi Pocha</b><small data-i18n="hv2_apps_kkochi_line">Skewer, grill, and sauce every order</small></span></a><a class="mapp" style="--i:6" href="/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">Snow Village</b><small data-i18n="hv2_apps_snow_line">A Christmas market you walk through together</small></span></a><a class="mapp" style="--i:7" href="/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">Trend Atlas</b><small data-i18n="hv2_apps_gyebo_line">A family tree of 900+ online spaces</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Mac tools</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">Your AI coding usage, turned into monsters</small></span></a><a class="mapp" style="--i:9" href="/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">Puts your displays back where they were</small></span></a><a class="mapp" style="--i:10" href="/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">Find where AI coding setups drift apart</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/#news" data-i18n="hv2_nav_news">News</a><a style="--i:12" href="/#studio" data-i18n="hv2_nav_studio">Studio</a><a style="--i:13" href="/projects/" data-i18n="nav_projects">Products</a><a style="--i:14" href="/team/" data-i18n="nav_team">Team</a><a style="--i:15" href="/blog/" data-i18n="hv2_nav_blog">Blog</a><a style="--i:16" href="/contact/" data-i18n="hv2_nav_contact">Contact</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
 
-      <section class="page-hero contact-hero reveal" data-reveal>
+      <section class="page-hero contact-hero">
         <p class="kicker" data-i18n="hobocode_name">Hobocode</p>
         <h1 data-i18n="hobocode_privacy_title">Privacy policy</h1>
         <p class="hero-description" data-i18n="hobocode_privacy_intro">This policy explains the records Hobocode keeps on this iPhone, map searches, automatic Live Activity processing, optional sign-in with public memos and share links, and your choices.</p>
@@ -107,25 +99,25 @@
           <a class="btn btn-ghost" href="/hobocode/support/" data-i18n="hobocode_support_cta">Open support</a>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_local_title">Records on your device</h2>
           <p data-i18n="hobocode_privacy_local_body">Hobocode stores note text, categories, place names and addresses you enter, saved coordinates, creation and edit times, selected photo copies and storage identifiers in app-private storage on this iPhone. Drafts, recovery inputs and trash are kept in the same place. Drafts and recovery inputs help preserve unfinished writing. The app does not check your iCloud account or separate records by account. If iPhone backup (iCloud Backup or a computer backup) is on, these records may also be included in the backup according to your Apple settings. Signing in is optional, and signing in does not upload these personal memos (see “Account, public memos and share links” below).</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_photos_title">Selected photos</h2>
           <p data-i18n="hobocode_privacy_photos_body">The system photo picker gives the app the photos you choose. Hobocode creates app-owned JPEG copies, applies orientation and resizes images; it does not copy original EXIF, GPS or IPTC metadata into those copies. The original in Apple Photos is not deleted when you remove an attachment. Up to six photos can be attached to a note. The current version does not provide video attachment or in-app camera capture.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_location_title">Location and nearby reminders</h2>
           <p data-i18n="hobocode_privacy_location_body">With permission, coordinates, accuracy and observation time are used to attach a location or compare saved facilities on your device. Automatic reminders are optional and require Always location, Precise Location and notification permission. When enabled, location can be used while the app is not in the foreground. Per-place nearby/away/notification times and reminder settings are kept locally to prevent repeat alerts; notification groups expire after 24 hours and are cleaned up when the app can run. This does not detect individual indoor shops or floors. You can turn reminders off in the app and change permissions in iPhone Settings. Manual writing remains available without these permissions.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_maps_title">Maps and place searches</h2>
           <p data-i18n="hobocode_privacy_maps_body">This method applies from the update after 0.1.3. In the new method on iPhone, Hobocode chooses a map provider for each map by the country of the place the map is showing: NAVER Maps for Korea and Apple Maps elsewhere. Near borders or on a widely zoomed-out view, the app may keep the existing map, so you may see an area outside Korea on NAVER Maps or the reverse. The country is determined on your device from region data bundled in the app, and no coordinates are sent for this. To draw a map, the provider receives requests for the visible area, so it can process the area being shown, your IP address and device information. If NAVER Maps is unavailable, Apple Maps is used instead.</p>
@@ -134,7 +126,7 @@
           <p data-i18n="hobocode_privacy_maps_android_body">In the Android version, maps of Korea use the NAVER Map SDK and maps of other countries use Google Maps (Google Maps SDK for Android, through Google Play services). The country is determined on your device. Google and NAVER can process map requests for the visible area, your IP address and device and app information to display maps, and Google can also process a pseudonymous identifier for the Maps SDK, crash information and interaction information such as panning and zooming to improve its own services. If Google Maps is unavailable, NAVER Maps is used; if NAVER Maps is unavailable, Google Maps can be used in Korea too. Place search sends only the query to the device's address search (Android Geocoder), without your current location, and the country of results is determined on your device. The service that provides the Geocoder, usually Google, processes the request. When looking up an address from a location, the app sends those coordinates to the device Geocoder. Android records are stored only on the device, with no server or cloud backup. The Android version contains no advertising or analytics SDK added by Hobocode.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_account_title">Account, public memos and share links</h2>
           <p data-i18n="hobocode_privacy_account_body">Signing in is optional. It has been offered in the Korean App Store since version 0.1.9 and since version 0.1.10 in App Store countries outside the European Union and the European Economic Area (EEA). Sign-in, public memos and share links are not offered in the App Store of EU and EEA countries; Apple and Google sign-in are available everywhere, and Kakao and NAVER sign-in are shown in the Korean App Store (in other countries, after tapping “Signed up with NAVER or Kakao?”). Signing in does not upload your personal memos. When you sign in with Apple, Google, Kakao or NAVER, Hobocode receives only the provider's name and the member number the provider gives for Hobocode; it does not request or store your email address, name or profile photo. The account server keeps your nickname and when it was changed, when the account was created, which consents you gave (type, version and time), sign-in sessions (tokens are stored as hashes) and your blocks. The provider's sign-in token is not kept with your account; only when you delete your account is it kept, outside server backups, until the connection with the provider is released (up to 25 hours). Only people aged 14 or older may sign up in the Korean App Store; people in other countries must be 16 or older. Accounts found to be below the applicable minimum age are deleted. If you disconnect Hobocode in your Kakao account settings, the account is closed at once and deleted a day later.</p>
@@ -151,38 +143,38 @@
         </div>
       </section>
 
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_legal_title">Processors, privacy officer and safeguards</h2>
           <p data-i18n="hobocode_privacy_legal_body">Hobocode entrusts processing to Contabo GmbH (running and storing the account, public memo and link server) and Cloudflare, Inc. in the United States (the place search relay and the automatic Live Activity relay). Processing by Google, Meta and PostHog is described in the ads, measurement and analytics sections above. The privacy officer is the operator, 송희섭 (Song Hui-seop), admin@aroido.com. When a retention period ends or you delete your account, server records are deleted without delay, and copies left in backups are deleted when the backup periods above end. Server records are protected by encryption in transit (HTTPS), storing sign-in session tokens only as hashes, limiting server access to the operator and limiting how long backups are kept.</p>
           <p data-i18n="hobocode_privacy_remedy_body">For advice or remedies regarding a privacy infringement in Korea, you can contact the Personal Information Infringement Report Center (118, privacy.kisa.or.kr), the Personal Information Dispute Mediation Committee (1833-6972, www.kopico.go.kr), the Supreme Prosecutors' Office (1301, www.spo.go.kr) or the Korean National Police Agency (182, ecrm.police.go.kr).</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_earlier_test_title">iCloud data from earlier test versions</h2>
           <p data-i18n="hobocode_privacy_earlier_test_body">Earlier test versions (TestFlight) had optional iCloud sync. If you turned it on, the current app no longer reads or deletes data already sent to iCloud; you can delete it yourself in iPhone Settings &gt; [your name] &gt; iCloud &gt; Manage Account Storage (or Manage Storage). The first time you open the app after updating, it continues with the most recently used record space that was on this iPhone. If an earlier version used both the device record space and per-iCloud-account record spaces on this iPhone, the other records no longer appear in the app but stay on this iPhone, and they are deleted along with the app if you delete it. The app does not delete files while moving records.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_system_title">Siri and Lock Screen visibility</h2>
           <p data-i18n="hobocode_privacy_system_body">Siri and App Shortcuts pass the requested note text to the app, which opens in the foreground and requires device unlock. Hobocode does not save a separate voice recording; Apple handles Siri under its own settings and policies. Lock Screen and Dynamic Island displays can expose note excerpts or place information to nearby people, depending on your visibility choices. For automatic Live Activities, the Cloudflare relay processes installation and authentication identifiers and APNs tokens. Apple APNs receives the delivery token and a display payload containing session/place/note identifiers and update and expiry information. Display requests do not include note bodies, photos or precise coordinates; display content comes from records on the device. Permissions, connectivity and iOS limits can prevent display. Ending an activity does not delete the original note.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_retention_title">Retention and deletion</h2>
           <p data-i18n="hobocode_privacy_retention_body">Saved notes remain until you delete them. Trash can be restored within 30 days or permanently deleted earlier. Explicit drafts expire 30 days after creation; expired items and unreferenced photo copies are removed when the app can process storage. Recovery inputs can remain until they are saved, discarded or their related record is removed. Deleting the app can remove the records on this iPhone. Data an earlier test version already sent to iCloud, and iOS system backups, are stored separately from the app (in iCloud or on your computer), so deleting the app does not erase them. Manage them in your device settings or on the computer where the backup is stored; support cannot promise immediate deletion of every Apple-managed backup.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_protection_title">Protection and other services</h2>
           <p data-i18n="hobocode_privacy_protection_body">Hobocode keeps records in app-private storage on this iPhone and uses iOS file protection. This is not a claim of end-to-end encryption or a separate app password. The app uses Apple Siri, APNs and map/search services, NAVER maps/search and Cloudflare relays. The Android version uses Google Maps (Google Maps SDK) and the device Geocoder. Advertising-enabled versions use Google AdMob; the advertising section below explains that processing. Hobocode uses Firebase Remote Config to retrieve settings for advertising features. This configuration request is separate from loading ads and may run before the advertising consent process permits an ad request. Firebase processes an app installation identifier and its authentication token, device country, language and time zone, app identifiers, version and build, and operating system and SDK versions to provide configuration and support service diagnostics. Hobocode does not send note text, selected photos or saved place coordinates as Remote Config parameters. Firebase Analytics is used only for the app install ad measurement described below. Version 0.1.1(101) did not send PostHog analytics; optional PostHog analytics in later versions is described in the app usage analytics section below. This website is hosted by Vercel, loads Google Fonts and includes Vercel Web Analytics for visits and some web interactions. Some pages, including the homepage, also load Google Analytics. Web requests can transmit IP addresses and browser information to service providers. App processing and website analytics are separate.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_analytics_title">App usage analytics</h2>
           <p data-i18n="hobocode_privacy_analytics_intro">Hobocode can send usage statistics to PostHog Inc. in the United States (privacy@posthog.com) to help improve the app. From version 0.1.8, a new installation outside the European Economic Area (EEA), the United Kingdom and Switzerland has no statistics step on first run: when you finish the first run, detailed statistics and ad measurement start turned on. In Settings, the single “Send Usage Data” switch turns both off and on together (turning it on turns on detailed statistics if statistics were off; turning it off turns off statistics and ad measurement). In the EEA, the UK and Switzerland (judged by the GDPR determination of Google’s User Messaging Platform, or by the device’s region setting if that is unavailable), the last first-run step offers “Turn On Statistics and Ad Measurement” or “Turn Off and Start”. Nothing is selected in advance and nothing is sent until you choose. If statistics start turned on and GDPR is later confirmed to apply, items you did not change yourself are turned off again. An installation that already finished its first run keeps its choice when updated, including an earlier default statistics choice. Versions 0.1.7 and earlier send nothing until you choose: from version 0.1.5 the last first-run step offers “Turn On Detailed Statistics and Ad Measurement” or “Turn Off and Start”, and earlier versions offer “Turn On Basic Statistics and Start” or “Turn Off and Start” (version 0.1.4 also offers “Turn On Basic Statistics and Ad Measurement”). Every app feature works whichever you choose. In Settings you can choose Don’t send statistics, Basic statistics or Detailed statistics (versions 0.1.7 and earlier). Choosing basic statistics never turns on detailed statistics. After you turn a level on, data is sent over HTTPS only while the app is in the foreground.</p>
@@ -192,7 +184,7 @@
           <p data-i18n="hobocode_privacy_analytics_retention">Under the free plan, data can be viewed and is retained for 1 year. We do not promise that data is deleted immediately after that period. This notice describes the app’s behavior; it does not state that data processing agreements or legal review are complete.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_admeasure_title">App install ad measurement (Meta and Google)</h2>
           <p data-i18n="hobocode_privacy_admeasure_intro">Versions that offer ad measurement can measure whether an install came from Hobocode’s ads on Google and Meta. It is separate from PostHog usage analytics but is turned on and off together with it. From version 0.1.8, outside the EEA, the UK and Switzerland, a new installation starts with ad measurement turned on when you finish the first run, and the Settings “Send Usage Data” switch turns it off or on. In the EEA, the UK and Switzerland, it turns on only if you choose “Turn On Statistics and Ad Measurement” on the first run or later turn on “Send Usage Data” in Settings; nothing is selected in advance and nothing is sent before you choose. An installation that already finished its first run is not changed by the update. In versions 0.1.7 and earlier ad measurement was off by default and turned on only by choosing “Turn On Detailed Statistics and Ad Measurement” (“Turn On Basic Statistics and Ad Measurement” in version 0.1.4) or by turning on “Allow Ad Measurement” in Settings. Every feature works either way.</p>
@@ -202,7 +194,7 @@
           <p><a href="https://www.facebook.com/privacy/policy/">Meta Privacy</a> · <a href="https://policies.google.com/privacy">Google Privacy</a> · <a href="https://firebase.google.com/support/privacy">Firebase Privacy</a></p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_ads_title">App advertising and privacy choices</h2>
           <p data-i18n="hobocode_privacy_ads_intro">Advertising-enabled versions use Google AdMob through the Google Mobile Ads SDK and the User Messaging Platform (UMP) for consent management. Native ads appear among home memos and library place groups, and a banner may appear below a memo. No Live Activity ads are included. From 0.1.9, in versions where public memos are available, a full-screen (interstitial) ad may appear when you first open someone else's public memo in full from the map; it does not appear again for the same memo, and at least 3 minutes pass between full-screen ads. The app may request permission through iOS App Tracking Transparency (ATT) for advertising. Only if you allow tracking may the Google advertising SDK use the advertising identifier (IDFA), and your applicable regional consent choices still apply. If you decline, access is restricted, or you have not made a choice, the app requests non-personalized ads without using the IDFA. You can use the app’s core features without allowing tracking, and ads may still appear. You can change your tracking permission in iOS Settings.</p>
@@ -211,7 +203,7 @@
           <p><a href="https://policies.google.com/privacy">Google Privacy</a></p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_rights_title">Questions, choices and updates</h2>
           <p data-i18n="hobocode_privacy_rights_body">Contact 송희섭 at admin@aroido.com about access, correction, deletion or stopping processing. We can explain steps for records on your device and for data an earlier test version sent to iCloud, without asking for your Apple ID password. We cannot view records stored on your device or guarantee restoration of lost records. If you email us, your sender address, message and any attachments you choose to send are handled to answer and resolve the request. We announce material changes on this page and update the effective date.</p>
@@ -219,28 +211,25 @@
                   <p data-i18n="hobocode_privacy_eu_rights_link">For users in the EEA, United Kingdom and Switzerland, see the section “For users in the EEA, United Kingdom and Switzerland” for legal bases, international transfers, rights and contact details.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_relay_title">Relay records and deletion requests</h2>
           <p data-i18n="hobocode_privacy_relay_body">The automatic Live Activity relay stores authentication, session and delivery-control records, including encrypted APNs tokens, in Cloudflare D1. Expired authentication records are eligible for cleanup only when the required checks pass; records needed for active sessions or recovery can remain. Turning the feature off, ending a display or deleting the app does not establish that every server record or provider backup has been erased. Contact admin@aroido.com for questions or deletion requests. This policy does not promise a fixed server-wide deletion deadline or a single processing country.</p>
         </div>
       </section>
-      <section class="contact-panel reveal" data-reveal>
+      <section class="contact-panel rv">
         <h2 data-i18n="hobocode_support_title">Support</h2>
         <p><a href="mailto:admin@aroido.com?subject=Hobocode%20Support">admin@aroido.com</a></p>
         <a href="/hobocode/support/" data-i18n="hobocode_support_cta">Open support</a>
         <p><a href="https://www.apple.com/legal/privacy/">Apple Privacy</a> · <a href="https://vercel.com/legal/privacy-policy">Vercel Privacy</a> · <a href="https://policies.google.com/privacy">Google Privacy</a></p>
       </section>
     </main>
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <a class="site-footer-brand" href="/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
-        <nav class="site-footer-links" aria-label="Aroido">
-          <a href="/projects/" data-i18n="nav_projects">Products</a><a href="/team/" data-i18n="nav_team">Team</a><a href="/blog/" data-i18n="hv2_nav_blog">Blog</a><a href="/contact/" data-i18n="hv2_nav_contact">Contact</a><a href="/privacy/" data-i18n="hv2_footer_privacy">Privacy</a>
-        </nav>
-        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">Made by two people in Seoul</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="Apps" data-i18n-aria-label="hv2_nav_apps"><a href="/#apps" data-i18n="hv2_nav_apps">Apps</a><a href="/projects/" data-i18n="nav_projects">Products</a><a href="/#news" data-i18n="hv2_nav_news">News</a><a href="/team/" data-i18n="nav_team">Team</a><a href="/blog/" data-i18n="hv2_nav_blog">Blog</a><a href="/contact/" data-i18n="hv2_nav_contact">Contact</a><a href="/privacy/" data-i18n="hv2_footer_privacy">Privacy</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/hobocode/privacy/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/hobocode/privacy/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/hobocode/privacy/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/hobocode/privacy/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/hobocode/privacy/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">Made by two people in Seoul</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>
     </footer>
-    <script src="../../script.js"></script>
   </body>
 </html>

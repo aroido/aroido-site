@@ -51,7 +51,7 @@
     b.addEventListener("click", function () { var q = b.closest(".q"), o = q.getAttribute("data-open") !== "true"; q.setAttribute("data-open", String(o)); b.setAttribute("aria-expanded", String(o)); });
   });
   // Header: light text over dark sections, dark text over light ones; hides while scrolling down.
-  var darks = $$(".ap-hero,.ap-sec.dark,.ft"), lastY = scrollY;
+  var darks = $$(".ap-hero,.ap-sec.dark,.ft,.page-hero,.article-hero,.dark-band"), lastY = scrollY;
   function onScroll() {
     var y = scrollY, dy = y - lastY; lastY = y;
     hd.classList.toggle("is-solid", y > 20);

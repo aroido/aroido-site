@@ -10,6 +10,10 @@
 /Makefile
 /README.md
 
+# Old site stylesheet and script. Every page now uses /assets/home/v2.
+/styles.css
+/script.js
+
 # Media no page links to any more (kept in git for tools and history)
 /assets/home/arrival-app.jpg
 /assets/home/arrival-widget.jpg

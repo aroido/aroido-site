@@ -252,12 +252,6 @@ function rewriteInternalLinks(html, localeCode) {
   });
 }
 
-function makeRootSafeAssets(html) {
-  return html
-    .replace(/\shref="(?:\.\/|\.\.\/|\.\.\/\.\.\/)*styles\.css"/g, ' href="/styles.css"')
-    .replace(/\ssrc="(?:\.\/|\.\.\/|\.\.\/\.\.\/)*script\.js"/g, ' src="/script.js"');
-}
-
 // The home spotlight can differ by locale. <template data-home-spot-locales="ko"> replaces
 // the default block for the listed locales and is dropped everywhere else.
 function applyHomeSpotVariants(html, localeCode) {
@@ -325,10 +319,6 @@ function localizeStaticPage(sourceHtml, messages, localeCode, routePath) {
   html = html.replace(/(<a\b(?=[^>]*\bdata-hobocode-store)[^>]*\bhref=")[^"]*(")/g,
     `$1https://apps.apple.com/${hobocodeStorefront}/app/apple-store/id6820969894?pt=128325300&ct=aroido_home&mt=8$2`);
   html = replaceAriaLabels(html, messages, localeCode);
-
-  if (localeCode !== DEFAULT_LOCALE) {
-    html = makeRootSafeAssets(html);
-  }
 
   return html;
 }

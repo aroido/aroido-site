@@ -385,3 +385,4 @@ main{overflow-x:clip}
 .rail .rail-step.prev{margin-right:8px}
 .rail .rail-step.next{margin-left:8px}
 @media (max-width:899px){.rail .rail-step{font-size:inherit!important;min-width:44px}}
+.peek img:not([src]){visibility:hidden}

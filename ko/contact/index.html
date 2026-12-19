@@ -2,7 +2,8 @@
 <html lang="ko-KR" data-title-key="contact_seo_title" data-description-key="contact_meta_description" data-locale="ko">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
     <title>Aroido 문의 | 제품 질문, 버그 제보, 협업</title>
     <meta
       id="metaDescription"
@@ -33,6 +34,7 @@
       content="Aroido의 iPhone 앱, Mac 도구, 웹 게임, 협업에 대해 문의하세요. 공용 폼을 쓰고, 폼이 어려우면 메일로 직접 보내면 됩니다."
     />
     <meta name="twitter:image" content="https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-social-og-dark-1200x630.png" />
+    <meta name="theme-color" content="#171815" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
@@ -65,10 +67,7 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
     <script>
@@ -82,57 +81,44 @@
     </script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
     <script async src="https://tally.so/widgets/embed.js"></script>
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">본문으로 건너뛰기</a>
-    <main id="main-content" class="site-shell">
-      <header class="topbar reveal" data-reveal>
-        <a class="brand brand-link brand-with-mark" href="/ko/">
-          <img
-            class="brand-mark"
-            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
-            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            alt="Aroido"
-            width="140"
-            height="56"
-            decoding="async"
-          />
-        </a>
-        <nav class="main-nav" aria-label="메인 내비게이션" data-i18n-aria-label="aria_main_nav">
-          <a href="/ko/" data-i18n="nav_home">홈</a>
-          <a href="/ko/projects/" data-i18n="nav_projects">제품</a>
-          <a href="/ko/blog/" data-i18n="nav_blog">블로그</a>
-          <a href="/ko/team/" data-i18n="nav_team">팀</a>
-          <a href="/ko/contact/" aria-current="page" data-i18n="nav_contact">문의</a>
-        </nav>
-        <div class="header-controls">
-                    <nav class="lang-switch" aria-label="언어 전환" data-i18n-aria-label="aria_language_switch">
-            <a class="lang-btn" href="/contact/" data-lang="en" hreflang="en" lang="en-US">EN</a>
-            <a class="lang-btn" href="/ko/contact/" data-lang="ko" hreflang="ko" lang="ko-KR" aria-current="true" aria-pressed="true">KO</a>
-            <a class="lang-btn" href="/ja/contact/" data-lang="ja" hreflang="ja" lang="ja-JP">JA</a>
-            <a class="lang-btn" href="/zh-hans/contact/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简中</a>
-            <a class="lang-btn" href="/zh-hant/contact/" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-          </nav>
-          <div class="theme-switch" role="group" aria-label="테마 전환" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">시스템</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">라이트</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">다크</button>
-          </div>
-        </div>
-      </header>
+  <body class="hv2 ap pg">
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">본문으로 건너뛰기</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/ko/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill pg-pill" href="#main"><span data-i18n="hv2_nav_contact">문의</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">KO</span><span class="sr" data-i18n="hv2_nav_lang">언어</span></button>
+        <a class="hbtn hide-m" href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">전체 앱</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/contact/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/contact/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/contact/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/contact/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/contact/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="전체 앱" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/ko/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">닫기</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhone 앱</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ko/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">호보코드</b><small data-i18n="hv2_apps_hobocode_line">장소에 남긴 메모가 그곳에서 다시 떠요</small></span></a><a class="mapp" style="--i:1" href="/ko/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">사진도착</b><small data-i18n="hv2_apps_arrival_line">보낸 사진이 위젯에 도착해요</small></span></a><a class="mapp" style="--i:2" href="/ko/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">몽글그림일기</b><small data-i18n="hv2_apps_mongle_line">사진 몇 장이 그림일기가 돼요</small></span></a><a class="mapp" style="--i:3" href="/ko/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">또컸네</b><small data-i18n="hv2_apps_ttokeotne_line">사진첩 속 아이가 자라는 영상</small></span></a><a class="mapp" style="--i:4" href="/ko/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">제3전시실</b><small data-i18n="hv2_apps_gallery3_line">못 버린 물건을 진열하는 내 삶 전시실</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">브라우저 게임</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/ko/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">꼬치 포차</b><small data-i18n="hv2_apps_kkochi_line">주문서대로 꽂고, 굽고, 내놓아요</small></span></a><a class="mapp" style="--i:6" href="/ko/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">눈 오는 마을</b><small data-i18n="hv2_apps_snow_line">같이 걷는 크리스마스 마켓</small></span></a><a class="mapp" style="--i:7" href="/ko/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">유행계보</b><small data-i18n="hv2_apps_gyebo_line">온라인 공간 900여 곳의 계보</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Mac 도구</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/ko/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 코딩 사용량이 몬스터가 돼요</small></span></a><a class="mapp" style="--i:9" href="/ko/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">흐트러진 모니터 배치를 되돌려요</small></span></a><a class="mapp" style="--i:10" href="/ko/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">저장소마다 달라진 AI 코딩 설정을 찾아요</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/ko/#news" data-i18n="hv2_nav_news">새 소식</a><a style="--i:12" href="/ko/#studio" data-i18n="hv2_nav_studio">스튜디오</a><a style="--i:13" href="/ko/projects/" data-i18n="nav_projects">제품</a><a style="--i:14" href="/ko/team/" data-i18n="nav_team">팀</a><a style="--i:15" href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a style="--i:16" href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
 
-      <nav class="crumbs reveal" data-reveal aria-label="이동 경로" data-i18n-aria-label="aria_breadcrumb">
-        <a href="/ko/" data-i18n="crumb_home">홈</a>
-        <span>/</span>
-        <span aria-current="page" data-i18n="crumb_contact">문의</span>
-      </nav>
-
-      <section class="page-hero contact-hero reveal" data-reveal>
+      <section class="page-hero contact-hero">
+        <nav aria-label="이동 경로" data-i18n-aria-label="aria_breadcrumb"><ol class="crumbs"><li><a href="/ko/" data-i18n="crumb_home">홈</a></li><li aria-current="page"><span data-i18n="crumb_contact">문의</span></li></ol></nav>
         <p class="kicker" data-i18n="contact_page_kicker">문의</p>
-        <h1 data-i18n="contact_page_title">제품 문의, 버그 제보, 협업 제안을 받습니다.</h1>
-        <p class="hero-description" data-i18n="contact_page_description">호보코드, 사진도착, Mac 도구, 웹 게임에 대한 질문이나 버그 제보, 협업 제안을 보내 주세요. VibeSmith로 저장소 점검을 받고 싶은 팀은 별도 진단 경로를 쓰면 됩니다.</p>
+        <h1 data-i18n="contact_page_title">제품 문의, 버그 제보, 협업 제안 모두 받아요.</h1>
+        <p class="hero-description" data-i18n="contact_page_description">호보코드, 사진도착, Mac 도구, 웹 게임에 대한 질문이나 버그 제보, 협업 제안을 보내 주세요. VibeSmith로 저장소 점검을 받고 싶은 팀은 아래 진단 요청을 이용해 주세요.</p>
         <div class="hero-actions">
           <a
             class="btn btn-primary"
@@ -146,7 +132,7 @@
         </div>
       </section>
 
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <p class="section-eyebrow" data-i18n="contact_email_eyebrow">직접 메일</p>
           <h2 data-i18n="contact_email_title">폼을 쓰기 어려울 때만 메일로 보내 주세요.</h2>
@@ -185,19 +171,19 @@
         </div>
       </section>
 
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <p class="section-eyebrow" data-i18n="contact_options_eyebrow">문의 경로</p>
-          <h2 data-i18n="contact_options_title">가장 짧은 경로를 고르세요.</h2>
-          <p data-i18n="contact_options_description">아래 버튼은 같은 문의 폼을 열고, 어떤 경로로 왔는지 자동으로 함께 전달합니다.</p>
+          <h2 data-i18n="contact_options_title">알맞은 쪽을 골라 주세요.</h2>
+          <p data-i18n="contact_options_description">두 버튼 모두 같은 문의 폼을 열고, 어느 버튼으로 왔는지 함께 적어 보내요.</p>
         </div>
         <div class="compare-grid">
           <article id="general" class="route-card highlight">
             <p class="mini-label" data-i18n="contact_general_eyebrow">일반 문의</p>
             <h3 data-i18n="contact_general_title">Aroido 팀에 연락하기</h3>
-            <p data-i18n="contact_general_description">제품 질문, 버그 제보, 협업 제안, 짧은 미팅 요청은 이 경로를 사용하세요.</p>
+            <p data-i18n="contact_general_description">제품 질문, 버그 제보, 협업 제안, 짧은 미팅 요청은 여기로 보내 주세요.</p>
             <p class="mini-label" data-i18n="contact_general_subject_label">권장 제목</p>
-            <p class="download-path" data-i18n="contact_general_subject">Aroido Product / Lab Inquiry</p>
+            <p class="download-path" data-i18n="contact_general_subject">Aroido 제품 문의</p>
             <div class="hero-actions">
               <a
                 class="btn btn-primary"
@@ -221,7 +207,7 @@
           <article id="audit" class="route-card">
             <p class="mini-label" data-i18n="contact_audit_eyebrow">VibeSmith 진단</p>
             <h3 data-i18n="contact_audit_title">저장소 하나로 VibeSmith 진단 요청</h3>
-            <p data-i18n="contact_audit_description">저장소가 늘수록 설정이 어긋나고, 재사용한 코드가 일부만 깨지고, 같은 설정 논쟁이 반복된다면 이 경로를 쓰세요.</p>
+            <p data-i18n="contact_audit_description">저장소가 늘수록 설정이 어긋나고, 재사용한 코드가 일부만 깨지고, 같은 설정 논쟁이 되풀이된다면 이쪽으로 보내 주세요.</p>
             <p class="mini-label" data-i18n="contact_audit_subject_label">권장 제목</p>
             <p class="download-path" data-i18n="contact_audit_subject">VibeSmith Repo Audit</p>
             <div class="hero-actions">
@@ -246,15 +232,12 @@
         </div>
       </section>
     </main>
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <a class="site-footer-brand" href="/ko/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
-        <nav class="site-footer-links" aria-label="Aroido">
-          <a href="/ko/projects/" data-i18n="nav_projects">제품</a><a href="/ko/team/" data-i18n="nav_team">팀</a><a href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a><a href="/ko/privacy/" data-i18n="hv2_footer_privacy">개인정보 처리방침</a>
-        </nav>
-        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">서울에서 두 사람이 만들어요</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="앱" data-i18n-aria-label="hv2_nav_apps"><a href="/ko/#apps" data-i18n="hv2_nav_apps">앱</a><a href="/ko/projects/" data-i18n="nav_projects">제품</a><a href="/ko/#news" data-i18n="hv2_nav_news">새 소식</a><a href="/ko/team/" data-i18n="nav_team">팀</a><a href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a><a href="/ko/privacy/" data-i18n="hv2_footer_privacy">개인정보 처리방침</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/contact/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/contact/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/contact/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/contact/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/contact/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">서울에서 두 사람이 만들어요</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>
     </footer>
-    <script src="/script.js"></script>
   </body>
 </html>

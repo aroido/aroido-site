@@ -6,6 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { PUBLIC_LOCALES, SITE_URL, localizeUrl } from "./i18n-locales.mjs";
+import { chromeParts, headerWithPill, menuEntries } from "./site-chrome.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA_DIR = path.join(ROOT, "scripts/app-pages");
@@ -24,13 +25,6 @@ export function appPagePath(page) {
 
 function esc(v) {
   return String(v).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&#39;");
-}
-
-function between(html, start, end) {
-  const a = html.indexOf(start);
-  const b = html.indexOf(end, a);
-  if (a < 0 || b < 0) throw new Error("Home markup changed: missing " + start);
-  return html.slice(a, b + end.length);
 }
 
 // Media with per-locale variants: src points at English, data-media-<attr>-<key> swaps it per locale.
@@ -69,21 +63,14 @@ function build(page, msg, home) {
   const pad = (i) => String(i + 1).padStart(2, "0");
 
   // Shared chrome from the home page, pointed back at the home sections.
-  const homeLinks = (s) => s.replace(/href="#(apps|news|studio)"/g, 'href="/#$1"').replace(/href="#top"/g, 'href="/"');
-  const langLinks = (s, cls) => s.replace(new RegExp('<a class="' + cls + '" href="[^"]*" hreflang="([^"]+)"', "g"),
-    (m, hl) => '<a class="' + cls + '" href="' + localizeUrl(route, PUBLIC_LOCALES.find((l) => l.hreflang === hl).code) + '" hreflang="' + hl + '"');
-  const menu = homeLinks(between(home, '<div class="menu" id="menu"', "\n    </div>\n    <main")).replace(/\n    <main$/, "");
-  const entries = [...menu.matchAll(/<a class="mapp"[^>]*href="([^"]+)"[^>]*>(<img[^>]*>|<span class="tile[\s\S]*?<\/span>)<span>([\s\S]*?)<\/span><\/a>/g)];
+  const chrome = chromeParts(home, route);
+  const menu = chrome.menu;
+  const entries = menuEntries(menu);
   const own = entries.find((m) => m[3].includes('data-i18n="' + page.nameKey + '"'));
   if (!own) throw new Error(page.slug + ": add the app to the home menu first");
   const icon = (size) => own[2].replace(/width="\d+" height="\d+"/, 'width="' + size + '" height="' + size + '"');
-  const pill = '<div class="idx"><a class="ap-pill" href="#top">' + icon(32) + t(page.nameKey) + "</a></div>";
-  let header = homeLinks(between(home, '<header class="hd" id="hd">', "</header>"));
-  header = header.replace(/<div class="idx">[\s\S]*?<\/a><\/div>/, pill);
-  header = langLinks(header, "lp");
-  const footer = langLinks(homeLinks(between(home, '<footer class="ft">', "</footer>")), "fl-lang");
-  const boot = between(home, "<script>(function(d,l){", "</script>");
-  const headAssets = between(home, '<link rel="stylesheet" href="https://fonts.googleapis.com', 'crossorigin="anonymous"></script>');
+  const header = headerWithPill(chrome.header, icon(32) + t(page.nameKey)).replace('class="ap-pill" href="#main"', 'class="ap-pill" href="#top"');
+  const { footer, boot, headAssets } = chrome;
 
   const h = page.hero;
   const play = page.play;

@@ -2,7 +2,8 @@
 <html lang="ko-KR" data-title-key="hobocode_privacy_seo_title" data-description-key="hobocode_privacy_description" data-locale="ko">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
     <title>호보코드 개인정보 처리방침 | Aroido</title>
     <meta
       id="metaDescription"
@@ -33,6 +34,7 @@
       content="호보코드의 메모·사진·위치, 기기 저장, 지도 검색, 선택 로그인·공개 메모·링크 공유와 문의 정보 처리 안내입니다."
     />
     <meta name="twitter:image" content="https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-social-og-dark-1200x630.png" />
+    <meta name="theme-color" content="#171815" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
@@ -48,53 +50,42 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">본문으로 건너뛰기</a>
-    <main id="main-content" class="site-shell">
-      <header class="topbar reveal" data-reveal>
-        <a class="brand brand-link brand-with-mark" href="/ko/">
-          <img
-            class="brand-mark"
-            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
-            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            alt="Aroido"
-            width="140"
-            height="56"
-            decoding="async"
-          />
-        </a>
-        <nav class="main-nav" aria-label="메인 내비게이션" data-i18n-aria-label="aria_main_nav">
-          <a href="/ko/" data-i18n="nav_home">홈</a>
-          <a href="/ko/projects/" data-i18n="nav_projects">제품</a>
-          <a href="/ko/blog/" data-i18n="nav_blog">블로그</a>
-          <a href="/ko/team/" data-i18n="nav_team">팀</a>
-          <a href="/ko/contact/" data-i18n="nav_contact">문의</a>
-        </nav>
-        <div class="header-controls">
-                    <nav class="lang-switch" aria-label="언어 전환" data-i18n-aria-label="aria_language_switch">
-            <a class="lang-btn" href="/hobocode/privacy/" data-lang="en" hreflang="en" lang="en-US">EN</a>
-            <a class="lang-btn" href="/ko/hobocode/privacy/" data-lang="ko" hreflang="ko" lang="ko-KR" aria-current="true" aria-pressed="true">KO</a>
-            <a class="lang-btn" href="/ja/hobocode/privacy/" data-lang="ja" hreflang="ja" lang="ja-JP">JA</a>
-            <a class="lang-btn" href="/zh-hans/hobocode/privacy/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简中</a>
-            <a class="lang-btn" href="/zh-hant/hobocode/privacy/" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-          </nav>
-          <div class="theme-switch" role="group" aria-label="테마 전환" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">시스템</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">라이트</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">다크</button>
-          </div>
-        </div>
-      </header>
+  <body class="hv2 ap pg pg-doc">
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">본문으로 건너뛰기</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/ko/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill" href="#main"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="32" height="32"><span data-i18n="hv2_apps_hobocode_name">호보코드</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">KO</span><span class="sr" data-i18n="hv2_nav_lang">언어</span></button>
+        <a class="hbtn hide-m" href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">전체 앱</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/hobocode/privacy/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/hobocode/privacy/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/hobocode/privacy/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/hobocode/privacy/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/hobocode/privacy/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="전체 앱" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/ko/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">닫기</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhone 앱</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ko/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">호보코드</b><small data-i18n="hv2_apps_hobocode_line">장소에 남긴 메모가 그곳에서 다시 떠요</small></span></a><a class="mapp" style="--i:1" href="/ko/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">사진도착</b><small data-i18n="hv2_apps_arrival_line">보낸 사진이 위젯에 도착해요</small></span></a><a class="mapp" style="--i:2" href="/ko/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">몽글그림일기</b><small data-i18n="hv2_apps_mongle_line">사진 몇 장이 그림일기가 돼요</small></span></a><a class="mapp" style="--i:3" href="/ko/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">또컸네</b><small data-i18n="hv2_apps_ttokeotne_line">사진첩 속 아이가 자라는 영상</small></span></a><a class="mapp" style="--i:4" href="/ko/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">제3전시실</b><small data-i18n="hv2_apps_gallery3_line">못 버린 물건을 진열하는 내 삶 전시실</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">브라우저 게임</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/ko/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">꼬치 포차</b><small data-i18n="hv2_apps_kkochi_line">주문서대로 꽂고, 굽고, 내놓아요</small></span></a><a class="mapp" style="--i:6" href="/ko/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">눈 오는 마을</b><small data-i18n="hv2_apps_snow_line">같이 걷는 크리스마스 마켓</small></span></a><a class="mapp" style="--i:7" href="/ko/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">유행계보</b><small data-i18n="hv2_apps_gyebo_line">온라인 공간 900여 곳의 계보</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Mac 도구</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/ko/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 코딩 사용량이 몬스터가 돼요</small></span></a><a class="mapp" style="--i:9" href="/ko/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">흐트러진 모니터 배치를 되돌려요</small></span></a><a class="mapp" style="--i:10" href="/ko/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">저장소마다 달라진 AI 코딩 설정을 찾아요</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/ko/#news" data-i18n="hv2_nav_news">새 소식</a><a style="--i:12" href="/ko/#studio" data-i18n="hv2_nav_studio">스튜디오</a><a style="--i:13" href="/ko/projects/" data-i18n="nav_projects">제품</a><a style="--i:14" href="/ko/team/" data-i18n="nav_team">팀</a><a style="--i:15" href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a style="--i:16" href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
 
-      <section class="page-hero contact-hero reveal" data-reveal>
+      <section class="page-hero contact-hero">
         <p class="kicker" data-i18n="hobocode_name">호보코드</p>
         <h1 data-i18n="hobocode_privacy_title">개인정보 처리방침</h1>
         <p class="hero-description" data-i18n="hobocode_privacy_intro">호보코드가 이 iPhone에 저장하는 기록, 지도 검색과 자동 아일랜드에서 처리하는 정보, 선택 로그인과 공개 메모·링크 공유, 그리고 사용자의 선택을 안내합니다.</p>
@@ -108,25 +99,25 @@
           <a class="btn btn-ghost" href="/ko/hobocode/support/" data-i18n="hobocode_support_cta">지원 페이지 열기</a>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_local_title">기기에 저장하는 기록</h2>
           <p data-i18n="hobocode_privacy_local_body">메모 본문·분류, 입력한 장소 이름·주소, 저장한 좌표, 작성·수정 시각, 선택한 사진의 사본, 저장 식별 정보를 이 iPhone의 앱 전용 공간에 보관합니다. 초안, 입력 복구 자료와 휴지통도 같은 공간에 있습니다. 초안과 입력 복구 자료는 작성 중인 내용을 보존하는 데 사용합니다. 앱은 iCloud 계정을 확인하지 않고 계정별로 기록 공간을 나누지 않습니다. iPhone 백업(iCloud 백업 또는 컴퓨터 백업)을 켜 두었다면 Apple 설정에 따라 이 기록도 백업에 포함될 수 있습니다. 로그인은 선택이며, 로그인해도 이 개인 메모는 서버로 올라가지 않습니다(아래 ‘계정·공개 메모·링크 공유’ 참고).</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_photos_title">선택한 사진</h2>
           <p data-i18n="hobocode_privacy_photos_body">시스템 사진 선택기를 통해 사용자가 고른 사진을 가져옵니다. 방향을 적용하고 크기를 조정한 JPEG 사본을 앱에 저장하며, 원본 EXIF·GPS·IPTC 메타데이터를 사본에 복사하지 않습니다. 첨부를 지워도 Apple 사진 앱의 원본은 삭제하지 않습니다. 메모당 사진을 최대 6장 첨부할 수 있습니다. 현재 버전은 영상 첨부와 앱 내 카메라 촬영을 제공하지 않습니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_location_title">위치와 근처 메모 알림</h2>
           <p data-i18n="hobocode_privacy_location_body">허용한 위치의 좌표·정확도·측정시각을 메모 위치 연결과 기기 내 저장 시설 비교에 사용합니다. 자동 메모 알림은 선택 기능이며 위치 접근 ‘항상’, ‘정확한 위치’ 및 알림 허용이 필요합니다. 켜면 앱을 전면에서 사용하지 않을 때도 위치를 사용할 수 있습니다. 반복 알림을 줄이기 위해 장소별 근접·멀어짐·알림 시각과 알림 설정을 기기에 보관합니다. 알림 묶음은 24시간 만료 기준이며 앱이 실행할 수 있는 때 정리합니다. 실내 매장이나 층을 감지하는 기능은 아닙니다. 앱에서 자동 알림을 끄거나 iPhone 설정에서 권한을 변경할 수 있고, 권한을 거부해도 수동 작성은 가능합니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_maps_title">지도와 장소 검색</h2>
           <p data-i18n="hobocode_privacy_maps_body">이 방식은 0.1.3 다음 업데이트부터 적용됩니다. 새 방식의 iPhone에서 호보코드는 지도마다 그 지도가 보여 주는 위치의 나라로 지도 공급자를 정합니다. 한국은 NAVER 지도, 그 밖의 나라는 Apple 지도를 씁니다. 국경 부근이나 넓게 축소한 화면에서는 기존 지도를 유지할 수 있어, 한국 밖 지역을 NAVER 지도로 보거나 그 반대일 수 있습니다. 나라 판별은 앱에 들어 있는 영역 데이터로 기기 안에서 하며, 이를 위해 좌표를 보내지 않습니다. 지도를 그리려면 각 공급자가 보이는 지역의 지도 데이터를 요청받으므로, 공급자는 표시 중인 지역과 IP 주소·기기 정보를 처리할 수 있습니다. NAVER 지도를 쓸 수 없으면 Apple 지도로 대체합니다.</p>
@@ -135,7 +126,7 @@
           <p data-i18n="hobocode_privacy_maps_android_body">Android 버전에서는 한국 지도에 NAVER 지도 SDK를, 그 밖의 나라 지도에 Google 지도(Google Maps SDK for Android, Google Play 서비스)를 씁니다. 나라 판별은 기기 안에서 합니다. Google과 NAVER는 지도 표시를 위해 지도 요청(보이는 지역), IP 주소, 기기·앱 정보를 처리할 수 있으며, Google은 자체 서비스 개선을 위해 Maps SDK용 가명 식별자, 충돌 정보, 지도 이동·확대 같은 조작 정보도 처리할 수 있습니다. Google 지도를 쓸 수 없으면 NAVER 지도로, NAVER 지도를 쓸 수 없으면 한국에서도 Google 지도를 쓸 수 있습니다. 장소 검색은 기기의 주소 검색 기능(Android Geocoder)에 검색어만 보내며 현재 위치는 함께 보내지 않습니다. 결과의 나라 구분은 기기 안에서 합니다. Geocoder를 제공하는 서비스(보통 Google)가 이 요청을 처리합니다. 위치로 주소를 찾을 때에는 해당 좌표를 기기 Geocoder에 보냅니다. Android 기록은 기기에만 저장되며 서버나 클라우드 백업은 없습니다. Android 버전에는 호보코드가 넣은 광고·분석 SDK가 없습니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_account_title">계정·공개 메모·링크 공유</h2>
           <p data-i18n="hobocode_privacy_account_body">로그인은 선택이며 0.1.9부터 한국 App Store에서, 0.1.10부터 유럽연합(EU)·유럽경제지역(EEA)을 뺀 나라의 App Store에서 제공합니다. EU·EEA 나라의 App Store에서는 로그인·공개 메모·링크 공유를 제공하지 않습니다. Apple·Google 로그인은 어디서나 쓸 수 있고, 카카오·네이버 로그인은 한국 App Store에서 보여 줍니다(다른 나라에서는 “네이버·카카오로 가입했다면”을 누르면 보입니다). 로그인해도 개인 메모는 서버로 올라가지 않습니다. Apple·Google·카카오·네이버로 로그인하면 공급자 이름과 공급자가 호보코드에 주는 회원 번호만 받으며, 이메일 주소·이름·프로필 사진은 요청하지도 저장하지도 않습니다. 계정 서버에는 닉네임과 바꾼 시각, 가입 시각, 동의한 항목(종류·버전·시각), 로그인 세션(토큰은 해시로 저장), 차단 목록을 보관합니다. 공급자의 로그인 토큰은 계정에 보관하지 않으며, 탈퇴할 때에만 공급자와의 연결을 끊을 때까지(최대 25시간) 서버 백업과 분리해 보관합니다. 한국 App Store에서는 만 14세 이상, 그 밖의 나라에서는 만 16세 이상만 가입할 수 있습니다. 해당 최소 연령에 미달하는 것으로 확인된 계정은 삭제합니다. 카카오 계정 설정에서 호보코드 연결을 끊으면 계정은 바로 닫히고 하루 뒤 지워집니다.</p>
@@ -152,38 +143,38 @@
         </div>
       </section>
 
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_legal_title">처리 위탁·보호책임자·안전조치</h2>
           <p data-i18n="hobocode_privacy_legal_body">호보코드는 계정·공개 메모·링크 서버의 운영과 보관을 Contabo GmbH에, 장소 검색 중계와 자동 아일랜드 중계를 미국의 Cloudflare, Inc.에 맡깁니다. Google·Meta·PostHog의 처리는 위 광고·광고 측정·사용 정보 분석 항목에 적었습니다. 개인정보 보호책임자는 운영자 송희섭(admin@aroido.com)입니다. 보관 기간이 끝나거나 탈퇴하면 서버 기록을 지체 없이 지우고, 백업에 남은 사본은 위 백업 기간이 끝날 때 지워집니다. 서버 기록은 전송 구간 암호화(HTTPS), 로그인 세션 토큰의 해시 저장, 운영자로 한정한 서버 접근, 백업 보관 기간 제한으로 보호합니다.</p>
           <p data-i18n="hobocode_privacy_remedy_body">개인정보 침해에 관한 상담이나 구제는 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr), 개인정보분쟁조정위원회(1833-6972, www.kopico.go.kr), 대검찰청(1301, www.spo.go.kr), 경찰청(182, ecrm.police.go.kr)에 요청할 수 있습니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_earlier_test_title">이전 테스트 버전의 iCloud 자료</h2>
           <p data-i18n="hobocode_privacy_earlier_test_body">이전 테스트 버전(TestFlight)에는 선택적 iCloud 동기화가 있었습니다. 동기화를 켰다면 이미 iCloud로 보낸 자료는 현재 앱이 더 이상 읽거나 지우지 않으며, iPhone 설정 &gt; [이름] &gt; iCloud &gt; 계정 저장 공간 관리(또는 저장 공간 관리)에서 직접 지울 수 있습니다. 업데이트 후 처음 실행하면 앱은 이 iPhone에 있던 기록 공간 중 가장 최근에 사용한 하나를 이어서 씁니다. 이전 버전에서 기기 기록 공간과 iCloud 계정별 기록 공간을 함께 썼다면 나머지 기록은 앱에 보이지 않지만 이 iPhone에 그대로 남고, 앱을 삭제하면 함께 삭제됩니다. 기록을 옮기는 과정에서 앱은 파일을 지우지 않습니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_system_title">Siri와 잠금화면 표시</h2>
           <p data-i18n="hobocode_privacy_system_body">Siri·앱 단축어는 요청한 메모 본문을 앱에 전달하며 앱은 전면으로 열리고 기기 잠금 해제가 필요합니다. 호보코드는 별도 음성 녹음을 저장하지 않으며 Siri 처리는 Apple 설정과 정책을 따릅니다. 잠금화면과 Dynamic Island에는 표시 선택에 따라 메모 일부나 장소 정보가 나타나 주변 사람에게 보일 수 있습니다. 자동 아일랜드 기능에서는 Cloudflare 중계가 설치·인증 식별정보와 APNs 토큰을 처리합니다. Apple APNs에는 전달 대상 토큰과 세션·장소·메모 식별자 및 표시 갱신·만료 정보를 담은 표시 요청을 보냅니다. 표시 요청에는 메모 본문·사진·정확한 좌표를 넣지 않으며 표시 내용은 기기의 기록을 이용합니다. 권한·연결·iOS 제한에 따라 표시되지 않을 수 있습니다. 표시 종료는 원래 메모를 삭제하지 않습니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_retention_title">보관과 삭제</h2>
           <p data-i18n="hobocode_privacy_retention_body">저장한 메모는 사용자가 삭제할 때까지 보관합니다. 휴지통 기록은 30일 안에 복원하거나 그 전에 영구삭제할 수 있습니다. 명시적으로 저장한 초안은 생성 후 30일이 지나면 만료되며, 만료 자료와 더 이상 참조되지 않는 사진 사본은 앱이 저장소를 처리할 수 있을 때 정리합니다. 입력 복구 자료는 저장·버리기 또는 관련 기록 삭제 전까지 남을 수 있습니다. 앱을 삭제하면 이 iPhone의 기록을 잃을 수 있습니다. 이전 테스트 버전이 이미 iCloud에 보낸 자료와 iOS 시스템 백업은 앱과 별도로 저장되어 앱을 삭제해도 지워지지 않습니다. 기기 설정이나 백업을 저장한 컴퓨터에서 관리해 주세요. 지원팀이 Apple 관리 백업 전체의 즉시 삭제를 보장할 수는 없습니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_protection_title">보호 조치와 외부 서비스</h2>
           <p data-i18n="hobocode_privacy_protection_body">호보코드는 기록을 이 iPhone의 앱 전용 공간에 보관하고 iOS 파일 보호를 사용합니다. 이는 종단간 암호화나 별도 앱 비밀번호를 제공한다는 뜻은 아닙니다. 앱은 Apple의 Siri·APNs·지도 및 검색, NAVER 지도·검색과 Cloudflare 중계를 사용합니다. Android 버전은 Google 지도(Google Maps SDK)와 기기 Geocoder를 사용합니다. 광고 기능이 활성화된 버전에서 사용하는 Google AdMob의 정보 처리는 아래 광고 항목에서 별도로 설명합니다. 호보코드는 광고 기능의 설정을 가져오기 위해 Firebase Remote Config를 사용합니다. 이 설정 요청은 광고 로딩과 별도로 이루어지며, 광고 동의 절차에서 광고 요청이 허용되기 전에도 실행될 수 있습니다. Firebase는 설정 제공과 서비스 진단을 위해 앱 설치 식별자와 인증 토큰, 기기의 국가·언어·시간대, 앱 식별자·버전·빌드 및 운영체제·SDK 버전 정보를 처리합니다. 호보코드는 메모 본문, 선택한 사진 또는 저장한 장소의 좌표를 Remote Config 파라미터로 전송하지 않습니다. Firebase Analytics는 아래에 설명한 앱 설치 광고 측정에만 사용합니다. 버전 0.1.1(101)은 PostHog 분석을 보내지 않았으며, 이후 버전의 선택적 PostHog 분석은 아래 앱 사용 정보 분석 항목에서 안내합니다. 이 웹사이트는 Vercel에서 제공하고 Google Fonts를 불러오며 방문과 일부 웹 상호작용에 Vercel Web Analytics를 사용하도록 구성되어 있습니다. 홈페이지 등 일부 페이지는 Google Analytics도 불러오도록 구성되어 있습니다. 웹 요청 과정에서 IP 주소와 브라우저 정보가 서비스 제공자에게 전달될 수 있습니다. 앱의 정보 처리와 웹사이트 분석은 별개입니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_analytics_title">앱 사용 정보 분석</h2>
           <p data-i18n="hobocode_privacy_analytics_intro">호보코드는 앱 개선을 위해 사용 통계를 미국의 PostHog Inc.(privacy@posthog.com)로 보낼 수 있습니다. 0.1.8부터는 유럽경제지역(EEA)·영국·스위스 밖의 새 설치에는 첫 실행에 통계 선택 단계가 없고, 첫 실행을 마칠 때 상세 통계와 광고 측정이 켜진 채 시작합니다. 설정의 ‘사용 정보 보내기’ 토글 하나로 둘을 함께 끄고 켤 수 있습니다(켜면 통계가 꺼져 있던 경우 상세 통계가 켜지고, 끄면 통계와 광고 측정이 모두 꺼집니다). EEA·영국·스위스(Google UMP의 GDPR 적용 판단, 없으면 기기 지역 설정으로 판단)에서는 첫 실행 마지막 단계에서 ‘통계·광고 측정 켜고 시작’ 또는 ‘끄고 시작’을 고르며, 미리 선택된 값은 없고 고르기 전에는 아무것도 보내지 않습니다. 기본으로 켜진 뒤 GDPR 적용이 확인되면 사용자가 직접 바꾸지 않은 항목은 다시 끕니다. 이미 첫 실행을 마친 기존 설치는 업데이트해도 선택이 바뀌지 않으며, 예전 기본 통계 선택도 유지됩니다. 0.1.7 이하는 선택하기 전에는 아무것도 보내지 않습니다. 0.1.5~0.1.7은 첫 실행 마지막 단계에서 ‘상세 통계·광고 측정 켜고 시작’ 또는 ‘끄고 시작’을, 이전 버전은 ‘기본 통계 켜고 시작’ 또는 ‘끄고 시작’을 고릅니다(0.1.4에는 ‘기본 통계·광고 측정 켜고 시작’도 있습니다). 어느 쪽이든 모든 앱 기능을 사용할 수 있습니다. 0.1.7 이하의 설정에서는 언제든 ‘통계 보내지 않음’, ‘기본 통계’, ‘상세 통계’ 중에서 고를 수 있습니다. 기본 통계를 고르면 상세 통계는 켜지지 않습니다. 켠 뒤에는 앱이 전면에 있는 동안에만 HTTPS로 보냅니다.</p>
@@ -193,7 +184,7 @@
           <p data-i18n="hobocode_privacy_analytics_retention">무료 플랜의 조회·보관 기준은 1년입니다. 이 기간이 지난 뒤 즉시 삭제된다고 약속하지 않습니다. 이 안내는 앱의 동작을 설명하는 것이며 데이터 처리 계약이나 법률 검토가 끝났다는 뜻이 아닙니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_admeasure_title">앱 설치 광고 측정(Meta·Google)</h2>
           <p data-i18n="hobocode_privacy_admeasure_intro">광고 성과 측정을 제공하는 버전은 Google·Meta에서 집행한 호보코드 광고로 설치했는지 측정할 수 있습니다. PostHog 사용 통계와는 별개이지만 함께 켜고 끕니다. 0.1.8부터 EEA·영국·스위스 밖의 새 설치는 첫 실행을 마칠 때 광고 측정이 켜진 채 시작하며, 설정의 ‘사용 정보 보내기’ 토글로 끄고 켤 수 있습니다. EEA·영국·스위스에서는 첫 실행에서 ‘통계·광고 측정 켜고 시작’을 고르거나 나중에 설정의 ‘사용 정보 보내기’로 켤 때만 켜지고, 미리 선택된 값은 없으며 고르기 전에는 아무것도 보내지 않습니다. 이미 첫 실행을 마친 기존 설치는 업데이트해도 바뀌지 않습니다. 0.1.7 이하에서는 기본이 꺼짐이었고 ‘상세 통계·광고 측정 켜고 시작’(0.1.4는 ‘기본 통계·광고 측정 켜고 시작’)을 고르거나 설정에서 ‘광고 성과 측정 허용’을 켤 때만 켜졌습니다. 어느 쪽이든 모든 기능을 사용할 수 있습니다.</p>
@@ -203,7 +194,7 @@
           <p><a href="https://www.facebook.com/privacy/policy/">Meta Privacy</a> · <a href="https://policies.google.com/privacy">Google Privacy</a> · <a href="https://firebase.google.com/support/privacy">Firebase Privacy</a></p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_ads_title">앱 광고와 개인정보 선택</h2>
           <p data-i18n="hobocode_privacy_ads_intro">광고 기능이 활성화된 버전에서는 Google AdMob의 Google Mobile Ads SDK와 동의 관리를 위한 User Messaging Platform(UMP)을 사용합니다. 홈 메모와 보관함 장소 그룹 사이에는 네이티브 광고, 메모 본문 아래에는 배너가 표시될 수 있습니다. Live Activity 광고는 넣지 않습니다. 0.1.9부터 공개 메모를 쓸 수 있는 버전에서는 지도에서 다른 사람의 공개 메모를 처음 전체로 열 때 전면 광고가 나올 수 있습니다. 같은 메모에서는 다시 나오지 않고, 전면 광고 사이에는 최소 3분 간격을 둡니다. 앱은 광고를 위해 iOS의 앱 추적 투명성(ATT) 권한을 요청할 수 있습니다. 허용한 경우에만 Google 광고 SDK가 광고 식별자(IDFA)를 사용할 수 있으며, 지역별 동의 선택도 함께 적용됩니다. 거절하거나 권한이 제한되어 있거나 아직 결정하지 않은 경우에는 IDFA 사용 없이 비개인맞춤 광고를 요청합니다. 추적을 허용하지 않아도 앱의 주요 기능을 이용할 수 있고 광고가 표시될 수 있습니다. 추적 허용 여부는 iOS 설정에서 변경할 수 있습니다.</p>
@@ -212,7 +203,7 @@
           <p><a href="https://policies.google.com/privacy">Google Privacy</a></p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_rights_title">문의·권리 행사·변경 안내</h2>
           <p data-i18n="hobocode_privacy_rights_body">열람·정정·삭제·처리 중단 문의는 송희섭, admin@aroido.com으로 요청할 수 있습니다. Apple ID 비밀번호를 요구하지 않고 기기 기록과 이전 테스트 버전이 iCloud에 보낸 자료의 처리 방법을 안내합니다. 기기에 저장된 기록은 운영자가 볼 수 없고, 잃어버린 기록의 복원도 보장할 수 없습니다. 이메일로 문의하면 발신 주소·문의 내용과 사용자가 선택해 보낸 첨부를 답변과 문제 해결에 사용합니다. 중요한 처리 변경은 이 페이지와 시행일 갱신으로 안내합니다.</p>
@@ -220,28 +211,25 @@
                   <p data-i18n="hobocode_privacy_eu_rights_link">EEA·영국·스위스 이용자의 법적 근거, 국외 이전, 권리와 문의처는 “EEA·영국·스위스 이용자” 항목을 확인해 주세요.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_privacy_relay_title">중계 서버 기록과 삭제 문의</h2>
           <p data-i18n="hobocode_privacy_relay_body">자동 아일랜드 중계는 암호화된 APNs 토큰을 포함한 인증·세션·발송 제어 기록을 Cloudflare D1에 저장합니다. 만료된 인증 기록은 필요한 조건을 충족할 때 정리 대상이 되며 진행 중인 세션이나 복구에 필요한 기록은 남을 수 있습니다. 기능 끄기·표시 종료·앱 삭제만으로 모든 서버 기록이나 서비스 제공자의 백업이 삭제됐다고 볼 수 없습니다. 처리 내용이나 삭제 요청은 admin@aroido.com으로 문의해 주세요. 이 정책은 모든 서버 자료에 적용되는 고정 삭제 기한이나 단일 처리 국가를 약속하지 않습니다.</p>
         </div>
       </section>
-      <section class="contact-panel reveal" data-reveal>
+      <section class="contact-panel rv">
         <h2 data-i18n="hobocode_support_title">지원</h2>
         <p><a href="mailto:admin@aroido.com?subject=Hobocode%20Support">admin@aroido.com</a></p>
         <a href="/ko/hobocode/support/" data-i18n="hobocode_support_cta">지원 페이지 열기</a>
         <p><a href="https://www.apple.com/legal/privacy/">Apple Privacy</a> · <a href="https://vercel.com/legal/privacy-policy">Vercel Privacy</a> · <a href="https://policies.google.com/privacy">Google Privacy</a></p>
       </section>
     </main>
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <a class="site-footer-brand" href="/ko/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
-        <nav class="site-footer-links" aria-label="Aroido">
-          <a href="/ko/projects/" data-i18n="nav_projects">제품</a><a href="/ko/team/" data-i18n="nav_team">팀</a><a href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a><a href="/ko/privacy/" data-i18n="hv2_footer_privacy">개인정보 처리방침</a>
-        </nav>
-        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">서울에서 두 사람이 만들어요</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="앱" data-i18n-aria-label="hv2_nav_apps"><a href="/ko/#apps" data-i18n="hv2_nav_apps">앱</a><a href="/ko/projects/" data-i18n="nav_projects">제품</a><a href="/ko/#news" data-i18n="hv2_nav_news">새 소식</a><a href="/ko/team/" data-i18n="nav_team">팀</a><a href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a><a href="/ko/privacy/" data-i18n="hv2_footer_privacy">개인정보 처리방침</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/hobocode/privacy/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/hobocode/privacy/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/hobocode/privacy/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/hobocode/privacy/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/hobocode/privacy/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">서울에서 두 사람이 만들어요</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>
     </footer>
-    <script src="/script.js"></script>
   </body>
 </html>

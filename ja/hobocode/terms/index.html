@@ -2,7 +2,8 @@
 <html lang="ja-JP" data-title-key="hobocode_terms_seo_title" data-description-key="hobocode_terms_description" data-locale="ja">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
     <title>Hobocode 利用規約とコミュニティルール | Aroido</title>
     <meta
       id="metaDescription"
@@ -33,6 +34,7 @@
       content="Hobocode のログイン、公開メモ、リンク共有、いいね・スクラップの利用条件と、投稿できる内容のルールです。"
     />
     <meta name="twitter:image" content="https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-social-og-dark-1200x630.png" />
+    <meta name="theme-color" content="#171815" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
@@ -48,53 +50,42 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">本文へスキップ</a>
-    <main id="main-content" class="site-shell">
-      <header class="topbar reveal" data-reveal>
-        <a class="brand brand-link brand-with-mark" href="/ja/">
-          <img
-            class="brand-mark"
-            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
-            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            alt="Aroido"
-            width="140"
-            height="56"
-            decoding="async"
-          />
-        </a>
-        <nav class="main-nav" aria-label="メインナビゲーション" data-i18n-aria-label="aria_main_nav">
-          <a href="/ja/" data-i18n="nav_home">ホーム</a>
-          <a href="/ja/projects/" data-i18n="nav_projects">製品</a>
-          <a href="/ja/blog/" data-i18n="nav_blog">ブログ</a>
-          <a href="/ja/team/" data-i18n="nav_team">チーム</a>
-          <a href="/ja/contact/" data-i18n="nav_contact">お問い合わせ</a>
-        </nav>
-        <div class="header-controls">
-                    <nav class="lang-switch" aria-label="言語切り替え" data-i18n-aria-label="aria_language_switch">
-            <a class="lang-btn" href="/hobocode/terms/" data-lang="en" hreflang="en" lang="en-US">EN</a>
-            <a class="lang-btn" href="/ko/hobocode/terms/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
-            <a class="lang-btn" href="/ja/hobocode/terms/" data-lang="ja" hreflang="ja" lang="ja-JP" aria-current="true" aria-pressed="true">JA</a>
-            <a class="lang-btn" href="/zh-hans/hobocode/terms/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简中</a>
-            <a class="lang-btn" href="/zh-hant/hobocode/terms/" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-          </nav>
-          <div class="theme-switch" role="group" aria-label="テーマスイッチ" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">自動</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">ライト</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">ダーク</button>
-          </div>
-        </div>
-      </header>
+  <body class="hv2 ap pg pg-doc">
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">本文へスキップ</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/ja/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill" href="#main"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="32" height="32"><span data-i18n="hv2_apps_hobocode_name">Hobocode</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">JA</span><span class="sr" data-i18n="hv2_nav_lang">言語</span></button>
+        <a class="hbtn hide-m" href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">すべてのアプリ</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/hobocode/terms/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/hobocode/terms/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/hobocode/terms/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/hobocode/terms/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/hobocode/terms/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="すべてのアプリ" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/ja/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">閉じる</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhoneアプリ</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ja/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">場所に残したメモが、その場所でまた出てきます</small></span></a><a class="mapp" style="--i:1" href="/ja/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">写真到着</b><small data-i18n="hv2_apps_arrival_line">送った写真が、相手のウィジェットに届きます</small></span></a><a class="mapp" style="--i:2" href="/ja/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">モングル絵日記</b><small data-i18n="hv2_apps_mongle_line">写真数枚が絵日記になります</small></span></a><a class="mapp" style="--i:3" href="/ja/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">トコンネ</b><small data-i18n="hv2_apps_ttokeotne_line">写真で振り返る子どもの成長</small></span></a><a class="mapp" style="--i:4" href="/ja/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">捨てられない物を飾る、自分の展示室</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">ブラウザゲーム</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/ja/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">コチポチャ</b><small data-i18n="hv2_apps_kkochi_line">注文どおりに刺して、焼いて、タレを塗ります</small></span></a><a class="mapp" style="--i:6" href="/ja/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">雪ふる村</b><small data-i18n="hv2_apps_snow_line">みんなで歩くクリスマスマーケット</small></span></a><a class="mapp" style="--i:7" href="/ja/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行系譜</b><small data-i18n="hv2_apps_gyebo_line">900を超えるオンライン空間の系譜</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Macツール</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/ja/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AIコーディングの利用量がモンスターになります</small></span></a><a class="mapp" style="--i:9" href="/ja/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">崩れたディスプレイ配置を元に戻します</small></span></a><a class="mapp" style="--i:10" href="/ja/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">リポジトリごとにずれたAIコーディング設定を見つけます</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/ja/#news" data-i18n="hv2_nav_news">お知らせ</a><a style="--i:12" href="/ja/#studio" data-i18n="hv2_nav_studio">スタジオ</a><a style="--i:13" href="/ja/projects/" data-i18n="nav_projects">製品</a><a style="--i:14" href="/ja/team/" data-i18n="nav_team">チーム</a><a style="--i:15" href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a style="--i:16" href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
 
-      <section class="page-hero contact-hero reveal" data-reveal>
+      <section class="page-hero contact-hero">
         <p class="kicker" data-i18n="hobocode_name">Hobocode</p>
         <h1 data-i18n="hobocode_terms_title">利用規約と<wbr>コミュニティルール</h1>
         <p class="hero-description" data-i18n="hobocode_terms_intro">Hobocode は 송희섭(ソン・ヒソプ)が運営する場所メモアプリです。この規約は、ログイン後に使う機能（公開メモ、リンク共有、いいね、スクラップ、プロフィール）に適用されます。iPhone にだけ保存するメモは、これまでどおりログインなしで使えます。</p>
@@ -106,32 +97,32 @@
           <a class="btn btn-ghost" href="/ja/hobocode/privacy/" data-i18n="hobocode_terms_privacy_link">プライバシーポリシー</a>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_terms_account_title">アカウント</h2>
           <p data-i18n="hobocode_terms_account_body">韓国のApp Storeでは満14歳以上、それ以外の国では満16歳以上の方のみ登録できます。該当する最低年齢に達していないことが確認されたアカウントは削除します.Apple・Google・カカオ・NAVER のアカウントでログインします。提供元が異なるアカウントは別の Hobocode アカウントとなり、統合しません。初めてログインしたら、他の人が使っていない2〜12文字のニックネームを決めます。禁止語は使えず、ニックネームは30日に1回変更できます。ログインに使うアカウントの管理はご自身の責任です。退会は 設定 &gt; マイプロフィール からいつでもでき、アカウントはすぐに削除されます。</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_terms_content_title">投稿した<wbr>メモの<wbr>権利</h2>
           <p data-i18n="hobocode_terms_content_body">公開したりリンクで送ったりしたメモの権利は投稿者にあります。投稿者は、運営者がこれらの機能を運営するのに必要な範囲で、そのメモを保存・送信し、Hobocode アプリと共有リンクに表示することを無償・非独占的に許諾します。この許諾は、メモの公開をオフにする、リンクをオフにする、または退会すると終了します。ただし、それ以前に他のユーザーがスクラップしたコピーはその人の端末に残り、サーバーのバックアップには最大30日間コピーが残ります。権利を持つ内容だけを投稿してください。</p>
           <p data-i18n="hobocode_terms_scrap_body">他のユーザーがあなたの公開メモをスクラップすると、その人の端末に個人メモとしてコピーされ、出典としてあなたのニックネームが表示されます。このコピーは、元のメモを削除したり退会したりした後もその人の端末に残り、運営者は削除できません。</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_terms_service_title">無料サービス・広告・変更</h2>
           <p data-i18n="hobocode_terms_service_body">Hobocode は無料で、広告を表示します。他の人の公開メモを初めて全文で開くとき、全画面広告が先に表示されることがあります。運営者は機能を変更・終了することがあり、重要な変更はこのページまたはアプリで事前にお知らせします。</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_terms_moderation_title">運営上の<wbr>措置</h2>
           <p data-i18n="hobocode_terms_moderation_body">以下のコミュニティルールに違反するコンテンツは非表示または削除する場合があります。公開メモを非表示または削除した場合、その理由をアプリの設定 &gt;「公開したメモ」に表示します（0.1.10以降）。違反が繰り返される場合や重大な場合は、アカウントを制限または削除することがあります。異議は admin@aroido.com へお送りください。審査後に結果を回答します。</p>
         </div>
       </section>
-      <section class="section reveal" id="community" data-reveal>
+      <section class="section rv" id="community">
         <div class="section-head">
           <h2 data-i18n="hobocode_community_title">コミュニティルール</h2>
           <p data-i18n="hobocode_community_intro">公開メモは、同じ場所へ行く他の人の役に立つ記録です。Hobocode は不快なコンテンツや有害なコンテンツを容認しません。次の内容は投稿しないでください。</p>
@@ -148,28 +139,25 @@
           <p data-i18n="hobocode_community_global_contact">当局および利用者の単一連絡窓口は admin@aroido.com です。韓国語・英語・日本語でご連絡いただけます。通報はアプリ内の通報フォームまたはメールで受け付けます。ニックネームと公開メモは投稿前に禁止語を確認します。通報は運営者が審査します。異なる3人から通報されたメモは自動処理により自動的に非表示になります。運営者は通報を確認し、本ルールに基づきコンテンツの復元・制限・削除やアカウントの制限を行う場合があります。公開メモを非表示または削除した場合は、アプリの設定 &gt;「公開したメモ」に理由を表示します（0.1.10以降）。異議は admin@aroido.com で受け付け、審査後に結果を回答します。</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_terms_liability_title">責任の<wbr>範囲</h2>
           <p data-i18n="hobocode_terms_liability_body">到着通知・地図・検索結果は、端末の権限、位置の精度、外部の地図サービスによって遅れたり届かなかったりすることがあるため、大切な予定は別途管理してください。他のユーザーが投稿した公開メモの正確性は保証しません。運営者の故意または過失によるものでない限り、この無料サービスの利用により生じた損害について責任を負いません。この条項は、法令上制限できない運営者の責任を制限するものではありません。</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_terms_changes_title">規約の<wbr>変更・準拠法・<wbr>お問い合わせ</h2>
           <p data-i18n="hobocode_terms_changes_body">規約が変わる場合は、施行の7日前（利用者に不利な変更は30日前）までにこのページとアプリでお知らせし、重要な変更はアプリで改めて同意をいただきます。この規約は大韓民国の法律に準拠し、紛争は大韓民国民事訴訟法に基づく管轄裁判所で扱います。お問い合わせ：admin@aroido.com</p>
         </div>
       </section>
     </main>
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <a class="site-footer-brand" href="/ja/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
-        <nav class="site-footer-links" aria-label="Aroido">
-          <a href="/ja/projects/" data-i18n="nav_projects">製品</a><a href="/ja/team/" data-i18n="nav_team">チーム</a><a href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a><a href="/ja/privacy/" data-i18n="hv2_footer_privacy">プライバシーポリシー</a>
-        </nav>
-        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">ソウルで2人が作っています</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="アプリ" data-i18n-aria-label="hv2_nav_apps"><a href="/ja/#apps" data-i18n="hv2_nav_apps">アプリ</a><a href="/ja/projects/" data-i18n="nav_projects">製品</a><a href="/ja/#news" data-i18n="hv2_nav_news">お知らせ</a><a href="/ja/team/" data-i18n="nav_team">チーム</a><a href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a><a href="/ja/privacy/" data-i18n="hv2_footer_privacy">プライバシーポリシー</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/hobocode/terms/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/hobocode/terms/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/hobocode/terms/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/hobocode/terms/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/hobocode/terms/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">ソウルで2人が作っています</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>
     </footer>
-    <script src="/script.js"></script>
   </body>
 </html>

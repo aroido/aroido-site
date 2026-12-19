@@ -2,7 +2,8 @@
 <html lang="ja-JP" data-title-key="ramgnote_support_seo_title" data-description-key="ramgnote_support_description" data-locale="ja">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
     <title>Ramgnote サポート | Aroido</title>
     <meta
       id="metaDescription"
@@ -33,6 +34,7 @@
       content="Ramgnoteの記録、写真、位置情報の許可、同期状態、削除についてのヘルプ。"
     />
     <meta name="twitter:image" content="https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-social-og-dark-1200x630.png" />
+    <meta name="theme-color" content="#171815" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
@@ -48,53 +50,42 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">本文へスキップ</a>
-    <main id="main-content" class="site-shell">
-      <header class="topbar reveal" data-reveal>
-        <a class="brand brand-link brand-with-mark" href="/ja/">
-          <img
-            class="brand-mark"
-            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
-            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            alt="Aroido"
-            width="140"
-            height="56"
-            decoding="async"
-          />
-        </a>
-        <nav class="main-nav" aria-label="メインナビゲーション" data-i18n-aria-label="aria_main_nav">
-          <a href="/ja/" data-i18n="nav_home">ホーム</a>
-          <a href="/ja/projects/" data-i18n="nav_projects">製品</a>
-          <a href="/ja/blog/" data-i18n="nav_blog">ブログ</a>
-          <a href="/ja/team/" data-i18n="nav_team">チーム</a>
-          <a href="/ja/contact/" data-i18n="nav_contact">お問い合わせ</a>
-        </nav>
-        <div class="header-controls">
-                    <nav class="lang-switch" aria-label="言語切り替え" data-i18n-aria-label="aria_language_switch">
-            <a class="lang-btn" href="/ramgnote/support/" data-lang="en" hreflang="en" lang="en-US">EN</a>
-            <a class="lang-btn" href="/ko/ramgnote/support/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
-            <a class="lang-btn" href="/ja/ramgnote/support/" data-lang="ja" hreflang="ja" lang="ja-JP" aria-current="true" aria-pressed="true">JA</a>
-            <a class="lang-btn" href="/zh-hans/ramgnote/support/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简中</a>
-            <a class="lang-btn" href="/zh-hant/ramgnote/support/" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-          </nav>
-          <div class="theme-switch" role="group" aria-label="テーマスイッチ" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">自動</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">ライト</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">ダーク</button>
-          </div>
-        </div>
-      </header>
+  <body class="hv2 ap pg pg-doc">
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">本文へスキップ</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/ja/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill pg-pill" href="#main"><span data-i18n="ramgnote_name">Ramgnote</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">JA</span><span class="sr" data-i18n="hv2_nav_lang">言語</span></button>
+        <a class="hbtn hide-m" href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">すべてのアプリ</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/ramgnote/support/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/ramgnote/support/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/ramgnote/support/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/ramgnote/support/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/ramgnote/support/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="すべてのアプリ" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/ja/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">閉じる</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhoneアプリ</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ja/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">場所に残したメモが、その場所でまた出てきます</small></span></a><a class="mapp" style="--i:1" href="/ja/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">写真到着</b><small data-i18n="hv2_apps_arrival_line">送った写真が、相手のウィジェットに届きます</small></span></a><a class="mapp" style="--i:2" href="/ja/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">モングル絵日記</b><small data-i18n="hv2_apps_mongle_line">写真数枚が絵日記になります</small></span></a><a class="mapp" style="--i:3" href="/ja/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">トコンネ</b><small data-i18n="hv2_apps_ttokeotne_line">写真で振り返る子どもの成長</small></span></a><a class="mapp" style="--i:4" href="/ja/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">捨てられない物を飾る、自分の展示室</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">ブラウザゲーム</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/ja/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">コチポチャ</b><small data-i18n="hv2_apps_kkochi_line">注文どおりに刺して、焼いて、タレを塗ります</small></span></a><a class="mapp" style="--i:6" href="/ja/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">雪ふる村</b><small data-i18n="hv2_apps_snow_line">みんなで歩くクリスマスマーケット</small></span></a><a class="mapp" style="--i:7" href="/ja/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行系譜</b><small data-i18n="hv2_apps_gyebo_line">900を超えるオンライン空間の系譜</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Macツール</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/ja/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AIコーディングの利用量がモンスターになります</small></span></a><a class="mapp" style="--i:9" href="/ja/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">崩れたディスプレイ配置を元に戻します</small></span></a><a class="mapp" style="--i:10" href="/ja/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">リポジトリごとにずれたAIコーディング設定を見つけます</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/ja/#news" data-i18n="hv2_nav_news">お知らせ</a><a style="--i:12" href="/ja/#studio" data-i18n="hv2_nav_studio">スタジオ</a><a style="--i:13" href="/ja/projects/" data-i18n="nav_projects">製品</a><a style="--i:14" href="/ja/team/" data-i18n="nav_team">チーム</a><a style="--i:15" href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a style="--i:16" href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
 
-      <section class="page-hero contact-hero reveal" data-reveal>
+      <section class="page-hero contact-hero">
         <p class="kicker" data-i18n="ramgnote_name">Ramgnote</p>
         <h1 data-i18n="ramgnote_support_title">サポート</h1>
         <p class="hero-description" data-i18n="ramgnote_support_intro">まずアプリに表示される保存状態と許可の状態をご確認ください。個人的なメモ、写真、正確な位置情報を送らずにお問い合わせいただけます。</p>
@@ -107,63 +98,60 @@
           <a class="btn btn-ghost" href="/ja/ramgnote/privacy/" data-i18n="ramgnote_privacy_cta">プライバシーポリシーを読む</a>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_support_contact_title">お問い合わせに<wbr>必要な<wbr>情報</h2>
           <p data-i18n="ramgnote_support_contact_body">アプリとiOSのバージョン、問題の画面、期待した結果と実際の結果をお知らせください。スクリーンショット内の個人的なメモ・写真・正確な位置情報は隠してください。Apple IDのパスワード、認証コード、秘密鍵は送らないでください。連絡先：admin@aroido.com、運営者：송희섭。</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_support_storage_title">記録は<wbr>どこに<wbr>保存されますか？</h2>
           <p data-i18n="ramgnote_support_storage_body">メモと添付写真のコピーはこのiPhoneに保存されます。設定の記録保存欄で現在の領域と同期状態を確認してください。独自の会員登録はありません。iCloudアカウントの変更で領域が分かれ、以前の記録は自動移動・削除されません。保存に失敗したら編集画面を開いたままにし、再試行または入力コピーを使ってください。</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_support_sync_title">保存済みなら<wbr>バックアップも<wbr>完了ですか？</h2>
           <p data-i18n="ramgnote_support_sync_body">いいえ。任意のiCloud記録同期には、対応する設定・確認済みアカウント・今回の実行への同意が必要です。「接続中」と表示されていても、全記録の送信が完了したとは限りません。通信とiCloud容量を確認して設定から再試行してください。写真のクラウド同期には別の同意が必要で、現在の通常構成では利用できませんが、端末内の写真添付は使えます。バックアップ完了と考えて原本を削除したりアプリを再インストールしたりしないでください。</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_support_photos_title">写真の<wbr>添付と<wbr>削除</h2>
           <p data-i18n="ramgnote_support_photos_body">編集画面の写真ボタンからシステムの選択画面を開いてください。1件につき最大6枚に対応します。元のEXIF・GPS・IPTCをコピーせず、サイズ調整済みJPEGを作成します。読み込み失敗時も既存本文は残るので、別の写真でお試しください。添付削除でAppleの写真アプリの原本は消えません。このバージョンは動画とカメラ撮影に対応していません。</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_support_reminders_title">近くの<wbr>メモ通知と<wbr>許可</h2>
           <p data-i18n="ramgnote_support_reminders_body">設定の自動メモ通知で「常に」の位置情報、正確な位置情報、通知の状態を確認してください。有効にする選択だけで配信は保証されません。位置精度・バッテリー・iOSの実行制限で遅延や未通知が発生し、強制終了や許可の解除も影響します。Appleの場所ID参照は到着通知に対応せず、直接保存した施設は端末内で比較します。屋内の階は検知しません。許可しなくても手動入力を続けられます。</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_support_siri_title">Siriと<wbr>ロック画面の<wbr>メモ</h2>
           <p data-i18n="ramgnote_support_siri_body">アプリ内のSiriの案内に従ってください。端末を解除し、Ramgnoteが開いたら結果を確認します。位置を取得できない場合は後で場所を紐付けるメモとして残ることがあり、保存失敗はバックアップ成功ではありません。Live Activityは場所の詳細から開始し、セッションごとに表示を選びます。本文を隠しても場所名は隠れません。到着通知がIslandを自動開始することはありません。表示を終了してもメモは削除されません。</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_support_delete_title">復元と<wbr>削除</h2>
           <p data-i18n="ramgnote_support_delete_body">設定のゴミ箱から30日以内に復元するか完全削除できます。保存済みメモ・下書き・入力復元データ・ゴミ箱から参照される間、写真コピーは残ります。遠隔削除には正常な同期が必要で、同期をオフにするだけでは遠隔データは消えません。アプリ削除でローカルデータを失う可能性があり、Apple管理のバックアップとiCloudデータは別です。送信状況が不明な場合は、アプリを削除する前にお問い合わせください。</p>
         </div>
       </section>
-      <section class="contact-panel reveal" data-reveal>
+      <section class="contact-panel rv">
         <h2 data-i18n="ramgnote_support_title">サポート</h2>
         <p><a href="mailto:admin@aroido.com?subject=Ramgnote%20Support">admin@aroido.com</a></p>
         <a href="/ja/ramgnote/privacy/" data-i18n="ramgnote_privacy_cta">プライバシーポリシーを読む</a>
       </section>
     </main>
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <a class="site-footer-brand" href="/ja/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
-        <nav class="site-footer-links" aria-label="Aroido">
-          <a href="/ja/projects/" data-i18n="nav_projects">製品</a><a href="/ja/team/" data-i18n="nav_team">チーム</a><a href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a><a href="/ja/privacy/" data-i18n="hv2_footer_privacy">プライバシーポリシー</a>
-        </nav>
-        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">ソウルで2人が作っています</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="アプリ" data-i18n-aria-label="hv2_nav_apps"><a href="/ja/#apps" data-i18n="hv2_nav_apps">アプリ</a><a href="/ja/projects/" data-i18n="nav_projects">製品</a><a href="/ja/#news" data-i18n="hv2_nav_news">お知らせ</a><a href="/ja/team/" data-i18n="nav_team">チーム</a><a href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a><a href="/ja/privacy/" data-i18n="hv2_footer_privacy">プライバシーポリシー</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/ramgnote/support/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/ramgnote/support/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/ramgnote/support/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/ramgnote/support/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/ramgnote/support/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">ソウルで2人が作っています</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>
     </footer>
-    <script src="/script.js"></script>
   </body>
 </html>

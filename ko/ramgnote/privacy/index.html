@@ -2,7 +2,8 @@
 <html lang="ko-KR" data-title-key="ramgnote_privacy_seo_title" data-description-key="ramgnote_privacy_description" data-locale="ko">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
     <title>람지노트 개인정보 처리방침 | Aroido</title>
     <meta
       id="metaDescription"
@@ -33,6 +34,7 @@
       content="람지노트의 메모·사진·위치, 선택적 iCloud 동기화 및 문의 정보 처리 안내입니다."
     />
     <meta name="twitter:image" content="https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-social-og-dark-1200x630.png" />
+    <meta name="theme-color" content="#171815" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
@@ -48,53 +50,42 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">본문으로 건너뛰기</a>
-    <main id="main-content" class="site-shell">
-      <header class="topbar reveal" data-reveal>
-        <a class="brand brand-link brand-with-mark" href="/ko/">
-          <img
-            class="brand-mark"
-            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
-            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            alt="Aroido"
-            width="140"
-            height="56"
-            decoding="async"
-          />
-        </a>
-        <nav class="main-nav" aria-label="메인 내비게이션" data-i18n-aria-label="aria_main_nav">
-          <a href="/ko/" data-i18n="nav_home">홈</a>
-          <a href="/ko/projects/" data-i18n="nav_projects">제품</a>
-          <a href="/ko/blog/" data-i18n="nav_blog">블로그</a>
-          <a href="/ko/team/" data-i18n="nav_team">팀</a>
-          <a href="/ko/contact/" data-i18n="nav_contact">문의</a>
-        </nav>
-        <div class="header-controls">
-                    <nav class="lang-switch" aria-label="언어 전환" data-i18n-aria-label="aria_language_switch">
-            <a class="lang-btn" href="/ramgnote/privacy/" data-lang="en" hreflang="en" lang="en-US">EN</a>
-            <a class="lang-btn" href="/ko/ramgnote/privacy/" data-lang="ko" hreflang="ko" lang="ko-KR" aria-current="true" aria-pressed="true">KO</a>
-            <a class="lang-btn" href="/ja/ramgnote/privacy/" data-lang="ja" hreflang="ja" lang="ja-JP">JA</a>
-            <a class="lang-btn" href="/zh-hans/ramgnote/privacy/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简中</a>
-            <a class="lang-btn" href="/zh-hant/ramgnote/privacy/" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-          </nav>
-          <div class="theme-switch" role="group" aria-label="테마 전환" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">시스템</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">라이트</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">다크</button>
-          </div>
-        </div>
-      </header>
+  <body class="hv2 ap pg pg-doc">
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">본문으로 건너뛰기</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/ko/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill pg-pill" href="#main"><span data-i18n="ramgnote_name">람지노트</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">KO</span><span class="sr" data-i18n="hv2_nav_lang">언어</span></button>
+        <a class="hbtn hide-m" href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">전체 앱</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/ramgnote/privacy/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/ramgnote/privacy/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/ramgnote/privacy/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/ramgnote/privacy/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/ramgnote/privacy/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="전체 앱" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/ko/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">닫기</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhone 앱</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ko/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">호보코드</b><small data-i18n="hv2_apps_hobocode_line">장소에 남긴 메모가 그곳에서 다시 떠요</small></span></a><a class="mapp" style="--i:1" href="/ko/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">사진도착</b><small data-i18n="hv2_apps_arrival_line">보낸 사진이 위젯에 도착해요</small></span></a><a class="mapp" style="--i:2" href="/ko/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">몽글그림일기</b><small data-i18n="hv2_apps_mongle_line">사진 몇 장이 그림일기가 돼요</small></span></a><a class="mapp" style="--i:3" href="/ko/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">또컸네</b><small data-i18n="hv2_apps_ttokeotne_line">사진첩 속 아이가 자라는 영상</small></span></a><a class="mapp" style="--i:4" href="/ko/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">제3전시실</b><small data-i18n="hv2_apps_gallery3_line">못 버린 물건을 진열하는 내 삶 전시실</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">브라우저 게임</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/ko/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">꼬치 포차</b><small data-i18n="hv2_apps_kkochi_line">주문서대로 꽂고, 굽고, 내놓아요</small></span></a><a class="mapp" style="--i:6" href="/ko/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">눈 오는 마을</b><small data-i18n="hv2_apps_snow_line">같이 걷는 크리스마스 마켓</small></span></a><a class="mapp" style="--i:7" href="/ko/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">유행계보</b><small data-i18n="hv2_apps_gyebo_line">온라인 공간 900여 곳의 계보</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Mac 도구</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/ko/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 코딩 사용량이 몬스터가 돼요</small></span></a><a class="mapp" style="--i:9" href="/ko/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">흐트러진 모니터 배치를 되돌려요</small></span></a><a class="mapp" style="--i:10" href="/ko/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">저장소마다 달라진 AI 코딩 설정을 찾아요</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/ko/#news" data-i18n="hv2_nav_news">새 소식</a><a style="--i:12" href="/ko/#studio" data-i18n="hv2_nav_studio">스튜디오</a><a style="--i:13" href="/ko/projects/" data-i18n="nav_projects">제품</a><a style="--i:14" href="/ko/team/" data-i18n="nav_team">팀</a><a style="--i:15" href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a style="--i:16" href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
 
-      <section class="page-hero contact-hero reveal" data-reveal>
+      <section class="page-hero contact-hero">
         <p class="kicker" data-i18n="ramgnote_name">람지노트</p>
         <h1 data-i18n="ramgnote_privacy_title">개인정보 처리방침</h1>
         <p class="hero-description" data-i18n="ramgnote_privacy_intro">메모는 개인 기록입니다. 람지노트가 iPhone에서 처리하는 정보, Apple 서비스로 정보가 전달되는 경우와 사용자가 선택할 수 있는 사항을 안내합니다.</p>
@@ -107,83 +98,80 @@
           <a class="btn btn-ghost" href="/ko/ramgnote/support/" data-i18n="ramgnote_support_cta">지원 페이지 열기</a>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_privacy_local_title">기기에 저장하는 기록</h2>
           <p data-i18n="ramgnote_privacy_local_body">메모 본문·분류, 입력한 장소 이름·주소, 저장한 좌표, 작성·수정 시각, 선택한 사진의 사본, 저장·동기화 식별 정보를 앱 전용 공간에 보관합니다. 초안과 입력 복구 자료는 작성 중인 내용을 보존하는 데 사용합니다. 앱 설정과 iCloud 계정 매핑 정보로 설정 및 기록 공간을 구분합니다. 별도 람지노트 회원가입은 없습니다. iCloud 연결이 구성된 경우 기록 동기화를 켜기 전에도 계정 사용 가능 여부를 확인할 수 있습니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_privacy_photos_title">선택한 사진</h2>
           <p data-i18n="ramgnote_privacy_photos_body">시스템 사진 선택기를 통해 사용자가 고른 사진을 가져옵니다. 방향을 적용하고 크기를 조정한 JPEG 사본을 앱에 저장하며, 원본 EXIF·GPS·IPTC 메타데이터를 사본에 복사하지 않습니다. 첨부를 지워도 Apple 사진 앱의 원본은 삭제하지 않습니다. 메모당 사진을 최대 6장 첨부할 수 있습니다. 현재 버전은 영상 첨부와 앱 내 카메라 촬영을 제공하지 않습니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_privacy_location_title">위치와 근처 메모 알림</h2>
           <p data-i18n="ramgnote_privacy_location_body">허용한 위치의 좌표·정확도·측정시각을 메모 위치 연결과 기기 내 저장 시설 비교에 사용합니다. 자동 메모 알림은 선택 기능이며 위치 접근 ‘항상’, ‘정확한 위치’ 및 알림 허용이 필요합니다. 켜면 앱을 전면에서 사용하지 않을 때도 위치를 사용할 수 있습니다. 반복 알림을 줄이기 위해 장소별 근접·멀어짐·알림 시각과 알림 설정을 기기에 보관합니다. 알림 묶음은 24시간 만료 기준이며 앱이 실행할 수 있는 때 정리합니다. 실내 매장이나 층을 감지하는 기능은 아닙니다. 앱에서 자동 알림을 끄거나 iPhone 설정에서 권한을 변경할 수 있고, 권한을 거부해도 수동 작성은 가능합니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_privacy_maps_title">Apple 지도와 장소 검색</h2>
           <p data-i18n="ramgnote_privacy_maps_body">MapKit으로 지도를 표시합니다. 장소 검색 시 입력한 검색어와 검색 영역을 Apple에 전달합니다. Apple 장소를 참조로 연결하면 장소 ID와 직접 쓴 별칭을 저장하고, 열 때 Apple에 최신 정보를 요청합니다. 이 참조는 메모 동기화에 포함될 수 있습니다. Apple 참조로 연결한 장소는 현재 도착 알림을 지원하지 않습니다. 지도에서 직접 선택한 장소는 좌표와 함께 별도로 저장합니다. 현재 구성에는 Naver 검색이 연결되어 있지 않습니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_privacy_cloud_title">선택적 iCloud 기록 동기화</h2>
           <p data-i18n="ramgnote_privacy_cloud_body">설정되어 사용할 수 있는 경우에도 전송 범위를 확인하고 동의한 뒤 동기화를 시작합니다. 현재 iCloud 기록 공간의 기존 메모, 장소 정보·좌표, 휴지통 기록, 삭제 이력과 동기화 메타데이터를 사용자 CloudKit 비공개 데이터베이스로 보냅니다. 초안·입력 복구 자료, 기기 전용 기록과 다른 계정 기록을 자동으로 옮기지 않습니다. 계정 식별 정보는 기록 공간 구분에 사용합니다. 동의는 이번 앱 실행과 해당 계정에 적용됩니다. 동기화를 끄거나 계정을 바꾸면 멈추지만 이미 전송한 자료는 삭제되지 않습니다. iCloud 용량과 연결 상태에 영향을 받으며, 기기 저장이나 연결됨 표시는 원격 백업 완료 확인이 아닙니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_privacy_cloud_photos_title">사진 동기화는 별도 조건이 있어요</h2>
           <p data-i18n="ramgnote_privacy_cloud_photos_body">사진 첨부는 기기에서 사용할 수 있습니다. 현재 일반 앱 구성에서는 사진의 클라우드 동기화를 켤 수 없습니다. 별도 동의 화면은 지원되는 구성에서 현재 iCloud 공간의 저장된 메모와 휴지통에 첨부한 기존 사진도 전송 대상이며, 초안과 다른 기록 공간은 제외한다고 안내합니다. 지원 버전에서 켠 경우 iCloud 용량과 네트워크 데이터를 사용합니다. 끄면 기록 동기화 세션도 멈추며 이미 업로드한 사진을 지우지는 않습니다. 모든 사진이 전송됐다고 가정하지 말고 개별 메모의 상태를 확인해 주세요.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_privacy_system_title">Siri와 잠금화면 표시</h2>
           <p data-i18n="ramgnote_privacy_system_body">Siri·앱 단축어는 요청한 메모 본문을 앱에 전달합니다. 앱이 전면으로 열리고 기기 잠금 해제가 필요하며, 앱이 별도 음성 녹음을 저장하지 않습니다. Siri 처리는 Apple 설정과 정책을 따릅니다. 근처 알림에는 본문 대신 개수가 표시됩니다. Live Activity는 사용자가 직접 시작하고 세션별로 메모 일부의 표시 여부를 선택합니다. 본문을 숨겨도 장소 이름은 표시될 수 있습니다. 주변 사람이 잠금화면에서 이 정보를 볼 수 있습니다. 활동을 종료해도 메모는 삭제되지 않습니다. 자동 Island·APNs relay는 운영 중인 서비스가 아닙니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_privacy_retention_title">보관과 삭제</h2>
           <p data-i18n="ramgnote_privacy_retention_body">저장한 메모는 사용자가 삭제할 때까지 보관합니다. 휴지통 기록은 30일 안에 복원하거나 그 전에 영구삭제할 수 있습니다. 명시적으로 저장한 초안은 생성 후 30일이 지나면 만료되며, 만료 자료와 더 이상 참조되지 않는 사진 사본은 앱이 저장소를 처리할 수 있을 때 정리합니다. 입력 복구 자료는 저장·버리기 또는 관련 기록 삭제 전까지 남을 수 있습니다. 삭제된 내용의 재생성을 막는 삭제 표시와 동기화 메타데이터가 남을 수 있습니다. 원격 삭제 변경은 동기화가 정상 실행돼야 전달됩니다. 계정을 바꾸면 과거 로컬 공간은 보존됩니다. 앱 삭제나 동기화 끄기는 iCloud 사본·시스템 백업의 삭제가 아닙니다. Apple 서비스는 기기 설정에서 관리하며, 지원팀이 Apple 관리 백업 전체의 즉시 삭제를 보장하지 않습니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_privacy_protection_title">보호 조치와 외부 서비스</h2>
           <p data-i18n="ramgnote_privacy_protection_body">기록 공간 분리와 iOS 파일 보호를 사용합니다. 이는 종단간 암호화나 별도 앱 비밀번호를 보장한다는 뜻은 아닙니다. iCloud·지도·Siri는 Apple이 운영하며 Apple 정책도 적용됩니다. 현재 앱 구성에는 광고·추적·외부 분석 SDK가 연결되어 있지 않고, 별도 앱 계정 서버나 자동 Island relay도 운영하지 않습니다. 향후 광고나 새로운 전송이 활성화되기 전 정책을 갱신하고 필요한 선택 절차를 제공합니다. 이 웹사이트는 Vercel에서 제공하며 Google Fonts에서 글꼴을 불러옵니다. 일반 웹 요청으로 IP 주소와 브라우저 정보가 해당 제공자에게 전달될 수 있습니다.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="ramgnote_privacy_rights_title">문의·권리 행사·변경 안내</h2>
           <p data-i18n="ramgnote_privacy_rights_body">열람·정정·삭제·처리 중단 문의는 송희섭, admin@aroido.com으로 요청할 수 있습니다. Apple ID 비밀번호를 요구하지 않고 기기·iCloud 기록의 처리 방법을 안내합니다. 기기 전용 기록 전체를 열람하거나 동기화되지 않은 자료의 복원을 보장할 수는 없습니다. 이메일로 문의하면 발신 주소·문의 내용과 사용자가 선택해 보낸 첨부를 답변과 문제 해결에 사용합니다. 중요한 처리 변경은 이 페이지와 시행일 갱신으로 안내합니다.</p>
           <p data-i18n="ramgnote_support_retention">문의 이메일과 첨부자료는 문의 처리에 필요한 동안만 보관합니다. 목적을 달성하면 불필요한 자료를 지체 없이 삭제하며, 법령상 보존이 필요한 경우에만 예외로 보관합니다.</p>
         </div>
       </section>
-      <section class="contact-panel reveal" data-reveal>
+      <section class="contact-panel rv">
         <h2 data-i18n="ramgnote_support_title">지원</h2>
         <p><a href="mailto:admin@aroido.com?subject=Ramgnote%20Support">admin@aroido.com</a></p>
         <a href="/ko/ramgnote/support/" data-i18n="ramgnote_support_cta">지원 페이지 열기</a>
         <p><a href="https://www.apple.com/legal/privacy/">Apple Privacy</a> · <a href="https://vercel.com/legal/privacy-policy">Vercel Privacy</a> · <a href="https://policies.google.com/privacy">Google Privacy</a></p>
       </section>
     </main>
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <a class="site-footer-brand" href="/ko/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
-        <nav class="site-footer-links" aria-label="Aroido">
-          <a href="/ko/projects/" data-i18n="nav_projects">제품</a><a href="/ko/team/" data-i18n="nav_team">팀</a><a href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a><a href="/ko/privacy/" data-i18n="hv2_footer_privacy">개인정보 처리방침</a>
-        </nav>
-        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">서울에서 두 사람이 만들어요</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="앱" data-i18n-aria-label="hv2_nav_apps"><a href="/ko/#apps" data-i18n="hv2_nav_apps">앱</a><a href="/ko/projects/" data-i18n="nav_projects">제품</a><a href="/ko/#news" data-i18n="hv2_nav_news">새 소식</a><a href="/ko/team/" data-i18n="nav_team">팀</a><a href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a><a href="/ko/privacy/" data-i18n="hv2_footer_privacy">개인정보 처리방침</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/ramgnote/privacy/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/ramgnote/privacy/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/ramgnote/privacy/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/ramgnote/privacy/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/ramgnote/privacy/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">서울에서 두 사람이 만들어요</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>
     </footer>
-    <script src="/script.js"></script>
   </body>
 </html>

@@ -97,6 +97,7 @@ fi
 if [[ -f scripts/generate-localized-pages.mjs ]]; then
   add_check "static:localized-generated" "node scripts/generate-localized-pages.mjs --check"
   add_check "static:app-pages-generated" "node scripts/build-app-pages.mjs --check"
+  add_check "static:page-chrome" "node scripts/sync-page-chrome.mjs --check"
 fi
 add_check "static:required-files" "test -f index.html && test -f styles.css"
 if [[ -f i18n/messages.json && -f scripts/i18n-audit.sh ]]; then
