@@ -6,6 +6,7 @@ import process from "node:process";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { addPhraseBreaks } from "./cjk-phrase-breaks.mjs";
+import { readHome, chromeParts, headerWithPill, pillLabel, localizeChrome, PAGE_ASSETS } from "./site-chrome.mjs";
 import {
   DEFAULT_LOCALE,
   PUBLIC_LOCALES,
@@ -586,71 +587,19 @@ function renderMarkdown(markdown) {
   return parts.join("\n");
 }
 
-function getAssetPrefix(routePath) {
-  const segments = routePath
-    .replace(/^\/+|\/+$/g, "")
-    .split("/")
-    .filter(Boolean);
-  if (segments.length === 0) {
-    return "./";
-  }
-  return "../".repeat(segments.length);
-}
-
-function renderLanguageSwitch(messages, localeCode, routePath) {
-  const activeLocale = getLocale(localeCode);
-  const ariaLabel = getMessage(messages, localeCode, "aria_language_switch") || "Language switch";
-  const links = PUBLIC_LOCALES.map((locale) => {
-    const activeAttributes =
-      locale.code === activeLocale.code ? ' aria-current="true" aria-pressed="true"' : "";
-    return `            <a class="lang-btn" href="${escapeHtml(
-      localizePath(routePath, locale.code)
-    )}" data-lang="${escapeHtml(locale.code)}" hreflang="${escapeHtml(
-      locale.hreflang
-    )}" lang="${escapeHtml(locale.htmlLang)}"${activeAttributes}>${escapeHtml(locale.label)}</a>`;
-  }).join("\n");
-
-  return `
-          <nav class="lang-switch" aria-label="${escapeHtml(
-            ariaLabel
-          )}" data-i18n-aria-label="aria_language_switch">
-${links}
-          </nav>`;
-}
-
-function renderTopbar(currentSection, localeCode, routePath, messages) {
-  const blogCurrent = currentSection === "blog" ? ' aria-current="page"' : "";
-  const navHref = (pathValue) => localizePath(pathValue, localeCode);
-  return `
-      <header class="topbar reveal" data-reveal>
-        <a class="brand brand-link brand-with-mark" href="${escapeHtml(navHref("/"))}">
-          <img
-            class="brand-mark"
-            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
-            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            alt="Aroido"
-            width="140"
-            height="56"
-            decoding="async"
-          />
-        </a>
-        <nav class="main-nav" aria-label="Main navigation" data-i18n-aria-label="aria_main_nav">
-          <a href="${escapeHtml(navHref("/"))}" data-i18n="nav_home">${escapeHtml(getMessage(messages, localeCode, "nav_home"))}</a>
-          <a href="${escapeHtml(navHref("/projects/"))}" data-i18n="nav_projects">${escapeHtml(getMessage(messages, localeCode, "nav_projects"))}</a>
-          <a href="${escapeHtml(navHref("/blog/"))}" data-i18n="nav_blog"${blogCurrent}>${escapeHtml(getMessage(messages, localeCode, "nav_blog"))}</a>
-          <a href="${escapeHtml(navHref("/team/"))}" data-i18n="nav_team">${escapeHtml(getMessage(messages, localeCode, "nav_team"))}</a>
-          <a href="${escapeHtml(navHref("/contact/"))}" data-i18n="nav_contact">${escapeHtml(getMessage(messages, localeCode, "nav_contact"))}</a>
-        </nav>
-        <div class="header-controls">
-${renderLanguageSwitch(messages, localeCode, routePath)}
-          <div class="theme-switch" role="group" aria-label="Theme switch" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">${escapeHtml(getMessage(messages, localeCode, "theme_auto"))}</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">${escapeHtml(getMessage(messages, localeCode, "theme_light"))}</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">${escapeHtml(getMessage(messages, localeCode, "theme_dark"))}</button>
-          </div>
-        </div>
-      </header>`;
+// Header, menu and footer from the home page, translated for this locale.
+let homeHtml = null;
+function blogChrome(canonicalPath, localeCode, messages) {
+  homeHtml = homeHtml || readHome();
+  const parts = chromeParts(homeHtml, canonicalPath);
+  const header = headerWithPill(parts.header, pillLabel("hv2_nav_blog", getMessage(messages, DEFAULT_LOCALE, "hv2_nav_blog")), true);
+  return {
+    boot: parts.boot,
+    headAssets: parts.headAssets,
+    header: localizeChrome(header, messages, localeCode),
+    menu: localizeChrome(parts.menu, messages, localeCode),
+    footer: localizeChrome(parts.footer, messages, localeCode),
+  };
 }
 
 function renderDocument({
@@ -667,10 +616,7 @@ function renderDocument({
   availableLocaleCodes = [DEFAULT_LOCALE],
 }) {
   const locale = getLocale(localeCode);
-  const localizedPath = localizePath(canonicalPath, localeCode);
-  const assetPrefix = getAssetPrefix(localizedPath);
-  const cssHref = `${assetPrefix}styles.css`;
-  const scriptSrc = `${assetPrefix}script.js`;
+  const chrome = blogChrome(canonicalPath, localeCode, messages || {});
   // A localized page is indexable only when its content is really translated. Otherwise it
   // keeps the translated navigation for readers but points search engines to the English page.
   const indexable = availableLocaleCodes.includes(localeCode);
@@ -689,13 +635,13 @@ function renderDocument({
     )
     .join("\n");
   const jsonLd = JSON.stringify(structuredData, null, 2);
-  const skipLabel = getMessage(messages || {}, localeCode, "skip_to_content") || "Skip to content";
 
   return `<!doctype html>
 <html lang="${escapeHtml(locale.htmlLang)}" data-static-meta="true" data-locale="${escapeHtml(locale.code)}">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    ${chrome.boot}
     <title>${escapeHtml(title)}</title>
     <meta id="metaDescription" name="description" content="${escapeHtml(description)}" />
 ${robotsMeta}    <link rel="canonical" href="${escapeHtml(canonicalUrl)}" />
@@ -711,6 +657,7 @@ ${alternateLinks}
     <meta name="twitter:title" content="${escapeHtml(title)}" />
     <meta name="twitter:description" content="${escapeHtml(description)}" />
     <meta name="twitter:image" content="${escapeHtml(ogImage)}" />
+    <meta name="theme-color" content="#171815" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
@@ -719,50 +666,21 @@ ${jsonLd}
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
-    />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-    <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      window.gtag = window.gtag || gtag;
-      gtag("js", new Date());
-      gtag("config", "${GA_MEASUREMENT_ID}");
-    </script>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="${escapeHtml(cssHref)}" />
+    ${chrome.headAssets}
+    ${PAGE_ASSETS.join("\n    ")}
   </head>
-  <body>
+  <body class="hv2 ap pg pg-blog">
     ${GENERATED_NOTICE}
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">${escapeHtml(skipLabel)}</a>
-    <main id="main-content" class="site-shell">
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">${escapeHtml(getMessage(messages || {}, localeCode, "hv2_nav_skip"))}</a>
+    ${chrome.header}
+    ${chrome.menu}
+    <main id="main" class="pg-main">
 ${mainContent}
     </main>
-${renderSiteFooter(messages || {}, localeCode)}
-    <script src="${escapeHtml(scriptSrc)}"></script>
+    ${chrome.footer}
   </body>
 </html>
 `;
-}
-
-// Same dark footer as the static company pages.
-function renderSiteFooter(messages, localeCode) {
-  const link = (pathValue, key) =>
-    `<a href="${escapeHtml(localizePath(pathValue, localeCode))}" data-i18n="${key}">${escapeHtml(getMessage(messages, localeCode, key))}</a>`;
-  return `    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <a class="site-footer-brand" href="${escapeHtml(localizePath("/", localeCode))}"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
-        <nav class="site-footer-links" aria-label="Aroido">
-          ${link("/projects/", "nav_projects")}${link("/team/", "nav_team")}${link("/blog/", "hv2_nav_blog")}${link("/contact/", "hv2_nav_contact")}${link("/privacy/", "hv2_footer_privacy")}
-        </nav>
-        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">${escapeHtml(getMessage(messages, localeCode, "hv2_footer_made"))}</span><span data-i18n="hv2_footer_rights">${escapeHtml(getMessage(messages, localeCode, "hv2_footer_rights"))}</span></p>
-      </div>
-    </footer>`;
 }
 
 // Tags are English slugs, so only the English pages show them.
@@ -799,7 +717,7 @@ function renderPostCard(post, localeCode, messages) {
     : "";
 
   return `
-          <article class="blog-card">
+          <article class="blog-card rv">
             ${coverMarkup}
             <p class="mini-label">${escapeHtml(formatDisplayDate(post.date, localeCode))} · ${escapeHtml(formatReadingTime(messages, localeCode, post.readingMinutes))}</p>
             <h2><a href="${escapeHtml(postPath)}">${escapeHtml(post.title)}</a></h2>
@@ -825,7 +743,7 @@ function renderPagination(currentPage, totalPages, localeCode, messages) {
   }).join("");
 
   return `
-      <nav class="pagination reveal" data-reveal aria-label="Blog pagination">
+      <nav class="pagination rv" aria-label="Blog pagination">
         <div class="pagination-edge">
           ${
             previousPath
@@ -893,8 +811,7 @@ function renderBlogIndexPage(posts, pageNumber, totalPages, localeCode, messages
   };
 
   const mainContent = `
-${renderTopbar("blog", localeCode, routePath, messages)}
-      <section class="page-hero blog-hero reveal" data-reveal>
+      <section class="page-hero blog-hero">
         <p class="kicker" data-i18n="blog_eyebrow">${escapeHtml(getMessage(messages, localeCode, "blog_eyebrow"))}</p>
         <h1 data-i18n="blog_archive_h1">${escapeHtml(getMessage(messages, localeCode, "blog_archive_h1"))}</h1>
         <p class="blog-hero-copy">
@@ -1040,9 +957,8 @@ function renderPostPage(post, index, allPosts, localeCode, messages, availableLo
     : "";
 
   const mainContent = `
-${renderTopbar("blog", localeCode, post.path, messages)}
       <article class="article-shell">
-        <section class="article-hero reveal" data-reveal>
+        <section class="article-hero">
           <p class="kicker" data-i18n="blog_post_label">${escapeHtml(getMessage(messages, localeCode, "blog_post_label"))}</p>
           <a class="inline-link article-back-link" href="${escapeHtml(localizePath("/blog/", localeCode))}" data-i18n="blog_back_to_blog">${escapeHtml(getMessage(messages, localeCode, "blog_back_to_blog"))}</a>
           <h1>${escapeHtml(post.title)}</h1>

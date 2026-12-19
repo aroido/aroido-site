@@ -2,7 +2,8 @@
 <html lang="en-US" data-title-key="hobocode_terms_seo_title" data-description-key="hobocode_terms_description" data-locale="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
     <title>Hobocode Terms of Use and Community Rules | Aroido</title>
     <meta
       id="metaDescription"
@@ -33,6 +34,7 @@
       content="Terms for Hobocode sign-in, public memos, share links, likes and scraps, and the rules for what may be posted."
     />
     <meta name="twitter:image" content="https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-social-og-dark-1200x630.png" />
+    <meta name="theme-color" content="#171815" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
@@ -48,52 +50,42 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">Skip to content</a>
-    <main id="main-content" class="site-shell">
-      <header class="topbar reveal" data-reveal>
-        <a class="brand brand-link brand-with-mark" href="/">
-          <img
-            class="brand-mark"
-            src="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            data-mark-light="/assets/aroido-brand/flame-raster/aroido-flame-lockup-dark-transparent-1600.png"
-            data-mark-dark="/assets/aroido-brand/flame-raster/aroido-flame-lockup-light-transparent-1600.png"
-            alt="Aroido"
-            width="140"
-            height="56"
-            decoding="async"
-          />
-        </a>
-        <nav class="main-nav" aria-label="Main navigation" data-i18n-aria-label="aria_main_nav">
-          <a href="/" data-i18n="nav_home">Home</a>
-          <a href="/projects/" data-i18n="nav_projects">Products</a>
-          <a href="/blog/" data-i18n="nav_blog">Blog</a>
-          <a href="/team/" data-i18n="nav_team">Team</a>
-          <a href="/contact/" data-i18n="nav_contact">Contact</a>
-        </nav>
-        <div class="header-controls">
-          <nav class="lang-switch" aria-label="Language switch" data-i18n-aria-label="aria_language_switch">
-            <a class="lang-btn" href="/hobocode/terms/" data-lang="en" hreflang="en" lang="en-US" aria-current="true" aria-pressed="true">EN</a>
-            <a class="lang-btn" href="/ko/hobocode/terms/" data-lang="ko" hreflang="ko" lang="ko-KR">KO</a>
-            <a class="lang-btn" href="/ja/hobocode/terms/" data-lang="ja" hreflang="ja" lang="ja-JP">JA</a>
-            <a class="lang-btn" href="/zh-hans/hobocode/terms/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">中文</a>
-          </nav>
-          <div class="theme-switch" role="group" aria-label="Theme switch" data-i18n-aria-label="aria_theme_switch">
-            <button class="theme-btn" data-theme-mode="auto" type="button" data-i18n="theme_auto">Auto</button>
-            <button class="theme-btn" data-theme-mode="light" type="button" data-i18n="theme_light">Light</button>
-            <button class="theme-btn" data-theme-mode="dark" type="button" data-i18n="theme_dark">Dark</button>
-          </div>
-        </div>
-      </header>
+  <body class="hv2 ap pg pg-doc">
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">Skip to content</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill" href="#main"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="32" height="32"><span data-i18n="hv2_apps_hobocode_name">Hobocode</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">EN</span><span class="sr" data-i18n="hv2_nav_lang">Language</span></button>
+        <a class="hbtn hide-m" href="/contact/" data-i18n="hv2_nav_contact">Contact</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">All apps</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/hobocode/terms/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/hobocode/terms/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/hobocode/terms/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/hobocode/terms/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/hobocode/terms/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="All apps" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">Close</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhone apps</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">Notes that remind you when you’re nearby</small></span></a><a class="mapp" style="--i:1" href="/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">Photo Arrival</b><small data-i18n="hv2_apps_arrival_line">Photos land right on their widget</small></span></a><a class="mapp" style="--i:2" href="/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">Mongle Picture Diary</b><small data-i18n="hv2_apps_mongle_line">A few photos become a picture diary</small></span></a><a class="mapp" style="--i:3" href="/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">Ttokeotne</b><small data-i18n="hv2_apps_ttokeotne_line">Watch your child grow up in your own photos</small></span></a><a class="mapp" style="--i:4" href="/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">A display case for things you can&#39;t throw away</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">Browser games</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">Kkochi Pocha</b><small data-i18n="hv2_apps_kkochi_line">Skewer, grill, and sauce every order</small></span></a><a class="mapp" style="--i:6" href="/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">Snow Village</b><small data-i18n="hv2_apps_snow_line">A Christmas market you walk through together</small></span></a><a class="mapp" style="--i:7" href="/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">Trend Atlas</b><small data-i18n="hv2_apps_gyebo_line">A family tree of 900+ online spaces</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Mac tools</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">Your AI coding usage, turned into monsters</small></span></a><a class="mapp" style="--i:9" href="/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">Puts your displays back where they were</small></span></a><a class="mapp" style="--i:10" href="/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">Find where AI coding setups drift apart</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/#news" data-i18n="hv2_nav_news">News</a><a style="--i:12" href="/#studio" data-i18n="hv2_nav_studio">Studio</a><a style="--i:13" href="/projects/" data-i18n="nav_projects">Products</a><a style="--i:14" href="/team/" data-i18n="nav_team">Team</a><a style="--i:15" href="/blog/" data-i18n="hv2_nav_blog">Blog</a><a style="--i:16" href="/contact/" data-i18n="hv2_nav_contact">Contact</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
 
-      <section class="page-hero contact-hero reveal" data-reveal>
+      <section class="page-hero contact-hero">
         <p class="kicker" data-i18n="hobocode_name">Hobocode</p>
         <h1 data-i18n="hobocode_terms_title">Terms of use and community rules</h1>
         <p class="hero-description" data-i18n="hobocode_terms_intro">Hobocode is a place memo app run by 송희섭 (Song Hui-seop). These terms apply to the features you use after signing in: public memos, share links, likes, scraps and your profile. Memos kept only on your iPhone can still be used without signing in.</p>
@@ -105,32 +97,32 @@
           <a class="btn btn-ghost" href="/hobocode/privacy/" data-i18n="hobocode_terms_privacy_link">Privacy policy</a>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_terms_account_title">Account</h2>
           <p data-i18n="hobocode_terms_account_body">Only people aged 14 or older may sign up in the Korean App Store; people in other countries must be 16 or older. Accounts found to be below the applicable minimum age are deleted. You sign in with an Apple, Google, Kakao or NAVER account; accounts from different providers are separate Hobocode accounts and are not merged. After the first sign-in you choose a nickname of 2 to 12 characters that nobody else uses and that contains no banned words; you can change it once every 30 days. You are responsible for the accounts you sign in with. You can delete your account at any time in Settings &gt; My profile; the account is deleted at once.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_terms_content_title">Your memos</h2>
           <p data-i18n="hobocode_terms_content_body">Memos you make public or send by link remain yours. You allow the operator, free of charge and non-exclusively, to store, transmit and show them in Hobocode and its share links to the extent needed to run these features. This permission ends when you turn the memo's public setting off, turn the link off or delete your account, except that copies other users scrapped before then stay on their devices and server backups keep copies for up to 30 days. Post only content you have the right to post.</p>
           <p data-i18n="hobocode_terms_scrap_body">When another user scraps your public memo, a copy is saved as a personal memo on that user's device, with a line naming you as the source. That copy stays on their device even after you delete the original or your account, and the operator cannot delete it.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_terms_service_title">Free service, ads and changes</h2>
           <p data-i18n="hobocode_terms_service_body">Hobocode is free and shows ads. When you open someone else's public memo in full for the first time, a full-screen ad may appear first. The operator may change or end features; important changes are announced in advance on this page or in the app.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_terms_moderation_title">Moderation</h2>
           <p data-i18n="hobocode_terms_moderation_body">Content that breaks the community rules below may be hidden or deleted. When we hide or remove your public memo, the app shows the reason in Settings &gt; “Public Memos” (from version 0.1.10). We may also restrict or delete an account for repeated or serious violations. You can appeal by emailing admin@aroido.com; we review the appeal and reply with the result.</p>
         </div>
       </section>
-      <section class="section reveal" id="community" data-reveal>
+      <section class="section rv" id="community">
         <div class="section-head">
           <h2 data-i18n="hobocode_community_title">Community rules</h2>
           <p data-i18n="hobocode_community_intro">Public memos are notes that help other people who go to the same place. Hobocode does not tolerate objectionable or abusive content. Do not post:</p>
@@ -147,28 +139,25 @@
           <p data-i18n="hobocode_community_global_contact">Hobocode provides one contact point for authorities and users at admin@aroido.com. We accept messages in Korean, English and Japanese. Reports can be submitted in the app or by email. Nicknames and public memos are checked against a banned-word list before posting. Reports are reviewed by the operator. A memo reported by three different users is hidden automatically; this threshold uses automated processing. The operator reviews reports and may restore, restrict or remove content or restrict an account under these rules. If your memo is hidden or removed, the app shows the reason in Settings &gt; “Public Memos” (from version 0.1.10). Send an appeal to admin@aroido.com; we review it and reply with the result.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_terms_liability_title">Limits</h2>
           <p data-i18n="hobocode_terms_liability_body">Arrival reminders, maps and search results depend on device permissions, location accuracy and outside map services, and can be late or missed; keep track of important plans separately. The operator does not guarantee that other users' public memos are accurate. The operator is not liable for damage arising from use of this free service unless it was caused by the operator's intent or negligence. This does not limit any liability of the operator that cannot be limited by law.</p>
         </div>
       </section>
-      <section class="section reveal" data-reveal>
+      <section class="section rv">
         <div class="section-head">
           <h2 data-i18n="hobocode_terms_changes_title">Changes, law and contact</h2>
           <p data-i18n="hobocode_terms_changes_body">When these terms change, the change is announced on this page and in the app at least 7 days before it takes effect, or 30 days for changes that are unfavourable to users; for important changes the app asks for your agreement again. These terms are governed by the laws of the Republic of Korea, and disputes go to the court with jurisdiction under the Korean Civil Procedure Act. Questions: admin@aroido.com.</p>
         </div>
       </section>
     </main>
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <a class="site-footer-brand" href="/"><img src="/assets/home/v2/img/flame.png" alt="" width="28" height="28" /><b>Aroido</b></a>
-        <nav class="site-footer-links" aria-label="Aroido">
-          <a href="/projects/" data-i18n="nav_projects">Products</a><a href="/team/" data-i18n="nav_team">Team</a><a href="/blog/" data-i18n="hv2_nav_blog">Blog</a><a href="/contact/" data-i18n="hv2_nav_contact">Contact</a><a href="/privacy/" data-i18n="hv2_footer_privacy">Privacy</a>
-        </nav>
-        <p class="site-footer-bot"><span data-i18n="hv2_footer_made">Made by two people in Seoul</span><span data-i18n="hv2_footer_rights">© 2026 Aroido</span></p>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="Apps" data-i18n-aria-label="hv2_nav_apps"><a href="/#apps" data-i18n="hv2_nav_apps">Apps</a><a href="/projects/" data-i18n="nav_projects">Products</a><a href="/#news" data-i18n="hv2_nav_news">News</a><a href="/team/" data-i18n="nav_team">Team</a><a href="/blog/" data-i18n="hv2_nav_blog">Blog</a><a href="/contact/" data-i18n="hv2_nav_contact">Contact</a><a href="/privacy/" data-i18n="hv2_footer_privacy">Privacy</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/hobocode/terms/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/hobocode/terms/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/hobocode/terms/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/hobocode/terms/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/hobocode/terms/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">Made by two people in Seoul</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>
     </footer>
-    <script src="../../script.js"></script>
   </body>
 </html>
