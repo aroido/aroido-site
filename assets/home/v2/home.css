@@ -385,4 +385,6 @@ main{overflow-x:clip}
 .rail .rail-step.prev{margin-right:8px}
 .rail .rail-step.next{margin-left:8px}
 @media (max-width:899px){.rail .rail-step{font-size:inherit!important;min-width:44px}}
+/* Phones: keep the arrows round and on screen, and let the dots share whatever width is left. */
+@media (max-width:899px){.rail{gap:0;padding:0 max(12px,env(safe-area-inset-left)) 0 max(12px,env(safe-area-inset-right))}.rail .rail-step{flex:none;width:44px}.rail .rail-step.prev{margin-right:6px}.rail .rail-step.next{margin-left:6px}.rail button[data-app]:not(.on){flex:0 1 24px;min-width:14px}.rail button[data-app].on{flex:none;min-width:36px}.rail button[data-app].on::after{left:8px;right:8px}}
 .peek img:not([src]){visibility:hidden}
