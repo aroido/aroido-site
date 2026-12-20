@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
     <title>3つ目のリポジトリから、複数リポジトリのAIコーディングが散らかる理由 | Aroido Blog</title>
-    <meta id="metaDescription" name="description" content="Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリならすぐに加速できます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。" />
+    <meta id="metaDescription" name="description" content="Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリの作業ならすぐに速くできます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。" />
     <link rel="canonical" href="https://aroido.com/ja/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" />
     <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" />
@@ -17,12 +17,12 @@
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="ja_JP" />
     <meta property="og:title" content="3つ目のリポジトリから、複数リポジトリのAIコーディングが散らかる理由 | Aroido Blog" />
-    <meta property="og:description" content="Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリならすぐに加速できます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。" />
+    <meta property="og:description" content="Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリの作業ならすぐに速くできます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。" />
     <meta property="og:url" content="https://aroido.com/ja/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/" />
     <meta property="og:image" content="https://aroido.com/assets/vibesmith-community/01-dashboard-en-light.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="3つ目のリポジトリから、複数リポジトリのAIコーディングが散らかる理由 | Aroido Blog" />
-    <meta name="twitter:description" content="Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリならすぐに加速できます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。" />
+    <meta name="twitter:description" content="Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリの作業ならすぐに速くできます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。" />
     <meta name="twitter:image" content="https://aroido.com/assets/vibesmith-community/01-dashboard-en-light.png" />
     <meta name="theme-color" content="#171815" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
@@ -33,9 +33,9 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "3つ目のリポジトリから、複数リポジトリのAIコーディングが散らかる理由",
-  "description": "Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリならすぐに加速できます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。",
+  "description": "Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリの作業ならすぐに速くできます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。",
   "datePublished": "2026-03-11T02:30:00.000Z",
-  "dateModified": "2026-12-19T08:50:58.000Z",
+  "dateModified": "2026-12-20T00:28:46.000Z",
   "inLanguage": "ja-JP",
   "mainEntityOfPage": "https://aroido.com/ja/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/",
   "url": "https://aroido.com/ja/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/",
@@ -100,7 +100,7 @@
       <div class="menu-top"><a class="brand" href="/ja/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">閉じる</button></div>
       <div class="menu-in">
         <h2 data-i18n="hv2_groups_ios">iPhoneアプリ</h2>
-        <div class="mgrid"><a class="mapp" style="--i:0" href="/ja/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">場所に残したメモが、その場所でまた出てきます</small></span></a><a class="mapp" style="--i:1" href="/ja/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">写真到着</b><small data-i18n="hv2_apps_arrival_line">送った写真が、相手のウィジェットに届きます</small></span></a><a class="mapp" style="--i:2" href="/ja/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">モングル絵日記</b><small data-i18n="hv2_apps_mongle_line">写真数枚が絵日記になります</small></span></a><a class="mapp" style="--i:3" href="/ja/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">トコンネ</b><small data-i18n="hv2_apps_ttokeotne_line">写真で振り返る子どもの成長</small></span></a><a class="mapp" style="--i:4" href="/ja/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">捨てられない物を飾る、自分の展示室</small></span></a></div>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ja/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">近くに来ると知らせてくれるメモ</small></span></a><a class="mapp" style="--i:1" href="/ja/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">写真到着</b><small data-i18n="hv2_apps_arrival_line">送った写真が、相手のウィジェットに届きます</small></span></a><a class="mapp" style="--i:2" href="/ja/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">モングル絵日記</b><small data-i18n="hv2_apps_mongle_line">写真数枚が絵日記になります</small></span></a><a class="mapp" style="--i:3" href="/ja/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">トコンネ</b><small data-i18n="hv2_apps_ttokeotne_line">写真で振り返る子どもの成長</small></span></a><a class="mapp" style="--i:4" href="/ja/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">捨てられない物を飾る、自分の展示室</small></span></a></div>
         <h2 data-i18n="hv2_groups_web">ブラウザゲーム</h2>
         <div class="mgrid"><a class="mapp" style="--i:5" href="/ja/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">コチポチャ</b><small data-i18n="hv2_apps_kkochi_line">注文どおりに刺して、焼いて、タレを塗ります</small></span></a><a class="mapp" style="--i:6" href="/ja/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">雪ふる村</b><small data-i18n="hv2_apps_snow_line">みんなで歩くクリスマスマーケット</small></span></a><a class="mapp" style="--i:7" href="/ja/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行系譜</b><small data-i18n="hv2_apps_gyebo_line">900を超えるオンライン空間の系譜</small></span></a></div>
         <h2 data-i18n="hv2_groups_mac">Macツール</h2>
@@ -116,7 +116,7 @@
           <p class="kicker" data-i18n="blog_post_label">ブログ記事</p>
           <a class="inline-link article-back-link" href="/ja/blog/" data-i18n="blog_back_to_blog">ブログに戻る</a>
           <h1>3つ目の<wbr>リポジトリから、<wbr>複数リポジトリの<wbr>AIコーディングが<wbr>散らかる<wbr>理由</h1>
-          <p class="article-excerpt">Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリならすぐに加速できます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。</p>
+          <p class="article-excerpt">Cursor、Claude Code、MCP、GitLab Duoは、1つのリポジトリの作業ならすぐに速くできます。本当の仕組みの問題は、標準、依存関係、コンテキストが、多くのリポジトリをまたいで生き残る必要が出たときに始まります。</p>
           <div class="article-meta">
             <span>2026年3月11日</span>
             <span>約6分で読めます</span>
@@ -127,7 +127,7 @@
         <div class="article-layout">
           <section class="article-body">
             <div class="article-prose">
-<p>チームがすでに1つのリポジトリでCursor、Claude Code、MCP、GitLab Duoを使っているなら、初めのうちの体験は、見かけ上きれいに見えることがあります。リポジトリが1つだと、調整のコストの多くが隠れるからです。</p>
+<p>チームがすでに1つのリポジトリでCursor、Claude Code、MCP、GitLab Duoを使っているなら、初めのうちは、実際以上にうまくいっているように見えることがあります。リポジトリが1つだと、調整のコストの多くが隠れるからです。</p>
 <p>そのうち、2つ目、3つ目のリポジトリが現れます。誰かがルールを手でコピーします。誰かがMCPサーバーを1つ入れ忘れます。誰かがプロンプトのファイルは移したのに、関連するフックは移しません。バックグラウンドエージェントが、あるリポジトリでは、次のリポジトリに存在しないワークフローでコードを直します。問題は「どのAIツールを使うか」ではなくなり、「これだけのリポジトリで、運用の標準をどう一貫させるか」に変わります。</p>
 <p>これが、VibeSmithが解決しようとしている中心的な問題です。</p>
 <h2>ポイント</h2>
@@ -147,7 +147,7 @@
 <p>そのどれもが重要です。ただし、どの機能も、チームのリポジトリをまたいだ一貫性を自動では解決しません。</p>
 <p>だから、複数リポジトリのAIコーディングは、仕組みの問題になります。チームは、3つの別々の問いに答える必要があります。</p>
 <ol><li>すべてのエージェントに、どの指示を見せるべきか。</li><li>すべてのリポジトリが、どのツールに接続すべきか。</li><li>どの依存関係、コンポーネント、リリース時のチェックを、一緒に動かす必要があるか。</li></ol>
-<p>その答えが、リポジトリ固有のファイル、ローカルのツール設定、暗黙の記憶に散らばっていると、チームは瞬間的には速くなり、全体では遅くなります。</p>
+<p>その答えが、リポジトリ固有のファイル、ローカルのツール設定、暗黙の記憶に散らばっていると、チームは局所的には速くなり、全体としては遅くなります。</p>
 <h2>問題が<wbr>すでに<wbr>現実に<wbr>なっている<wbr>4つの<wbr>サイン</h2>
 <p>問題の存在を知るのに、大規模なプラットフォームの移行は要りません。たいてい、次のサインで十分です。</p>
 <h3>1. 立ち上げの<wbr>質が<wbr>一定しない</h3>
@@ -156,16 +156,16 @@
 <p>コンポーネントは移っても、それに結びつくコマンドや依存関係が移りません。コピーした資産は、初期のチェックを通る程度には動き、あとで失敗します。</p>
 <h3>3. レビュアーが<wbr>自信を<wbr>失う</h3>
 <p>AIが生成した変更が、別々のツールやリポジトリから届くと、レビュアーは、実際の変更を検証するより、意図を組み立て直すのに時間を使います。</p>
-<h3>4. いちばんの<wbr>担当者が、<wbr>隠れた<wbr>連携の<wbr>レイヤーに<wbr>なる</h3>
+<h3>4. いちばん詳しい<wbr>人が、<wbr>隠れた<wbr>連携の<wbr>レイヤーに<wbr>なる</h3>
 <p>どのリポジトリに正しいコマンドがあり、よりよいルールファイルがどこにあり、どのワークフローが本当に安全かを、1人の人が覚えている状態になります。これは、スケールしません。</p>
 <h2>より<wbr>良い<wbr>複数リポジトリの<wbr>標準とは</h2>
 <p>目標は、すべてのリポジトリを同じ見た目にそろえることではありません。運用モデルを読み取れるようにすることです。</p>
 <p>私たちにとって、標準は4つのことを明確にするものです。</p>
-<ul><li>共有する指示：どのルール、メモリ、エージェント向けのガイダンスが正本か</li><li>共有するツールの範囲：どのMCPサーバー、フック、スラッシュコマンド、エージェントの機能が期待されるか</li><li>共有する依存関係の見方：どの再利用できる部品が、隠れた結合を抱えているか</li><li>共有するリリースの姿勢：変更を出す前に、何を確認しなければならないか</li></ul>
+<ul><li>共有する指示：どのルール、メモリ、エージェント向けのガイダンスが正本か</li><li>共有するツールの範囲：どのMCPサーバー、フック、スラッシュコマンド、エージェントの機能が期待されるか</li><li>共有する依存関係の見方：どの再利用できる部品が、隠れた結合を抱えているか</li><li>共有するリリースの方針：変更を出す前に、何を確認しなければならないか</li></ul>
 <p>これが、「AIコーディングのツールを使っている」と「AIコーディングの仕組みを運用している」とのあいだにあるすき間です。</p>
 <h2>VibeSmithの<wbr>立ち位置</h2>
 <p>VibeSmithは、Cursor、Claude Code、GitLab Duo、MCPを置き換えようとはしていません。それらは、スタックの重要な部分です。</p>
-<p>このプロダクトが狙うのは、それらの上にあるレイヤー、つまり、再利用できる標準、コンポーネント、依存関係を、リポジトリをまたいで一貫させる必要がある、チームの運用レイヤーです。同じセットアップの議論が何度も現れるなら、それがプロダクト化する価値のあるレイヤーです。</p>
+<p>この製品が狙うのは、それらの上にあるレイヤー、つまり、再利用できる標準、コンポーネント、依存関係を、リポジトリをまたいで一貫させる必要がある、チームの運用レイヤーです。同じセットアップの議論が何度も現れるなら、それが製品にする価値のあるレイヤーです。</p>
 <p>心当たりがあるなら、まず<a href="/ja/projects/vibesmith/">VibeSmithの製品ページ</a>をご覧ください。</p>
 <h2>関連記事</h2>
 <ul><li><a href="/ja/blog/cursor-rules-vs-agents-md/">Cursor RulesとAGENTS.md：チームは何をどこで標準化すべきか</a></li><li><a href="/ja/blog/what-mcp-changes-for-ai-coding-workflows/">MCPがAIコーディングのワークフローで変えること、変えないこと</a></li><li><a href="/ja/blog/gitlab-duo-agent-platform-for-multi-repo-teams/">複数リポジトリのチームのためのGitLab Duo Agent Platform：ガバナンスはどこから始まるか</a></li></ul>

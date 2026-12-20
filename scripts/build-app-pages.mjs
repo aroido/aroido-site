@@ -252,14 +252,14 @@ ${JSON.stringify(graph, null, 2)}
 }
 
 const SHARED = {
-  aria_breadcrumb: { en: "Breadcrumb", ko: "이동 경로", ja: "パンくずリスト", "zh-Hans": "面包屑导航", "zh-Hant": "麵包屑導航" },
+  aria_breadcrumb: { en: "Breadcrumb", ko: "이동 경로", ja: "パンくずリスト", "zh-Hans": "面包屑导航", "zh-Hant": "麵包屑導覽" },
   app_info_kicker: { en: "At a glance", ko: "한눈에 보기", ja: "概要", "zh-Hans": "一览", "zh-Hant": "一覽" },
   app_faq_title: { en: "Common questions", ko: "자주 묻는 질문", ja: "よくある質問", "zh-Hans": "常见问题", "zh-Hant": "常見問題" },
   app_l_platform: { en: "Platform", ko: "플랫폼", ja: "対応環境", "zh-Hans": "平台", "zh-Hant": "平台" },
   app_l_price: { en: "Price", ko: "가격", ja: "価格", "zh-Hans": "价格", "zh-Hant": "價格" },
   app_l_langs: { en: "Languages", ko: "언어", ja: "言語", "zh-Hans": "语言", "zh-Hant": "語言" },
   app_l_account: { en: "Account", ko: "계정", ja: "アカウント", "zh-Hans": "账号", "zh-Hant": "帳號" },
-  app_l_maker: { en: "Made by", ko: "만든 곳", ja: "開発", "zh-Hans": "开发", "zh-Hant": "開發" },
+  app_l_maker: { en: "Made by", ko: "만든 곳", ja: "開発", "zh-Hans": "开发者", "zh-Hant": "開發" },
   app_l_privacy: { en: "Privacy", ko: "개인정보", ja: "プライバシー", "zh-Hans": "隐私", "zh-Hant": "隱私" },
   app_l_support: { en: "Support", ko: "도움말", ja: "サポート", "zh-Hans": "支持", "zh-Hant": "支援" },
   app_l_requires: { en: "Requires", ko: "필요 환경", ja: "動作環境", "zh-Hans": "系统要求", "zh-Hant": "系統需求" },
