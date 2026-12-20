@@ -43,11 +43,11 @@ const base = {
   "about": "使い方",
   "soon": "App Storeで入手",
   "eyebrow": "迷って見つけたコツを、自分のものに。",
-  "hero": "一度わかったこと、<br><em>次は役立てよう。</em>",
+  "hero": "一度わかったことを、<br><em>次に活かそう。</em>",
   "intro": "場所にメモや写真、自分だけのマークを。<br>HobocodeはiPhone向けの場所メモアプリです。",
   "explore": "ひと言が役立つ、そのときへ",
   "end": "もう一周する前に、<br>ひと言残しておこう。",
-  "endBody": "iPhone 向けホーボーコードを App Store で配信中です。",
+  "endBody": "iPhone向けHobocodeをApp Storeで配信中です。",
   "privacy": "プライバシー",
   "support": "サポート"
  },
@@ -73,11 +73,11 @@ const base = {
   "prefix": "/zh-hant",
   "title": "Hobocode | iPhone 地點筆記 App",
   "description": "為想記住的地點儲存筆記、照片和專屬標記。Hobocode 是一款 iPhone 地點筆記 App，現已在 App Store 上架。",
-  "skip": "跳到內文",
+  "skip": "跳到主要內容",
   "about": "使用方式",
   "soon": "在 App Store 下載",
-  "eyebrow": "把繞過的彎路，變成自己的小竅門。",
-  "hero": "好不容易弄明白，<br><em>下次就派上用場。</em>",
+  "eyebrow": "把走過的冤枉路，變成自己的小訣竅。",
+  "hero": "好不容易弄懂，<br><em>下次就派上用場。</em>",
   "intro": "為地點儲存筆記、照片和專屬標記。<br>Hobocode 是一款 iPhone 地點筆記 App。",
   "explore": "看看一句話怎麼派上用場",
   "end": "再繞一圈之前，<br>先留一句吧。",
@@ -416,7 +416,7 @@ const extra = {
     "通知からアプリを開いて、メモを確認します。"
    ]
   ],
-  "conditions": "位置情報と通知の許可が必要です。アプリ未使用時の通知には位置情報を「常に」に設定してください。下の例は初期設定と同じくメモ本文を隠しています。",
+  "conditions": "位置情報と通知の許可が必要です。アプリを使っていないときにも通知を受け取るには、位置情報を「常に」に設定してください。下の例は初期設定と同じくメモ本文を隠しています。",
   "place": "東京国立博物館",
   "notifAlt": "東京国立博物館への到着を模擬してアプリが送信した日本語のiOS通知。初期設定ではメモ本文は表示されません。",
   "screensTitle": "アプリではこう見えます。",
@@ -461,15 +461,15 @@ const extra = {
   ],
   "disclosure": "2026年10月19日、最新の開発ビルドで、位置を東京にシミュレーションして撮影しました。東京国立博物館は実在する公開施設ですが、メモは架空の予定例で、訪問レビューではありません。初回画面はアプリ内の架空例です。現在のバージョンと画面が少し異なる場合があります。このサイトでは地図・通知機能は使えません。",
   "mediaLocale": "ja",
-  "studio": "制作元 Aroido",
+  "studio": "制作：Aroido",
   "products": "Aroidoの製品",
   "walkthrough": "日本語版アプリの操作を見る",
   "filmTitle": "25秒で見るHobocode",
-  "filmBody": "空いているエレベーター、前回の注文、日陰が気持ちいい場所。その場で一行メモしておけば、また着いたときにDynamic Islandや通知で先に知らせてくれます。",
+  "filmBody": "空いているエレベーター、前回の注文、日陰が気持ちいい場所。その場で一行メモしておけば、また着いたときにDynamic Islandや通知で知らせてくれます。",
   "filmLabel": "Hobocode紹介動画（25秒）",
   "filmNote": "動画の場所とメモは例です。Dynamic Islandにメモの内容を表示するには、アプリの設定で「メモの内容を表示」をオンにしてください。",
   "notificationCaption": "日本語版の通知例 · 東京国立博物館への到着を模擬",
-  "ogAlt": "暗い壁に描かれたホーボーコードのチョークマーク"
+  "ogAlt": "暗い壁に描かれたHobocodeのチョークマーク"
  },
  "zh-hans": {
   "replay": "重新播放",
@@ -479,7 +479,7 @@ const extra = {
    "body": "挂耳选低酸的。<br>下次问问咖啡豆。",
    "date": "Oct 15"
   },
-  "heroAlt": "一段短视频：经过铁路，停在砖墙上用粉笔画的⊗标记前",
+  "heroAlt": "一段短视频：经过铁路，停在砖墙上用粉笔画的 ⊗ 标记前",
   "wallTitle": "给每个地点留一句笔记。",
   "wallBody": "停车入口、下次要点的菜。把下次再来时用得上的事记下来。",
   "wallLabel": "地点笔记示例",
@@ -587,15 +587,15 @@ const extra = {
     "英语版首次启动画面：示例笔记和下一步按钮。"
    ]
   ],
-  "disclosure": "于2026年10月19日从开发版本中拍摄，模拟位置为旧金山。Ferry Building 是真实公共地点，笔记为虚构计划示例，并非到访评价。首次启动画面使用应用内置的虚构示例。画面可能与当前版本略有不同，本网站不提供地图或通知功能。",
+  "disclosure": "2026 年 10 月 19 日截取自开发版本，模拟位置为旧金山。Ferry Building 是真实公共地点，笔记为虚构计划示例，并非到访评价。首次启动画面使用应用内置的虚构示例。画面可能与当前版本略有不同，本网站不提供地图或通知功能。",
   "mediaLocale": "en",
-  "studio": "制作方 Aroido",
+  "studio": "由 Aroido 制作",
   "products": "Aroido 产品",
   "walkthrough": "观看英语版应用操作",
   "filmTitle": "25 秒了解 Hobocode",
   "filmBody": "人少的电梯、上次点的菜、阴凉的好位置。当场写下一行，再次到达时会先通过灵动岛或通知提醒你。",
   "filmLabel": "Hobocode 介绍视频（英语版，25 秒）",
-  "filmNote": "视频为英语版。片中的地点和备忘均为示例。要在灵动岛显示备忘内容，请在应用设置中打开 Show Memo Text。",
+  "filmNote": "视频为英语版。片中的地点和笔记均为示例。要在灵动岛显示笔记内容，请在应用设置中打开 Show Memo Text。",
   "notificationCaption": "英语通知示例 · 模拟抵达旧金山 Ferry Building",
   "ogAlt": "深色墙面上的 Hobocode 粉笔标记"
  },
@@ -607,8 +607,8 @@ const extra = {
    "body": "掛耳選低酸的。<br>下次問問咖啡豆。",
    "date": "Oct 15"
   },
-  "heroAlt": "一段短影片：經過鐵路，停在磚牆上用粉筆畫的⊗標記前",
-  "wallTitle": "給每個地點留一句筆記。",
+  "heroAlt": "一段短影片：經過鐵路，停在磚牆上用粉筆畫的 ⊗ 標記前",
+  "wallTitle": "為每個地點留一則筆記。",
   "wallBody": "停車入口、下次要點的菜。把下次再來時用得上的事記下來。",
   "wallLabel": "地點筆記範例",
   "pause": "暫停動畫",
@@ -672,11 +672,11 @@ const extra = {
     "點選通知開啟 App，檢視筆記。"
    ]
   ],
-  "conditions": "需要位置和通知權限。若要在未使用 App 時收到提醒，請將位置存取權限設為「始終」。下方範例與預設值一樣隱藏筆記內文。",
+  "conditions": "需要位置和通知權限。若要在未使用 App 時收到提醒，請將位置權限設為「永遠」。下方範例與預設值一樣隱藏筆記內文。",
   "place": "Ferry Building",
-  "notifAlt": "App 模擬抵達舊金山 Ferry Building 後傳送的真實英語 iOS 通知。預設隱藏筆記內文。",
+  "notifAlt": "App 模擬抵達舊金山 Ferry Building 後傳送的實際英文版 iOS 通知。預設隱藏筆記內文。",
   "screensTitle": "在 App 裡是這樣的。",
-  "screensBody": "以下為英語版 App 的真實畫面。目前 App 支援韓語、英語和日語，尚不支援繁體中文。",
+  "screensBody": "以下為英文版 App 的實際畫面。目前 App 支援韓文、英文和日文，尚不支援繁體中文。",
   "screens": [
    [
     "home",
@@ -715,16 +715,16 @@ const extra = {
     "英語版首次啟動畫面：範例筆記和下一步按鈕。"
    ]
   ],
-  "disclosure": "於2026年10月19日從開發版本中拍攝，模擬位置為舊金山。Ferry Building 是真實公共地點，筆記為虛構計畫範例，並非到訪評價。首次啟動畫面使用 App 內建的虛構範例。畫面可能與當前版本略有不同，本網站不提供地圖或通知功能。",
+  "disclosure": "於 2026 年 10 月 19 日擷取自開發版本，模擬位置為舊金山。Ferry Building 是真實存在的公共場所，筆記為虛構的計畫範例，並非到訪評價。新手導覽使用 App 內建的虛構範例。畫面可能與目前版本略有不同。地圖和通知功能無法在本網站上使用。",
   "mediaLocale": "en",
-  "studio": "製作方 Aroido",
+  "studio": "Aroido 製作",
   "products": "Aroido 產品",
-  "walkthrough": "觀看英語版 App 操作",
-  "filmTitle": "25 秒瞭解 Hobocode",
-  "filmBody": "人少的電梯、上次點的菜、陰涼的好位置。當場寫下一行，再次到達時會先透過動態島或通知提醒你。",
-  "filmLabel": "Hobocode 介紹影片（英語版，25 秒）",
-  "filmNote": "影片為英語版。片中的地點和備忘錄均為範例。要在動態島顯示備忘錄內容，請在 App 設定中開啟 Show Memo Text。",
-  "notificationCaption": "英語通知範例 · 模擬抵達舊金山 Ferry Building",
+  "walkthrough": "觀看英文版 App 操作",
+  "filmTitle": "25 秒認識 Hobocode",
+  "filmBody": "人少的電梯、上次點的菜、陰涼的好位置。當場寫下一行，再次到達時，它會先出現在動態島或通知裡。",
+  "filmLabel": "Hobocode 介紹影片（英文版，25 秒）",
+  "filmNote": "影片為英文版。片中的地點和筆記均為範例。要在動態島顯示筆記內容，請在 App 設定中開啟 Show Memo Text。",
+  "notificationCaption": "英文通知範例 · 模擬抵達舊金山 Ferry Building",
   "ogAlt": "深色牆面上的 Hobocode 粉筆標記"
  }
 };

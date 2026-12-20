@@ -224,9 +224,9 @@
   "hbp_meta_description": {
    "en": "Hobocode is a free iPhone app for leaving notes, photos, and marks on places. When you come back within the radius you set, from 50 to 500 meters, it reminds you. You can also leave a note by asking Siri.",
    "ko": "호보코드는 장소에 메모, 사진, 표식을 남기는 무료 iPhone 앱이에요. 정해 둔 반경(50~500m) 안에 다시 들어가면 알려 줘요. Siri에게 말해서 메모를 남길 수도 있어요.",
-   "ja": "Hobocodeは、場所にメモ・写真・マークを残せる無料のiPhoneアプリです。設定した半径(50〜500m)の中に戻ってくると知らせてくれます。Siriに話しかけてメモを残すこともできます。",
+   "ja": "Hobocodeは、場所にメモ・写真・マークを残せる無料のiPhoneアプリです。設定した半径（50〜500m）の中に戻ってくると知らせてくれます。Siriに話しかけてメモを残すこともできます。",
    "zh-Hans": "Hobocode 是一款免费的 iPhone App，可以在地点留下笔记、照片和标记。回到你设定的半径（50～500 米）内时，它会提醒你。也可以让 Siri 帮你记笔记。",
-   "zh-Hant": "Hobocode 是一款免費的 iPhone App，可以在地點留下筆記、照片和標記。回到你設定的半徑（50～500 米）內時，它會提醒你。也可以讓 Siri 幫你記筆記。"
+   "zh-Hant": "Hobocode 是一款免費的 iPhone App，可以在地點留下筆記、照片和標記。回到你設定的半徑（50～500 公尺）內時，它會提醒你。也可以讓 Siri 幫你記筆記。"
   },
   "hbp_kicker": {
    "en": "iPhone app · Free",
@@ -238,42 +238,42 @@
   "hbp_lead": {
    "en": "Leave a note at a place, and it finds you when you're back",
    "ko": "장소에 남긴 메모가 그곳에 다시 가면 먼저 떠요",
-   "ja": "場所に残したメモが、また来たときに先に出てきます",
-   "zh-Hans": "留在某个地点的笔记，回到那里时会先跳出来",
-   "zh-Hant": "留在某個地點的筆記，回到那裡時會先跳出來"
+   "ja": "場所に残したメモが、また来たときに知らせてくれます",
+   "zh-Hans": "在某个地点留下笔记，再回到那里时它会主动找上你",
+   "zh-Hant": "留在某個地點的筆記，回到那裡時會自己跳出來"
   },
   "hbp_desc": {
    "en": "Pin a note, a photo, or a mark to a spot on the map. Next time you're within the radius you set, anywhere from 50 to 500 meters, Hobocode lets you know.",
    "ko": "지도 위 장소에 메모, 사진, 표식을 남겨요. 다음에 정해 둔 반경 안에 들어가면 호보코드가 알려 줘요. 반경은 50m부터 500m까지 고를 수 있어요.",
-   "ja": "地図上の場所にメモ、写真、マークを残します。次に設定した半径の中に入ると、Hobocodeが知らせます。半径は50mから500mまで選べます。",
+   "ja": "地図上の場所にメモ、写真、マークを残します。次回、設定した半径の中に入ると、Hobocodeが知らせます。半径は50mから500mまで選べます。",
    "zh-Hans": "在地图上的地点留下笔记、照片或标记。下次进入你设定的半径时，Hobocode 就会提醒你。半径可以在 50 米到 500 米之间选。",
    "zh-Hant": "在地圖上的地點留下筆記、照片或標記。下次進入你設定的半徑時，Hobocode 就會提醒你。半徑可以在 50 公尺到 500 公尺之間選。"
   },
   "hbp_more": {
    "en": "Full Hobocode guide",
    "ko": "호보코드 소개 더 보기",
-   "ja": "Hobocodeの紹介を見る",
+   "ja": "Hobocodeの詳しいガイド",
    "zh-Hans": "查看 Hobocode 完整介绍",
-   "zh-Hant": "檢視 Hobocode 完整介紹"
+   "zh-Hant": "Hobocode 完整介紹"
   },
   "hbp_fact_device": {
    "en": "iPhone · iOS 18+",
    "ko": "iPhone · iOS 18 이상",
    "ja": "iPhone · iOS 18以降",
    "zh-Hans": "iPhone · iOS 18 及以上",
-   "zh-Hant": "iPhone · iOS 18 及以上"
+   "zh-Hant": "iPhone · iOS 18 以上"
   },
   "hbp_fact_langs": {
    "en": "Korean · English · Japanese",
    "ko": "한국어·영어·일본어",
    "ja": "韓国語・英語・日本語",
    "zh-Hans": "韩语、英语、日语",
-   "zh-Hant": "韓語、英語、日語"
+   "zh-Hant": "韓文、英文、日文"
   },
   "hbp_fact_siri": {
    "en": "Works with Siri",
    "ko": "Siri로 메모",
-   "ja": "Siriでメモ",
+   "ja": "Siri対応",
    "zh-Hans": "支持 Siri",
    "zh-Hant": "支援 Siri"
   },
@@ -324,13 +324,13 @@
    "ko": "50m, 100m, 200m, 500m 중에 골라요. 그 반경 안에 들어가면 메모가 떠요.",
    "ja": "50m・100m・200m・500mから選びます。その半径に入るとメモが表示されます。",
    "zh-Hans": "可以选 50、100、200 或 500 米。走进这个范围，笔记就会跳出来。",
-   "zh-Hant": "可以選 50、100、200 或 500 米。走進這個範圍，筆記就會跳出來。"
+   "zh-Hant": "可以選 50、100、200 或 500 公尺。走進這個範圍，筆記就會跳出來。"
   },
   "hbp_modes_kicker": {
    "en": "Inside the app",
    "ko": "앱 안에서",
    "ja": "アプリの中",
-   "zh-Hans": "App 里面",
+   "zh-Hans": "App 内",
    "zh-Hant": "App 裡面"
   },
   "hbp_modes_title": {
@@ -338,7 +338,7 @@
    "ko": "메모를 장소별로 모아 봐요",
    "ja": "メモを場所ごとにまとめて見る",
    "zh-Hans": "按地点整理你的笔记",
-   "zh-Hant": "按地點整理你的筆記"
+   "zh-Hant": "依地點整理你的筆記"
   },
   "hbp_mode_0_t": {
    "en": "Home shows where you are",
@@ -350,7 +350,7 @@
   "hbp_mode_0_b": {
    "en": "The home screen opens on your current address and the notes saved nearby.",
    "ko": "홈 화면은 지금 있는 주소와 근처에 남긴 메모부터 보여 줘요.",
-   "ja": "ホーム画面には、今いる住所と近くに残したメモが最初に表示されます。",
+   "ja": "ホーム画面には、現在地の住所と近くに残したメモが最初に表示されます。",
    "zh-Hans": "首页会先显示你现在的地址和附近留下的笔记。",
    "zh-Hant": "首頁會先顯示你現在的地址和附近留下的筆記。"
   },
@@ -366,42 +366,42 @@
    "ko": "저장한 장소를 지도에서 한꺼번에 보고, 장소 이름이나 메모 내용으로 찾아요.",
    "ja": "保存した場所を地図でまとめて見て、場所の名前やメモの内容で検索できます。",
    "zh-Hans": "在地图上看到所有保存的地点，也能按地点名称或笔记内容搜索。",
-   "zh-Hant": "在地圖上看到所有儲存的地點，也能按地點名稱或筆記內容搜尋。"
+   "zh-Hant": "在地圖上查看所有已儲存的地點，也能用地點名稱或筆記內容搜尋。"
   },
   "hbp_info_platform": {
    "en": "iPhone with iOS 18 or later",
    "ko": "iPhone, iOS 18 이상",
-   "ja": "iPhone(iOS 18以降)",
+   "ja": "iPhone（iOS 18以降）",
    "zh-Hans": "iPhone，iOS 18 及以上",
-   "zh-Hant": "iPhone，iOS 18 及以上"
+   "zh-Hant": "iPhone，iOS 18 以上"
   },
   "hbp_info_price": {
    "en": "Free, with ads",
    "ko": "무료(광고 포함)",
-   "ja": "無料(広告あり)",
+   "ja": "無料（広告あり）",
    "zh-Hans": "免费（含广告）",
    "zh-Hant": "免費（含廣告）"
   },
   "hbp_info_account": {
    "en": "Not required. Sign-in is optional",
    "ko": "없어도 돼요. 로그인은 선택이에요",
-   "ja": "不要(ログインは任意)",
+   "ja": "不要（ログインは任意）",
    "zh-Hans": "不需要，登录可选",
-   "zh-Hant": "不需要，登入可選"
+   "zh-Hant": "不需要，可選擇是否登入"
   },
   "hbp_info_support": {
    "en": "Hobocode help",
    "ko": "호보코드 도움말",
    "ja": "Hobocodeサポート",
    "zh-Hans": "Hobocode 帮助",
-   "zh-Hant": "Hobocode 幫助"
+   "zh-Hant": "Hobocode 說明"
   },
   "hbp_info_privacy": {
    "en": "Hobocode privacy policy",
    "ko": "호보코드 개인정보 처리방침",
    "ja": "Hobocodeプライバシーポリシー",
    "zh-Hans": "Hobocode 隐私政策",
-   "zh-Hant": "Hobocode 隱私政策"
+   "zh-Hant": "Hobocode 隱私權政策"
   },
   "hbp_faq_0_q": {
    "en": "Is Hobocode free?",
@@ -428,8 +428,8 @@
    "en": "Arrival alerts are optional. They need location set to Always, Precise Location, and notifications. Without them, you can still save and browse notes.",
    "ko": "도착 알림은 켜도 되고 안 켜도 돼요. 켜려면 위치 '항상 허용', 정확한 위치, 알림 권한이 필요해요. 권한이 없어도 메모를 남기고 보는 건 할 수 있어요.",
    "ja": "到着通知は任意です。オンにするには、位置情報の「常に許可」、正確な位置情報、通知の権限が必要です。権限がなくても、メモの保存と閲覧はできます。",
-   "zh-Hans": "到达提醒是可选的。开启需要位置“始终允许”、精确位置和通知权限。没有这些权限，也能照常保存和查看笔记。",
-   "zh-Hant": "到達提醒是可選的。開啟需要位置「永遠」、精確位置和通知權限。沒有這些權限，也能照常儲存和檢視筆記。"
+   "zh-Hans": "到达提醒是可选的。它需要把定位权限设为“始终”、开启“精确位置”并允许通知。不开这些权限，也能照常保存和查看笔记。",
+   "zh-Hant": "到達提醒可自行選擇是否開啟。需要將定位設為「永遠」、開啟「精確位置」並允許通知。沒有這些權限，也能照常儲存和查看筆記。"
   },
   "hbp_faq_2_q": {
    "en": "Where are my notes stored?",
@@ -456,29 +456,29 @@
    "en": "Yes. Use the Siri phrase shown in the app, unlock your iPhone, and the note is saved at the place you are. Check the result when Hobocode opens.",
    "ko": "네. 앱에 나온 Siri 문구로 말하고 iPhone 잠금을 풀면 지금 있는 곳에 메모가 저장돼요. 호보코드가 열리면 저장됐는지 확인해 주세요.",
    "ja": "はい。アプリに表示されたSiriのフレーズで話しかけ、iPhoneのロックを解除すると、今いる場所にメモが保存されます。Hobocodeが開いたら、保存されたか確認してください。",
-   "zh-Hans": "可以。用 App 里显示的 Siri 说法，解锁 iPhone 后，笔记就会存到你现在所在的地点。Hobocode 打开后请确认是否已保存。",
-   "zh-Hant": "可以。用 App 裡顯示的 Siri 說法，解鎖 iPhone 後，筆記就會存到你現在所在的地點。Hobocode 開啟後請確認是否已儲存。"
+   "zh-Hans": "可以。说出 App 里显示的 Siri 指令并解锁 iPhone，笔记就会存到你所在的地点。Hobocode 打开后请确认保存结果。",
+   "zh-Hant": "可以。說出 App 裡顯示的 Siri 語句，解鎖 iPhone 後，筆記就會存到你所在的地點。Hobocode 開啟後請確認結果。"
   },
   "hbp_faq_4_q": {
    "en": "Can I get back a note I deleted?",
    "ko": "지운 메모를 되살릴 수 있나요?",
    "ja": "削除したメモは戻せますか？",
    "zh-Hans": "删掉的笔记能恢复吗？",
-   "zh-Hant": "刪掉的筆記能恢復嗎？"
+   "zh-Hant": "刪掉的筆記能還原嗎？"
   },
   "hbp_faq_4_a": {
    "en": "Deleted notes go to the trash, and you can restore them within 30 days.",
    "ko": "지운 메모는 휴지통으로 가고, 30일 안에 되살릴 수 있어요.",
    "ja": "削除したメモはゴミ箱に移り、30日以内なら元に戻せます。",
    "zh-Hans": "删掉的笔记会进入回收站，30 天内都能恢复。",
-   "zh-Hant": "刪掉的筆記會進入垃圾桶，30 天內都能恢復。"
+   "zh-Hant": "刪掉的筆記會移到垃圾桶，30 天內都能還原。"
   },
   "hbp_end_title": {
    "en": "Leave your first note where you are",
    "ko": "지금 있는 곳에 첫 메모를 남겨 보세요",
    "ja": "今いる場所に、最初のメモを",
    "zh-Hans": "在你现在的地方，留下第一条笔记",
-   "zh-Hant": "在你現在的地方，留下第一條筆記"
+   "zh-Hant": "在你現在的地方，留下第一則筆記"
   },
   "hbp_end_sub": {
    "en": "Next time you pass by, it'll be waiting.",

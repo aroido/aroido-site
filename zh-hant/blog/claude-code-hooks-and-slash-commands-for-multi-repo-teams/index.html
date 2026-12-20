@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
-    <title>面向多儲存庫團隊的 Claude Code Hooks 與斜槓命令 | Aroido Blog</title>
-    <meta id="metaDescription" name="description" content="Claude Code 越來越強大，但多儲存庫團隊從共享的 hooks、專案命令和持久的評審關卡中得到的助力，比一次性的提示詞更大。" />
+    <title>寫給多儲存庫團隊的 Claude Code Hooks 與斜線命令 | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="Claude Code 越來越強大，但對多儲存庫團隊來說，共享的 hooks、專案命令和長期有效的審查關卡，比一次性的提示詞更有幫助。" />
     <link rel="canonical" href="https://aroido.com/zh-hant/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" />
     <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" />
@@ -16,13 +16,13 @@
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="zh_TW" />
-    <meta property="og:title" content="面向多儲存庫團隊的 Claude Code Hooks 與斜槓命令 | Aroido Blog" />
-    <meta property="og:description" content="Claude Code 越來越強大，但多儲存庫團隊從共享的 hooks、專案命令和持久的評審關卡中得到的助力，比一次性的提示詞更大。" />
+    <meta property="og:title" content="寫給多儲存庫團隊的 Claude Code Hooks 與斜線命令 | Aroido Blog" />
+    <meta property="og:description" content="Claude Code 越來越強大，但對多儲存庫團隊來說，共享的 hooks、專案命令和長期有效的審查關卡，比一次性的提示詞更有幫助。" />
     <meta property="og:url" content="https://aroido.com/zh-hant/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" />
     <meta property="og:image" content="https://aroido.com/assets/vibesmith-community/02-components-en-light.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="面向多儲存庫團隊的 Claude Code Hooks 與斜槓命令 | Aroido Blog" />
-    <meta name="twitter:description" content="Claude Code 越來越強大，但多儲存庫團隊從共享的 hooks、專案命令和持久的評審關卡中得到的助力，比一次性的提示詞更大。" />
+    <meta name="twitter:title" content="寫給多儲存庫團隊的 Claude Code Hooks 與斜線命令 | Aroido Blog" />
+    <meta name="twitter:description" content="Claude Code 越來越強大，但對多儲存庫團隊來說，共享的 hooks、專案命令和長期有效的審查關卡，比一次性的提示詞更有幫助。" />
     <meta name="twitter:image" content="https://aroido.com/assets/vibesmith-community/02-components-en-light.png" />
     <meta name="theme-color" content="#171815" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
@@ -32,8 +32,8 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "面向多儲存庫團隊的 Claude Code Hooks 與斜槓命令",
-  "description": "Claude Code 越來越強大，但多儲存庫團隊從共享的 hooks、專案命令和持久的評審關卡中得到的助力，比一次性的提示詞更大。",
+  "headline": "寫給多儲存庫團隊的 Claude Code Hooks 與斜線命令",
+  "description": "Claude Code 越來越強大，但對多儲存庫團隊來說，共享的 hooks、專案命令和長期有效的審查關卡，比一次性的提示詞更有幫助。",
   "datePublished": "2026-03-09T00:15:00.000Z",
   "dateModified": "2026-12-19T08:50:58.000Z",
   "inLanguage": "zh-Hant",
@@ -100,13 +100,13 @@
       <div class="menu-top"><a class="brand" href="/zh-hant/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">關閉</button></div>
       <div class="menu-in">
         <h2 data-i18n="hv2_groups_ios">iPhone App</h2>
-        <div class="mgrid"><a class="mapp" style="--i:0" href="/zh-hant/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">回到附近時，地點筆記會提醒你</small></span></a><a class="mapp" style="--i:1" href="/zh-hant/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">照片到達</b><small data-i18n="hv2_apps_arrival_line">照片直接送到對方的小元件</small></span></a><a class="mapp" style="--i:2" href="/zh-hant/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">Mongle 圖畫日記</b><small data-i18n="hv2_apps_mongle_line">幾張照片，變成一篇圖畫日記</small></span></a><a class="mapp" style="--i:3" href="/zh-hant/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">又長大了</b><small data-i18n="hv2_apps_ttokeotne_line">用相簿裡的照片，看孩子長大</small></span></a><a class="mapp" style="--i:4" href="/zh-hant/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">陳列捨不得丟的東西的個人展室</small></span></a></div>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/zh-hant/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">回到附近時，地點筆記會提醒你</small></span></a><a class="mapp" style="--i:1" href="/zh-hant/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">照片到達</b><small data-i18n="hv2_apps_arrival_line">照片直接送到對方的小工具</small></span></a><a class="mapp" style="--i:2" href="/zh-hant/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">Mongle 圖畫日記</b><small data-i18n="hv2_apps_mongle_line">幾張照片，變成一篇圖畫日記</small></span></a><a class="mapp" style="--i:3" href="/zh-hant/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">又長大了</b><small data-i18n="hv2_apps_ttokeotne_line">用相簿裡的照片，看孩子長大</small></span></a><a class="mapp" style="--i:4" href="/zh-hant/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">擺放捨不得丟的東西的展示櫃</small></span></a></div>
         <h2 data-i18n="hv2_groups_web">網頁<wbr>遊戲</h2>
         <div class="mgrid"><a class="mapp" style="--i:5" href="/zh-hant/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">韓攤串串</b><small data-i18n="hv2_apps_kkochi_line">照訂單串好、烤好、刷醬</small></span></a><a class="mapp" style="--i:6" href="/zh-hant/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">下雪的小鎮</b><small data-i18n="hv2_apps_snow_line">大家一起逛的聖誕市集</small></span></a><a class="mapp" style="--i:7" href="/zh-hant/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行譜系</b><small data-i18n="hv2_apps_gyebo_line">900 多個線上空間的族譜</small></span></a></div>
         <h2 data-i18n="hv2_groups_mac">Mac <wbr>工具</h2>
-        <div class="mgrid"><a class="mapp" style="--i:8" href="/zh-hant/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 程式設計的用量，變成怪物</small></span></a><a class="mapp" style="--i:9" href="/zh-hant/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">把亂掉的顯示器排列還原原樣</small></span></a><a class="mapp" style="--i:10" href="/zh-hant/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">找出各儲存庫之間不一致的 AI 程式設計設定</small></span></a></div>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/zh-hant/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 程式設計的用量，變成怪物</small></span></a><a class="mapp" style="--i:9" href="/zh-hant/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">把亂掉的顯示器排列恢復原狀</small></span></a><a class="mapp" style="--i:10" href="/zh-hant/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">找出各儲存庫之間不一致的 AI 程式設計設定</small></span></a></div>
         <h2>Aroido</h2>
-        <div class="mlinks"><a style="--i:11" href="/zh-hant/#news" data-i18n="hv2_nav_news">新動態</a><a style="--i:12" href="/zh-hant/#studio" data-i18n="hv2_nav_studio">工作室</a><a style="--i:13" href="/zh-hant/projects/" data-i18n="nav_projects">產品</a><a style="--i:14" href="/zh-hant/team/" data-i18n="nav_team">團隊</a><a style="--i:15" href="/zh-hant/blog/" data-i18n="hv2_nav_blog">部落格</a><a style="--i:16" href="/zh-hant/contact/" data-i18n="hv2_nav_contact">聯絡我們</a></div>
+        <div class="mlinks"><a style="--i:11" href="/zh-hant/#news" data-i18n="hv2_nav_news">最新消息</a><a style="--i:12" href="/zh-hant/#studio" data-i18n="hv2_nav_studio">工作室</a><a style="--i:13" href="/zh-hant/projects/" data-i18n="nav_projects">產品</a><a style="--i:14" href="/zh-hant/team/" data-i18n="nav_team">團隊</a><a style="--i:15" href="/zh-hant/blog/" data-i18n="hv2_nav_blog">部落格</a><a style="--i:16" href="/zh-hant/contact/" data-i18n="hv2_nav_contact">聯絡我們</a></div>
       </div>
     </div>
     <main id="main" class="pg-main">
@@ -115,8 +115,8 @@
         <section class="article-hero">
           <p class="kicker" data-i18n="blog_post_label">部落格文章</p>
           <a class="inline-link article-back-link" href="/zh-hant/blog/" data-i18n="blog_back_to_blog">返回部落格</a>
-          <h1>面向<wbr>多儲存庫團隊<wbr>的 <wbr>Claude <wbr>Code <wbr>Hooks <wbr>與斜槓命令</h1>
-          <p class="article-excerpt">Claude Code 越來越強大，但多儲存庫團隊從共享的 hooks、專案命令和持久的評審關卡中得到的助力，比一次性的提示詞更大。</p>
+          <h1>寫給<wbr>多儲存庫團隊<wbr>的 <wbr>Claude <wbr>Code <wbr>Hooks 與<wbr>斜線命令</h1>
+          <p class="article-excerpt">Claude Code 越來越強大，但對多儲存庫團隊來說，共享的 hooks、專案命令和長期有效的審查關卡，比一次性的提示詞更有幫助。</p>
           <div class="article-meta">
             <span>2026年3月9日</span>
             <span>閱讀約需 4 分鐘</span>
@@ -127,44 +127,44 @@
         <div class="article-layout">
           <section class="article-body">
             <div class="article-prose">
-<p>Claude Code 早已不只是「在終端裡向模型要程式碼」。Anthropic 目前的文件把它定位為一款 agentic 程式設計工具，能編輯檔案、執行命令、存取網路，並通過 MCP 引入外部上下文。</p>
+<p>Claude Code 早已不只是「在終端機裡向模型要程式碼」。Anthropic 目前的文件把它定位為一款 agentic 程式設計工具，能編輯檔案、執行命令、存取網路，並透過 MCP 引入外部上下文。</p>
 <p>這很有用，但也給團隊帶來了新問題。一旦 Claude Code 能夠動手，你們共享的運作規則的品質，就比臨時提示詞的品質更重要。</p>
-<p>對多儲存庫團隊而言，Claude Code 中槓桿最高的部分不是那些炫目的一次性會話，而是可以納入版本管理、複用並強制執行的部分，即 hooks、斜槓命令和專案記憶。</p>
+<p>對多儲存庫團隊而言，Claude Code 中效益最高的部分不是那些炫目的一次性對話，而是可以納入版本控制、重用並強制執行的部分，即 hooks、斜線命令和專案記憶。</p>
 <h2>要點</h2>
-<ul><li>團隊統一 hooks、命令和專案記憶之後，Claude Code 的價值會更大。</li><li>沒有跨儲存庫約束的儲存庫本地自動化，很快會變成命令漂移。</li><li>最好的 Claude Code 工作流可複用、可檢查，也可強制執行。</li></ul>
-<p><img src="/assets/vibesmith-community/01-search-demo.gif" alt="VibeSmith 搜尋工作流的動畫，展示可複用的導航和上下文" title="VibeSmith 搜尋流程" loading="lazy" decoding="async" /></p>
-<p><em>工作流越是 agentic，沒有記錄在案的例外就越昂貴。</em></p>
+<ul><li>團隊統一 hooks、命令和專案記憶之後，Claude Code 的價值會更大。</li><li>沒有跨儲存庫約束的儲存庫本地自動化，很快會變成命令漂移。</li><li>最好的 Claude Code 工作流程可重用、可檢查，也可強制執行。</li></ul>
+<p><img src="/assets/vibesmith-community/01-search-demo.gif" alt="VibeSmith 搜尋工作流程的動畫，展示可重用的導覽和上下文" title="VibeSmith 搜尋流程" loading="lazy" decoding="async" /></p>
+<p><em>工作流程越是 agentic，沒有記錄在案的例外就越昂貴。</em></p>
 <h2>Claude <wbr>Code <wbr>目前<wbr>能為團隊<wbr>提供<wbr>什麼</h2>
-<p>Anthropic 的文件把 Claude Code 描述為一款原生執行在終端裡的工具，它可以：</p>
-<ul><li>根據白話描述建立功能</li><li>結合上下文除錯問題</li><li>瀏覽程式碼庫</li><li>自動完成 lint、解決合併衝突、生成發布說明之類的任務</li><li>通過 MCP 接入外部工具和資料來源</li></ul>
-<p>僅這個基礎就已經很重要。但真正的運維收益，是從不再把這個工具當作個人助手、而是當作共享基礎設施的時候開始的。</p>
+<p>Anthropic 的文件把 Claude Code 描述為一款直接在終端機裡執行的工具，它可以：</p>
+<ul><li>根據白話描述建立功能</li><li>結合上下文除錯問題</li><li>瀏覽程式碼庫</li><li>自動完成 lint、解決合併衝突、生成版本說明之類的任務</li><li>透過 MCP 接入外部工具和資料來源</li></ul>
+<p>僅這個基礎就已經很重要。但真正的維運收益，是從不再把這個工具當作個人助手、而是當作共享基礎設施的時候開始的。</p>
 <h2>hooks 是<wbr>強制<wbr>約束的<wbr>起點</h2>
-<p>Claude Code 的 hooks 是這方面最清楚的例子之一。官方的 hooks 文件展示了放在 <code>.claude/settings.json</code> 裡的專案級配置、基於匹配器的執行，以及通過 hook 的退出碼阻止操作的能力。</p>
+<p>Claude Code 的 hooks 是這方面最清楚的例子之一。官方的 hooks 文件展示了放在 <code>.claude/settings.json</code> 裡的專案層級設定、依比對器（matcher）執行，以及透過 hook 的結束代碼阻止操作的能力。</p>
 <p>這意味著 hooks 可以成為你的第一道真正的強制層，用於：</p>
-<ul><li>在寫入或編輯操作之後做風格檢查</li><li>在高風險操作之前做金鑰掃描</li><li>在大規模執行開始之前校驗提示詞</li><li>不應該依賴記憶的、特定於儲存庫的約束</li></ul>
+<ul><li>在寫入或編輯操作之後做風格檢查</li><li>在高風險操作之前做機密掃描</li><li>在大規模執行開始之前驗證提示詞</li><li>不該只靠記憶的儲存庫專屬約束</li></ul>
 <p>重點不在於 hooks 存在，而在於 hooks 讓儲存庫能把策略變成可執行的行為。</p>
-<p>這和「記得客客氣氣地請求模型」完全是兩個類別。</p>
-<h2>斜槓命令不只是<wbr>快捷方式</h2>
-<p>Anthropic 的斜槓命令文件也比看上去更重要。自訂斜槓命令是存放在專案或使用者範圍內的 Markdown 檔案，可以包含 frontmatter、參數、檔案引用和模型偏好。</p>
+<p>這和「記得客客氣氣地請求模型」完全是兩回事。</p>
+<h2>斜線命令不只是<wbr>捷徑</h2>
+<p>Anthropic 的斜線命令文件也比看上去更重要。自訂斜線命令是存放在專案或使用者範圍內的 Markdown 檔案，可以包含 frontmatter、參數、檔案參照和模型偏好。</p>
 <p>對團隊來說，這意味著你可以把這些可重複的任務打包起來：</p>
-<ul><li>安全評審提示詞</li><li>發布說明生成流程</li><li>遷移檢查清單</li><li>儲存庫初始化流程</li><li>針對特定子系統的評審模板</li></ul>
+<ul><li>安全審查提示詞</li><li>版本說明生成流程</li><li>遷移檢查清單</li><li>儲存庫初始化流程</li><li>針對特定子系統的審查範本</li></ul>
 <p>這一點很重要，因為真正的交付成本就藏在重複裡。如果每個儲存庫都用略有不同的方式提出同樣的調查，你擁有的不是 AI 優勢，而是提示詞漂移。</p>
 <h2>專案<wbr>記憶<wbr>只有<wbr>保持<wbr>一致<wbr>才有用</h2>
-<p>Claude Code 還依賴通過 <code>CLAUDE.md</code> 實現的專案記憶。這很有用，但會帶來一個多儲存庫團隊熟悉的問題，一個儲存庫裡的專案記憶是更新過的，另一個儲存庫還是舊的，沒人確定哪個工作流才是當前的。</p>
-<p>如果團隊不有意識地管理，hooks 和斜槓命令也會出現同樣的情況。</p>
+<p>Claude Code 還依賴透過 <code>CLAUDE.md</code> 實作的專案記憶。這很有用，但會帶來一個多儲存庫團隊熟悉的問題，一個儲存庫裡的專案記憶是更新過的，另一個儲存庫還是舊的，沒人確定哪個工作流程才是目前的。</p>
+<p>如果團隊不有意識地管理，hooks 和斜線命令也會出現同樣的情況。</p>
 <p>典型的失敗模式：</p>
-<ul><li>一個有用的 hook 只存在於一個儲存庫裡</li><li>自訂命令被複製了，卻沒帶上讓它們安全的底層前提</li><li><code>CLAUDE.md</code> 講了順利的路徑，卻沒講會攔住人的約束</li><li>一個儲存庫採用了接入 MCP 的工作流，其他儲存庫無法復現</li></ul>
+<ul><li>一個有用的 hook 只存在於一個儲存庫裡</li><li>自訂命令被複製了，卻沒帶上讓它們安全的底層前提</li><li><code>CLAUDE.md</code> 只講了順利時的流程，卻沒講會把人擋下來的約束</li><li>一個儲存庫採用了接入 MCP 的工作流程，其他儲存庫無法重現</li></ul>
 <p>到這個地步，團隊缺的不是 agent 的能力，而是系統層面的紀律。</p>
-<h2>我們在<wbr>實踐中<wbr>如何<wbr>看待 <wbr>Claude <wbr>Code</h2>
+<h2>實務上<wbr>我們<wbr>如何<wbr>看待 <wbr>Claude <wbr>Code</h2>
 <p>對多儲存庫團隊，我們偏好的結構是：</p>
-<ol><li>儲存庫級的共享上下文，說明建置、評審和發布的預期</li><li>用專案 hooks 設定可強制執行的邊界</li><li>用自訂斜槓命令承載可重複的工作流</li><li>明確列出哪些命令、依賴和指令需要一起在各儲存庫間流轉</li></ol>
+<ol><li>儲存庫級的共享上下文，說明建置、審查和發布的預期</li><li>用專案 hooks 設定可強制執行的邊界</li><li>用自訂斜線命令承載可重複的工作流程</li><li>明確列出哪些命令、依賴和指令需要一起在各儲存庫間流轉</li></ol>
 <p>Claude Code 給團隊帶來更多槓桿，也會放大不一致。agent 越強，沒有記錄在案的例外代價越高。</p>
 <p>這就是我們不斷回到同一個問題的原因：什麼被標準化了，存放在哪裡，團隊又如何跨儲存庫檢查它？</p>
-<p><a href="/zh-hant/projects/vibesmith/">VibeSmith</a> 就是在這一層變得有意義的。比起零散的提示詞小勝利，我們更關心讓可複用的標準在眾多儲存庫間保持一致。</p>
+<p><a href="/zh-hant/projects/vibesmith/">VibeSmith</a> 就是在這一層變得有意義的。比起零散的提示詞小勝利，我們更關心讓可重用的標準在眾多儲存庫間保持一致。</p>
 <h2>相關閱讀</h2>
-<ul><li><a href="/zh-hant/blog/cursor-rules-vs-agents-md/">Cursor Rules 與 AGENTS.md：團隊應該在哪裡、統一什麼</a></li><li><a href="/zh-hant/blog/what-mcp-changes-for-ai-coding-workflows/">MCP 為 AI 程式設計工作流帶來了什麼改變，又有什麼沒變</a></li><li><a href="/zh-hant/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/">為什麼多儲存庫 AI 程式設計在第三個儲存庫之後會變得混亂</a></li></ul>
+<ul><li><a href="/zh-hant/blog/cursor-rules-vs-agents-md/">Cursor Rules 與 AGENTS.md：團隊應該在哪裡、統一什麼</a></li><li><a href="/zh-hant/blog/what-mcp-changes-for-ai-coding-workflows/">MCP 為 AI 程式設計工作流程帶來了什麼改變，又有什麼沒變</a></li><li><a href="/zh-hant/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/">為什麼多儲存庫 AI 程式設計在第三個儲存庫之後會變得混亂</a></li></ul>
 <h2>官方<wbr>參考資料</h2>
-<ul><li><a href="https://docs.anthropic.com/en/docs/claude-code/overview" rel="noreferrer" target="_blank">Claude Code 概覽</a></li><li><a href="https://docs.anthropic.com/en/docs/claude-code/hooks" rel="noreferrer" target="_blank">Claude Code hooks</a></li><li><a href="https://docs.anthropic.com/en/docs/claude-code/slash-commands" rel="noreferrer" target="_blank">Claude Code 斜槓命令</a></li><li><a href="https://docs.anthropic.com/en/release-notes/claude-code" rel="noreferrer" target="_blank">Claude Code 發布說明</a></li></ul>
+<ul><li><a href="https://docs.anthropic.com/en/docs/claude-code/overview" rel="noreferrer" target="_blank">Claude Code 總覽</a></li><li><a href="https://docs.anthropic.com/en/docs/claude-code/hooks" rel="noreferrer" target="_blank">Claude Code hooks</a></li><li><a href="https://docs.anthropic.com/en/docs/claude-code/slash-commands" rel="noreferrer" target="_blank">Claude Code 斜線命令</a></li><li><a href="https://docs.anthropic.com/en/release-notes/claude-code" rel="noreferrer" target="_blank">Claude Code 版本說明</a></li></ul>
             </div>
 
           <nav class="article-nav" aria-label="Article navigation">
@@ -174,7 +174,7 @@
                   </a>
             <a class="article-nav-card" href="/zh-hant/blog/what-mcp-changes-for-ai-coding-workflows/">
                     <span class="mini-label" data-i18n="blog_article_nav_next">下一篇文章</span>
-                    <strong>MCP 為 AI 程式設計工作流帶來了什麼改變，又有什麼沒變</strong>
+                    <strong>MCP 為 AI 程式設計工作流程帶來了什麼改變，又有什麼沒變</strong>
                   </a>
           </nav>
           </section>
@@ -186,15 +186,15 @@
                 
                       <li>
                         <a href="/zh-hant/blog/when-the-ad-editor-said-very-good/">廣告編輯器顯示「非常好」的時候</a>
-                        <span>我們把現有的 Hobocode 影片做成了更完整的一套應用廣告素材。編輯器裡的評級立刻上升了，而投放報告回答的是另一個問題。</span>
+                        <span>我們把現有的 Hobocode 影片做成了更完整的一套應用程式廣告素材。編輯器裡的評級立刻上升了，而投放報告回答的是另一個問題。</span>
                       </li>
                       <li>
                         <a href="/zh-hant/blog/giving-the-game-hud-a-background/">給遊戲 HUD 加一層背景</a>
-                        <span>加上深色底板後，韓攤串串裡的控制元件更容易看清了。一條被截斷的提示又讓我們明白，背景需要有自己的空間。</span>
+                        <span>加上深色底板後，韓攤串串裡的控制項更容易看清了。一條被截斷的提示又讓我們明白，背景需要有自己的空間。</span>
                       </li>
                       <li>
                         <a href="/zh-hant/blog/rehearsing-a-booth-before-it-opened/">為尚未開張的攤位彩排</a>
-                        <span>一個已批准的攤位要到半夜才會第一次出現。我們用遊戲自己的排期在本地彩排了這次參觀，給程式設計 agent 一個可以核對的具體場景。</span>
+                        <span>一個已核准的攤位要到半夜才會第一次出現。我們用遊戲自己的排程在本機彩排了這次參觀，給程式設計 agent 一個可以核對的具體場景。</span>
                       </li>
               </ul>
             </div>
@@ -204,7 +204,7 @@
     </main>
     <footer class="ft">
       <div class="wrap">
-        <div class="ft-top"><div><nav class="ft-links" aria-label="App" data-i18n-aria-label="hv2_nav_apps"><a href="/zh-hant/#apps" data-i18n="hv2_nav_apps">App</a><a href="/zh-hant/projects/" data-i18n="nav_projects">產品</a><a href="/zh-hant/#news" data-i18n="hv2_nav_news">新動態</a><a href="/zh-hant/team/" data-i18n="nav_team">團隊</a><a href="/zh-hant/blog/" data-i18n="hv2_nav_blog">部落格</a><a href="/zh-hant/contact/" data-i18n="hv2_nav_contact">聯絡我們</a><a href="/zh-hant/privacy/" data-i18n="hv2_footer_privacy">隱私權政策</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">兩個人在首爾製作</p></div>
+        <div class="ft-top"><div><nav class="ft-links" aria-label="App" data-i18n-aria-label="hv2_nav_apps"><a href="/zh-hant/#apps" data-i18n="hv2_nav_apps">App</a><a href="/zh-hant/projects/" data-i18n="nav_projects">產品</a><a href="/zh-hant/#news" data-i18n="hv2_nav_news">最新消息</a><a href="/zh-hant/team/" data-i18n="nav_team">團隊</a><a href="/zh-hant/blog/" data-i18n="hv2_nav_blog">部落格</a><a href="/zh-hant/contact/" data-i18n="hv2_nav_contact">聯絡我們</a><a href="/zh-hant/privacy/" data-i18n="hv2_footer_privacy">隱私權政策</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/blog/claude-code-hooks-and-slash-commands-for-multi-repo-teams/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">兩個人在首爾製作</p></div>
         <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
         <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>

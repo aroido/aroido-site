@@ -21,7 +21,7 @@ GitLab 目前的 Duo Agent Platform 文档之所以有意思，是因为它把�
 
 - GitLab Duo Agent Platform 的意义在于，它把 AI 的行为拉近了交付生命周期。
 - 平台层面的治理有帮助，但仓库层面的标准仍然决定团队能否保持一致。
-- 多仓库团队仍然需要清单、依赖可见性，以及跨仓库的上线纪律。
+- 多仓库团队仍然需要清单、依赖可见性，以及跨仓库的推行纪律。
 
 ![VibeSmith 的工作流示意图，展示可复用的标准与发布影响](/assets/vibesmith/release-impact.svg "VibeSmith 发布影响")
 
@@ -68,12 +68,12 @@ MCP 客户端和服务端让连接周边工具链变得更容易，不必每次�
 
 ## 但治理并不在平台层结束
 
-这是我们不断回到的一点。
+这是我们反复提到的一点。
 
 平台可以提供控制面，但它不会自动解决：
 
 - 哪个仓库的标准是权威的
-- 哪些可复用资产属于一起
+- 哪些可复用资产应该归在一起
 - 复制一个组件时，哪些依赖需要跟着走
 - 哪些规则在各仓库间的差异是有正当理由的，哪些只是意外的漂移
 - 评审者如何快速理解跨多个仓库和 agent 界面发生了什么变化
@@ -99,7 +99,7 @@ GitLab 在 Agent Platform 里明确支持 AGENTS.md 和与 MCP 相关的工作�
 
 1. GitLab Duo Agent Platform，负责生命周期集成、治理界面和审批上下文
 2. AGENTS.md、Cursor Rules、Claude Code 的 hooks 和命令这类仓库本地的文件，负责本地行为
-3. 一个跨仓库的运作层，能在同一个地方展示可复用的资产、依赖和上线预期
+3. 一个跨仓库的运作层，能在同一个地方展示可复用的资产、依赖和推行预期
 
 第三层正是 VibeSmith 所针对的产品问题。
 
@@ -108,7 +108,7 @@ GitLab 在 Agent Platform 里明确支持 AGENTS.md 和与 MCP 相关的工作�
 ## 相关阅读
 
 - [MCP 为 AI 编程工作流带来了什么改变，又有什么没变](/blog/what-mcp-changes-for-ai-coding-workflows/)
-- [Cursor Rules 与 AGENTS.md：团队应该在哪里、统一什么](/blog/cursor-rules-vs-agents-md/)
+- [Cursor Rules 与 AGENTS.md：团队该统一什么、放在哪里](/blog/cursor-rules-vs-agents-md/)
 - [为什么多仓库 AI 编程在第三个仓库之后会变得混乱](/blog/why-multi-repo-ai-coding-gets-messy-after-the-third-repository/)
 
 ## 官方参考资料

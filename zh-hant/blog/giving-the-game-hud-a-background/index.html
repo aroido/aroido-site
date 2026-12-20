@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
     <title>給遊戲 HUD 加一層背景 | Aroido Blog</title>
-    <meta id="metaDescription" name="description" content="加上深色底板後，韓攤串串裡的控制元件更容易看清了。一條被截斷的提示又讓我們明白，背景需要有自己的空間。" />
+    <meta id="metaDescription" name="description" content="加上深色底板後，韓攤串串裡的控制項更容易看清了。一條被截斷的提示又讓我們明白，背景需要有自己的空間。" />
     <link rel="canonical" href="https://aroido.com/zh-hant/blog/giving-the-game-hud-a-background/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/blog/giving-the-game-hud-a-background/" />
     <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/giving-the-game-hud-a-background/" />
@@ -17,12 +17,12 @@
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="zh_TW" />
     <meta property="og:title" content="給遊戲 HUD 加一層背景 | Aroido Blog" />
-    <meta property="og:description" content="加上深色底板後，韓攤串串裡的控制元件更容易看清了。一條被截斷的提示又讓我們明白，背景需要有自己的空間。" />
+    <meta property="og:description" content="加上深色底板後，韓攤串串裡的控制項更容易看清了。一條被截斷的提示又讓我們明白，背景需要有自己的空間。" />
     <meta property="og:url" content="https://aroido.com/zh-hant/blog/giving-the-game-hud-a-background/" />
     <meta property="og:image" content="https://aroido.com/assets/blog/giving-the-game-hud-a-background/after.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="給遊戲 HUD 加一層背景 | Aroido Blog" />
-    <meta name="twitter:description" content="加上深色底板後，韓攤串串裡的控制元件更容易看清了。一條被截斷的提示又讓我們明白，背景需要有自己的空間。" />
+    <meta name="twitter:description" content="加上深色底板後，韓攤串串裡的控制項更容易看清了。一條被截斷的提示又讓我們明白，背景需要有自己的空間。" />
     <meta name="twitter:image" content="https://aroido.com/assets/blog/giving-the-game-hud-a-background/after.webp" />
     <meta name="theme-color" content="#171815" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
@@ -33,7 +33,7 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "給遊戲 HUD 加一層背景",
-  "description": "加上深色底板後，韓攤串串裡的控制元件更容易看清了。一條被截斷的提示又讓我們明白，背景需要有自己的空間。",
+  "description": "加上深色底板後，韓攤串串裡的控制項更容易看清了。一條被截斷的提示又讓我們明白，背景需要有自己的空間。",
   "datePublished": "2026-12-16T09:55:52.000Z",
   "dateModified": "2026-12-19T00:45:21.000Z",
   "inLanguage": "zh-Hant",
@@ -101,13 +101,13 @@
       <div class="menu-top"><a class="brand" href="/zh-hant/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">關閉</button></div>
       <div class="menu-in">
         <h2 data-i18n="hv2_groups_ios">iPhone App</h2>
-        <div class="mgrid"><a class="mapp" style="--i:0" href="/zh-hant/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">回到附近時，地點筆記會提醒你</small></span></a><a class="mapp" style="--i:1" href="/zh-hant/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">照片到達</b><small data-i18n="hv2_apps_arrival_line">照片直接送到對方的小元件</small></span></a><a class="mapp" style="--i:2" href="/zh-hant/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">Mongle 圖畫日記</b><small data-i18n="hv2_apps_mongle_line">幾張照片，變成一篇圖畫日記</small></span></a><a class="mapp" style="--i:3" href="/zh-hant/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">又長大了</b><small data-i18n="hv2_apps_ttokeotne_line">用相簿裡的照片，看孩子長大</small></span></a><a class="mapp" style="--i:4" href="/zh-hant/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">陳列捨不得丟的東西的個人展室</small></span></a></div>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/zh-hant/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">回到附近時，地點筆記會提醒你</small></span></a><a class="mapp" style="--i:1" href="/zh-hant/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">照片到達</b><small data-i18n="hv2_apps_arrival_line">照片直接送到對方的小工具</small></span></a><a class="mapp" style="--i:2" href="/zh-hant/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">Mongle 圖畫日記</b><small data-i18n="hv2_apps_mongle_line">幾張照片，變成一篇圖畫日記</small></span></a><a class="mapp" style="--i:3" href="/zh-hant/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">又長大了</b><small data-i18n="hv2_apps_ttokeotne_line">用相簿裡的照片，看孩子長大</small></span></a><a class="mapp" style="--i:4" href="/zh-hant/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">擺放捨不得丟的東西的展示櫃</small></span></a></div>
         <h2 data-i18n="hv2_groups_web">網頁<wbr>遊戲</h2>
         <div class="mgrid"><a class="mapp" style="--i:5" href="/zh-hant/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">韓攤串串</b><small data-i18n="hv2_apps_kkochi_line">照訂單串好、烤好、刷醬</small></span></a><a class="mapp" style="--i:6" href="/zh-hant/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">下雪的小鎮</b><small data-i18n="hv2_apps_snow_line">大家一起逛的聖誕市集</small></span></a><a class="mapp" style="--i:7" href="/zh-hant/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行譜系</b><small data-i18n="hv2_apps_gyebo_line">900 多個線上空間的族譜</small></span></a></div>
         <h2 data-i18n="hv2_groups_mac">Mac <wbr>工具</h2>
-        <div class="mgrid"><a class="mapp" style="--i:8" href="/zh-hant/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 程式設計的用量，變成怪物</small></span></a><a class="mapp" style="--i:9" href="/zh-hant/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">把亂掉的顯示器排列還原原樣</small></span></a><a class="mapp" style="--i:10" href="/zh-hant/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">找出各儲存庫之間不一致的 AI 程式設計設定</small></span></a></div>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/zh-hant/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 程式設計的用量，變成怪物</small></span></a><a class="mapp" style="--i:9" href="/zh-hant/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">把亂掉的顯示器排列恢復原狀</small></span></a><a class="mapp" style="--i:10" href="/zh-hant/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">找出各儲存庫之間不一致的 AI 程式設計設定</small></span></a></div>
         <h2>Aroido</h2>
-        <div class="mlinks"><a style="--i:11" href="/zh-hant/#news" data-i18n="hv2_nav_news">新動態</a><a style="--i:12" href="/zh-hant/#studio" data-i18n="hv2_nav_studio">工作室</a><a style="--i:13" href="/zh-hant/projects/" data-i18n="nav_projects">產品</a><a style="--i:14" href="/zh-hant/team/" data-i18n="nav_team">團隊</a><a style="--i:15" href="/zh-hant/blog/" data-i18n="hv2_nav_blog">部落格</a><a style="--i:16" href="/zh-hant/contact/" data-i18n="hv2_nav_contact">聯絡我們</a></div>
+        <div class="mlinks"><a style="--i:11" href="/zh-hant/#news" data-i18n="hv2_nav_news">最新消息</a><a style="--i:12" href="/zh-hant/#studio" data-i18n="hv2_nav_studio">工作室</a><a style="--i:13" href="/zh-hant/projects/" data-i18n="nav_projects">產品</a><a style="--i:14" href="/zh-hant/team/" data-i18n="nav_team">團隊</a><a style="--i:15" href="/zh-hant/blog/" data-i18n="hv2_nav_blog">部落格</a><a style="--i:16" href="/zh-hant/contact/" data-i18n="hv2_nav_contact">聯絡我們</a></div>
       </div>
     </div>
     <main id="main" class="pg-main">
@@ -117,7 +117,7 @@
           <p class="kicker" data-i18n="blog_post_label">部落格文章</p>
           <a class="inline-link article-back-link" href="/zh-hant/blog/" data-i18n="blog_back_to_blog">返回部落格</a>
           <h1>給<wbr>遊戲 <wbr>HUD <wbr>加一層<wbr>背景</h1>
-          <p class="article-excerpt">加上深色底板後，韓攤串串裡的控制元件更容易看清了。一條被截斷的提示又讓我們明白，背景需要有自己的空間。</p>
+          <p class="article-excerpt">加上深色底板後，韓攤串串裡的控制項更容易看清了。一條被截斷的提示又讓我們明白，背景需要有自己的空間。</p>
           <div class="article-meta">
             <span>2026年12月16日</span>
             <span>閱讀約需 4 分鐘</span>
@@ -128,18 +128,18 @@
         <div class="article-layout">
           <section class="article-body">
             <div class="article-prose">
-<p><a href="https://kkochi.aroido.com/" rel="noreferrer" target="_blank">韓攤串串</a>裡的燈籠，正好掛在你找控制元件的位置。它們讓這款瀏覽器遊戲有了夜晚烤串攤的感覺。11 月，它們也幫著遮住了一部分介面。一位在手機上玩的玩家告訴我們，經營模式頂部的選單在帳篷背景上很難看清。這種回饋會讓我們直接去看畫面，因為插畫裡的幾塊亮斑，比一張文字顏色列表更能說明問題。</p>
-<p>我們先從攤位畫面入手，玩家開店前會在這裡檢視自己的店鋪。我們在標題後面加了一層深色半透明底板，並把較小的現金文字調亮了一些。玩家在手機上確認了修復效果，說選單更容易看清了，然後請我們把這個模式的其餘部分也查一遍。我們依次看了早晨準備、店鋪標籤頁、營業和小票。下一個需要處理的地方，出現在遊戲進行當中，也就是櫃檯上擺著一份烤串訂單的時候。</p>
+<p><a href="https://kkochi.aroido.com/" rel="noreferrer" target="_blank">韓攤串串</a>裡的燈籠，正好掛在你找控制項的位置。它們讓這款瀏覽器遊戲有了夜晚烤串攤的感覺。11 月，它們也幫著遮住了一部分介面。一位在手機上玩的玩家告訴我們，「我的攤位」模式頂部的選單在帳篷背景上很難看清。這種回饋會讓我們直接去看畫面，因為插畫裡的幾塊亮斑，比一份文字顏色清單更能說明問題。</p>
+<p>我們先從攤位畫面入手，玩家開店前會在這裡查看自己的店鋪。我們在標題後面加了一層深色半透明底板，並把較小的現金文字調亮了一些。玩家在手機上確認了修復效果，說選單更容易看清了，然後請我們把這個模式的其餘部分也查一遍。我們依次看了早晨準備、店鋪分頁、營業和收據。下一個需要處理的地方，出現在遊戲進行當中，也就是櫃檯上擺著一份烤串訂單的時候。</p>
 <h2>問題<wbr>跟著<wbr>玩家走</h2>
-<p>營業畫面有兩行值得留意。上面一行是顧客編號和控制元件。下面一行在計時器下方，顯示遊玩資訊。在下面的單人練習截圖裡，它顯示的是愛心和銷售總額。這兩行橫跨插畫的好幾個部分，從深色的帳篷布到淺色的燈籠玻璃。在這條帶子的一端看得清的文字顏色，到了另一端可能就難以辨認。</p>
-<p><img src="/assets/blog/giving-the-game-hud-a-background/before.webp" alt="修復前，顧客數和聲音控制元件直接壓在帳篷圖案上，明亮的燈籠從愛心和銷售額那一行後面透出來" loading="lazy" decoding="async" /></p>
-<p><em>修復營業畫面之前的 11 月版本，在本地以 390 CSS 像素重新執行。單人練習，第一位顧客在櫃檯前。</em></p>
+<p>營業畫面有兩行值得留意。上面一行是顧客編號和控制項。下面一行在計時器下方，顯示遊玩資訊。在下面的單人練習截圖裡，它顯示的是愛心和銷售總額。這兩行橫跨插畫的好幾個部分，從深色的帳篷布到淺色的燈籠玻璃。在這條帶子的一端看得清的文字顏色，到了另一端可能就難以辨認。</p>
+<p><img src="/assets/blog/giving-the-game-hud-a-background/before.webp" alt="修復前，顧客數和聲音控制項直接壓在帳篷圖案上，明亮的燈籠從愛心和銷售額那一行後面透出來" loading="lazy" decoding="async" /></p>
+<p><em>修復營業畫面之前的 11 月版本，在本機以 390 CSS 像素重新執行。單人練習，第一位顧客在櫃檯前。</em></p>
 <p>我們給這兩行都加了深色半透明背景。改動之後，狀態行後面仍然能看到燈籠，但銷售總額和愛心下面的底色變得更一致了。遊戲還用彩色樣式來區分玩家自己的那一行和其他行。這些樣式被放在新的深色底之上，每種狀態都能保留自己的色調。</p>
-<p><img src="/assets/blog/giving-the-game-hud-a-background/after.webp" alt="修復後，控制元件欄和顯示愛心與銷售額的那一行各有獨立的深色背景" loading="lazy" decoding="async" /></p>
-<p><em>帶有營業畫面修復的 11 月版本，在本地以相同的 390 CSS 像素、單人練習的同一階段重新執行。</em></p>
-<p>要找到第二層底板該放在哪裡，我們得順著 CSS 一路查到瀏覽器裡。一個樣式表定義了列表行，另一個稍後載入的樣式表設定了它們實際可見的背景，後者還給玩家自己的那一行單獨設了背景。只改第一條規則，在 diff 裡看起來完全合理，但在執行中的遊戲裡，後面的宣告仍然會生效。檢查實際繪製出來的那一行，告訴了我們該在哪裡改，以及要檢查哪些狀態。</p>
+<p><img src="/assets/blog/giving-the-game-hud-a-background/after.webp" alt="修復後，控制項欄和顯示愛心與銷售額的那一行各有獨立的深色背景" loading="lazy" decoding="async" /></p>
+<p><em>帶有營業畫面修復的 11 月版本，在本機以相同的 390 CSS 像素、單人練習的同一階段重新執行。</em></p>
+<p>要找到第二層底板該放在哪裡，我們得順著 CSS 一路查到瀏覽器裡。一個樣式表定義了清單行，另一個稍後載入的樣式表設定了它們實際可見的背景，後者還給玩家自己的那一行單獨設了背景。只改第一條規則，在 diff 裡看起來完全合理，但在執行中的遊戲裡，後面的宣告仍然會生效。檢查實際繪製出來的那一行，告訴了我們該在哪裡改，以及要檢查哪些狀態。</p>
 <h2>內邊距的<wbr>代價</h2>
-<p>上方背景的第一個版本，是從這一行的邊緣向內縮排的。空間有富餘時看起來沒問題。但在 390 CSS 像素下出現補貨提示時，遊戲用省略號把韓語文字截斷了。它的原文是「재료가 바뀌어요」，意思是告訴玩家食材正在更換。前面的開場截圖展示的是新的底板，被截斷的提示是在 11 月的檢查中，從另一個狀態裡發現的。</p>
+<p>上方背景的第一個版本，是從這一行的邊緣向內縮的。空間有富餘時看起來沒問題。但在 390 CSS 像素下出現補貨提示時，遊戲用刪節號把韓文文字截斷了。它的原文是「재료가 바뀌어요」，意思是告訴玩家食材正在更換。前面的開場截圖展示的是新的底板，被截斷的提示是在 11 月的檢查中，從另一個狀態裡發現的。</p>
 <p>我們希望文字保持原來的寬度。上線的規則讓背景延伸到這一行原來的兩側之外，再用內邊距把內容拉回與介面其餘部分對齊的位置。遊戲樣式表裡起作用的宣告如下：</p>
 <pre class="article-code"><code class="language-css">.hud {
   margin-inline: -6px;
@@ -147,13 +147,13 @@
   border-radius: 12px;
   background: rgba(24, 16, 10, 0.78);
 }</code></pre>
-<p>在 390 像素的單人截圖裡，頂部欄按外框測量，從 366 CSS 像素變成了 378。兩側各 6 像素的內邊距，讓內部空間回到了 366。這個計算說明了為什麼背景可以獲得更多空間，而控制元件不必擠在更小的區域裡。11 月我們在 390 和 320 像素兩種寬度下檢查了佈局。390 像素的檢查很重要，因為補貨提示正是在這個寬度上明顯出了問題。</p>
-<p><img src="/assets/blog/giving-the-game-hud-a-background/current.webp" alt="在 320 CSS 像素下，當前的遊戲在狀態行上方的深色條裡顯示顧客編號和兩個控制元件" loading="lazy" decoding="async" /></p>
-<p><em>當前的本地版本，320 CSS 像素。在單人練習中，緊湊的顧客編號位於同一塊深色底面上。</em></p>
-<p>單人練習很適合用來重複這項檢查。它和經營模式使用同樣的營業頁頭，而且我們可以在每個本地版本上開一局新的，不會產生真實的遊玩記錄。第一位顧客和當天的食材每次執行可能不同，所以我們比較的是訂單上方的那條欄，被測試的佈局在兩邊是一樣的。我們也如實看待手機上的檢查，它是在某個人的裝置上確認了最初的店鋪畫面修復，而這裡營業畫面的對比，來自手機寬度的瀏覽器。</p>
+<p>在 390 像素的單人截圖裡，頂部欄按外框測量，從 366 CSS 像素變成了 378。兩側各 6 像素的內邊距，讓內部空間回到了 366。這個計算說明了為什麼背景可以獲得更多空間，而控制項不必擠在更小的區域裡。11 月我們在 390 和 320 像素兩種寬度下檢查了版面。390 像素的檢查很重要，因為補貨提示正是在這個寬度上明顯出了問題。</p>
+<p><img src="/assets/blog/giving-the-game-hud-a-background/current.webp" alt="在 320 CSS 像素下，目前的遊戲在狀態行上方的深色條裡顯示顧客編號和兩個控制項" loading="lazy" decoding="async" /></p>
+<p><em>目前的本機版本，320 CSS 像素。在單人練習中，緊湊的顧客編號位於同一塊深色底面上。</em></p>
+<p>單人練習很適合用來重複這項檢查。它和「我的攤位」模式使用同樣的營業畫面標頭，而且我們可以在每個本機版本上開一局新的，不會產生真實的遊玩記錄。第一位顧客和當天的食材每次執行可能不同，所以我們比較的是訂單上方的那條欄，被測試的版面在兩邊是一樣的。我們也如實看待手機上的檢查，它是在某個人的裝置上確認了最初的店鋪畫面修復，而這裡營業畫面的對比，來自手機寬度的瀏覽器。</p>
 <h2>檢查時<wbr>有時無的<wbr>文字</h2>
 <p>手機上的回饋給了我們一個起點。順著玩家從店鋪走到營業畫面，我們發現同樣的視覺問題又出現了。到這時，工作包含了兩項不同的檢查。介面能不能在插畫上讀清楚？出現額外標籤時，同樣多的資訊還放得下嗎？一張開場訂單的截圖，只能回答這一幕裡的第一個問題，第二個問題則需要遊戲確實有額外內容要說的狀態。</p>
-<p>對於其他疊在插畫上的介面，先找出控制元件下方影像最雜亂的部分。在那裡開啟畫面，記錄是哪條規則提供了你看到的背景。然後彈出一個真實的臨時標籤、警告或狀態標記，看看它對這一行有什麼影響。選一個剛好能放下完整文字的寬度，移動底面邊緣之後再檢查一次。在我們的遊戲裡，多做的這一輪檢查讓我們不必挪動燈籠，並且在關鍵時刻保住了補貨提示的可讀性。</p>
+<p>對於其他疊在插畫上的介面，先找出控制項下方圖像最雜亂的部分。在那裡開啟畫面，記錄是哪條規則提供了你看到的背景。然後彈出一個真實的臨時標籤、警告或狀態標記，看看它對這一行有什麼影響。選一個剛好能放下完整文字的寬度，移動底面邊緣之後再檢查一次。在我們的遊戲裡，多做的這一輪檢查讓我們不必挪動燈籠，並且在關鍵時刻保住了補貨提示的可讀性。</p>
             </div>
 
           <nav class="article-nav" aria-label="Article navigation">
@@ -175,15 +175,15 @@
                 
                       <li>
                         <a href="/zh-hant/blog/when-two-stars-need-a-next-step/">當兩星結果需要一個下一步</a>
-                        <span>為什麼我們在韓攤串串裡保留了三星目標，並用賽季小票告訴玩家下一步可以改變什麼。</span>
+                        <span>為什麼我們在韓攤串串裡保留了三星目標，並用賽季收據告訴玩家下一步可以改變什麼。</span>
                       </li>
                       <li>
                         <a href="/zh-hant/blog/when-a-game-trailer-needs-a-retake/">當遊戲預告片需要補拍</a>
-                        <span>第二輪的一份訂單，讓一支本地化的韓攤串串預告片退回去重新採集。這篇講我們學到的，在匯出四種語言的同一份剪輯之前該檢查什麼。</span>
+                        <span>第二輪的一份訂單，讓一支在地化的韓攤串串預告片退回去重新錄製。這篇講我們學到的，在匯出四種語言的同一份剪輯之前該檢查什麼。</span>
                       </li>
                       <li>
-                        <a href="/zh-hant/blog/the-tutorial-review-that-needed-a-mouse/">需要用滑鼠才能發現的教程評審</a>
-                        <span>一次獨立的 AI 評審，發現了我們遊戲練習說明裡的一處不一致。修復從追蹤玩家實際看到的是哪些文字開始。</span>
+                        <a href="/zh-hant/blog/the-tutorial-review-that-needed-a-mouse/">需要用上滑鼠的教學審查</a>
+                        <span>一次獨立的 AI 審查，發現了我們遊戲練習說明裡的一處不一致。修復從追蹤玩家實際看到的是哪些文字開始。</span>
                       </li>
               </ul>
             </div>
@@ -193,7 +193,7 @@
     </main>
     <footer class="ft">
       <div class="wrap">
-        <div class="ft-top"><div><nav class="ft-links" aria-label="App" data-i18n-aria-label="hv2_nav_apps"><a href="/zh-hant/#apps" data-i18n="hv2_nav_apps">App</a><a href="/zh-hant/projects/" data-i18n="nav_projects">產品</a><a href="/zh-hant/#news" data-i18n="hv2_nav_news">新動態</a><a href="/zh-hant/team/" data-i18n="nav_team">團隊</a><a href="/zh-hant/blog/" data-i18n="hv2_nav_blog">部落格</a><a href="/zh-hant/contact/" data-i18n="hv2_nav_contact">聯絡我們</a><a href="/zh-hant/privacy/" data-i18n="hv2_footer_privacy">隱私權政策</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/blog/giving-the-game-hud-a-background/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/blog/giving-the-game-hud-a-background/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/blog/giving-the-game-hud-a-background/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/blog/giving-the-game-hud-a-background/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/blog/giving-the-game-hud-a-background/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">兩個人在首爾製作</p></div>
+        <div class="ft-top"><div><nav class="ft-links" aria-label="App" data-i18n-aria-label="hv2_nav_apps"><a href="/zh-hant/#apps" data-i18n="hv2_nav_apps">App</a><a href="/zh-hant/projects/" data-i18n="nav_projects">產品</a><a href="/zh-hant/#news" data-i18n="hv2_nav_news">最新消息</a><a href="/zh-hant/team/" data-i18n="nav_team">團隊</a><a href="/zh-hant/blog/" data-i18n="hv2_nav_blog">部落格</a><a href="/zh-hant/contact/" data-i18n="hv2_nav_contact">聯絡我們</a><a href="/zh-hant/privacy/" data-i18n="hv2_footer_privacy">隱私權政策</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/blog/giving-the-game-hud-a-background/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/blog/giving-the-game-hud-a-background/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/blog/giving-the-game-hud-a-background/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/blog/giving-the-game-hud-a-background/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/blog/giving-the-game-hud-a-background/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">兩個人在首爾製作</p></div>
         <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
         <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
       </div>

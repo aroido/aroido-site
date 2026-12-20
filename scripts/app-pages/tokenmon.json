@@ -231,35 +231,35 @@
    "ko": "Tokenmon · AI 코딩하면 몬스터가 나오는 Mac 메뉴 막대 게임 | Aroido",
    "ja": "Tokenmon · AIコーディングでモンスターが出るMacメニューバーゲーム | Aroido",
    "zh-Hans": "Tokenmon · 用 AI 写代码就会遇到怪物的 Mac 菜单栏游戏 | Aroido",
-   "zh-Hant": "Tokenmon · 用 AI 寫程式碼就會遇到怪物的 Mac 選單欄遊戲 | Aroido"
+   "zh-Hant": "Tokenmon · 用 AI 寫程式就會遇到怪物的 Mac 選單列遊戲 | Aroido"
   },
   "tm_meta_description": {
    "en": "Tokenmon is a free macOS menu bar app. As you use Claude Code and Codex, creatures appear, encounters resolve on their own, and your Dex fills up on your Mac. No account, and no prompt text needed for the game.",
    "ko": "Tokenmon은 무료 macOS 메뉴 막대 앱이에요. Claude Code와 Codex를 쓰는 동안 몬스터가 나타나고, 조우 결과는 저절로 정해지고, 도감은 내 Mac에 쌓여요. 계정이 없고 게임에 프롬프트 글이 필요 없어요.",
    "ja": "Tokenmonは無料のmacOSメニューバーアプリです。Claude CodeやCodexを使っているあいだにモンスターが現れ、遭遇の結果は自動で決まり、図鑑は自分のMacにたまっていきます。アカウントは不要で、ゲームにプロンプトの本文は使いません。",
    "zh-Hans": "Tokenmon 是一款免费的 macOS 菜单栏 App。在你使用 Claude Code 和 Codex 时会出现怪物，遭遇结果自动决定，图鉴保存在你的 Mac 上。无需账号，游戏也不需要提示词内容。",
-   "zh-Hant": "Tokenmon 是一款免費的 macOS 選單欄 App。在你使用 Claude Code 和 Codex 時會出現怪物，遭遇結果自動決定，圖鑑儲存在你的 Mac 上。無需帳號，遊戲也不需要提示詞內容。"
+   "zh-Hant": "Tokenmon 是一款免費的 macOS 選單列 App。在你使用 Claude Code 和 Codex 時會出現怪物，遭遇結果自動決定，圖鑑儲存在你的 Mac 上。無需帳號，遊戲也不需要提示詞內容。"
   },
   "tm_kicker": {
    "en": "macOS menu bar · Free",
    "ko": "macOS 메뉴 막대 · 무료",
    "ja": "macOSメニューバー · 無料",
    "zh-Hans": "macOS 菜单栏 · 免费",
-   "zh-Hant": "macOS 選單欄 · 免費"
+   "zh-Hant": "macOS 選單列 · 免費"
   },
   "tm_lead": {
    "en": "Keep coding. Tokenmon collects quietly",
    "ko": "코딩은 하던 대로, 도감은 알아서 채워져요",
    "ja": "コーディングはいつもどおり、図鑑は勝手に埋まる",
    "zh-Hans": "照常写代码，图鉴自己会填满",
-   "zh-Hant": "照常寫程式碼，圖鑑自己會填滿"
+   "zh-Hant": "照常寫程式，圖鑑自己會填滿"
   },
   "tm_desc": {
    "en": "As you use Claude Code and Codex, exploration builds up in your menu bar. A creature appears, the encounter ends as captured or escaped on its own, and your Dex grows on your Mac.",
    "ko": "Claude Code와 Codex를 쓰는 동안 메뉴 막대에서 탐험이 쌓여요. 몬스터가 나타나면 잡힐지 도망갈지는 저절로 정해지고, 도감은 내 Mac에 쌓여요.",
    "ja": "Claude CodeやCodexを使っているあいだに、メニューバーで探索が進みます。モンスターが現れると、捕まえたか逃げたかは自動で決まり、図鑑は自分のMacにたまっていきます。",
-   "zh-Hans": "使用 Claude Code 和 Codex 的同时，菜单栏里的探索会慢慢累积。怪物出现后，是被捕获还是逃走会自动决定，图鉴保存在你的 Mac 上。",
-   "zh-Hant": "使用 Claude Code 和 Codex 的同時，選單欄裡的探索會慢慢累積。怪物出現後，是被捕獲還是逃走會自動決定，圖鑑儲存在你的 Mac 上。"
+   "zh-Hans": "使用 Claude Code 和 Codex 的同时，菜单栏里的探索进度会慢慢累积。怪物出现后，遭遇会自动以捕获或逃走结束，图鉴也在你的 Mac 上越来越满。",
+   "zh-Hant": "使用 Claude Code 和 Codex 的同時，選單列裡的探索會慢慢累積。怪物出現後，是被捕獲還是逃走會自動決定，圖鑑儲存在你的 Mac 上。"
   },
   "tm_cta_install": {
    "en": "Install",
@@ -273,14 +273,14 @@
    "ko": "GitHub에서 보기",
    "ja": "GitHubで見る",
    "zh-Hans": "在 GitHub 查看",
-   "zh-Hant": "在 GitHub 檢視"
+   "zh-Hant": "在 GitHub 查看"
   },
   "tm_fact_os": {
    "en": "macOS 15 Sequoia+",
    "ko": "macOS 15 Sequoia 이상",
    "ja": "macOS 15 Sequoia以降",
    "zh-Hans": "macOS 15 Sequoia 及以上",
-   "zh-Hant": "macOS 15 Sequoia 及以上"
+   "zh-Hant": "macOS 15 Sequoia 以上"
   },
   "tm_fact_account": {
    "en": "No account",
@@ -301,21 +301,21 @@
    "ko": "일하는 옆에서 조용히 돌아가는 작은 게임",
    "ja": "仕事の横で静かに動く小さなゲーム",
    "zh-Hans": "在工作旁边安静运行的小游戏",
-   "zh-Hant": "在工作旁邊安靜執行的小遊戲"
+   "zh-Hant": "在工作旁邊安靜運作的小遊戲"
   },
   "tm_how_sub": {
    "en": "You never have to stop coding to play.",
    "ko": "게임하려고 코딩을 멈출 일이 없어요.",
    "ja": "遊ぶためにコーディングを止める必要はありません。",
    "zh-Hans": "不用为了玩游戏停下写代码。",
-   "zh-Hant": "不用為了玩遊戲停下寫程式碼。"
+   "zh-Hant": "不用為了玩遊戲而停下寫程式。"
   },
   "tm_step_0_t": {
    "en": "Code as usual",
    "ko": "평소처럼 코딩",
    "ja": "いつもどおりコーディング",
    "zh-Hans": "照常写代码",
-   "zh-Hant": "照常寫程式碼"
+   "zh-Hant": "照常寫程式"
   },
   "tm_step_0": {
    "en": "Use Claude Code or Codex the way you already do.",
@@ -349,14 +349,14 @@
    "en": "Each encounter ends as captured or escaped on its own. No tapping through battles.",
    "ko": "조우는 잡히거나 도망가는 걸로 저절로 끝나요. 하나하나 누를 필요가 없어요.",
    "ja": "遭遇は、捕まえるか逃げられるかで自動的に終わります。いちいち操作する必要はありません。",
-   "zh-Hans": "每次遭遇都会自动以捕获或逃走结束，不用一下下点。",
-   "zh-Hant": "每次遭遇都會自動以捕獲或逃走結束，不用一下下點。"
+   "zh-Hans": "每次遭遇都会自动以捕获或逃走结束，不用手动点来点去地战斗。",
+   "zh-Hant": "每次遭遇都會自動以捕獲或逃走結束，不用自己一下一下點。"
   },
   "tm_step_3_t": {
    "en": "Your Dex fills up",
    "ko": "도감이 채워져요",
    "ja": "図鑑が埋まる",
-   "zh-Hans": "图鉴填满",
+   "zh-Hans": "图鉴渐渐填满",
    "zh-Hant": "圖鑑填滿"
   },
   "tm_step_3": {
@@ -371,13 +371,13 @@
    "ko": "메뉴 막대 화면",
    "ja": "メニューバーの画面",
    "zh-Hans": "菜单栏面板",
-   "zh-Hant": "選單欄面板"
+   "zh-Hant": "選單列面板"
   },
   "tm_shot_dex": {
    "en": "Seen and Captured in the Dex",
    "ko": "본 것과 잡은 것을 보여 주는 도감",
    "ja": "見た・捕まえたがわかる図鑑",
-   "zh-Hans": "显示见过和捕获的图鉴",
+   "zh-Hans": "图鉴里的“见过”和“已捕获”",
    "zh-Hant": "顯示見過和捕獲的圖鑑"
   },
   "tm_shot_settings": {
@@ -385,7 +385,7 @@
    "ko": "언제든 확인하는 설정",
    "ja": "いつでも確認できる設定",
    "zh-Hans": "随时可查看的设置",
-   "zh-Hant": "隨時可檢視的設定"
+   "zh-Hant": "隨時可查看的設定"
   },
   "tm_modes_kicker": {
    "en": "Privacy",
@@ -427,7 +427,7 @@
    "ko": "설치하면 바로 돌아가요. 가입도, 클라우드 대시보드도 없어요.",
    "ja": "インストールすればすぐ動きます。登録もクラウドのダッシュボードもありません。",
    "zh-Hans": "装好就能用，不用注册，也没有云端仪表盘。",
-   "zh-Hant": "裝好就能用，不用註冊，也沒有云端儀表盤。"
+   "zh-Hant": "裝好就能用，不用註冊，也沒有雲端儀表板。"
   },
   "tm_mode_2_t": {
    "en": "Dex stays on your Mac",
@@ -441,7 +441,7 @@
    "ko": "모은 기록은 Mac 안에 남아요. 공개 GitHub 저장소에는 배포한 버전의 코드와 설치 파일이 올라가요.",
    "ja": "集めた記録はMacの中に残ります。公開GitHubリポジトリには、リリースしたバージョンのコードとインストールファイルを置いています。",
    "zh-Hans": "收集的记录保存在 Mac 本地。公开的 GitHub 仓库里放着已发布版本的代码和安装文件。",
-   "zh-Hant": "收集的記錄儲存在 Mac 本地。公開的 GitHub 儲存庫裡放著已發布版本的程式碼和安裝檔案。"
+   "zh-Hant": "收集的記錄儲存在 Mac 本機。公開的 GitHub 儲存庫裡放著已發布版本的程式碼和安裝檔。"
   },
   "tm_install_title": {
    "en": "Two ways to install",
@@ -455,7 +455,7 @@
    "ko": "macOS 15 Sequoia 이상이 필요해요. 배포 빌드는 앱 안에서 업데이트돼요.",
    "ja": "macOS 15 Sequoia以降が必要です。リリース版はアプリ内でアップデートできます。",
    "zh-Hans": "需要 macOS 15 Sequoia 及以上。正式版可以在 App 内更新。",
-   "zh-Hant": "需要 macOS 15 Sequoia 及以上。正式版可以在 App 內更新。"
+   "zh-Hant": "需要 macOS 15 Sequoia 以上。正式版可以在 App 內自行更新。"
   },
   "tm_inst_dmg_t": {
    "en": "Download the DMG",
@@ -490,21 +490,21 @@
    "ko": "터미널이 편하면 명령 한 줄로 설치해요.",
    "ja": "ターミナル派なら、コマンド1行でインストールできます。",
    "zh-Hans": "习惯用终端的话，一行命令就能装好。",
-   "zh-Hant": "習慣用終端的話，一行命令就能裝好。"
+   "zh-Hant": "習慣用終端機的話，一行指令就能裝好。"
   },
   "tm_info_platform": {
    "en": "macOS menu bar app (Intel and Apple silicon)",
    "ko": "macOS 메뉴 막대 앱(Intel, Apple 실리콘)",
-   "ja": "macOSメニューバーアプリ(Intel・Appleシリコン)",
+   "ja": "macOSメニューバーアプリ（Intel・Appleシリコン）",
    "zh-Hans": "macOS 菜单栏 App（Intel、Apple 芯片）",
-   "zh-Hant": "macOS 選單欄 App（Intel、Apple 晶片）"
+   "zh-Hant": "macOS 選單列 App（Intel、Apple 晶片）"
   },
   "tm_info_requires": {
    "en": "macOS 15 Sequoia or later",
    "ko": "macOS 15 Sequoia 이상",
    "ja": "macOS 15 Sequoia以降",
    "zh-Hans": "macOS 15 Sequoia 及以上",
-   "zh-Hant": "macOS 15 Sequoia 及以上"
+   "zh-Hant": "macOS 15 Sequoia 以上"
   },
   "tm_info_account": {
    "en": "Not needed",
@@ -538,8 +538,8 @@
    "en": "The game doesn't need prompt or response text. Encounters come from how much you use the tools.",
    "ko": "게임에는 프롬프트나 답변 글이 필요 없어요. 조우는 도구를 얼마나 썼는지로 정해져요.",
    "ja": "ゲームにプロンプトや返答の本文は必要ありません。遭遇はツールの利用量で決まります。",
-   "zh-Hans": "游戏不需要提示词或回答的内容，遭遇是按你使用工具的量来决定的。",
-   "zh-Hant": "遊戲不需要提示詞或回答的內容，遭遇是按你使用工具的量來決定的。"
+   "zh-Hans": "游戏不需要提示词或回答的内容，遭遇取决于你用工具用了多少。",
+   "zh-Hant": "遊戲不需要提示詞或回答的內容，遭遇是依你使用工具的量來決定的。"
   },
   "tm_faq_1_q": {
    "en": "Which tools does it work with?",
@@ -566,8 +566,8 @@
    "en": "No. Encounters resolve on their own. Open the menu bar panel whenever you want to check progress or the Dex.",
    "ko": "아니요. 조우는 저절로 끝나요. 진행 상황이나 도감이 궁금할 때 메뉴 막대를 열어 보면 돼요.",
    "ja": "いいえ。遭遇は自動で終わります。進み具合や図鑑が気になったときに、メニューバーを開くだけです。",
-   "zh-Hans": "不需要。遭遇会自动结束。想看进度或图鉴时，打开菜单栏就行。",
-   "zh-Hant": "不需要。遭遇會自動結束。想看進度或圖鑑時，開啟選單欄就行。"
+   "zh-Hans": "不需要。遭遇会自动结束。想看进度或图鉴时，打开菜单栏面板就行。",
+   "zh-Hant": "不需要。遭遇會自動結束。想看進度或圖鑑時，打開選單列面板就行。"
   },
   "tm_faq_3_q": {
    "en": "Which Macs are supported?",
@@ -581,21 +581,21 @@
    "ko": "macOS 15 Sequoia 이상이면 Intel과 Apple 실리콘 Mac 모두에서 돌아가요.",
    "ja": "macOS 15 Sequoia以降なら、IntelとAppleシリコンのどちらのMacでも動きます。",
    "zh-Hans": "只要是 macOS 15 Sequoia 及以上，Intel 和 Apple 芯片的 Mac 都能用。",
-   "zh-Hant": "只要是 macOS 15 Sequoia 及以上，Intel 和 Apple 晶片的 Mac 都能用。"
+   "zh-Hant": "只要是 macOS 15 Sequoia 以上，Intel 和 Apple 晶片的 Mac 都能用。"
   },
   "tm_end_title": {
    "en": "Leave it open for one coding session",
    "ko": "코딩하는 동안 켜 두세요",
    "ja": "1回のコーディングのあいだ、開いておいて",
-   "zh-Hans": "写一次代码的时间，开着它就好",
-   "zh-Hant": "寫一次程式碼的時間，開著它就好"
+   "zh-Hans": "下次写代码时，开着它试试",
+   "zh-Hant": "寫一次程式的時間，開著它就好"
   },
   "tm_end_sub": {
    "en": "See what shows up in your menu bar.",
    "ko": "메뉴 막대에 뭐가 나타나는지 보세요.",
    "ja": "メニューバーに何が出てくるか見てみて。",
    "zh-Hans": "看看菜单栏里会冒出什么。",
-   "zh-Hant": "看看選單欄裡會冒出什麼。"
+   "zh-Hant": "看看選單列裡會冒出什麼。"
   }
  }
 }

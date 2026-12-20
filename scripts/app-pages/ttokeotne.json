@@ -218,7 +218,7 @@
    "ko": "또컸네는 출시를 준비 중인 iPhone 앱이에요. 사진첩에서 아이 얼굴을 찾아 눈·코·입 자리를 맞추고 날짜순으로 이어 줘요. 모든 처리는 iPhone 안에서 하고, 만든 영상은 카카오톡과 인스타그램으로 바로 보내요.",
    "ja": "トコンネは公開準備中のiPhoneアプリです。写真ライブラリから子どもの顔を見つけ、目・鼻・口の位置をそろえて日付順につなげます。処理はすべてiPhoneの中で行い、できた動画はカカオトークやInstagramにそのまま送れます。",
    "zh-Hans": "又长大了是一款即将推出的 iPhone App。它会从相册里找到孩子的脸，对齐眼睛、鼻子和嘴的位置，再按日期顺序串起来。所有处理都在 iPhone 里完成，做好的视频可以直接发到 KakaoTalk 或 Instagram。",
-   "zh-Hant": "又長大了是一款即將推出的 iPhone App。它會從相簿裡找到孩子的臉，對齊眼睛、鼻子和嘴的位置，再按日期順序串起來。所有處理都在 iPhone 裡完成，做好的影片可以直接發到 KakaoTalk 或 Instagram。"
+   "zh-Hant": "又長大了是一款即將推出的 iPhone App。它會從相簿裡找到孩子的臉，對齊眼睛、鼻子和嘴的位置，再依日期順序播放。所有處理都在 iPhone 裡完成，做好的成品可以直接傳到 KakaoTalk 或 Instagram。"
   },
   "tt_kicker": {
    "en": "iPhone app · Coming soon",
@@ -239,21 +239,21 @@
    "ko": "또컸네가 사진첩에서 아이 얼굴을 찾아 눈·코·입 자리를 맞추고 날짜순으로 이어 줘요. 하나하나 고르고 자를 일이 없어요.",
    "ja": "トコンネが写真ライブラリから子どもの顔を見つけ、目・鼻・口の位置をそろえて日付順につなげます。1枚ずつ選んだり切り抜いたりする必要はありません。",
    "zh-Hans": "又长大了会从相册里找出孩子的脸，对齐眼睛、鼻子和嘴的位置，按日期顺序串起来。不用一张张挑选、裁剪。",
-   "zh-Hant": "又長大了會從相簿裡找出孩子的臉，對齊眼睛、鼻子和嘴的位置，按日期順序串起來。不用一張張挑選、裁剪。"
+   "zh-Hant": "又長大了會從相簿裡找出孩子的臉，對齊眼睛、鼻子和嘴的位置，再依日期順序播放。不用一張張挑選、裁切。"
   },
   "tt_more": {
    "en": "Korean preview page",
    "ko": "또컸네 미리 보기",
-   "ja": "韓国語のプレビュー",
+   "ja": "韓国語のプレビューページ",
    "zh-Hans": "韩语预览页",
-   "zh-Hant": "韓語預覽頁"
+   "zh-Hant": "韓文預覽頁"
   },
   "tt_fact_device": {
    "en": "iPhone · iOS 18+",
    "ko": "iPhone · iOS 18 이상",
    "ja": "iPhone · iOS 18以降",
    "zh-Hans": "iPhone · iOS 18 及以上",
-   "zh-Hant": "iPhone · iOS 18 及以上"
+   "zh-Hant": "iPhone · iOS 18 以上"
   },
   "tt_fact_local": {
    "en": "Runs on your iPhone",
@@ -274,14 +274,14 @@
    "ko": "열고, 고르고, 보내요",
    "ja": "開いて、選んで、送る",
    "zh-Hans": "打开、选择、发送",
-   "zh-Hant": "開啟、選擇、傳送"
+   "zh-Hant": "打開、選擇、傳出去"
   },
   "tt_how_sub": {
    "en": "The child in these screens, Seoa, is a made-up example.",
    "ko": "화면 속 아이 '서아'는 가상의 예시예요.",
    "ja": "画面の子ども「ソア」は架空の例です。",
    "zh-Hans": "画面里的孩子 Seoa（서아）是虚构的示例。",
-   "zh-Hant": "畫面裡的孩子 Seoa（서아）是虛構的示例。"
+   "zh-Hant": "畫面裡的孩子 Seoa（서아）是虛構的範例。"
   },
   "tt_step_0_t": {
    "en": "See today",
@@ -293,8 +293,8 @@
   "tt_step_0": {
    "en": "The first screen shows how many days old your child is today, with this week's faces.",
    "ko": "첫 화면에서 아이가 오늘 며칠째인지, 이번 주 얼굴이 어땠는지 보여 줘요.",
-   "ja": "最初の画面で、子どもが今日で何日目か、今週の顔がどうだったかを見せてくれます。",
-   "zh-Hans": "首页会显示孩子今天是第几天，还有这一周的样子。",
+   "ja": "最初の画面に、子どもが今日で生後何日かと、今週の顔が表示されます。",
+   "zh-Hans": "首页会显示孩子今天出生第几天，还有这一周的样子。",
    "zh-Hant": "首頁會顯示孩子今天是第幾天，還有這一週的樣子。"
   },
   "tt_step_1_t": {
@@ -316,14 +316,14 @@
    "ko": "보내기",
    "ja": "送る",
    "zh-Hans": "发出去",
-   "zh-Hant": "發出去"
+   "zh-Hant": "傳出去"
   },
   "tt_step_2": {
    "en": "Send it to KakaoTalk or Instagram Stories, Reels, or posts, or save it to Photos.",
    "ko": "카카오톡, 인스타그램 스토리·릴스·게시물로 보내거나 사진첩에 저장해요.",
    "ja": "カカオトーク、Instagramのストーリーズ・リール・投稿に送るか、写真ライブラリに保存します。",
    "zh-Hans": "可以发到 KakaoTalk、Instagram 快拍、Reels 或帖子，也可以存到相册。",
-   "zh-Hant": "可以發到 KakaoTalk、Instagram 限時動態、Reels 或貼文，也可以存到相簿。"
+   "zh-Hant": "可以傳到 KakaoTalk、Instagram 限時動態、Reels 或貼文，也可以存到相簿。"
   },
   "tt_kinds_kicker": {
    "en": "Seven kinds",
@@ -344,7 +344,7 @@
    "ko": "얼굴과 매일 찍은 사진을 날짜순으로 모아 만들어요.",
    "ja": "顔と毎日撮った写真を、日付順に集めて作ります。",
    "zh-Hans": "把脸和每天拍的照片按日期收集起来。",
-   "zh-Hant": "把臉和每天拍的照片按日期收集起來。"
+   "zh-Hant": "把臉和每天拍的照片依日期收集起來。"
   },
   "tt_kind_0_n": {
    "en": "Growing face",
@@ -399,7 +399,7 @@
    "en": "Daily outfit photos at the front door, as a video",
    "ko": "현관 앞 등원룩이 하루하루 이어지는 영상",
    "ja": "玄関前の登園コーデが毎日つながる動画",
-   "zh-Hans": "门口每天的上学穿搭连成视频",
+   "zh-Hans": "每天在门口拍的穿搭照，连成视频",
    "zh-Hant": "門口每天的上學穿搭連成影片"
   },
   "tt_kind_4_n": {
@@ -413,7 +413,7 @@
    "en": "A month of outfits on one diary page",
    "ko": "한 달 등원룩을 다이어리처럼 한 장에",
    "ja": "1か月の登園コーデを日記のように1枚に",
-   "zh-Hans": "一个月的穿搭像手帐一样排在一页",
+   "zh-Hans": "一个月的穿搭，排成一页日记",
    "zh-Hant": "一個月的穿搭像手帳一樣排在一頁"
   },
   "tt_kind_5_n": {
@@ -470,7 +470,7 @@
    "ko": "얼굴 찾기부터 영상 만들기까지 전부 이 폰 안에서 해요. 어디에도 올리지 않으니 저희도 아이 사진을 볼 수 없어요.",
    "ja": "顔探しから動画作りまで、すべてこのスマホの中で行います。どこにもアップロードしないので、私たちも子どもの写真を見ることはできません。",
    "zh-Hans": "从找脸到做视频，全都在这台手机里完成。不会上传到任何地方，所以我们也看不到孩子的照片。",
-   "zh-Hant": "從找臉到做影片，全都在這臺手機裡完成。不會上傳到任何地方，所以我們也看不到孩子的照片。"
+   "zh-Hant": "從找臉到做影片，全都在這支手機裡完成。不會上傳到任何地方，所以我們也看不到孩子的照片。"
   },
   "tt_mode_1_t": {
    "en": "Adjust before you send",
@@ -489,9 +489,9 @@
   "tt_info_platform": {
    "en": "iPhone with iOS 18 or later",
    "ko": "iPhone, iOS 18 이상",
-   "ja": "iPhone(iOS 18以降)",
+   "ja": "iPhone（iOS 18以降）",
    "zh-Hans": "iPhone，iOS 18 及以上",
-   "zh-Hant": "iPhone，iOS 18 及以上"
+   "zh-Hant": "iPhone，iOS 18 以上"
   },
   "tt_info_status": {
    "en": "Getting ready for the App Store",
@@ -505,12 +505,12 @@
    "ko": "한국어",
    "ja": "韓国語",
    "zh-Hans": "韩语",
-   "zh-Hant": "韓語"
+   "zh-Hant": "韓文"
   },
   "tt_info_account": {
    "en": "None. No server, analytics, or ads",
    "ko": "없어요. 서버·분석·광고도 없어요",
-   "ja": "なし(サーバー・分析・広告もなし)",
+   "ja": "なし（サーバー・分析・広告もなし）",
    "zh-Hans": "无需账号，也没有服务器、分析和广告",
    "zh-Hant": "無需帳號，也沒有伺服器、分析和廣告"
   },
@@ -525,7 +525,7 @@
    "en": "KakaoTalk, Instagram, Photos",
    "ko": "카카오톡, 인스타그램, 사진첩",
    "ja": "カカオトーク、Instagram、写真",
-   "zh-Hans": "KakaoTalk、Instagram、相册",
+   "zh-Hans": "KakaoTalk、Instagram、照片",
    "zh-Hant": "KakaoTalk、Instagram、相簿"
   },
   "tt_faq_0_q": {
@@ -539,8 +539,8 @@
    "en": "All on your iPhone. There's no server and no analytics or ad tools, so photos, face data, and names never leave the phone.",
    "ko": "전부 기기 안에서 처리해요. 서버가 없고 분석·광고 도구도 쓰지 않아서 사진, 얼굴 정보, 이름이 폰 밖으로 나가지 않아요.",
    "ja": "すべて端末の中で処理します。サーバーも分析・広告ツールもないので、写真・顔の情報・名前がスマホの外に出ることはありません。",
-   "zh-Hans": "全部在设备里处理。没有服务器，也不用分析和广告工具，照片、面部信息和名字都不会离开手机。",
-   "zh-Hant": "全部在裝置裡處理。沒有伺服器，也不用分析和廣告工具，照片、臉部資訊和名字都不會離開手機。"
+   "zh-Hans": "全部在 iPhone 里处理。没有服务器，也不用分析和广告工具，照片、面部信息和名字都不会离开手机。",
+   "zh-Hant": "全部在 iPhone 裡處理。沒有伺服器，也不用分析和廣告工具，照片、臉部資料和名字都不會離開手機。"
   },
   "tt_faq_1_q": {
    "en": "Can I use it for more than one child?",
@@ -561,14 +561,14 @@
    "ko": "언제 나와요?",
    "ja": "いつ公開されますか？",
    "zh-Hans": "什么时候上线？",
-   "zh-Hant": "什麼時候上線？"
+   "zh-Hant": "什麼時候推出？"
   },
   "tt_faq_2_a": {
    "en": "We're getting it ready for the App Store. We'll announce it on this site when it's out.",
    "ko": "App Store 출시를 준비하고 있어요. 출시하면 이 사이트에서 알려 드릴게요.",
    "ja": "App Storeでの公開を準備しています。公開したらこのサイトでお知らせします。",
    "zh-Hans": "正在准备上架 App Store。上线后会在本网站通知。",
-   "zh-Hant": "正在準備在 App Store 上架。上線後會在本網站通知。"
+   "zh-Hant": "正在準備在 App Store 上架。推出後會在本網站公告。"
   },
   "tt_faq_3_q": {
    "en": "What if I have a lot of photos?",
