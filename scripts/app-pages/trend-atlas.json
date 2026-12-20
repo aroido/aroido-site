@@ -14,8 +14,7 @@
  "alternateName": [
   "유행계보",
   "流行系譜",
-  "流行谱系",
-  "流行譜系"
+  "流行谱系"
  ],
  "ld": {
   "type": "WebApplication",
@@ -202,14 +201,14 @@
    "ko": "유행계보 · 스레드에서 갈라진 온라인 공간 900여 곳의 계보 | Aroido",
    "ja": "流行系譜 · Threadsから枝分かれした900超のオンライン空間 | Aroido",
    "zh-Hans": "流行谱系 · Threads 上 900 多个线上空间的谱系 | Aroido",
-   "zh-Hant": "流行譜系 · 從 Threads 分出的 900 多個線上空間 | Aroido"
+   "zh-Hant": "流行系譜 · 從 Threads 分出的 900 多個線上空間 | Aroido"
   },
   "ga_meta_description": {
    "en": "Trend Atlas records the online spaces that spread on Threads, starting from Sansa, an online temple that opened on October 27. Roll the dice to visit one, browse the full list, or follow the tree by date.",
    "ko": "유행계보는 10월 27일 문을 연 온라인 절 '산사'에서 시작해 스레드에서 퍼진 온라인 공간들을 기록해요. 주사위를 굴려 한 곳에 들르거나, 전체 목록을 보거나, 날짜별 계보를 따라가 보세요.",
    "ja": "流行系譜は、10月27日に開かれたオンライン寺院「山寺（サンサ）」から始まり、Threadsで広がったオンライン空間を記録しています。サイコロを振って1つ訪ねたり、一覧を見たり、日付ごとの系譜をたどったりできます。",
    "zh-Hans": "流行谱系记录了在 Threads 上流行开来的线上空间，起点是 10 月 27 日上线的线上寺庙“山寺”。可以掷骰子随机去一个、浏览完整列表，或按日期追溯谱系。",
-   "zh-Hant": "流行譜系記錄了從 10 月 27 日開張的線上寺廟「山寺」開始、在 Threads 上擴散開來的線上空間。可以擲骰子隨機去一個、瀏覽完整清單，或依日期追溯譜系。"
+   "zh-Hant": "流行系譜記錄了從 10 月 27 日開張的線上寺廟「山寺」開始、在 Threads 上擴散開來的線上空間。可以擲骰子隨機去一個、瀏覽完整清單，或依日期追溯系譜。"
   },
   "ga_kicker": {
    "en": "Web archive · Free",
@@ -230,7 +229,7 @@
    "ko": "10월 27일, 브라우저로 들어가 다른 사람들과 같이 머무는 온라인 절 '산사'가 열렸어요. 그 뒤로 사람들이 저마다 공간을 만들기 시작했고, 유행계보는 그 공간들이 날마다 어떻게 갈라졌는지 기록해요.",
    "ja": "10月27日、ブラウザで入ってほかの人と一緒に過ごすオンライン寺院「山寺（サンサ）」が開かれました。その後、多くの人が自分の空間を作りはじめ、流行系譜はそれらが日ごとにどう枝分かれしたかを記録しています。",
    "zh-Hans": "10 月 27 日，线上寺庙“山寺”上线了：用浏览器就能进入，和其他访客共处。此后大家纷纷做起自己的空间，流行谱系逐日记录它们是怎样衍生开来的。",
-   "zh-Hant": "10 月 27 日，一座用瀏覽器就能進去、和其他訪客待在一起的線上寺廟「山寺」開張了。之後大家紛紛做起自己的空間，流行譜系逐日記錄它們是怎麼分支出去的。"
+   "zh-Hant": "10 月 27 日，一座用瀏覽器就能進去、和其他訪客待在一起的線上寺廟「山寺」開張了。之後大家紛紛做起自己的空間，流行系譜逐日記錄它們是怎麼分支出去的。"
   },
   "ga_cta_how": {
    "en": "What's inside",
@@ -272,7 +271,7 @@
    "ko": "주사위를 굴리고, 공간을 열고, 계보를 따라가요",
    "ja": "サイコロを振って、空間を開いて、系譜をたどる",
    "zh-Hans": "掷骰子、打开空间、追溯谱系",
-   "zh-Hant": "擲骰子、打開空間、追溯譜系"
+   "zh-Hant": "擲骰子、打開空間、追溯系譜"
   },
   "ga_step_0_t": {
    "en": "Roll the dice",
@@ -282,11 +281,11 @@
    "zh-Hant": "擲骰子"
   },
   "ga_step_0": {
-   "en": "In \"One lap of the tree,\" you move as many squares as you roll and open the space you land on.",
+   "en": "In \"A trip around the atlas,\" you move as many squares as you roll and open the space you land on.",
    "ko": "'계보 한 바퀴'에서 주사위를 굴린 만큼 칸을 옮겨, 멈춘 칸의 공간을 열어 봐요.",
    "ja": "「系譜ひと回り」でサイコロを振り、出た目の数だけ進んで、止まったマスの空間を開きます。",
-   "zh-Hans": "在“谱系一圈”里掷骰子，掷出几点就走几格，然后打开落脚那一格的空间。",
-   "zh-Hant": "在「譜系一圈」裡，擲出幾點就走幾格，並打開停下那一格的空間。"
+   "zh-Hans": "在“绕谱系一圈”里掷骰子，掷出几点就走几格，然后打开落脚那一格的空间。",
+   "zh-Hant": "在「繞系譜一圈」裡，擲出幾點就走幾格，並打開停下那一格的空間。"
   },
   "ga_step_1_t": {
    "en": "Read about each space",
@@ -307,7 +306,7 @@
    "ko": "날짜별 계보",
    "ja": "日付ごとの系譜",
    "zh-Hans": "按日期看谱系",
-   "zh-Hant": "依日期看譜系"
+   "zh-Hant": "依日期看系譜"
   },
   "ga_step_2": {
    "en": "See how many new spaces appeared each day after the first one.",
@@ -345,18 +344,18 @@
    "zh-Hant": "分成娛樂、宗教、休息、旅行、學習·運動，可以依分類篩選。"
   },
   "ga_mode_1_t": {
-   "en": "Report a missing space",
+   "en": "Suggest a missing space",
    "ko": "빠진 공간 제보",
    "ja": "未掲載の空間を報告",
-   "zh-Hans": "提交遗漏的空间",
-   "zh-Hant": "提交遺漏的空間"
+   "zh-Hans": "推荐遗漏的空间",
+   "zh-Hant": "推薦遺漏的空間"
   },
   "ga_mode_1_b": {
-   "en": "Found a space that isn't listed? Send it with the report button.",
+   "en": "Found a space that isn't listed? Send it with the \"Suggest a space\" button.",
    "ko": "목록에 없는 공간을 찾으면 제보하기로 알려 주세요.",
    "ja": "一覧にない空間を見つけたら、報告ボタンから送ってください。",
-   "zh-Hans": "发现列表里没有的空间，可以用“提交”按钮告诉我们。",
-   "zh-Hant": "發現清單裡沒有的空間，可以用「提交」按鈕告訴我們。"
+   "zh-Hans": "发现列表里没有的空间，可以用“推荐空间”按钮告诉我们。",
+   "zh-Hant": "發現清單裡沒有的空間，可以用「推薦空間」按鈕告訴我們。"
   },
   "ga_mode_2_t": {
    "en": "News on Threads",
@@ -398,7 +397,7 @@
    "ko": "유행계보는 뭔가요?",
    "ja": "流行系譜とは？",
    "zh-Hans": "流行谱系是什么？",
-   "zh-Hant": "流行譜系是什麼？"
+   "zh-Hant": "流行系譜是什麼？"
   },
   "ga_faq_0_a": {
    "en": "A record of the online spaces that spread on Threads, starting with the online temple Sansa on October 27. Each one is a place you enter in the browser and spend time in with other people.",
@@ -419,21 +418,21 @@
    "ko": "아니요. 공간마다 만든 사람이 따로 있고, 각 공간 쪽에 이름을 적어 두었어요. 유행계보는 모으고 정리하는 일을 해요.",
    "ja": "いいえ。空間はそれぞれ別の人が作ったもので、各ページに作った人を載せています。流行系譜はそれらを集めて整理しています。",
    "zh-Hans": "不是。每个空间都有各自的制作者，页面上写着是谁做的。流行谱系负责收集和整理。",
-   "zh-Hant": "不是。每個空間都有各自的製作者，頁面上寫著是誰做的。流行譜系負責收集和整理。"
+   "zh-Hant": "不是。每個空間都有各自的製作者，頁面上寫著是誰做的。流行系譜負責收集和整理。"
   },
   "ga_faq_2_q": {
    "en": "How do I add a space that's missing?",
    "ko": "빠진 공간은 어떻게 알리나요?",
    "ja": "載っていない空間はどう知らせればいいですか？",
-   "zh-Hans": "怎么提交遗漏的空间？",
-   "zh-Hant": "怎麼提交遺漏的空間？"
+   "zh-Hans": "怎么推荐遗漏的空间？",
+   "zh-Hant": "怎麼推薦遺漏的空間？"
   },
   "ga_faq_2_a": {
-   "en": "Use the report button on the site and send the space's link.",
+   "en": "Use the \"Suggest a space\" button on the site and send the space's link.",
    "ko": "사이트의 제보하기 버튼으로 공간 링크를 보내 주세요.",
    "ja": "サイトの報告ボタンから、空間のリンクを送ってください。",
-   "zh-Hans": "在网站上点“提交”按钮，把空间链接发给我们。",
-   "zh-Hant": "在網站上點「提交」按鈕，把空間連結傳給我們。"
+   "zh-Hans": "在网站上点“推荐空间”按钮，把空间链接发给我们。",
+   "zh-Hant": "在網站上點「推薦空間」按鈕，把空間連結傳給我們。"
   },
   "ga_faq_3_q": {
    "en": "Which languages does it support?",

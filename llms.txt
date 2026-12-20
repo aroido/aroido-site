@@ -24,6 +24,18 @@ Product availability and language support differ by product. Some iPhone apps ar
 - [Snow Village (눈 오는 마을)](https://aroido.com/projects/snow-village/): Play at https://snow.aroido.com/. Up to 40 people per room. Shared winter village with a Christmas market. Walk with other visitors, browse the stalls, hunt for gift boxes, and go sledding. No login. Korean, English, and Japanese.
 - [Trend Atlas (유행계보)](https://aroido.com/projects/trend-atlas/): Open at https://gyebo.aroido.com/. Maps how more than 900 online spaces branched from one online temple on Threads. Korean, English, Traditional Chinese, Simplified Chinese, and Vietnamese.
 
+## Localized pages and product names
+
+The site is available in English (https://aroido.com/), Korean (https://aroido.com/ko/), Japanese (https://aroido.com/ja/), Simplified Chinese (https://aroido.com/zh-hans/), and Traditional Chinese (https://aroido.com/zh-hant/). Product names used on those pages:
+
+- Kkochi Pocha: 꼬치 포차 (ko), コチポチャ (ja), 韩摊串串 (zh-Hans), 韓攤串串 (zh-Hant)
+- Snow Village: 눈 오는 마을 (ko), 雪ふる村 (ja), 下雪的小镇 (zh-Hans), 下雪的小鎮 (zh-Hant)
+- Trend Atlas: 유행계보 (ko), 流行系譜 (ja), 流行谱系 (zh-Hans), 流行系譜 (zh-Hant)
+- Photo Arrival: 사진도착 (ko), 写真到着 (ja), 照片到达 (zh-Hans), 照片到達 (zh-Hant)
+- Mongle Picture Diary: 몽글그림일기 (ko), モングル絵日記 (ja), Mongle 图画日记 (zh-Hans), Mongle 圖畫日記 (zh-Hant)
+- Ttokeotne: 또컸네 (ko), トコンネ (ja), 又长大了 (zh-Hans), 又長大了 (zh-Hant)
+- Hobocode, VibeSmith, LayoutRecall, Tokenmon, and Gallery 3 keep their English names in every language. Hobocode is written 호보코드 in Korean.
+
 ## Company pages
 
 - [All products](https://aroido.com/projects/)

@@ -1,5 +1,5 @@
 ---
-title: "When the Ad Editor Said Very Good"
+title: "When the Ad Editor Said Excellent"
 date: "2026-12-18T10:04:01+09:00"
 excerpt: "We turned existing Hobocode videos into a fuller set of app campaign assets. The editor’s rating rose immediately. The delivery report answered a different question."
 slug: "when-the-ad-editor-said-very-good"
@@ -36,11 +36,11 @@ We went back to the short videos we had already produced and pulled out stills i
 
 That difference matters when you go back to an existing video and ask it to supply a still. A beat that reads well in motion can be too busy in a single frame. A call to action that has its own moment at the end of the video might need to sit beside the scene in a wide image. Starting with an example we already liked meant we could make those choices while keeping the story consistent across formats.
 
-Video had its own extra step. The picker we used in that campaign took YouTube links. Our local exports had to make it onto YouTube before we could attach them. We used existing vertical edits and made separate 16:9 versions for a few of the videos. The work was a mix of editing and getting files into a form the campaign could actually select. We also completed the missing text fields. By the end of the pass, the editor showed “Very good.”
+Video had its own extra step. The picker we used in that campaign took YouTube links. Our local exports had to make it onto YouTube before we could attach them. We used existing vertical edits and made separate 16:9 versions for a few of the videos. The work was a mix of editing and getting files into a form the campaign could actually select. We also completed the missing text fields. By the end of the pass, the editor showed “Excellent.”
 
 ### Where we stopped drawing conclusions
 
-We could verify the change in the editor while we were still looking at the asset group. The files were attached and the rating had moved from poor to very good. We then went back to the delivery report. At the end of the November 11 session, the campaign was still eligible and learning. The report for the same October 13 through November 11 window showed the same impression count as the morning check. The two observations were made on the same day, and our record from that session contains no later reporting window that would let us evaluate the effect of the edits.
+We could verify the change in the editor while we were still looking at the asset group. The files were attached and the rating had moved from Poor to Excellent. We then went back to the delivery report. At the end of the November 11 session, the campaign was still eligible and learning. The report for the same October 13 through November 11 window showed the same impression count as the morning check. The two observations were made on the same day, and our record from that session contains no later reporting window that would let us evaluate the effect of the edits.
 
 That left us with a narrower answer than we wanted when we opened the account. We had fixed a gap in the materials available to the campaign. The cause of the low delivery was still open. Even if the next report had shown more impressions, we would have needed to look at the dates and what else changed before crediting the library still, the videos, or the text. We added them in one pass, so the work itself could never tell us which piece mattered most.
 
