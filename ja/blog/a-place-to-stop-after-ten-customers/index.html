@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ja-JP" data-static-meta="true" data-locale="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
+    <title>十人目のお客さんの後に、閉店できる場所を | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="コチポチャの強化画面に閉店の選択肢を加えました。途中で終わった営業に、分かりやすい区切りが必要だったかを調べます。" />
+    <link rel="canonical" href="https://aroido.com/ja/blog/a-place-to-stop-after-ten-customers/" />
+    <link rel="alternate" hreflang="en" href="https://aroido.com/blog/a-place-to-stop-after-ten-customers/" />
+    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/a-place-to-stop-after-ten-customers/" />
+    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/a-place-to-stop-after-ten-customers/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/a-place-to-stop-after-ten-customers/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://aroido.com/zh-hant/blog/a-place-to-stop-after-ten-customers/" />
+    <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/a-place-to-stop-after-ten-customers/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aroido" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:title" content="十人目のお客さんの後に、閉店できる場所を | Aroido Blog" />
+    <meta property="og:description" content="コチポチャの強化画面に閉店の選択肢を加えました。途中で終わった営業に、分かりやすい区切りが必要だったかを調べます。" />
+    <meta property="og:url" content="https://aroido.com/ja/blog/a-place-to-stop-after-ten-customers/" />
+    <meta property="og:image" content="https://aroido.com/assets/blog/a-place-to-stop-after-ten-customers/closing-choice.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="十人目のお客さんの後に、閉店できる場所を | Aroido Blog" />
+    <meta name="twitter:description" content="コチポチャの強化画面に閉店の選択肢を加えました。途中で終わった営業に、分かりやすい区切りが必要だったかを調べます。" />
+    <meta name="twitter:image" content="https://aroido.com/assets/blog/a-place-to-stop-after-ten-customers/closing-choice.webp" />
+    <meta name="theme-color" content="#171815" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "十人目のお客さんの後に、閉店できる場所を",
+  "description": "コチポチャの強化画面に閉店の選択肢を加えました。途中で終わった営業に、分かりやすい区切りが必要だったかを調べます。",
+  "datePublished": "2026-12-21T00:58:54.000Z",
+  "dateModified": "2026-12-21T01:05:30.778Z",
+  "inLanguage": "ja-JP",
+  "mainEntityOfPage": "https://aroido.com/ja/blog/a-place-to-stop-after-ten-customers/",
+  "url": "https://aroido.com/ja/blog/a-place-to-stop-after-ten-customers/",
+  "keywords": [
+    "kkochi-pocha",
+    "game-design",
+    "product-development",
+    "analytics"
+  ],
+  "image": [
+    "https://aroido.com/assets/blog/a-place-to-stop-after-ten-customers/closing-choice.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "url": "https://aroido.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-app-icon-dark-512.png"
+    }
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      window.gtag = window.gtag || gtag;
+      gtag("js", new Date());
+      gtag("config", "G-WWH8VEQSRM");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
+  </head>
+  <body class="hv2 ap pg pg-blog">
+    <!-- Generated by scripts/build-blog.mjs. Do not edit directly. -->
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">本文へスキップ</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/ja/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill pg-pill" href="#main"><span data-i18n="hv2_nav_blog">ブログ</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">JA</span><span class="sr" data-i18n="hv2_nav_lang">言語</span></button>
+        <a class="hbtn hide-m" href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">すべてのアプリ</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/blog/a-place-to-stop-after-ten-customers/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/blog/a-place-to-stop-after-ten-customers/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/blog/a-place-to-stop-after-ten-customers/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/blog/a-place-to-stop-after-ten-customers/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/blog/a-place-to-stop-after-ten-customers/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="すべてのアプリ" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/ja/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">閉じる</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhoneアプリ</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ja/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">近くに来ると知らせてくれるメモ</small></span></a><a class="mapp" style="--i:1" href="/ja/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">写真到着</b><small data-i18n="hv2_apps_arrival_line">送った写真が、相手のウィジェットに届きます</small></span></a><a class="mapp" style="--i:2" href="/ja/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">モングル絵日記</b><small data-i18n="hv2_apps_mongle_line">写真数枚が絵日記になります</small></span></a><a class="mapp" style="--i:3" href="/ja/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">トコンネ</b><small data-i18n="hv2_apps_ttokeotne_line">写真で振り返る子どもの成長</small></span></a><a class="mapp" style="--i:4" href="/ja/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">捨てられない物を飾る、自分の展示室</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">ブラウザゲーム</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/ja/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">コチポチャ</b><small data-i18n="hv2_apps_kkochi_line">注文どおりに刺して、焼いて、タレを塗ります</small></span></a><a class="mapp" style="--i:6" href="/ja/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">雪ふる村</b><small data-i18n="hv2_apps_snow_line">みんなで歩くクリスマスマーケット</small></span></a><a class="mapp" style="--i:7" href="/ja/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行系譜</b><small data-i18n="hv2_apps_gyebo_line">900を超えるオンライン空間の系譜</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Macツール</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/ja/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AIコーディングの利用量がモンスターになります</small></span></a><a class="mapp" style="--i:9" href="/ja/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">崩れたディスプレイ配置を元に戻します</small></span></a><a class="mapp" style="--i:10" href="/ja/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">リポジトリごとにずれたAIコーディング設定を見つけます</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/ja/#news" data-i18n="hv2_nav_news">お知らせ</a><a style="--i:12" href="/ja/#studio" data-i18n="hv2_nav_studio">スタジオ</a><a style="--i:13" href="/ja/projects/" data-i18n="nav_projects">製品</a><a style="--i:14" href="/ja/team/" data-i18n="nav_team">チーム</a><a style="--i:15" href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a style="--i:16" href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
+
+      <article class="article-shell">
+        <section class="article-hero">
+          <p class="kicker" data-i18n="blog_post_label">ブログ記事</p>
+          <a class="inline-link article-back-link" href="/ja/blog/" data-i18n="blog_back_to_blog">ブログに戻る</a>
+          <h1>十人目の<wbr>お客さんの<wbr>後に、<wbr>閉店できる<wbr>場所を</h1>
+          <p class="article-excerpt">コチポチャの強化画面に閉店の選択肢を加えました。途中で終わった営業に、分かりやすい区切りが必要だったかを調べます。</p>
+          <div class="article-meta">
+            <span>2026年12月21日</span>
+            <span>約5分で読めます</span>
+          </div>
+          
+        </section>
+
+        <div class="article-layout">
+          <section class="article-body">
+            <div class="article-prose">
+<p>十人目のお客さんが屋台を後にしました。焼き台が静かになり、三枚の強化カードが選ばれるのを待っています。串焼きの屋台を営むブラウザーゲーム、<a href="https://kkochi.aroido.com/" rel="noreferrer" target="_blank">コチポチャ</a>を続けるか考えるのにちょうどよい時間です。閉店できるようにするまでは、カードの画面で一息つく意味があるのは、続けたい人だけでした。そこで、カードの上にここまでの成果を表示し、下に今日の営業を終える選択肢を置きました。</p>
+<h3>途中で<wbr>終わった<wbr>営業を<wbr>読み解く</h3>
+<p>毎日のソロモードでは、一回の営業をどこまで続けられるかを競います。次々に来るお客さんに料理を出し、ときどき一息ついて、その後の展開を変えるカードを選びます。2026年12月8日から14日に初めて訪れた人の初回プレイを調べると、毎日の営業のおよそ十回に六回は、結果画面の記録がないままプレイヤーが画面を離れていました。記録がどこで途切れたかは分かります。離れた理由までは分かりません。</p>
+<p>離れる直前のお客さんには正しく料理を出せていたことが多く、ハートの残ったプレイも多くありました。二分以上続けてから離れた初回プレイは、ほとんどが十人目を過ぎていました。大幅に短い営業にすると、自分でそこまで進んでいた人のプレイを途中で終わらせてしまいます。同じ調査では、五人目を通過した人のほぼ全員が六人目に進みました。初めての人に示す最初の目標は五人に正しく料理を出すこととし、達成しても営業は続くようにしました。</p>
+<p>途中で去った人は十分楽しんだのかもしれません。用事が入ったり、興味が薄れたりした可能性もあります。イベントの履歴だけでは見分けがつきません。そこで、もともと一息つく場面で始めた営業をきちんと終えられるようにしたらどうなるかを確かめることにしました。</p>
+<p><img src="/assets/blog/a-place-to-stop-after-ten-customers/upgrade-break.webp" alt="十人目の後に三枚の強化カードとスキップの選択肢が並ぶ韓国語の毎日の営業画面" loading="lazy" decoding="async" /></p>
+<p><em>現在のコードを、モバイルのブラウザープロファイルでローカル実行しました。実験の割り当てにより途中集計を表示していない画面です。ゲームはカードの選択かスキップを待ちます。</em></p>
+<h3>一息つく<wbr>画面に<wbr>閉店の<wbr>選択を<wbr>置く</h3>
+<p>カードを選んでいる間は、もともとゲームが待ってくれます。タイマーを気にせず閉店を考えられます。新しい表示がある場合、カードの上にあるレシート風の小さな枠で、第一区切りが終わったと伝えます。対応したお客さんの数、ゲーム内の売上、現在の順位が見えます。ここで閉店しても今日の記録が残ると書いてあります。十人目の後と、十五人目や二十人目など、その後にカードを選ぶ場面で表示されます。</p>
+<p><img src="/assets/blog/a-place-to-stop-after-ten-customers/closing-choice.webp" alt="同じ強化カードの画面で、カードの上に途中集計、下に閉店の選択肢がある" loading="lazy" decoding="async" /></p>
+<p><em>途中集計を表示した現在のローカル実行画面です。金額はテストプレイで得た架空の売上です。画面の中心には三枚の強化カードが残っています。</em></p>
+<p>閉店の操作には確認を挟みます。一度押すともう一度押すようボタンの文言が変わります。三秒以内に二度目を押すと、従来の閉店処理で営業が終わります。別の終了方法を増やさずに、いつもの結果画面とレシートを使えました。続けるつもりの人が誤って触れただけで営業が終わることも減らせます。</p>
+<p>カードの上下で役割を分けました。上ではここまでの営業を振り返れます。下では次に選べる強化を見たうえで、ここまでにするかを決められます。続けたい人には、そのままカードが次に進む理由になります。</p>
+<p><img src="/assets/blog/a-place-to-stop-after-ten-customers/finished-shift.webp" alt="閉店を確定した後に表示される毎日の営業の結果画面" loading="lazy" decoding="async" /></p>
+<p><em>現在のローカル実行で閉店を二度押した後の画面です。テストプレイのレシートと再挑戦ボタンが表示されます。</em></p>
+<h3>選べる<wbr>ところまで<wbr>来た<wbr>人を<wbr>数える</h3>
+<p><a href="https://github.com/aroido/kkochi-pocha/pull/241" rel="noreferrer" target="_blank">実装の記録</a>には、同じブラウザーを二つのグループのうち常に同じ側に割り当てる比較方法が記されています。どちらも十人目の後の強化画面に到達したことを記録します。一方には途中集計と閉店の選択肢が、もう一方には従来の強化画面が表示されます。どちらのグループでも営業を続けられます。</p>
+<p>比較の対象は、初回の毎日の営業で実際にその画面まで来た新規訪問者です。ゲームを開いた全員を対象にすると、選択する機会がなかった人まで分母に入ります。画面が表示されてから三十分以内に結果画面に進むか、新しい営業を始めるかを調べる計画です。閉店しやすくすることで、本来もっと楽しめた営業が短くなる可能性もあるため、十五人目への到達も確認します。閉店ボタンには専用のイベントがあり、新しい経路の利用が分かります。結果画面と新しい営業の記録は、両グループでその後に起きたことの比較に使えます。</p>
+<p>ローカルでは、どちらの割り当ても同じ強化画面に到達し、閉店を確定すると結果が表示されることを確認しました。観測期間を通して実際のプレイヤーがどう反応するかは、ローカル実行だけでは分かりません。初回プレイの調査で変更の理由が見つかり、比較によってその変更の効果を調べられます。</p>
+<p>自分のゲームで途中までのプレイを見つけたら、プレイヤーが去る前に最後にできたことを見てみてください。そこで達成したことを示し、続けるか終えるか選べる場面を探します。結果を見る前に、誰がその選択をできたかを記録しておきます。私たちの屋台では、十人目が帰った後に焼き台が静まり、プレイヤーには持ち帰りたいと思える成果がありました。</p>
+            </div>
+
+          <nav class="article-nav" aria-label="Article navigation">
+            <div class="article-nav-card is-empty" aria-hidden="true"></div>
+            <a class="article-nav-card" href="/ja/blog/the-phone-sized-test-that-changed-two-words/">
+                    <span class="mini-label" data-i18n="blog_article_nav_next">次の記事</span>
+                    <strong>小さなスマートフォンで確かめて変えた二つの単語</strong>
+                  </a>
+          </nav>
+          </section>
+
+          <aside class="article-aside">
+            <div class="article-aside-card">
+              <p class="section-eyebrow" data-i18n="blog_related_reads">関連記事</p>
+              <ul class="article-recent-list">
+                
+                      <li>
+                        <a href="/ja/blog/when-two-stars-need-a-next-step/">星2つの結果に、次の一歩が必要なとき</a>
+                        <span>コチポチャで星3つの目標を残したまま、シーズンの精算画面で、プレイヤーが次に変えられることを示すことにした理由です。</span>
+                      </li>
+                      <li>
+                        <a href="/ja/blog/fair-surprises-in-a-real-time-race/">リアルタイムのレースで、サプライズを公平にする</a>
+                        <span>コチポチャには、注文の途中で気が変わる気まぐれなお客さんがいます。変更をタイマーで起こすと不公平に感じました。プレイヤー自身の進み具合を合図にすると解決しました。</span>
+                      </li>
+                      <li>
+                        <a href="/ja/blog/counting-only-real-players/">本物のプレイヤーだけを数える：小さなマルチプレイゲームの分析ルール</a>
+                        <span>小さなゲームはボットや水増しのカウンターで見栄えを整えたくなります。コチポチャが偽のプレイヤーをランキングに入れず、訪問数を別に計測している方法を紹介します。</span>
+                      </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </main>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="アプリ" data-i18n-aria-label="hv2_nav_apps"><a href="/ja/#apps" data-i18n="hv2_nav_apps">アプリ</a><a href="/ja/projects/" data-i18n="nav_projects">製品</a><a href="/ja/#news" data-i18n="hv2_nav_news">お知らせ</a><a href="/ja/team/" data-i18n="nav_team">チーム</a><a href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a><a href="/ja/privacy/" data-i18n="hv2_footer_privacy">プライバシーポリシー</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/blog/a-place-to-stop-after-ten-customers/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/blog/a-place-to-stop-after-ten-customers/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/blog/a-place-to-stop-after-ten-customers/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/blog/a-place-to-stop-after-ten-customers/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/blog/a-place-to-stop-after-ten-customers/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">ソウルで2人が作っています</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
+      </div>
+    </footer>
+  </body>
+</html>
