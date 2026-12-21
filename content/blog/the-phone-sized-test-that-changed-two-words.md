@@ -1,6 +1,6 @@
 ---
 title: "The Phone-Sized Test That Changed Two Words"
-date: "2026-12-18T10:06:28+09:00"
+date: "2026-12-21T09:58:54+09:00"
 excerpt: "A narrow WebKit viewport changed the wording of a Snow Village task. Reopening both builds showed exactly what the shorter label bought us."
 slug: "the-phone-sized-test-that-changed-two-words"
 coverImage: "/assets/blog/the-phone-sized-test-that-changed-two-words/after.webp"

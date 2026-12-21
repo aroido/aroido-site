@@ -6,19 +6,16 @@
     <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
     <title>Aroidoブログ | iPhoneアプリ、Macツール、Webゲーム開発の記録</title>
     <meta id="metaDescription" name="description" content="ソウルの2人組スタジオAroidoが、AIコーディングエージェントと一緒にブラウザのパーティーゲーム、iPhoneアプリ、Macツールを作る中でぶつかった問題と解決策の記録です。" />
-    <link rel="canonical" href="https://aroido.com/ja/blog/" />
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href="https://aroido.com/blog/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/blog/" />
-    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/" />
-    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/" />
-    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/" />
-    <link rel="alternate" hreflang="zh-Hant" href="https://aroido.com/zh-hant/blog/" />
     <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="ja_JP" />
     <meta property="og:title" content="Aroidoブログ | iPhoneアプリ、Macツール、Webゲーム開発の記録" />
     <meta property="og:description" content="ソウルの2人組スタジオAroidoが、AIコーディングエージェントと一緒にブラウザのパーティーゲーム、iPhoneアプリ、Macツールを作る中でぶつかった問題と解決策の記録です。" />
-    <meta property="og:url" content="https://aroido.com/ja/blog/" />
+    <meta property="og:url" content="https://aroido.com/blog/" />
     <meta property="og:image" content="https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-social-og-dark-1200x630.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Aroidoブログ | iPhoneアプリ、Macツール、Webゲーム開発の記録" />
@@ -72,12 +69,6 @@
         "position": 5,
         "url": "https://aroido.com/ja/blog/when-a-game-trailer-needs-a-retake/",
         "name": "ゲームのトレーラーを撮り直すとき"
-      },
-      {
-        "@type": "ListItem",
-        "position": 5,
-        "url": "https://aroido.com/ja/blog/permission-button-in-a-help-screen/",
-        "name": "ヘルプ画面の中にある許可ボタン"
       }
     ]
   }
@@ -156,14 +147,14 @@
             <a class="blog-card-cover" href="/ja/blog/the-phone-sized-test-that-changed-two-words/" aria-hidden="true" tabindex="-1">
               <img src="/assets/blog/the-phone-sized-test-that-changed-two-words/after.webp" alt="" loading="eager" decoding="async" />
             </a>
-            <p class="mini-label">2026年12月18日 · 約5分で読めます</p>
+            <p class="mini-label">2026年12月21日 · 約5分で読めます</p>
             <h2><a href="/ja/blog/the-phone-sized-test-that-changed-two-words/">The Phone-Sized Test That Changed Two Words</a></h2>
             <p>A narrow WebKit viewport changed the wording of a Snow Village task. Reopening both builds showed exactly what the shorter label bought us.</p>
-            <ul class="tag-list" aria-label="Post tags"><li>snow-village</li><li>ai-workflows</li><li>localization</li><li>testing</li></ul>
+            
             <a class="inline-link" href="/ja/blog/the-phone-sized-test-that-changed-two-words/" data-i18n="blog_read_more">記事を読む</a>
           </article>
 
-          <article class="blog-card">
+          <article class="blog-card rv">
             
             <a class="blog-card-cover" href="/ja/blog/when-the-ad-editor-said-very-good/" aria-hidden="true" tabindex="-1">
               <img src="/assets/blog/when-the-ad-editor-said-very-good/library-landscape.webp" alt="" loading="eager" decoding="async" />
@@ -209,18 +200,6 @@
             <p>2ラウンド目の注文のせいで、ローカライズしたコチポチャのトレーラーが撮影からやり直しになりました。同じ編集を4言語で書き出す前に確認すべきことを紹介します。</p>
             
             <a class="inline-link" href="/ja/blog/when-a-game-trailer-needs-a-retake/" data-i18n="blog_read_more">記事を読む</a>
-          </article>
-
-          <article class="blog-card rv">
-            
-            <a class="blog-card-cover" href="/ja/blog/permission-button-in-a-help-screen/" aria-hidden="true" tabindex="-1">
-              <img src="/assets/hobocode/og.jpg" alt="" loading="eager" decoding="async" />
-            </a>
-            <p class="mini-label">2026年12月9日 · 約6分で読めます</p>
-            <h2><a href="/ja/blog/permission-button-in-a-help-screen/">ヘルプ画面の中にある許可ボタン</a></h2>
-            <p>Siriの許可ボタンが、ヘルプ用イラストのスタイルとアクセシビリティの挙動をそのまま引き継いでいました。ヘルプのステップを変更し、操作そのものを確認するシミュレーターのテストを追加しました。</p>
-            
-            <a class="inline-link" href="/ja/blog/permission-button-in-a-help-screen/" data-i18n="blog_read_more">記事を読む</a>
           </article>
         </div>
       </section>

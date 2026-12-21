@@ -6,19 +6,16 @@
     <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
     <title>Aroido 博客 | 开发 iPhone 应用、Mac 工具和网页游戏的记录</title>
     <meta id="metaDescription" name="description" content="首尔两人工作室 Aroido 的开发记录：与 AI 编程助手一起制作网页派对游戏、iPhone 应用和 Mac 工具时遇到的问题与解决方法。" />
-    <link rel="canonical" href="https://aroido.com/zh-hans/blog/" />
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href="https://aroido.com/blog/" />
     <link rel="alternate" hreflang="en" href="https://aroido.com/blog/" />
-    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/" />
-    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/" />
-    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/" />
-    <link rel="alternate" hreflang="zh-Hant" href="https://aroido.com/zh-hant/blog/" />
     <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Aroido" />
     <meta property="og:locale" content="zh_CN" />
     <meta property="og:title" content="Aroido 博客 | 开发 iPhone 应用、Mac 工具和网页游戏的记录" />
     <meta property="og:description" content="首尔两人工作室 Aroido 的开发记录：与 AI 编程助手一起制作网页派对游戏、iPhone 应用和 Mac 工具时遇到的问题与解决方法。" />
-    <meta property="og:url" content="https://aroido.com/zh-hans/blog/" />
+    <meta property="og:url" content="https://aroido.com/blog/" />
     <meta property="og:image" content="https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-social-og-dark-1200x630.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Aroido 博客 | 开发 iPhone 应用、Mac 工具和网页游戏的记录" />
@@ -72,12 +69,6 @@
         "position": 5,
         "url": "https://aroido.com/zh-hans/blog/when-a-game-trailer-needs-a-retake/",
         "name": "当游戏预告片需要补拍"
-      },
-      {
-        "@type": "ListItem",
-        "position": 5,
-        "url": "https://aroido.com/zh-hans/blog/permission-button-in-a-help-screen/",
-        "name": "帮助页面里的权限按钮"
       }
     ]
   }
@@ -156,14 +147,14 @@
             <a class="blog-card-cover" href="/zh-hans/blog/the-phone-sized-test-that-changed-two-words/" aria-hidden="true" tabindex="-1">
               <img src="/assets/blog/the-phone-sized-test-that-changed-two-words/after.webp" alt="" loading="eager" decoding="async" />
             </a>
-            <p class="mini-label">2026年12月18日 · 阅读约需 5 分钟</p>
+            <p class="mini-label">2026年12月21日 · 阅读约需 5 分钟</p>
             <h2><a href="/zh-hans/blog/the-phone-sized-test-that-changed-two-words/">The Phone-Sized Test That Changed Two Words</a></h2>
             <p>A narrow WebKit viewport changed the wording of a Snow Village task. Reopening both builds showed exactly what the shorter label bought us.</p>
-            <ul class="tag-list" aria-label="Post tags"><li>snow-village</li><li>ai-workflows</li><li>localization</li><li>testing</li></ul>
+            
             <a class="inline-link" href="/zh-hans/blog/the-phone-sized-test-that-changed-two-words/" data-i18n="blog_read_more">阅读文章</a>
           </article>
 
-          <article class="blog-card">
+          <article class="blog-card rv">
             
             <a class="blog-card-cover" href="/zh-hans/blog/when-the-ad-editor-said-very-good/" aria-hidden="true" tabindex="-1">
               <img src="/assets/blog/when-the-ad-editor-said-very-good/library-landscape.webp" alt="" loading="eager" decoding="async" />
@@ -209,18 +200,6 @@
             <p>第二回合的一份订单，让本地化的韩摊串串预告片不得不重新录制。这篇讲我们学到的，在导出四种语言的同一份剪辑之前该检查什么。</p>
             
             <a class="inline-link" href="/zh-hans/blog/when-a-game-trailer-needs-a-retake/" data-i18n="blog_read_more">阅读文章</a>
-          </article>
-
-          <article class="blog-card rv">
-            
-            <a class="blog-card-cover" href="/zh-hans/blog/permission-button-in-a-help-screen/" aria-hidden="true" tabindex="-1">
-              <img src="/assets/hobocode/og.jpg" alt="" loading="eager" decoding="async" />
-            </a>
-            <p class="mini-label">2026年12月9日 · 阅读约需 4 分钟</p>
-            <h2><a href="/zh-hans/blog/permission-button-in-a-help-screen/">帮助页面里的权限按钮</a></h2>
-            <p>一个 Siri 权限按钮继承了帮助插图的样式和无障碍行为。我们修改了这一步帮助，并为这个操作本身加了一项模拟器检查。</p>
-            
-            <a class="inline-link" href="/zh-hans/blog/permission-button-in-a-help-screen/" data-i18n="blog_read_more">阅读文章</a>
           </article>
         </div>
       </section>

@@ -6,6 +6,13 @@
     <description>Product notes, release thinking, and operating decisions from Aroido.</description>
     <language>en-us</language>
     <item>
+      <title>The Phone-Sized Test That Changed Two Words</title>
+      <link>https://aroido.com/blog/the-phone-sized-test-that-changed-two-words/</link>
+      <guid>https://aroido.com/blog/the-phone-sized-test-that-changed-two-words/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:58:54 GMT</pubDate>
+      <description>A narrow WebKit viewport changed the wording of a Snow Village task. Reopening both builds showed exactly what the shorter label bought us.</description>
+    </item>
+    <item>
       <title>When the Ad Editor Said Excellent</title>
       <link>https://aroido.com/blog/when-the-ad-editor-said-very-good/</link>
       <guid>https://aroido.com/blog/when-the-ad-editor-said-very-good/</guid>
