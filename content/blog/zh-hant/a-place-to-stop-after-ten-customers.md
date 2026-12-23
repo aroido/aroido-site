@@ -1,6 +1,6 @@
 ---
 title: "接待十位客人後，可以在這裡收攤"
-date: "2026-12-21T09:58:54+09:00"
+date: 2026-12-23T10:00:11+09:00
 excerpt: "韓攤串串在選擇強化卡的空檔加入收攤選項，用來觀察中途離開的玩家是否需要一個更清楚的收尾。"
 slug: "a-place-to-stop-after-ten-customers"
 coverImage: "/assets/blog/a-place-to-stop-after-ten-customers/closing-choice.webp"

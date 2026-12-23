@@ -1,6 +1,6 @@
 ---
 title: "A Place to Stop After Ten Customers"
-date: "2026-12-21T09:58:54+09:00"
+date: 2026-12-23T10:00:11+09:00
 excerpt: "Kkochi Pocha put an optional closing time inside an upgrade break. The choice gave us a way to test whether an unfinished run needed a clearer ending."
 slug: "a-place-to-stop-after-ten-customers"
 coverImage: "/assets/blog/a-place-to-stop-after-ten-customers/closing-choice.webp"

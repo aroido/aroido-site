@@ -1,6 +1,6 @@
 ---
 title: "열 번째 손님 뒤에 마감할 자리를 만들었어요"
-date: "2026-12-21T09:58:54+09:00"
+date: 2026-12-23T10:00:11+09:00
 excerpt: "꼬치 포차의 강화 선택 화면에 마감 선택을 넣었어요. 도중에 떠난 플레이어에게 더 분명한 끝맺음이 필요했는지 살펴볼 수 있게 됐어요."
 slug: "a-place-to-stop-after-ten-customers"
 coverImage: "/assets/blog/a-place-to-stop-after-ten-customers/closing-choice.webp"

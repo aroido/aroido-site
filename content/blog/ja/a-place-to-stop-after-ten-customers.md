@@ -1,6 +1,6 @@
 ---
 title: "十人目のお客さんの後に、閉店できる場所を"
-date: "2026-12-21T09:58:54+09:00"
+date: 2026-12-23T10:00:11+09:00
 excerpt: "コチポチャの強化画面に閉店の選択肢を加えました。途中で終わった営業に、分かりやすい区切りが必要だったかを調べます。"
 slug: "a-place-to-stop-after-ten-customers"
 coverImage: "/assets/blog/a-place-to-stop-after-ten-customers/closing-choice.webp"
