@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-Hans" data-static-meta="true" data-locale="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
+    <title>游戏发布前要走完的三条流程 | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="我们把韩摊串串的三项现有浏览器测试纳入发布脚本，并为编程代理写下了修改预期行为的规则。" />
+    <link rel="canonical" href="https://aroido.com/zh-hans/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="en" href="https://aroido.com/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://aroido.com/zh-hant/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/three-journeys-before-a-game-release/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aroido" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="游戏发布前要走完的三条流程 | Aroido Blog" />
+    <meta property="og:description" content="我们把韩摊串串的三项现有浏览器测试纳入发布脚本，并为编程代理写下了修改预期行为的规则。" />
+    <meta property="og:url" content="https://aroido.com/zh-hans/blog/three-journeys-before-a-game-release/" />
+    <meta property="og:image" content="https://aroido.com/assets/blog/three-journeys-before-a-game-release/practice.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="游戏发布前要走完的三条流程 | Aroido Blog" />
+    <meta name="twitter:description" content="我们把韩摊串串的三项现有浏览器测试纳入发布脚本，并为编程代理写下了修改预期行为的规则。" />
+    <meta name="twitter:image" content="https://aroido.com/assets/blog/three-journeys-before-a-game-release/practice.webp" />
+    <meta name="theme-color" content="#171815" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "游戏发布前要走完的三条流程",
+  "description": "我们把韩摊串串的三项现有浏览器测试纳入发布脚本，并为编程代理写下了修改预期行为的规则。",
+  "datePublished": "2026-12-25T00:56:44.000Z",
+  "dateModified": "2026-12-25T01:01:25.813Z",
+  "inLanguage": "zh-Hans",
+  "mainEntityOfPage": "https://aroido.com/zh-hans/blog/three-journeys-before-a-game-release/",
+  "url": "https://aroido.com/zh-hans/blog/three-journeys-before-a-game-release/",
+  "keywords": [
+    "Kkochi Pocha",
+    "AI coding",
+    "End-to-end testing",
+    "Release engineering"
+  ],
+  "image": [
+    "https://aroido.com/assets/blog/three-journeys-before-a-game-release/practice.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "url": "https://aroido.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-app-icon-dark-512.png"
+    }
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      window.gtag = window.gtag || gtag;
+      gtag("js", new Date());
+      gtag("config", "G-WWH8VEQSRM");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
+  </head>
+  <body class="hv2 ap pg pg-blog">
+    <!-- Generated by scripts/build-blog.mjs. Do not edit directly. -->
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">跳到主要内容</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/zh-hans/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill pg-pill" href="#main"><span data-i18n="hv2_nav_blog">博客</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">简中</span><span class="sr" data-i18n="hv2_nav_lang">语言</span></button>
+        <a class="hbtn hide-m" href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">所有应用</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/blog/three-journeys-before-a-game-release/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/blog/three-journeys-before-a-game-release/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/blog/three-journeys-before-a-game-release/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/blog/three-journeys-before-a-game-release/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/blog/three-journeys-before-a-game-release/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="所有应用" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/zh-hans/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">关闭</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhone <wbr>应用</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/zh-hans/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">回到附近时，地点笔记会提醒你</small></span></a><a class="mapp" style="--i:1" href="/zh-hans/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">照片到达</b><small data-i18n="hv2_apps_arrival_line">照片直接送到对方的小组件</small></span></a><a class="mapp" style="--i:2" href="/zh-hans/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">Mongle 图画日记</b><small data-i18n="hv2_apps_mongle_line">几张照片，变成一篇图画日记</small></span></a><a class="mapp" style="--i:3" href="/zh-hans/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">又长大了</b><small data-i18n="hv2_apps_ttokeotne_line">用相册里的照片，看孩子长大</small></span></a><a class="mapp" style="--i:4" href="/zh-hans/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">给舍不得丢的东西一个展示柜</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">网页<wbr>游戏</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/zh-hans/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">韩摊串串</b><small data-i18n="hv2_apps_kkochi_line">照订单串好、烤好、刷酱</small></span></a><a class="mapp" style="--i:6" href="/zh-hans/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">下雪的小镇</b><small data-i18n="hv2_apps_snow_line">大家一起逛的圣诞市集</small></span></a><a class="mapp" style="--i:7" href="/zh-hans/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行谱系</b><small data-i18n="hv2_apps_gyebo_line">900 多个线上空间的族谱</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Mac <wbr>工具</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/zh-hans/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 编程的用量，变成怪物</small></span></a><a class="mapp" style="--i:9" href="/zh-hans/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">把乱掉的显示器排列恢复原样</small></span></a><a class="mapp" style="--i:10" href="/zh-hans/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">找出各仓库之间不一致的 AI 编程配置</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/zh-hans/#news" data-i18n="hv2_nav_news">最新动态</a><a style="--i:12" href="/zh-hans/#studio" data-i18n="hv2_nav_studio">工作室</a><a style="--i:13" href="/zh-hans/projects/" data-i18n="nav_projects">产品</a><a style="--i:14" href="/zh-hans/team/" data-i18n="nav_team">团队</a><a style="--i:15" href="/zh-hans/blog/" data-i18n="hv2_nav_blog">博客</a><a style="--i:16" href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
+
+      <article class="article-shell">
+        <section class="article-hero">
+          <p class="kicker" data-i18n="blog_post_label">博客文章</p>
+          <a class="inline-link article-back-link" href="/zh-hans/blog/" data-i18n="blog_back_to_blog">返回博客</a>
+          <h1>游戏发布<wbr>前要<wbr>走完的<wbr>三条<wbr>流程</h1>
+          <p class="article-excerpt">我们把韩摊串串的三项现有浏览器测试纳入发布脚本，并为编程代理写下了修改预期行为的规则。</p>
+          <div class="article-meta">
+            <span>2026年12月25日</span>
+            <span>阅读约需 4 分钟</span>
+          </div>
+          
+        </section>
+
+        <div class="article-layout">
+          <section class="article-body">
+            <div class="article-prose">
+<p>12 月 19 日，我们调整了<a href="https://kkochi.aroido.com/" rel="noreferrer" target="_blank">韩摊串串</a>的发布命令。脚本读取部署凭据、获取发布锁之前，浏览器会先打开游戏，动手穿串，独自经营摊位，再与另外两个浏览器会话打一局。检查失败，发布就会在上传前停止。浏览器测试早已有了，这次我们把其中三项放进了每次实际使用的发布流程。</p>
+<p>原有的持续集成会检查类型、运行单元测试并构建游戏。浏览器测试在这套流程之外，开发者或编程代理可以按需运行，我们也用它检查过单项改动。仅凭持续集成通过，还无法判断三条流程能不能走完。我们保留原来的检查，给部署命令加了一道单独的检查。</p>
+<h2>选<wbr>一个<wbr>玩家<wbr>看得见的<wbr>终点</h2>
+<p>我们选了结果能在屏幕上看到的流程。只打开首页，会漏掉从练习进入正式营业的衔接。只打开房间，也看不到比赛打完的样子。现有测试已经能走到这些场景，我们就直接用了。</p>
+<ul><li><strong>首次访问。</strong> 用全新的浏览器打开今日营业，练完四种操作后进入正式营业。新玩家和回访玩家在第一张订单之前就走上了不同的流程。</li><li><strong>独自经营。</strong> 招待三位顾客，选择第一次升级，再招待一位后打烊。检查结算画面和当日排行榜上是否出现这局的记录。</li><li><strong>三位朋友。</strong> 在独立的浏览器会话里进入同一房间，把对局打完。点开邀请链接进入等候室，只完成了中间一步。</li></ul>
+<p><img src="/assets/blog/three-journeys-before-a-game-release/practice.webp" alt="当前的第一堂练习，画面上有签子和手势提示" loading="lazy" decoding="async" /></p>
+<p><em>这是使用 Playwright 的 Pixel 7 配置执行首次访问测试时截取的当前本地版本。今日营业开始前，玩家会先进入练习。</em></p>
+<p>单人测试能说明发布检查该做到哪一步。它在玩家应当选择升级的时刻检查选项，选一张卡，等下一位顾客出现，接着核对结算和排名。升级画面的截图可以说明选项曾经显示出来。继续走到下一位顾客和结算，才能看到选卡之后游戏如何推进。</p>
+<p><img src="/assets/blog/three-journeys-before-a-game-release/upgrade.webp" alt="当前的单人营业在第三位顾客之后显示的三张升级卡" loading="lazy" decoding="async" /></p>
+<p><em>这是单人测试中截取的当前本地版本。测试会选择一张卡，继续往下走。</em></p>
+<h2>让<wbr>发布<wbr>命令<wbr>执行检查</h2>
+<p>我们给三项测试准备了一条单独的命令。代理可以运行这条命令，无须尝试部署。</p>
+<pre class="article-code"><code class="language-sh">npm run test:e2e:smoke</code></pre>
+<p>命令按名称选出三项现有测试，用 Android 浏览器配置执行。发布脚本调用它并读取退出状态。准备这项改动时，我们试了成功和失败两种情况。三条浏览器流程在用于发布的 Mac 上约四分钟通过。换成一条故意失败的命令后，发布检查报错退出。那次实验确认了脚本会在部署前停止，当时没有执行实际部署。</p>
+<p>检查在获取发布锁之前运行，所以浏览器执行测试的几分钟里不会占用服务器上的部署锁。常规的试运行同样包含浏览器检查。故障恢复时有明确的跳过选项，负责发布的人可以看到这个例外是否被使用。执行普通命令时，三项测试默认都会运行。</p>
+<h2>告诉<wbr>代理测试失败后<wbr>该做<wbr>什么</h2>
+<p>测试能挡住发布之后，修改预期结果就会影响测试文件之外的流程。为此，我们在 Codex 和 Claude 会读取的仓库说明里加了一条规则。实现与端到端测试的预期不一致时，代理要调查差异。修改预期结果的拉取请求需要写清原因，交给人审查。如果选中的测试改了名字，发布流程选取它时用的名称也要一并更新。</p>
+<p>以单人升级为例。卡片显示了，下一位顾客却没出现，这时删掉检查下一位顾客的断言，游戏卡住也能通过检查。代理应该复现卡住的情况，找出状态在哪一步没能继续。如果我们有意修改升级出现的时间，就可以按设计调整预期结果。拉取请求应写清玩家现在会看到什么、做什么才能继续游戏。</p>
+<p>三条流程之外，还有不少内容要靠其他检查。Pixel 7 浏览器配置能让我们在同一种移动布局上反复走完这些流程。其他语言、设备以及公开版本都需要各自的验证。完整的浏览器测试仍然可以运行，修改某个具体操作时，可以执行专门覆盖该操作的测试。</p>
+<p>换一个项目，我也会先打开发布脚本，再考虑写新测试。弄清它实际运行的检查，选一条人看得懂终点的现有流程。比如重新打开已保存的草稿，走完受邀参加的比赛，或下单后拿到收据。把检查放在发布流程能根据结果采取行动的地方，并写清谁来决定何时修改终点。下一次，代理可以沿着失败找到缺陷，发布流程也有明确的理由停下来等。</p>
+            </div>
+
+          <nav class="article-nav" aria-label="Article navigation">
+            <a class="article-nav-card" href="/zh-hans/blog/showing-where-a-photo-arrives/">
+                    <span class="mini-label" data-i18n="blog_article_nav_prev">上一篇文章</span>
+                    <strong>让读者看见照片会送到哪里</strong>
+                  </a>
+            <a class="article-nav-card" href="/zh-hans/blog/a-place-to-stop-after-ten-customers/">
+                    <span class="mini-label" data-i18n="blog_article_nav_next">下一篇文章</span>
+                    <strong>接待十位客人后，可以在这里收摊</strong>
+                  </a>
+          </nav>
+          </section>
+
+          <aside class="article-aside">
+            <div class="article-aside-card">
+              <p class="section-eyebrow" data-i18n="blog_related_reads">相关阅读</p>
+              <ul class="article-recent-list">
+                
+                      <li>
+                        <a href="/zh-hans/blog/showing-where-a-photo-arrives/">让读者看见照片会送到哪里</a>
+                        <span>照片到达的介绍页初稿无意间缩小了受众。我们重新查看应用，把主屏幕小组件放到介绍的中心。</span>
+                      </li>
+                      <li>
+                        <a href="/zh-hans/blog/a-place-to-stop-after-ten-customers/">接待十位客人后，可以在这里收摊</a>
+                        <span>韩摊串串在选择强化卡的间隙加入了收摊选项，用来观察中途离开的玩家是否需要一个更明确的收尾。</span>
+                      </li>
+                      <li>
+                        <a href="/zh-hans/blog/the-phone-sized-test-that-changed-two-words/">小手机上的测试，让我们改了两个词</a>
+                        <span>狭窄的 WebKit 画面截断了下雪的小镇的任务文字。我们重新打开两个版本，确认缩短文字后能多看见什么。</span>
+                      </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </main>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="应用" data-i18n-aria-label="hv2_nav_apps"><a href="/zh-hans/#apps" data-i18n="hv2_nav_apps">应用</a><a href="/zh-hans/projects/" data-i18n="nav_projects">产品</a><a href="/zh-hans/#news" data-i18n="hv2_nav_news">最新动态</a><a href="/zh-hans/team/" data-i18n="nav_team">团队</a><a href="/zh-hans/blog/" data-i18n="hv2_nav_blog">博客</a><a href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a><a href="/zh-hans/privacy/" data-i18n="hv2_footer_privacy">隐私政策</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/blog/three-journeys-before-a-game-release/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/blog/three-journeys-before-a-game-release/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/blog/three-journeys-before-a-game-release/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/blog/three-journeys-before-a-game-release/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/blog/three-journeys-before-a-game-release/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">由首尔的两人团队制作</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
+      </div>
+    </footer>
+  </body>
+</html>
