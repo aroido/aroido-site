@@ -1,6 +1,6 @@
 ---
 title: "사진이 어디에 도착하는지 보여주기"
-date: "2026-12-23T10:00:11+09:00"
+date: "2026-12-25T09:56:44+09:00"
 excerpt: "사진도착 소개 페이지 초안이 독자를 좁혀 버렸을 때, 저희는 앱을 다시 살펴보고 홈 화면 위젯을 이야기의 중심에 놓았어요."
 slug: "showing-where-a-photo-arrives"
 coverImage: "/assets/blog/showing-where-a-photo-arrives/hero.webp"

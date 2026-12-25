@@ -1,6 +1,6 @@
 ---
 title: "写真がどこに届くかを見せる"
-date: "2026-12-23T10:00:11+09:00"
+date: "2026-12-25T09:56:44+09:00"
 excerpt: "写真到着の紹介ページ初稿が読者を限定してしまったため、アプリを見直し、ホーム画面のウィジェットを説明の中心に据えました。"
 slug: "showing-where-a-photo-arrives"
 coverImage: "/assets/blog/showing-where-a-photo-arrives/hero.webp"

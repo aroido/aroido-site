@@ -1,6 +1,6 @@
 ---
 title: "Showing Where a Photo Arrives"
-date: "2026-12-23T10:00:11+09:00"
+date: "2026-12-25T09:56:44+09:00"
 excerpt: "When the first Photo Arrival landing page narrowed the audience, we went back to the app and made the home-screen widget the center of the story."
 slug: "showing-where-a-photo-arrives"
 coverImage: "/assets/blog/showing-where-a-photo-arrives/hero.webp"

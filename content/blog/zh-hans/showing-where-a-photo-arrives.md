@@ -1,6 +1,6 @@
 ---
 title: "让读者看见照片会送到哪里"
-date: "2026-12-23T10:00:11+09:00"
+date: "2026-12-25T09:56:44+09:00"
 excerpt: "照片到达的介绍页初稿无意间缩小了受众。我们重新查看应用，把主屏幕小组件放到介绍的中心。"
 slug: "showing-where-a-photo-arrives"
 coverImage: "/assets/blog/showing-where-a-photo-arrives/hero.webp"
