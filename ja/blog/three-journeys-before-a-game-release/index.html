@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ja-JP" data-static-meta="true" data-locale="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
+    <title>ゲームをリリースする前に通す三つのプレイ経路 | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="コチポチャの既存ブラウザテスト三つをリリース手順に組み込み、期待する動作を変更する際のルールをコーディングエージェント向けに定めました。" />
+    <link rel="canonical" href="https://aroido.com/ja/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="en" href="https://aroido.com/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://aroido.com/zh-hant/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/three-journeys-before-a-game-release/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aroido" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:title" content="ゲームをリリースする前に通す三つのプレイ経路 | Aroido Blog" />
+    <meta property="og:description" content="コチポチャの既存ブラウザテスト三つをリリース手順に組み込み、期待する動作を変更する際のルールをコーディングエージェント向けに定めました。" />
+    <meta property="og:url" content="https://aroido.com/ja/blog/three-journeys-before-a-game-release/" />
+    <meta property="og:image" content="https://aroido.com/assets/blog/three-journeys-before-a-game-release/practice.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ゲームをリリースする前に通す三つのプレイ経路 | Aroido Blog" />
+    <meta name="twitter:description" content="コチポチャの既存ブラウザテスト三つをリリース手順に組み込み、期待する動作を変更する際のルールをコーディングエージェント向けに定めました。" />
+    <meta name="twitter:image" content="https://aroido.com/assets/blog/three-journeys-before-a-game-release/practice.webp" />
+    <meta name="theme-color" content="#171815" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "ゲームをリリースする前に通す三つのプレイ経路",
+  "description": "コチポチャの既存ブラウザテスト三つをリリース手順に組み込み、期待する動作を変更する際のルールをコーディングエージェント向けに定めました。",
+  "datePublished": "2026-12-25T00:56:44.000Z",
+  "dateModified": "2026-12-25T01:00:11.453Z",
+  "inLanguage": "ja-JP",
+  "mainEntityOfPage": "https://aroido.com/ja/blog/three-journeys-before-a-game-release/",
+  "url": "https://aroido.com/ja/blog/three-journeys-before-a-game-release/",
+  "keywords": [
+    "Kkochi Pocha",
+    "AI coding",
+    "End-to-end testing",
+    "Release engineering"
+  ],
+  "image": [
+    "https://aroido.com/assets/blog/three-journeys-before-a-game-release/practice.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "url": "https://aroido.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-app-icon-dark-512.png"
+    }
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      window.gtag = window.gtag || gtag;
+      gtag("js", new Date());
+      gtag("config", "G-WWH8VEQSRM");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
+  </head>
+  <body class="hv2 ap pg pg-blog">
+    <!-- Generated by scripts/build-blog.mjs. Do not edit directly. -->
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">本文へスキップ</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/ja/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill pg-pill" href="#main"><span data-i18n="hv2_nav_blog">ブログ</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">JA</span><span class="sr" data-i18n="hv2_nav_lang">言語</span></button>
+        <a class="hbtn hide-m" href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">すべてのアプリ</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/blog/three-journeys-before-a-game-release/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/blog/three-journeys-before-a-game-release/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/blog/three-journeys-before-a-game-release/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/blog/three-journeys-before-a-game-release/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/blog/three-journeys-before-a-game-release/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="すべてのアプリ" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/ja/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">閉じる</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhoneアプリ</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ja/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">近くに来ると知らせてくれるメモ</small></span></a><a class="mapp" style="--i:1" href="/ja/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">写真到着</b><small data-i18n="hv2_apps_arrival_line">送った写真が、相手のウィジェットに届きます</small></span></a><a class="mapp" style="--i:2" href="/ja/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">モングル絵日記</b><small data-i18n="hv2_apps_mongle_line">写真数枚が絵日記になります</small></span></a><a class="mapp" style="--i:3" href="/ja/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">トコンネ</b><small data-i18n="hv2_apps_ttokeotne_line">写真で振り返る子どもの成長</small></span></a><a class="mapp" style="--i:4" href="/ja/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">捨てられない物を飾る、自分の展示室</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">ブラウザゲーム</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/ja/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">コチポチャ</b><small data-i18n="hv2_apps_kkochi_line">注文どおりに刺して、焼いて、タレを塗ります</small></span></a><a class="mapp" style="--i:6" href="/ja/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">雪ふる村</b><small data-i18n="hv2_apps_snow_line">みんなで歩くクリスマスマーケット</small></span></a><a class="mapp" style="--i:7" href="/ja/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行系譜</b><small data-i18n="hv2_apps_gyebo_line">900を超えるオンライン空間の系譜</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Macツール</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/ja/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AIコーディングの利用量がモンスターになります</small></span></a><a class="mapp" style="--i:9" href="/ja/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">崩れたディスプレイ配置を元に戻します</small></span></a><a class="mapp" style="--i:10" href="/ja/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">リポジトリごとにずれたAIコーディング設定を見つけます</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/ja/#news" data-i18n="hv2_nav_news">お知らせ</a><a style="--i:12" href="/ja/#studio" data-i18n="hv2_nav_studio">スタジオ</a><a style="--i:13" href="/ja/projects/" data-i18n="nav_projects">製品</a><a style="--i:14" href="/ja/team/" data-i18n="nav_team">チーム</a><a style="--i:15" href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a style="--i:16" href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
+
+      <article class="article-shell">
+        <section class="article-hero">
+          <p class="kicker" data-i18n="blog_post_label">ブログ記事</p>
+          <a class="inline-link article-back-link" href="/ja/blog/" data-i18n="blog_back_to_blog">ブログに戻る</a>
+          <h1>ゲームを<wbr>リリースする<wbr>前に<wbr>通す<wbr>三つの<wbr>プレイ経路</h1>
+          <p class="article-excerpt">コチポチャの既存ブラウザテスト三つをリリース手順に組み込み、期待する動作を変更する際のルールをコーディングエージェント向けに定めました。</p>
+          <div class="article-meta">
+            <span>2026年12月25日</span>
+            <span>約5分で読めます</span>
+          </div>
+          
+        </section>
+
+        <div class="article-layout">
+          <section class="article-body">
+            <div class="article-prose">
+<p>12月19日、<a href="https://kkochi.aroido.com/" rel="noreferrer" target="_blank">コチポチャ</a>のリリースコマンドを変更しました。スクリプトがデプロイ用の認証情報を読み込んだり、リリースのロックを取得したりする前に、ブラウザがゲームを開いてプレイします。串を作る操作を練習し、一人で店を切り盛りし、別のブラウザセッション二つと対戦します。チェックが失敗すると、アップロード前にリリースが止まります。ブラウザテストは以前からありました。今回、そのうち三つを実際のリリース手順に組み込みました。</p>
+<p>従来のCIでは型チェックと単体テスト、ビルドを実行していました。ブラウザテストはその手順の外にありました。開発者やコーディングエージェントが必要に応じて実行でき、個々の変更を確認する際には使っていました。ただ、CIが通っても、三つの経路が引き続き動くかは分かりませんでした。既存のCIを維持し、デプロイコマンドに確認の役割を一つ加えました。</p>
+<h2>プレイヤーにも<wbr>分かる<wbr>終点を<wbr>選ぶ</h2>
+<p>私たちは、結果が画面に現れる経路を選びました。ホーム画面を開くだけでは、練習から本番への切り替わりを確認できません。部屋を開くだけでは試合を確認できません。そこで、各場面まで進む既存のテストを使いました。</p>
+<ul><li><strong>初回訪問。</strong> 新しいブラウザで今日の営業を開き、四つの操作を練習してから営業に入ります。初めての人と再訪した人の経路は、最初の注文より前に分かれます。</li><li><strong>一人で営業。</strong> 三人の客に料理を出し、最初の強化を選びます。もう一人に出して店を閉め、結果と当日のランキングに記録が表示されることを確認します。</li><li><strong>友達三人。</strong> 別々のブラウザセッションから同じ部屋に入り、対戦を最後まで進めます。招待リンクからロビーに着くのは、試合をするまでの途中です。</li></ul>
+<p><img src="/assets/blog/three-journeys-before-a-game-release/practice.webp" alt="串と操作ガイドが表示された現在の最初の練習画面" loading="lazy" decoding="async" /></p>
+<p><em>PlaywrightのPixel 7プロファイルで初回訪問をテストした際の、現在のローカルビルドです。今日の営業に入る前に練習が始まります。</em></p>
+<p>一人営業のテストを見ると、リリース前にどこまで確かめるかが分かります。プレイヤーが強化を選ぶ場面で選択肢が出ることを確かめ、カードを選んで次の客を待ちます。その後、結果と順位も確認します。強化画面のスクリーンショットからは、選択肢が一度表示されたことが分かります。次の客や結果まで進めれば、選択後にゲームがどう続くかも確かめられます。</p>
+<p><img src="/assets/blog/three-journeys-before-a-game-release/upgrade.webp" alt="現在の一人営業で三人目の客のあとに表示される三枚の強化カード" loading="lazy" decoding="async" /></p>
+<p><em>一人営業のテストで撮影した、現在のローカルビルドです。テストではカードを選び、この画面から先へ進みます。</em></p>
+<h2>リリースコマンドから<wbr>チェックを<wbr>実行する</h2>
+<p>三つのテストだけを実行するコマンドを用意しました。エージェントはデプロイを試みずに実行できます。</p>
+<pre class="article-code"><code class="language-sh">npm run test:e2e:smoke</code></pre>
+<p>このコマンドは既存のテスト三つを名前で選び、Androidのブラウザプロファイルで実行します。リリーススクリプトはコマンドを呼び出し、終了ステータスを確認します。変更を用意する際に、成功と失敗の両方を試しました。リリースに使うMacでは、三つの経路が約4分で通りました。意図的に失敗するコマンドに差し替えたときは、リリースチェックがエラーで終了しました。この実験ではデプロイ前に停止することを確認し、実際のデプロイはその実行に含めていません。</p>
+<p>ロックを取る前にチェックするため、ブラウザが動く数分間はサーバーのデプロイロックを占有しません。通常のドライランでもブラウザチェックを実行します。障害復旧用のスキップオプションがあり、リリース担当者は例外を使ったことを確認できます。通常のコマンドでは三つのテストが既定で実行されます。</p>
+<h2>テストが<wbr>失敗した<wbr>ときの<wbr>ルールを<wbr>エージェントに<wbr>渡す</h2>
+<p>テストがリリースを止められるようになると、期待結果の変更はそのファイルの外にも影響します。そこで、CodexとClaudeが読むリポジトリの指示にルールを追加しました。実装とエンドツーエンドテストの期待結果に差があれば、エージェントがその原因を調べます。期待結果を変えるプルリクエストには理由を書き、人がレビューします。選んだテストの名前を変えたら、リリース時に選択する名前も更新します。</p>
+<p>一人営業の強化を例にします。カードが表示されても次の客が来ないとき、次の客を確認する処理を消すと、ゲームが止まったままチェックが通ります。エージェントに任せたいのは、停止を再現して画面が切り替わる過程をたどることです。強化のタイミングを意図的に変更するなら、その判断に合わせて期待結果も更新できます。プルリクエストには、プレイヤーに何が表示され、どの操作で先に進むのかを書きます。</p>
+<p>三つの経路のほかにも確認すべき点があります。Pixel 7のブラウザプロファイルで繰り返し確認できるのは、一つのモバイルレイアウト上の経路です。ほかの言語や端末、公開ビルドには別の確認が必要です。広い範囲を扱うブラウザテストも引き続き使えるので、個別の操作を変えたときは、その操作向けに書かれたテストを実行できます。</p>
+<p>別のプロジェクトでも、新しいテストを書く前にリリーススクリプトを開きます。実際に走るチェックをたどってから、保存した下書きを開き直せる、招待された試合を完了できる、注文後にレシートを受け取れる、といった分かりやすい終点がある経路を選びます。その結果でリリースを止められる場所にチェックを置き、終点を変える判断を誰がするかを書いておきます。次のエージェントは失敗から不具合を探せて、次のリリースを待つ理由も明確になります。</p>
+            </div>
+
+          <nav class="article-nav" aria-label="Article navigation">
+            <a class="article-nav-card" href="/ja/blog/showing-where-a-photo-arrives/">
+                    <span class="mini-label" data-i18n="blog_article_nav_prev">前の記事</span>
+                    <strong>写真がどこに届くかを見せる</strong>
+                  </a>
+            <a class="article-nav-card" href="/ja/blog/a-place-to-stop-after-ten-customers/">
+                    <span class="mini-label" data-i18n="blog_article_nav_next">次の記事</span>
+                    <strong>十人目のお客さんの後に、閉店できる場所を</strong>
+                  </a>
+          </nav>
+          </section>
+
+          <aside class="article-aside">
+            <div class="article-aside-card">
+              <p class="section-eyebrow" data-i18n="blog_related_reads">関連記事</p>
+              <ul class="article-recent-list">
+                
+                      <li>
+                        <a href="/ja/blog/showing-where-a-photo-arrives/">写真がどこに届くかを見せる</a>
+                        <span>写真到着の紹介ページ初稿が読者を限定してしまったため、アプリを見直し、ホーム画面のウィジェットを説明の中心に据えました。</span>
+                      </li>
+                      <li>
+                        <a href="/ja/blog/a-place-to-stop-after-ten-customers/">十人目のお客さんの後に、閉店できる場所を</a>
+                        <span>コチポチャの強化画面に閉店の選択肢を加えました。途中で終わった営業に、分かりやすい区切りが必要だったかを調べます。</span>
+                      </li>
+                      <li>
+                        <a href="/ja/blog/the-phone-sized-test-that-changed-two-words/">小さなスマートフォンで確かめて変えた二つの単語</a>
+                        <span>狭いWebKitの画面で雪ふる村の課題が途中で切れました。二つのビルドを開き直し、文言を短くした効果を確かめました。</span>
+                      </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </main>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="アプリ" data-i18n-aria-label="hv2_nav_apps"><a href="/ja/#apps" data-i18n="hv2_nav_apps">アプリ</a><a href="/ja/projects/" data-i18n="nav_projects">製品</a><a href="/ja/#news" data-i18n="hv2_nav_news">お知らせ</a><a href="/ja/team/" data-i18n="nav_team">チーム</a><a href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a><a href="/ja/privacy/" data-i18n="hv2_footer_privacy">プライバシーポリシー</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/blog/three-journeys-before-a-game-release/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/blog/three-journeys-before-a-game-release/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/blog/three-journeys-before-a-game-release/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/blog/three-journeys-before-a-game-release/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/blog/three-journeys-before-a-game-release/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">ソウルで2人が作っています</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
+      </div>
+    </footer>
+  </body>
+</html>
