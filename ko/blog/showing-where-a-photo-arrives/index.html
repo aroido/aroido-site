@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ko-KR" data-static-meta="true" data-locale="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
+    <title>사진이 어디에 도착하는지 보여주기 | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="사진도착 소개 페이지 초안이 독자를 좁혀 버렸을 때, 저희는 앱을 다시 살펴보고 홈 화면 위젯을 이야기의 중심에 놓았어요." />
+    <link rel="canonical" href="https://aroido.com/ko/blog/showing-where-a-photo-arrives/" />
+    <link rel="alternate" hreflang="en" href="https://aroido.com/blog/showing-where-a-photo-arrives/" />
+    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/showing-where-a-photo-arrives/" />
+    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/showing-where-a-photo-arrives/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/showing-where-a-photo-arrives/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://aroido.com/zh-hant/blog/showing-where-a-photo-arrives/" />
+    <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/showing-where-a-photo-arrives/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aroido" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="사진이 어디에 도착하는지 보여주기 | Aroido Blog" />
+    <meta property="og:description" content="사진도착 소개 페이지 초안이 독자를 좁혀 버렸을 때, 저희는 앱을 다시 살펴보고 홈 화면 위젯을 이야기의 중심에 놓았어요." />
+    <meta property="og:url" content="https://aroido.com/ko/blog/showing-where-a-photo-arrives/" />
+    <meta property="og:image" content="https://aroido.com/assets/blog/showing-where-a-photo-arrives/hero.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="사진이 어디에 도착하는지 보여주기 | Aroido Blog" />
+    <meta name="twitter:description" content="사진도착 소개 페이지 초안이 독자를 좁혀 버렸을 때, 저희는 앱을 다시 살펴보고 홈 화면 위젯을 이야기의 중심에 놓았어요." />
+    <meta name="twitter:image" content="https://aroido.com/assets/blog/showing-where-a-photo-arrives/hero.webp" />
+    <meta name="theme-color" content="#171815" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "사진이 어디에 도착하는지 보여주기",
+  "description": "사진도착 소개 페이지 초안이 독자를 좁혀 버렸을 때, 저희는 앱을 다시 살펴보고 홈 화면 위젯을 이야기의 중심에 놓았어요.",
+  "datePublished": "2026-12-25T00:56:44.000Z",
+  "dateModified": "2026-12-25T00:56:47.000Z",
+  "inLanguage": "ko-KR",
+  "mainEntityOfPage": "https://aroido.com/ko/blog/showing-where-a-photo-arrives/",
+  "url": "https://aroido.com/ko/blog/showing-where-a-photo-arrives/",
+  "keywords": [
+    "Photo Arrival",
+    "Marketing",
+    "Landing pages"
+  ],
+  "image": [
+    "https://aroido.com/assets/blog/showing-where-a-photo-arrives/hero.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "url": "https://aroido.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-app-icon-dark-512.png"
+    }
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      window.gtag = window.gtag || gtag;
+      gtag("js", new Date());
+      gtag("config", "G-WWH8VEQSRM");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
+  </head>
+  <body class="hv2 ap pg pg-blog">
+    <!-- Generated by scripts/build-blog.mjs. Do not edit directly. -->
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">본문으로 건너뛰기</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/ko/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill pg-pill" href="#main"><span data-i18n="hv2_nav_blog">블로그</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">KO</span><span class="sr" data-i18n="hv2_nav_lang">언어</span></button>
+        <a class="hbtn hide-m" href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">전체 앱</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/blog/showing-where-a-photo-arrives/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/blog/showing-where-a-photo-arrives/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/blog/showing-where-a-photo-arrives/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/blog/showing-where-a-photo-arrives/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/blog/showing-where-a-photo-arrives/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="전체 앱" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/ko/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">닫기</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhone 앱</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ko/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">호보코드</b><small data-i18n="hv2_apps_hobocode_line">장소에 남긴 메모가 그곳에서 다시 떠요</small></span></a><a class="mapp" style="--i:1" href="/ko/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">사진도착</b><small data-i18n="hv2_apps_arrival_line">보낸 사진이 위젯에 도착해요</small></span></a><a class="mapp" style="--i:2" href="/ko/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">몽글그림일기</b><small data-i18n="hv2_apps_mongle_line">사진 몇 장이 그림일기가 돼요</small></span></a><a class="mapp" style="--i:3" href="/ko/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">또컸네</b><small data-i18n="hv2_apps_ttokeotne_line">사진첩 속 아이가 자라는 영상</small></span></a><a class="mapp" style="--i:4" href="/ko/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">제3전시실</b><small data-i18n="hv2_apps_gallery3_line">못 버린 물건을 진열하는 내 삶 전시실</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">브라우저 게임</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/ko/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">꼬치 포차</b><small data-i18n="hv2_apps_kkochi_line">주문서대로 꽂고, 굽고, 내놓아요</small></span></a><a class="mapp" style="--i:6" href="/ko/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">눈 오는 마을</b><small data-i18n="hv2_apps_snow_line">같이 걷는 크리스마스 마켓</small></span></a><a class="mapp" style="--i:7" href="/ko/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">유행계보</b><small data-i18n="hv2_apps_gyebo_line">온라인 공간 900여 곳의 계보</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Mac 도구</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/ko/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 코딩 사용량이 몬스터가 돼요</small></span></a><a class="mapp" style="--i:9" href="/ko/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">흐트러진 모니터 배치를 되돌려요</small></span></a><a class="mapp" style="--i:10" href="/ko/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">저장소마다 달라진 AI 코딩 설정을 찾아요</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/ko/#news" data-i18n="hv2_nav_news">새 소식</a><a style="--i:12" href="/ko/#studio" data-i18n="hv2_nav_studio">스튜디오</a><a style="--i:13" href="/ko/projects/" data-i18n="nav_projects">제품</a><a style="--i:14" href="/ko/team/" data-i18n="nav_team">팀</a><a style="--i:15" href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a style="--i:16" href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
+
+      <article class="article-shell">
+        <section class="article-hero">
+          <p class="kicker" data-i18n="blog_post_label">블로그 글</p>
+          <a class="inline-link article-back-link" href="/ko/blog/" data-i18n="blog_back_to_blog">블로그로 돌아가기</a>
+          <h1>사진이 어디에 도착하는지 보여주기</h1>
+          <p class="article-excerpt">사진도착 소개 페이지 초안이 독자를 좁혀 버렸을 때, 저희는 앱을 다시 살펴보고 홈 화면 위젯을 이야기의 중심에 놓았어요.</p>
+          <div class="article-meta">
+            <span>2026년 12월 25일</span>
+            <span>읽는 시간 3분</span>
+          </div>
+          
+        </section>
+
+        <div class="article-layout">
+          <section class="article-body">
+            <div class="article-prose">
+<p>12월 5일, 저희는 <a href="https://aroido.com/projects/photo-arrival/" rel="noreferrer" target="_blank">사진도착</a> 소개 페이지 초안을 검토했어요. 이미지가 잘 뜨는지 확인했고, 디자인 미리보기에서 불러오지 못한 글꼴도 고쳤어요. 그런데 팀원이 페이지를 열어 보고 더 큰 문제를 발견했어요. 예시가 모두 한 가지 관계를 떠올리게 했어요. 예시와 다른 사람에게 사진을 보내고 싶거나 자기 기기 여러 대에서 쓰려는 방문자는 이 앱이 자신에게도 맞는지 직접 알아내야 했어요.</p>
+<p>앱에서는 이미 더 넓은 표현을 쓰고 있었어요. 첫 사용 안내에서는 같이 사진을 볼 사람을 초대하라고 해요. 그 사람이 나와 어떤 사이인지 정해 둘 이유는 없어요. 저희는 소개 페이지에 기능을 옮기면서 그때 내린 결정을 놓쳤어요. 사진과 설명을 한 페이지에서 함께 읽어 보니 예시가 독자의 범위를 얼마나 좁혔는지 드러났어요.</p>
+<p><img src="/assets/blog/showing-where-a-photo-arrives/hero.webp" alt="보낸 사진이 위젯에 도착한다고 말하는 사진도착 소개 페이지의 한국어 제목" loading="lazy" decoding="async" /></p>
+<p><em>현재 한국어 소개 페이지는 사진이 어디에 도착하는지부터 알려줘요. 게시된 페이지를 캡처한 화면이에요.</em></p>
+<h2>받는 쪽에서는 무슨 일이 일어날까요?</h2>
+<p>보내는 쪽 설명은 쓰기 쉬웠어요. 사진을 고르고, 원하면 한마디를 붙여 보내면 돼요. 여러 앱에 그대로 쓸 수 있는 순서예요. 저희가 계속 돌아온 부분은 보내기 버튼을 누른 다음이었어요. 위젯을 설정해 두면 받은 사람의 홈 화면에 사진이 나타나서 앱을 열지 않고도 볼 수 있어요. 수정한 페이지는 제목에 그 순간을 담고, 아래에서 사용 순서를 설명했어요.</p>
+<p><img src="/assets/blog/showing-where-a-photo-arrives/app.webp" alt="보내기 버튼 위에 선택 입력란이 있는 앱의 보내기 화면" loading="lazy" decoding="async" /></p>
+<p><em>현재 제품 페이지에 실린 앱 화면의 일부예요. 한마디를 비워 둘 수 있다고 안내해요.</em></p>
+<p>이 순서는 알림을 설명할 때도 도움이 됐어요. 소개 페이지에서는 사진이 도착했다는 걸 알림 배너로 보여 주기 쉬워요. 배너와 위젯은 각각 하는 일이 달라요. 배너는 무언가 도착했다고 알려 주고, 위젯은 그다음에도 사진을 화면에 보여 줘요. 현재 제품 페이지는 기기별로 알림을 선택할 수 있다고 안내해요. 12월에 문구를 검토할 때는 알림 예시의 제목에 보낸 사람, 본문에 한마디가 들어가는지도 확인했어요. 그럴듯한 문구를 지어 배너에 넣었다면 독자가 실제로 보게 될 화면을 잘못 알려줬을 거예요.</p>
+<h2>초안에서 빠진 사용법을 드러낸 예시</h2>
+<p>앱을 혼자 쓰는 경우를 떠올리니 첫 소개 페이지의 한계가 금방 드러났어요. 아이폰과 아이패드에 위젯을 추가해 두고 자기 사진을 두 곳에서 보고 싶을 수 있어요. 이때도 사진이 도착할 곳이 있고 앱을 쓸 이유가 있어요. 이 용도로는 초대할 사람이 필요 없어요. 관계 이야기부터 시작하면 방문자는 자기에게 필요한 단계에 도달하기 전에 설명 일부를 머릿속에서 걸러내야 해요.</p>
+<p>제품 소개에 혼자 쓰는 방법을 별도로 넣었어요. 현재 제품 페이지에서는 달력 화면과 알림 설정을 설명하는 곳에서 함께 볼 수 있어요. 이용자는 앱을 써 보기 전에 자기 상황에 대한 답을 얻을 수 있어요. 보내기 설명도 짧게 유지할 수 있었어요. 함께 쓸 때의 흐름은 한 번 설명하고 혼자 쓰는 경우는 필요한 곳에 넣으니, 사진 한 장이나 캡션 하나로 모든 이용자를 대변할 필요가 없었어요.</p>
+<p><img src="/assets/blog/showing-where-a-photo-arrives/solo.webp" alt="사진도착의 현재 영어 제품 페이지에 있는 혼자 쓰기 설명" loading="lazy" decoding="async" /></p>
+<p><em>현재 영어 제품 페이지는 여러 기기에서 혼자 쓰려면 같은 iCloud를 사용해야 한다고 설명해요. 방문자가 읽을 수 있는 안내 문구를 캡처했어요.</em></p>
+<p>화면을 구성할 때는 제목에 설정 방법을 다 담을 필요 없이 위젯을 먼저 보여 줄 수 있었어요. 제목에서 사용 결과를 보여 주고 아래 설명에서 누가 위젯을 추가해야 하는지, 설정은 어디서 찾는지 알려주는 식이에요. 이렇게 하면 첫 화면이 제 역할을 하는지도 확인할 수 있어요.</p>
+<h2>지금이라면 가장 먼저 확인할 것</h2>
+<p>12월에 수정한 소개 페이지를 게시할 때는 공개 페이지를 열어 보고 기존 초대 경로도 유지했어요. 앱을 처음 알아보는 사람과 초대를 열어 보는 사람은 같은 도메인에서 서로 다른 일을 해요. 첫 화면을 바꾸면서 두 흐름을 모두 확인할 이유가 생겼어요. 공개된 페이지의 표현을 앱의 첫 사용 안내와 직접 비교할 수도 있었어요. 당시 혼자 쓰는 흐름은 코드를 바탕으로 확인했어요. 두 번째 실기기의 위젯에 사진이 도착하기까지 걸리는 시간은 재지 않았기에, 걸리는 시간을 약속하는 문구는 넣지 않았어요.</p>
+<p>지금 다시 시작한다면 사진을 고르기 전에 일어나는 일을 짧게 써 볼 거예요. 보내는 사람은 무엇을 하나요? 사진은 어디에 나타나나요? 그때까지 어떤 설정을 해 둬야 하나요? 보내는 사람과 보는 사람이 같으면 무엇이 달라지나요? 답을 현재 앱 화면 옆에 놓고 프로젝트를 처음 접하는 사람의 눈으로 초안을 읽어 볼 거예요. 빠진 단계나 어느새 규칙처럼 읽히는 예시를 찾기 좋은 방법이에요.</p>
+<p>글꼴과 이미지, 모바일 배치도 여전히 확인할 거예요. 이 검사는 디자인한 페이지가 브라우저에 제대로 나타났는지 알려줘요. 앞선 검토에서 배운 건 수정하기 쉬운 초안 단계에 질문을 하나 더 넣는 일이었어요. 제품을 다른 용도로 쓰려는 사람도 같은 페이지를 읽고 자기가 할 수 있는 일을 알아볼 수 있을까요? 사진도착에서는 사진이 갈 곳을 보여 주는 게 두 독자 모두의 출발점이 됐어요.</p>
+            </div>
+
+          <nav class="article-nav" aria-label="Article navigation">
+            <div class="article-nav-card is-empty" aria-hidden="true"></div>
+            <a class="article-nav-card" href="/ko/blog/a-place-to-stop-after-ten-customers/">
+                    <span class="mini-label" data-i18n="blog_article_nav_next">다음 글</span>
+                    <strong>열 번째 손님 뒤에 마감할 자리를 만들었어요</strong>
+                  </a>
+          </nav>
+          </section>
+
+          <aside class="article-aside">
+            <div class="article-aside-card">
+              <p class="section-eyebrow" data-i18n="blog_related_reads">관련 글</p>
+              <ul class="article-recent-list">
+                
+                      <li>
+                        <a href="/ko/blog/a-place-to-stop-after-ten-customers/">열 번째 손님 뒤에 마감할 자리를 만들었어요</a>
+                        <span>꼬치 포차의 강화 선택 화면에 마감 선택을 넣었어요. 도중에 떠난 플레이어에게 더 분명한 끝맺음이 필요했는지 살펴볼 수 있게 됐어요.</span>
+                      </li>
+                      <li>
+                        <a href="/ko/blog/the-phone-sized-test-that-changed-two-words/">작은 휴대폰에서 확인하고 두 단어를 바꿨어요</a>
+                        <span>좁은 WebKit 화면에서 눈 오는 마을의 과제 문구가 잘렸어요. 두 빌드를 다시 열어 문구를 줄인 효과를 확인했어요.</span>
+                      </li>
+                      <li>
+                        <a href="/ko/blog/when-the-ad-editor-said-very-good/">광고 편집기가 &#39;매우 좋음&#39;이라고 했을 때</a>
+                        <span>이미 있던 호보코드 영상으로 앱 캠페인에 빠져 있던 이미지와 동영상을 채웠어요. 편집기 등급은 바로 올랐어요. 하지만 게재 보고서가 알려 주는 건 다른 이야기였어요.</span>
+                      </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </main>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="앱" data-i18n-aria-label="hv2_nav_apps"><a href="/ko/#apps" data-i18n="hv2_nav_apps">앱</a><a href="/ko/projects/" data-i18n="nav_projects">제품</a><a href="/ko/#news" data-i18n="hv2_nav_news">새 소식</a><a href="/ko/team/" data-i18n="nav_team">팀</a><a href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a><a href="/ko/privacy/" data-i18n="hv2_footer_privacy">개인정보 처리방침</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/blog/showing-where-a-photo-arrives/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/blog/showing-where-a-photo-arrives/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/blog/showing-where-a-photo-arrives/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/blog/showing-where-a-photo-arrives/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/blog/showing-where-a-photo-arrives/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">서울에서 두 사람이 만들어요</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
+      </div>
+    </footer>
+  </body>
+</html>
