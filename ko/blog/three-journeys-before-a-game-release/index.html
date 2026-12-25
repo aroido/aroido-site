@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ko-KR" data-static-meta="true" data-locale="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
+    <title>게임을 배포하기 전에 끝까지 플레이하는 세 가지 경로 | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="꼬치 포차의 기존 브라우저 테스트 세 개를 배포 스크립트에 넣고, 기대 동작을 언제 바꿀 수 있는지 코딩 에이전트가 읽는 규칙에 적었어요." />
+    <link rel="canonical" href="https://aroido.com/ko/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="en" href="https://aroido.com/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://aroido.com/zh-hant/blog/three-journeys-before-a-game-release/" />
+    <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/three-journeys-before-a-game-release/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aroido" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="게임을 배포하기 전에 끝까지 플레이하는 세 가지 경로 | Aroido Blog" />
+    <meta property="og:description" content="꼬치 포차의 기존 브라우저 테스트 세 개를 배포 스크립트에 넣고, 기대 동작을 언제 바꿀 수 있는지 코딩 에이전트가 읽는 규칙에 적었어요." />
+    <meta property="og:url" content="https://aroido.com/ko/blog/three-journeys-before-a-game-release/" />
+    <meta property="og:image" content="https://aroido.com/assets/blog/three-journeys-before-a-game-release/practice.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="게임을 배포하기 전에 끝까지 플레이하는 세 가지 경로 | Aroido Blog" />
+    <meta name="twitter:description" content="꼬치 포차의 기존 브라우저 테스트 세 개를 배포 스크립트에 넣고, 기대 동작을 언제 바꿀 수 있는지 코딩 에이전트가 읽는 규칙에 적었어요." />
+    <meta name="twitter:image" content="https://aroido.com/assets/blog/three-journeys-before-a-game-release/practice.webp" />
+    <meta name="theme-color" content="#171815" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "게임을 배포하기 전에 끝까지 플레이하는 세 가지 경로",
+  "description": "꼬치 포차의 기존 브라우저 테스트 세 개를 배포 스크립트에 넣고, 기대 동작을 언제 바꿀 수 있는지 코딩 에이전트가 읽는 규칙에 적었어요.",
+  "datePublished": "2026-12-25T00:56:44.000Z",
+  "dateModified": "2026-12-25T01:01:43.000Z",
+  "inLanguage": "ko-KR",
+  "mainEntityOfPage": "https://aroido.com/ko/blog/three-journeys-before-a-game-release/",
+  "url": "https://aroido.com/ko/blog/three-journeys-before-a-game-release/",
+  "keywords": [
+    "Kkochi Pocha",
+    "AI coding",
+    "End-to-end testing",
+    "Release engineering"
+  ],
+  "image": [
+    "https://aroido.com/assets/blog/three-journeys-before-a-game-release/practice.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "url": "https://aroido.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-app-icon-dark-512.png"
+    }
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      window.gtag = window.gtag || gtag;
+      gtag("js", new Date());
+      gtag("config", "G-WWH8VEQSRM");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
+  </head>
+  <body class="hv2 ap pg pg-blog">
+    <!-- Generated by scripts/build-blog.mjs. Do not edit directly. -->
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">본문으로 건너뛰기</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/ko/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill pg-pill" href="#main"><span data-i18n="hv2_nav_blog">블로그</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">KO</span><span class="sr" data-i18n="hv2_nav_lang">언어</span></button>
+        <a class="hbtn hide-m" href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">전체 앱</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/blog/three-journeys-before-a-game-release/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/blog/three-journeys-before-a-game-release/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/blog/three-journeys-before-a-game-release/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/blog/three-journeys-before-a-game-release/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/blog/three-journeys-before-a-game-release/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="전체 앱" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/ko/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">닫기</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhone 앱</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ko/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">호보코드</b><small data-i18n="hv2_apps_hobocode_line">장소에 남긴 메모가 그곳에서 다시 떠요</small></span></a><a class="mapp" style="--i:1" href="/ko/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">사진도착</b><small data-i18n="hv2_apps_arrival_line">보낸 사진이 위젯에 도착해요</small></span></a><a class="mapp" style="--i:2" href="/ko/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">몽글그림일기</b><small data-i18n="hv2_apps_mongle_line">사진 몇 장이 그림일기가 돼요</small></span></a><a class="mapp" style="--i:3" href="/ko/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">또컸네</b><small data-i18n="hv2_apps_ttokeotne_line">사진첩 속 아이가 자라는 영상</small></span></a><a class="mapp" style="--i:4" href="/ko/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">제3전시실</b><small data-i18n="hv2_apps_gallery3_line">못 버린 물건을 진열하는 내 삶 전시실</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">브라우저 게임</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/ko/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">꼬치 포차</b><small data-i18n="hv2_apps_kkochi_line">주문서대로 꽂고, 굽고, 내놓아요</small></span></a><a class="mapp" style="--i:6" href="/ko/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">눈 오는 마을</b><small data-i18n="hv2_apps_snow_line">같이 걷는 크리스마스 마켓</small></span></a><a class="mapp" style="--i:7" href="/ko/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">유행계보</b><small data-i18n="hv2_apps_gyebo_line">온라인 공간 900여 곳의 계보</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Mac 도구</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/ko/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 코딩 사용량이 몬스터가 돼요</small></span></a><a class="mapp" style="--i:9" href="/ko/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">흐트러진 모니터 배치를 되돌려요</small></span></a><a class="mapp" style="--i:10" href="/ko/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">저장소마다 달라진 AI 코딩 설정을 찾아요</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/ko/#news" data-i18n="hv2_nav_news">새 소식</a><a style="--i:12" href="/ko/#studio" data-i18n="hv2_nav_studio">스튜디오</a><a style="--i:13" href="/ko/projects/" data-i18n="nav_projects">제품</a><a style="--i:14" href="/ko/team/" data-i18n="nav_team">팀</a><a style="--i:15" href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a style="--i:16" href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
+
+      <article class="article-shell">
+        <section class="article-hero">
+          <p class="kicker" data-i18n="blog_post_label">블로그 글</p>
+          <a class="inline-link article-back-link" href="/ko/blog/" data-i18n="blog_back_to_blog">블로그로 돌아가기</a>
+          <h1>게임을 배포하기 전에 끝까지 플레이하는 세 가지 경로</h1>
+          <p class="article-excerpt">꼬치 포차의 기존 브라우저 테스트 세 개를 배포 스크립트에 넣고, 기대 동작을 언제 바꿀 수 있는지 코딩 에이전트가 읽는 규칙에 적었어요.</p>
+          <div class="article-meta">
+            <span>2026년 12월 25일</span>
+            <span>읽는 시간 4분</span>
+          </div>
+          
+        </section>
+
+        <div class="article-layout">
+          <section class="article-body">
+            <div class="article-prose">
+<p>12월 19일, 저희는 <a href="https://kkochi.aroido.com/" rel="noreferrer" target="_blank">꼬치 포차</a>의 배포 명령을 바꿨어요. 이제 스크립트가 배포에 필요한 인증 정보를 읽거나 배포 잠금을 잡기 전에 브라우저가 게임을 열고 플레이해요. 꼬치를 만드는 손동작을 익히고, 혼자 장사를 하고, 다른 브라우저 세션 두 개와 한 판을 치러요. 검사에 실패하면 파일을 올리기 전에 배포를 멈춰요. 브라우저 테스트는 이미 있었어요. 이번에 달라진 건 그중 세 개가 실제 배포 과정에 들어갔다는 점이에요.</p>
+<p>기존 CI는 타입을 검사하고 단위 테스트와 빌드를 실행했어요. 브라우저 테스트는 그 과정 밖에 있었어요. 개발자나 코딩 에이전트가 필요할 때 실행할 수 있었고, 저희도 개별 변경을 확인할 때 써 왔어요. 다만 CI가 통과했다는 사실만으로는 세 경로가 여전히 작동하는지 알 수 없었어요. 기존 CI는 그대로 두고 배포 명령에 별도의 확인 단계를 넣었어요.</p>
+<h2>플레이어가 알아볼 수 있는 끝을 고르기</h2>
+<p>저희는 결과가 화면에 드러나는 경로를 골랐어요. 첫 화면만 열면 연습에서 본게임으로 넘어가는 순간을 놓쳐요. 방만 열면 대결을 끝까지 볼 수 없어요. 이미 그 지점까지 진행하는 테스트를 재사용했어요.</p>
+<ul><li><strong>첫 방문.</strong> 새 브라우저에서 오늘의 장사를 열고, 연습에서 손동작 네 가지를 익힌 다음 오늘의 장사에 들어가요. 처음 온 사람과 다시 온 사람이 밟는 경로는 첫 주문 전에 갈라져요.</li><li><strong>혼자 장사.</strong> 손님 세 명을 받고 첫 강화 카드를 골라요. 한 명을 더 받은 뒤 장사를 마치고, 결과와 오늘의 순위표에 기록이 뜨는지 확인해요.</li><li><strong>친구 세 명.</strong> 별도의 브라우저 세션으로 같은 방에 모여 대결을 끝까지 진행해요. 초대 링크로 대기실에 들어가는 건 한 판을 즐기는 과정의 중간 지점이에요.</li></ul>
+<p><img src="/assets/blog/three-journeys-before-a-game-release/practice.webp" alt="꼬치와 손동작 안내가 보이는 현재 첫 연습 화면" loading="lazy" decoding="async" /></p>
+<p><em>Playwright의 Pixel 7 프로필로 첫 방문 테스트를 실행하며 찍은 현재 로컬 빌드예요. 오늘의 장사가 열리기 전에 연습을 시작해요.</em></p>
+<p>혼자 장사 테스트를 보면 배포 검사에서 어디까지 확인할지 가늠할 수 있어요. 플레이어가 강화를 고를 차례에 선택지가 뜨는지 확인하고, 카드를 고른 뒤 다음 손님을 기다려요. 이어서 결과와 순위를 확인해요. 강화 화면을 찍으면 선택지가 화면에 한 번 표시됐다는 건 알 수 있어요. 다음 손님과 결과까지 확인하면 카드를 고른 뒤 게임이 어떻게 이어지는지도 확인할 수 있어요.</p>
+<p><img src="/assets/blog/three-journeys-before-a-game-release/upgrade.webp" alt="현재 혼자 장사에서 세 번째 손님 뒤에 나오는 강화 카드 세 장" loading="lazy" decoding="async" /></p>
+<p><em>혼자 장사 테스트에서 찍은 현재 로컬 빌드예요. 테스트는 카드를 고르고 다음 화면으로 넘어가요.</em></p>
+<h2>배포 명령이 검사를 실행하게 만들기</h2>
+<p>세 가지 검사만 실행하는 명령을 만들었어요. 에이전트는 배포를 시도하지 않고도 이 명령을 실행할 수 있어요.</p>
+<pre class="article-code"><code class="language-sh">npm run test:e2e:smoke</code></pre>
+<p>이 명령은 기존 테스트 세 개를 이름으로 골라 Android 브라우저 프로필로 실행해요. 배포 스크립트는 명령을 실행하고 종료 상태를 확인해요. 변경을 준비하면서 성공과 실패를 모두 확인했어요. 배포에 쓰는 Mac에서 세 경로가 약 4분 만에 통과했어요. 일부러 실패하는 명령을 대신 넣었을 때는 검사에서 오류를 반환하고 멈췄어요. 변경 기록에는 배포 전에 멈추는 동작을 확인했고, 그 실행에서 실제 배포는 하지 않았다고 남겼어요.</p>
+<p>검사가 잠금을 잡기 전에 실행되므로 브라우저가 게임을 하는 몇 분 동안 서버의 배포 잠금을 차지하지 않아요. 일반적인 드라이런에도 브라우저 검사가 포함돼요. 장애 복구 때는 명시적인 건너뛰기 옵션이 있고, 운영자가 이 예외를 사용한 사실을 확인할 수 있어요. 평소에는 배포 명령이 세 검사를 기본으로 실행해요.</p>
+<h2>테스트가 실패했을 때 에이전트가 따를 기준</h2>
+<p>테스트가 배포를 멈출 수 있게 되면 기대 결과를 바꾸는 일이 테스트 파일 밖에도 영향을 줘요. 그래서 Codex와 Claude가 읽는 저장소 지침에 규칙을 적었어요. 구현이 종단 간 테스트의 기대 결과와 어긋나면 에이전트가 그 차이를 조사해야 해요. 기대 결과를 바꾸는 PR은 이유를 적고 사람이 검토해요. 배포 검사에 포함된 테스트 이름을 바꿀 때는 배포에서 그 테스트를 고르는 이름도 같이 바꿔요.</p>
+<p>혼자 장사의 강화 화면을 예로 들어 볼게요. 카드가 나타나도 다음 손님이 오지 않을 때, 다음 손님을 확인하는 코드를 지우면 게임이 멈춘 채 검사가 통과해요. 에이전트가 해야 할 일은 멈춤을 재현하고 상태가 넘어가는 과정을 따라가는 거예요. 강화를 고르는 시점을 저희가 의도적으로 바꿨다면 그 결정에 맞춰 기대 결과도 바꿀 수 있어요. PR에는 플레이어에게 무엇이 보이고 어떤 동작으로 게임이 진행되는지 적어요.</p>
+<p>세 경로 밖에는 다른 검사로 확인할 부분이 많아요. Pixel 7 브라우저 프로필에서는 한 가지 모바일 레이아웃으로 이 경로를 반복해 볼 수 있어요. 다른 언어와 기기, 실제 운영 버전은 별도로 확인해야 해요. 전체 브라우저 테스트도 계속 쓸 수 있어서 특정 조작을 바꿀 때는 그 조작을 위해 만든 검사를 실행할 수 있어요.</p>
+<p>다른 프로젝트에서도 새 테스트를 쓰기 전에 배포 스크립트를 먼저 열어 볼 거예요. 실제 실행하는 검사를 따라가 본 뒤, 저장한 초안을 다시 열거나 초대받은 게임을 끝내거나 주문 뒤 영수증을 받는 것처럼 사람이 알아볼 수 있는 끝이 있는 경로를 골라요. 배포가 결과에 따라 멈출 수 있는 곳에 검사를 넣고, 기대하는 끝을 바꿀 때 누가 결정하는지 적어 둬요. 그러면 다음 에이전트는 실패를 단서로 버그를 찾을 수 있고, 다음 배포를 기다려야 할 이유도 분명해져요.</p>
+            </div>
+
+          <nav class="article-nav" aria-label="Article navigation">
+            <a class="article-nav-card" href="/ko/blog/showing-where-a-photo-arrives/">
+                    <span class="mini-label" data-i18n="blog_article_nav_prev">이전 글</span>
+                    <strong>사진이 어디에 도착하는지 보여주기</strong>
+                  </a>
+            <a class="article-nav-card" href="/ko/blog/a-place-to-stop-after-ten-customers/">
+                    <span class="mini-label" data-i18n="blog_article_nav_next">다음 글</span>
+                    <strong>열 번째 손님 뒤에 마감할 자리를 만들었어요</strong>
+                  </a>
+          </nav>
+          </section>
+
+          <aside class="article-aside">
+            <div class="article-aside-card">
+              <p class="section-eyebrow" data-i18n="blog_related_reads">관련 글</p>
+              <ul class="article-recent-list">
+                
+                      <li>
+                        <a href="/ko/blog/showing-where-a-photo-arrives/">사진이 어디에 도착하는지 보여주기</a>
+                        <span>사진도착 소개 페이지 초안이 독자를 좁혀 버렸을 때, 저희는 앱을 다시 살펴보고 홈 화면 위젯을 이야기의 중심에 놓았어요.</span>
+                      </li>
+                      <li>
+                        <a href="/ko/blog/a-place-to-stop-after-ten-customers/">열 번째 손님 뒤에 마감할 자리를 만들었어요</a>
+                        <span>꼬치 포차의 강화 선택 화면에 마감 선택을 넣었어요. 도중에 떠난 플레이어에게 더 분명한 끝맺음이 필요했는지 살펴볼 수 있게 됐어요.</span>
+                      </li>
+                      <li>
+                        <a href="/ko/blog/the-phone-sized-test-that-changed-two-words/">작은 휴대폰에서 확인하고 두 단어를 바꿨어요</a>
+                        <span>좁은 WebKit 화면에서 눈 오는 마을의 과제 문구가 잘렸어요. 두 빌드를 다시 열어 문구를 줄인 효과를 확인했어요.</span>
+                      </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </main>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="앱" data-i18n-aria-label="hv2_nav_apps"><a href="/ko/#apps" data-i18n="hv2_nav_apps">앱</a><a href="/ko/projects/" data-i18n="nav_projects">제품</a><a href="/ko/#news" data-i18n="hv2_nav_news">새 소식</a><a href="/ko/team/" data-i18n="nav_team">팀</a><a href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a><a href="/ko/privacy/" data-i18n="hv2_footer_privacy">개인정보 처리방침</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/blog/three-journeys-before-a-game-release/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/blog/three-journeys-before-a-game-release/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/blog/three-journeys-before-a-game-release/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/blog/three-journeys-before-a-game-release/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/blog/three-journeys-before-a-game-release/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">서울에서 두 사람이 만들어요</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
+      </div>
+    </footer>
+  </body>
+</html>
