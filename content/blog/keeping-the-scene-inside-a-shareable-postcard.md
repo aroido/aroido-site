@@ -40,6 +40,8 @@ Both previews use the same file controls. Where the browser supports sharing a f
 
 Keeping one preview panel helped us preserve those behaviors. The composition step decides what pixels go into the exported file. The panel handles showing the resulting image and offering the ways the browser can pass it along. A change to the frame can stay in the composition step. The scene-only path can reuse the same file handling even when the postcard gets a different layout.
 
+The preview is also the first place we can judge the frame at the size someone will actually see. On a small screen, a caption that looks generous on the exported canvas can become hard to read. The larger file can be opened separately, so we check both views when we adjust the layout.
+
 ## Check the file as well as the button
 
 We reopened the earlier build and the current build in a phone-sized browser for this article. The earlier photo button gave us a plain scene. In the current build, the same button produced a 1,200-pixel-wide card, and the scene-only option returned to the plain preview. We also used the download button and checked that the browser completed the file download. These checks cover the in-game choice and the browser file path. A phone's native share sheet and its destination apps are a separate check.
