@@ -46,4 +46,6 @@ The preview is also the first place we can judge the frame at the size someone w
 
 We reopened the earlier build and the current build in a phone-sized browser for this article. The earlier photo button gave us a plain scene. In the current build, the same button produced a 1,200-pixel-wide card, and the scene-only option returned to the plain preview. We also used the download button and checked that the browser completed the file download. These checks cover the in-game choice and the browser file path. A phone's native share sheet and its destination apps are a separate check.
 
+The files also made the distinction easy to check. In our local Pixel 7 browser profile, the plain preview measured 618 by 1,258 pixels, while the postcard measured 1,200 by 1,890. Those are the image dimensions for this run. The width of the phone preview is a layout choice and can be much smaller than either file.
+
 For a feature like this, a useful review starts with two pictures you would actually want to keep. Pick one that needs a little context to make sense to a friend, and another where the view is the whole point. Open both through the same entry point, look at the preview at phone size, and save the files. If you can tell what will be exported before you tap, and the two files suit the two pictures, the frame has earned its place in the flow.
