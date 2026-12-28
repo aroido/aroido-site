@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja-JP" data-static-meta="true" data-locale="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
+    <title>絵はがきにしても、風景だけの写真を残せるように | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="ゲーム内の写真に絵はがきの枠を付け、風景だけを保存する方法も残しました。撮影、プレビュー、ダウンロードがどう変わったかを紹介します。" />
+    <link rel="canonical" href="https://aroido.com/ja/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="en" href="https://aroido.com/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://aroido.com/zh-hant/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aroido" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:title" content="絵はがきにしても、風景だけの写真を残せるように | Aroido Blog" />
+    <meta property="og:description" content="ゲーム内の写真に絵はがきの枠を付け、風景だけを保存する方法も残しました。撮影、プレビュー、ダウンロードがどう変わったかを紹介します。" />
+    <meta property="og:url" content="https://aroido.com/ja/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <meta property="og:image" content="https://aroido.com/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="絵はがきにしても、風景だけの写真を残せるように | Aroido Blog" />
+    <meta name="twitter:description" content="ゲーム内の写真に絵はがきの枠を付け、風景だけを保存する方法も残しました。撮影、プレビュー、ダウンロードがどう変わったかを紹介します。" />
+    <meta name="twitter:image" content="https://aroido.com/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp" />
+    <meta name="theme-color" content="#171815" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "絵はがきにしても、風景だけの写真を残せるように",
+  "description": "ゲーム内の写真に絵はがきの枠を付け、風景だけを保存する方法も残しました。撮影、プレビュー、ダウンロードがどう変わったかを紹介します。",
+  "datePublished": "2026-12-28T01:05:15.000Z",
+  "dateModified": "2026-12-28T01:09:41.612Z",
+  "inLanguage": "ja-JP",
+  "mainEntityOfPage": "https://aroido.com/ja/blog/keeping-the-scene-inside-a-shareable-postcard/",
+  "url": "https://aroido.com/ja/blog/keeping-the-scene-inside-a-shareable-postcard/",
+  "keywords": [
+    "development",
+    "snow-village",
+    "sharing"
+  ],
+  "image": [
+    "https://aroido.com/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "url": "https://aroido.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-app-icon-dark-512.png"
+    }
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      window.gtag = window.gtag || gtag;
+      gtag("js", new Date());
+      gtag("config", "G-WWH8VEQSRM");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
+  </head>
+  <body class="hv2 ap pg pg-blog">
+    <!-- Generated by scripts/build-blog.mjs. Do not edit directly. -->
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">本文へスキップ</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/ja/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill pg-pill" href="#main"><span data-i18n="hv2_nav_blog">ブログ</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">JA</span><span class="sr" data-i18n="hv2_nav_lang">言語</span></button>
+        <a class="hbtn hide-m" href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">すべてのアプリ</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="すべてのアプリ" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/ja/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">閉じる</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhoneアプリ</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ja/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">近くに来ると知らせてくれるメモ</small></span></a><a class="mapp" style="--i:1" href="/ja/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">写真到着</b><small data-i18n="hv2_apps_arrival_line">送った写真が、相手のウィジェットに届きます</small></span></a><a class="mapp" style="--i:2" href="/ja/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">モングル絵日記</b><small data-i18n="hv2_apps_mongle_line">写真数枚が絵日記になります</small></span></a><a class="mapp" style="--i:3" href="/ja/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">トコンネ</b><small data-i18n="hv2_apps_ttokeotne_line">写真で振り返る子どもの成長</small></span></a><a class="mapp" style="--i:4" href="/ja/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">捨てられない物を飾る、自分の展示室</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">ブラウザゲーム</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/ja/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">コチポチャ</b><small data-i18n="hv2_apps_kkochi_line">注文どおりに刺して、焼いて、タレを塗ります</small></span></a><a class="mapp" style="--i:6" href="/ja/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">雪ふる村</b><small data-i18n="hv2_apps_snow_line">みんなで歩くクリスマスマーケット</small></span></a><a class="mapp" style="--i:7" href="/ja/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行系譜</b><small data-i18n="hv2_apps_gyebo_line">900を超えるオンライン空間の系譜</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Macツール</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/ja/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AIコーディングの利用量がモンスターになります</small></span></a><a class="mapp" style="--i:9" href="/ja/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">崩れたディスプレイ配置を元に戻します</small></span></a><a class="mapp" style="--i:10" href="/ja/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">リポジトリごとにずれたAIコーディング設定を見つけます</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/ja/#news" data-i18n="hv2_nav_news">お知らせ</a><a style="--i:12" href="/ja/#studio" data-i18n="hv2_nav_studio">スタジオ</a><a style="--i:13" href="/ja/projects/" data-i18n="nav_projects">製品</a><a style="--i:14" href="/ja/team/" data-i18n="nav_team">チーム</a><a style="--i:15" href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a style="--i:16" href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
+
+      <article class="article-shell">
+        <section class="article-hero">
+          <p class="kicker" data-i18n="blog_post_label">ブログ記事</p>
+          <a class="inline-link article-back-link" href="/ja/blog/" data-i18n="blog_back_to_blog">ブログに戻る</a>
+          <h1>絵は<wbr>が<wbr>きに<wbr>しても、<wbr>風景だけの<wbr>写真を<wbr>残せるように</h1>
+          <p class="article-excerpt">ゲーム内の写真に絵はがきの枠を付け、風景だけを保存する方法も残しました。撮影、プレビュー、ダウンロードがどう変わったかを紹介します。</p>
+          <div class="article-meta">
+            <span>2026年12月28日</span>
+            <span>約5分で読めます</span>
+          </div>
+          
+        </section>
+
+        <div class="article-layout">
+          <section class="article-body">
+            <div class="article-prose">
+<p><a href="https://snow.aroido.com/" rel="noreferrer" target="_blank">雪ふる村</a>では、写真ボタンを押すと、ゲーム内のカメラに映る雪の公園がそのままプレビューに表示されていました。雪だるまや明かりなど、そのとき見えていたものを写し、メッセージに添えてすぐに送れました。ただ、ゲームの外で写真を見ると、どこで撮ったものかを知る手がかりがほとんどありませんでした。初めて見る友人には、送った人からゲームの名前やアドレスを伝える必要がありました。</p>
+<p>公園に共有機能を追加したとき、私たちは写真に絵はがきの枠を付けました。あいさつやゲームのアドレスを入れられるので、画像だけでも出どころが伝わりやすくなりました。同時に、使い慣れた写真ボタンが出す画像も変わりました。冬の散歩の写真を集めたい人にとっては、撮るたびに枠と文字が付くことになります。そこで、新しいプレビューから風景だけを撮る方法も残しました。</p>
+<p><img src="/assets/blog/keeping-the-scene-inside-a-shareable-postcard/before.webp" alt="絵はがきの枠がなく、雪の積もった道が見える雪ふる村の以前の写真パネル" loading="lazy" decoding="async" /></p>
+<p><em>絵はがきの追加前のビルドを、スマートフォンと同じくらいの幅のブラウザーで動かして再現した写真パネルです。</em></p>
+<h2>使い慣れた<wbr>写真から<wbr>始める</h2>
+<p>もともとゲームでは、撮影と、撮った写真を操作するボタンの表示が分かれていました。現在のカメラで風景を描画し、ゲームのキャンバスをPNGとして書き出します。ブラウザー上のボタンやメニュー、写真パネルはキャンバスの外にあるため、画面には表示されても画像に入りません。小さな画面に操作ボタンがいくつも出ていても、風景だけを撮れます。</p>
+<p>その写真を絵はがきの素材に使いました。別のキャンバスにクリーム色の枠と写真を描き、その下に文字を入れます。写真は枠内を埋めるように拡大縮小し、縦横比が合わないときは中央を基準に切り抜きます。絵はがきの幅は1,200ピクセルです。下部にはゲーム内の名前、季節のあいさつや残り日数、公園のアドレスを入れられます。スマートフォンではプレビューがパネルに収まり、書き出したファイルは画像自体の寸法を保ちます。</p>
+<p><img src="/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp" alt="公園の風景とクリーム色の枠、風景だけを保存するボタンがある現在の雪ふる村の写真パネル" loading="lazy" decoding="async" /></p>
+<p><em>テスト用の名前でローカルの公園に入って開いた、現在の絵はがきプレビューです。枠と文字も画像に含まれます。</em></p>
+<p>画像にアドレスを描き込んでおけば、元のメッセージが付かずにファイルだけ転送されても、アドレスは残ります。アドレスは画像内の文字なので、受け取った人は別途開く必要があります。文字を写真の下に置けば、真ん中にいるアバターや積もった雪を隠さずに、文字の場所を取れます。一方で、枠に合わせると写真の端が切れることがあります。残しておきたかったものが、その端に写っている場合もあります。</p>
+<h2>保存する<wbr>画像を<wbr>先に<wbr>見せる</h2>
+<p>新しいプレビューでは、絵はがきのそばに風景だけを保存するボタンを置きました。枠が何を加えるかを見てから、どちらを使うか選べます。風景だけを選ぶと、同じパネルに枠のないPNGのプレビューが開きます。このときゲームは、その時点のカメラで撮り直します。途中で視点が変われば、新しい写真は絵はがきの中の風景と異なることがあります。</p>
+<p><img src="/assets/blog/keeping-the-scene-inside-a-shareable-postcard/plain.webp" alt="絵はがきの枠がなく、PNGダウンロードボタンがある現在の雪ふる村の風景プレビュー" loading="lazy" decoding="async" /></p>
+<p><em>風景だけを保存する操作を選んだあとの、現在のプレビューです。絵はがきの文字と枠が外れています。</em></p>
+<p>どちらのプレビューも同じファイル操作を使います。ファイル共有に対応するブラウザーでは、タップからすぐに共有画面を開けるように、写真ファイルを先に用意します。対応していない場合はPNGのダウンロードを表示し、画像の長押しでも保存できると案内します。ダウンロードのあとに伝えるのは、ファイルの取得をリクエストしたことです。ブラウザーは処理を始められますが、写真ライブラリに入れるまでには、もう一度操作が必要な場合があります。</p>
+<p>プレビューパネルを共通にしたことで、これらの動作を引き継げました。合成の処理で、書き出すファイルに含めるピクセルが決まります。パネルはその画像を表示し、ブラウザーから受け渡す手段を示します。枠を変える修正は合成の処理に収められます。絵はがきのレイアウトが変わっても、風景だけの写真は同じファイル処理を使えます。</p>
+<h2>ボタンと<wbr>一緒に<wbr>ファイルも<wbr>確認する</h2>
+<p>この記事を書くため、以前のビルドと現在のビルドをスマートフォン相当のサイズのブラウザーで開き直しました。以前の写真ボタンからは風景だけが得られました。現在のビルドで同じボタンを押すと幅1,200ピクセルの絵はがきができ、風景だけを選ぶと枠なしのプレビューに戻りました。ダウンロードボタンを押し、ブラウザーでファイルの取得が完了することも確かめました。ここで確認したのは、ゲーム内での選択とブラウザーでのファイル取得です。端末の共有画面とその先のアプリは、別途確認が必要です。</p>
+<p>同じような機能を見直すなら、実際に残したい写真を二枚選んでみてください。一枚は、友人に伝わるよう少し説明を添えたい写真。もう一枚は、写った風景そのものを残したい写真です。同じボタンから開き、スマートフォンの画面サイズでプレビューを見て、それぞれを保存します。タップする前にどんなファイルになるかが分かり、二枚がそれぞれの用途に合っていれば、枠はその場所で役割を果たしています。</p>
+            </div>
+
+          <nav class="article-nav" aria-label="Article navigation">
+            <div class="article-nav-card is-empty" aria-hidden="true"></div>
+            <a class="article-nav-card" href="/ja/blog/three-journeys-before-a-game-release/">
+                    <span class="mini-label" data-i18n="blog_article_nav_next">次の記事</span>
+                    <strong>ゲームをリリースする前に通す三つのプレイ経路</strong>
+                  </a>
+          </nav>
+          </section>
+
+          <aside class="article-aside">
+            <div class="article-aside-card">
+              <p class="section-eyebrow" data-i18n="blog_related_reads">関連記事</p>
+              <ul class="article-recent-list">
+                
+                      <li>
+                        <a href="/ja/blog/the-phone-sized-test-that-changed-two-words/">小さなスマートフォンで確かめて変えた二つの単語</a>
+                        <span>狭いWebKitの画面で雪ふる村の課題が途中で切れました。二つのビルドを開き直し、文言を短くした効果を確かめました。</span>
+                      </li>
+                      <li>
+                        <a href="/ja/blog/rehearsing-a-booth-before-it-opened/">まだ開いていないブースをリハーサルする</a>
+                        <span>承認されたブースが最初に現れるのは、真夜中でした。ゲーム自身のスケジュールを使ってローカルで訪問をリハーサルし、コーディングエージェントに確認できる具体的なシーンを渡しました。</span>
+                      </li>
+                      <li>
+                        <a href="/ja/blog/the-threads-post-that-survived-a-timeout/">タイムアウトを生き延びたThreadsの投稿</a>
+                        <span>雪ふる村のお知らせは、公開作業がタイムアウトした時点で、すでに公開されていました。公開された投稿と最初のコメントが、中断したところから再開するのに十分な証拠になりました。</span>
+                      </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </main>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="アプリ" data-i18n-aria-label="hv2_nav_apps"><a href="/ja/#apps" data-i18n="hv2_nav_apps">アプリ</a><a href="/ja/projects/" data-i18n="nav_projects">製品</a><a href="/ja/#news" data-i18n="hv2_nav_news">お知らせ</a><a href="/ja/team/" data-i18n="nav_team">チーム</a><a href="/ja/blog/" data-i18n="hv2_nav_blog">ブログ</a><a href="/ja/contact/" data-i18n="hv2_nav_contact">お問い合わせ</a><a href="/ja/privacy/" data-i18n="hv2_footer_privacy">プライバシーポリシー</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">ソウルで2人が作っています</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
+      </div>
+    </footer>
+  </body>
+</html>
