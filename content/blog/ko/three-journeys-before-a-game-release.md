@@ -1,6 +1,6 @@
 ---
 title: "게임을 배포하기 전에 끝까지 플레이하는 세 가지 경로"
-date: "2026-12-25T09:56:44+09:00"
+date: 2026-12-28T10:05:15+09:00
 excerpt: "꼬치 포차의 기존 브라우저 테스트 세 개를 배포 스크립트에 넣고, 기대 동작을 언제 바꿀 수 있는지 코딩 에이전트가 읽는 규칙에 적었어요."
 slug: "three-journeys-before-a-game-release"
 coverImage: "/assets/blog/three-journeys-before-a-game-release/practice.webp"

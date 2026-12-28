@@ -1,6 +1,6 @@
 ---
 title: "Three Journeys Before a Game Release"
-date: "2026-12-25T09:56:44+09:00"
+date: 2026-12-28T10:05:15+09:00
 excerpt: "We moved three existing browser tests into the Kkochi Pocha release script and gave coding agents a rule for when the expected behavior can change."
 slug: "three-journeys-before-a-game-release"
 coverImage: "/assets/blog/three-journeys-before-a-game-release/practice.webp"

@@ -1,6 +1,6 @@
 ---
 title: "ゲームをリリースする前に通す三つのプレイ経路"
-date: "2026-12-25T09:56:44+09:00"
+date: 2026-12-28T10:05:15+09:00
 excerpt: "コチポチャの既存ブラウザテスト三つをリリース手順に組み込み、期待する動作を変更する際のルールをコーディングエージェント向けに定めました。"
 slug: "three-journeys-before-a-game-release"
 coverImage: "/assets/blog/three-journeys-before-a-game-release/practice.webp"

@@ -1,6 +1,6 @@
 ---
 title: "游戏发布前要走完的三条流程"
-date: "2026-12-25T09:56:44+09:00"
+date: 2026-12-28T10:05:15+09:00
 excerpt: "我们把韩摊串串的三项现有浏览器测试纳入发布脚本，并为编程代理写下了修改预期行为的规则。"
 slug: "three-journeys-before-a-game-release"
 coverImage: "/assets/blog/three-journeys-before-a-game-release/practice.webp"

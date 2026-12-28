@@ -1,6 +1,6 @@
 ---
 title: "遊戲發布前要走完的三條流程"
-date: "2026-12-25T09:56:44+09:00"
+date: 2026-12-28T10:05:15+09:00
 excerpt: "我們把韓攤串串的三項既有瀏覽器測試納入發布指令碼，也為程式開發代理寫下變更預期行為的規則。"
 slug: "three-journeys-before-a-game-release"
 coverImage: "/assets/blog/three-journeys-before-a-game-release/practice.webp"
