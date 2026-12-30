@@ -1,6 +1,6 @@
 ---
 title: "絵はがきにしても、風景だけの写真を残せるように"
-date: "2026-12-28T10:05:15+09:00"
+date: 2026-12-30T10:05:10+09:00
 excerpt: "ゲーム内の写真に絵はがきの枠を付け、風景だけを保存する方法も残しました。撮影、プレビュー、ダウンロードがどう変わったかを紹介します。"
 slug: "keeping-the-scene-inside-a-shareable-postcard"
 coverImage: "/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp"

@@ -1,6 +1,6 @@
 ---
 title: "엽서에 담고 장면만 따로 남기기"
-date: "2026-12-28T10:05:15+09:00"
+date: 2026-12-30T10:05:10+09:00
 excerpt: "게임 사진에 엽서 테두리를 더하면서 장면만 저장하는 길도 남겨 뒀어요. 촬영부터 미리보기와 파일 받기까지 무엇이 달라졌는지 살펴봐요."
 slug: "keeping-the-scene-inside-a-shareable-postcard"
 coverImage: "/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp"

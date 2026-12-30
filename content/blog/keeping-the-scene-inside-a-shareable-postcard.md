@@ -1,6 +1,6 @@
 ---
 title: "Keeping the Scene Inside a Shareable Postcard"
-date: "2026-12-28T10:05:15+09:00"
+date: 2026-12-30T10:05:10+09:00
 excerpt: "When we turned a game snapshot into a postcard, we kept a path back to the clean scene. Here is what changed at capture, preview, and download."
 slug: "keeping-the-scene-inside-a-shareable-postcard"
 coverImage: "/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp"

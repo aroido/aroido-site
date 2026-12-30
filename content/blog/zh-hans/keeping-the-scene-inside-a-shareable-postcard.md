@@ -1,6 +1,6 @@
 ---
 title: "照片做成明信片，风景也能单独保存"
-date: "2026-12-28T10:05:15+09:00"
+date: 2026-12-30T10:05:10+09:00
 excerpt: "我们给游戏照片加上了明信片边框，也保留了单独保存风景的方式。来看看从拍摄、预览到下载发生了哪些变化。"
 slug: "keeping-the-scene-inside-a-shareable-postcard"
 coverImage: "/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp"
