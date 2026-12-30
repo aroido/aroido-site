@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aroido.com/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/projects/</loc>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://aroido.com/ko/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/ko/projects/</loc>
@@ -194,7 +194,7 @@
   </url>
   <url>
     <loc>https://aroido.com/ja/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/ja/projects/</loc>
@@ -290,7 +290,7 @@
   </url>
   <url>
     <loc>https://aroido.com/zh-hans/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/zh-hans/projects/</loc>
@@ -386,7 +386,7 @@
   </url>
   <url>
     <loc>https://aroido.com/zh-hant/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/zh-hant/projects/</loc>
@@ -498,27 +498,31 @@
   </url>
   <url>
     <loc>https://aroido.com/blog/</loc>
-    <lastmod>2026-12-28T01:05:15.000Z</lastmod>
+    <lastmod>2026-12-30T01:05:10.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/blog/page/2/</loc>
-    <lastmod>2026-12-16T09:55:52.000Z</lastmod>
+    <lastmod>2026-12-18T01:04:01.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/blog/page/3/</loc>
-    <lastmod>2026-12-04T10:03:18.000Z</lastmod>
+    <lastmod>2026-12-07T09:59:02.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/blog/page/4/</loc>
-    <lastmod>2026-11-29T09:30:00.000Z</lastmod>
+    <lastmod>2026-11-29T10:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/blog/page/5/</loc>
-    <lastmod>2026-03-11T02:30:00.000Z</lastmod>
+    <lastmod>2026-03-11T09:40:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/blog/page/6/</loc>
-    <lastmod>2026-03-06T00:30:00.000Z</lastmod>
+    <lastmod>2026-03-07T01:45:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aroido.com/blog/keeping-the-scene-inside-a-shareable-postcard/</loc>
+    <lastmod>2026-12-30T01:05:10.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/blog/three-journeys-before-a-game-release/</loc>
@@ -626,27 +630,31 @@
   </url>
   <url>
     <loc>https://aroido.com/ko/blog/</loc>
-    <lastmod>2026-12-28T01:05:15.000Z</lastmod>
+    <lastmod>2026-12-30T01:05:10.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/ko/blog/page/2/</loc>
-    <lastmod>2026-12-16T09:55:52.000Z</lastmod>
+    <lastmod>2026-12-18T01:04:01.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/ko/blog/page/3/</loc>
-    <lastmod>2026-12-04T10:03:18.000Z</lastmod>
+    <lastmod>2026-12-07T09:59:02.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/ko/blog/page/4/</loc>
-    <lastmod>2026-11-29T09:30:00.000Z</lastmod>
+    <lastmod>2026-11-29T10:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/ko/blog/page/5/</loc>
-    <lastmod>2026-03-11T02:30:00.000Z</lastmod>
+    <lastmod>2026-03-11T09:40:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/ko/blog/page/6/</loc>
-    <lastmod>2026-03-06T00:30:00.000Z</lastmod>
+    <lastmod>2026-03-07T01:45:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aroido.com/ko/blog/keeping-the-scene-inside-a-shareable-postcard/</loc>
+    <lastmod>2026-12-30T01:05:10.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/ko/blog/three-journeys-before-a-game-release/</loc>
@@ -754,27 +762,31 @@
   </url>
   <url>
     <loc>https://aroido.com/ja/blog/</loc>
-    <lastmod>2026-12-28T01:05:15.000Z</lastmod>
+    <lastmod>2026-12-30T01:05:10.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/ja/blog/page/2/</loc>
-    <lastmod>2026-12-16T09:55:52.000Z</lastmod>
+    <lastmod>2026-12-18T01:04:01.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/ja/blog/page/3/</loc>
-    <lastmod>2026-12-04T10:03:18.000Z</lastmod>
+    <lastmod>2026-12-07T09:59:02.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/ja/blog/page/4/</loc>
-    <lastmod>2026-11-29T09:30:00.000Z</lastmod>
+    <lastmod>2026-11-29T10:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/ja/blog/page/5/</loc>
-    <lastmod>2026-03-11T02:30:00.000Z</lastmod>
+    <lastmod>2026-03-11T09:40:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/ja/blog/page/6/</loc>
-    <lastmod>2026-03-06T00:30:00.000Z</lastmod>
+    <lastmod>2026-03-07T01:45:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aroido.com/ja/blog/keeping-the-scene-inside-a-shareable-postcard/</loc>
+    <lastmod>2026-12-30T01:05:10.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/ja/blog/three-journeys-before-a-game-release/</loc>
@@ -882,27 +894,31 @@
   </url>
   <url>
     <loc>https://aroido.com/zh-hans/blog/</loc>
-    <lastmod>2026-12-28T01:05:15.000Z</lastmod>
+    <lastmod>2026-12-30T01:05:10.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/zh-hans/blog/page/2/</loc>
-    <lastmod>2026-12-16T09:55:52.000Z</lastmod>
+    <lastmod>2026-12-18T01:04:01.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/zh-hans/blog/page/3/</loc>
-    <lastmod>2026-12-04T10:03:18.000Z</lastmod>
+    <lastmod>2026-12-07T09:59:02.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/zh-hans/blog/page/4/</loc>
-    <lastmod>2026-11-29T09:30:00.000Z</lastmod>
+    <lastmod>2026-11-29T10:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/zh-hans/blog/page/5/</loc>
-    <lastmod>2026-03-11T02:30:00.000Z</lastmod>
+    <lastmod>2026-03-11T09:40:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/zh-hans/blog/page/6/</loc>
-    <lastmod>2026-03-06T00:30:00.000Z</lastmod>
+    <lastmod>2026-03-07T01:45:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aroido.com/zh-hans/blog/keeping-the-scene-inside-a-shareable-postcard/</loc>
+    <lastmod>2026-12-30T01:05:10.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/zh-hans/blog/three-journeys-before-a-game-release/</loc>
@@ -1010,27 +1026,31 @@
   </url>
   <url>
     <loc>https://aroido.com/zh-hant/blog/</loc>
-    <lastmod>2026-12-28T01:05:15.000Z</lastmod>
+    <lastmod>2026-12-30T01:05:10.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/zh-hant/blog/page/2/</loc>
-    <lastmod>2026-12-16T09:55:52.000Z</lastmod>
+    <lastmod>2026-12-18T01:04:01.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/zh-hant/blog/page/3/</loc>
-    <lastmod>2026-12-04T10:03:18.000Z</lastmod>
+    <lastmod>2026-12-07T09:59:02.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/zh-hant/blog/page/4/</loc>
-    <lastmod>2026-11-29T09:30:00.000Z</lastmod>
+    <lastmod>2026-11-29T10:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/zh-hant/blog/page/5/</loc>
-    <lastmod>2026-03-11T02:30:00.000Z</lastmod>
+    <lastmod>2026-03-11T09:40:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/zh-hant/blog/page/6/</loc>
-    <lastmod>2026-03-06T00:30:00.000Z</lastmod>
+    <lastmod>2026-03-07T01:45:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aroido.com/zh-hant/blog/keeping-the-scene-inside-a-shareable-postcard/</loc>
+    <lastmod>2026-12-30T01:05:10.000Z</lastmod>
   </url>
   <url>
     <loc>https://aroido.com/zh-hant/blog/three-journeys-before-a-game-release/</loc>

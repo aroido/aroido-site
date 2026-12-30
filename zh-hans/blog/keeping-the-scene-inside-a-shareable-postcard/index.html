@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-Hans" data-static-meta="true" data-locale="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
+    <title>照片做成明信片，风景也能单独保存 | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="我们给游戏照片加上了明信片边框，也保留了单独保存风景的方式。来看看从拍摄、预览到下载发生了哪些变化。" />
+    <link rel="canonical" href="https://aroido.com/zh-hans/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="en" href="https://aroido.com/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://aroido.com/zh-hant/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aroido" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="照片做成明信片，风景也能单独保存 | Aroido Blog" />
+    <meta property="og:description" content="我们给游戏照片加上了明信片边框，也保留了单独保存风景的方式。来看看从拍摄、预览到下载发生了哪些变化。" />
+    <meta property="og:url" content="https://aroido.com/zh-hans/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <meta property="og:image" content="https://aroido.com/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="照片做成明信片，风景也能单独保存 | Aroido Blog" />
+    <meta name="twitter:description" content="我们给游戏照片加上了明信片边框，也保留了单独保存风景的方式。来看看从拍摄、预览到下载发生了哪些变化。" />
+    <meta name="twitter:image" content="https://aroido.com/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp" />
+    <meta name="theme-color" content="#171815" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "照片做成明信片，风景也能单独保存",
+  "description": "我们给游戏照片加上了明信片边框，也保留了单独保存风景的方式。来看看从拍摄、预览到下载发生了哪些变化。",
+  "datePublished": "2026-12-30T01:05:10.000Z",
+  "dateModified": "2026-12-30T01:05:32.000Z",
+  "inLanguage": "zh-Hans",
+  "mainEntityOfPage": "https://aroido.com/zh-hans/blog/keeping-the-scene-inside-a-shareable-postcard/",
+  "url": "https://aroido.com/zh-hans/blog/keeping-the-scene-inside-a-shareable-postcard/",
+  "keywords": [
+    "development",
+    "snow-village",
+    "sharing"
+  ],
+  "image": [
+    "https://aroido.com/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "url": "https://aroido.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-app-icon-dark-512.png"
+    }
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      window.gtag = window.gtag || gtag;
+      gtag("js", new Date());
+      gtag("config", "G-WWH8VEQSRM");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
+  </head>
+  <body class="hv2 ap pg pg-blog">
+    <!-- Generated by scripts/build-blog.mjs. Do not edit directly. -->
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">跳到主要内容</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/zh-hans/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill pg-pill" href="#main"><span data-i18n="hv2_nav_blog">博客</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">简中</span><span class="sr" data-i18n="hv2_nav_lang">语言</span></button>
+        <a class="hbtn hide-m" href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">所有应用</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="所有应用" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/zh-hans/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">关闭</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhone <wbr>应用</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/zh-hans/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">Hobocode</b><small data-i18n="hv2_apps_hobocode_line">回到附近时，地点笔记会提醒你</small></span></a><a class="mapp" style="--i:1" href="/zh-hans/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">照片到达</b><small data-i18n="hv2_apps_arrival_line">照片直接送到对方的小组件</small></span></a><a class="mapp" style="--i:2" href="/zh-hans/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">Mongle 图画日记</b><small data-i18n="hv2_apps_mongle_line">几张照片，变成一篇图画日记</small></span></a><a class="mapp" style="--i:3" href="/zh-hans/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">又长大了</b><small data-i18n="hv2_apps_ttokeotne_line">用相册里的照片，看孩子长大</small></span></a><a class="mapp" style="--i:4" href="/zh-hans/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">Gallery 3</b><small data-i18n="hv2_apps_gallery3_line">给舍不得丢的东西一个展示柜</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">网页<wbr>游戏</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/zh-hans/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">韩摊串串</b><small data-i18n="hv2_apps_kkochi_line">照订单串好、烤好、刷酱</small></span></a><a class="mapp" style="--i:6" href="/zh-hans/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">下雪的小镇</b><small data-i18n="hv2_apps_snow_line">大家一起逛的圣诞市集</small></span></a><a class="mapp" style="--i:7" href="/zh-hans/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">流行谱系</b><small data-i18n="hv2_apps_gyebo_line">900 多个线上空间的族谱</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Mac <wbr>工具</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/zh-hans/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 编程的用量，变成怪物</small></span></a><a class="mapp" style="--i:9" href="/zh-hans/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">把乱掉的显示器排列恢复原样</small></span></a><a class="mapp" style="--i:10" href="/zh-hans/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">找出各仓库之间不一致的 AI 编程配置</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/zh-hans/#news" data-i18n="hv2_nav_news">最新动态</a><a style="--i:12" href="/zh-hans/#studio" data-i18n="hv2_nav_studio">工作室</a><a style="--i:13" href="/zh-hans/projects/" data-i18n="nav_projects">产品</a><a style="--i:14" href="/zh-hans/team/" data-i18n="nav_team">团队</a><a style="--i:15" href="/zh-hans/blog/" data-i18n="hv2_nav_blog">博客</a><a style="--i:16" href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
+
+      <article class="article-shell">
+        <section class="article-hero">
+          <p class="kicker" data-i18n="blog_post_label">博客文章</p>
+          <a class="inline-link article-back-link" href="/zh-hans/blog/" data-i18n="blog_back_to_blog">返回博客</a>
+          <h1>照片<wbr>做成明信片，<wbr>风景<wbr>也能<wbr>单独<wbr>保存</h1>
+          <p class="article-excerpt">我们给游戏照片加上了明信片边框，也保留了单独保存风景的方式。来看看从拍摄、预览到下载发生了哪些变化。</p>
+          <div class="article-meta">
+            <span>2026年12月30日</span>
+            <span>阅读约需 4 分钟</span>
+          </div>
+          
+        </section>
+
+        <div class="article-layout">
+          <section class="article-body">
+            <div class="article-prose">
+<p>以前，在<a href="https://snow.aroido.com/" rel="noreferrer" target="_blank">下雪的小镇</a>按下拍照按钮，预览里就是游戏镜头下的雪地公园。雪人、灯光，或是当时碰巧出现在眼前的东西，都可以拍下来，直接附在消息里发出去。照片离开游戏后，能说明它来自哪里的线索却很少。第一次看到照片的朋友，要靠发送者告诉自己游戏的名字或网址。</p>
+<p>给公园增加分享功能时，我们为照片加上了明信片边框。新样式有地方放问候语和游戏网址，所以单看图片也更容易知道它来自哪里。熟悉的拍照按钮也因此有了不同的效果。对想收集冬日散步照片的人来说，每拍一张就会多出边框和文字。于是，我们在新预览里保留了只拍风景的选项。</p>
+<p><img src="/assets/blog/keeping-the-scene-inside-a-shareable-postcard/before.webp" alt="下雪的小镇旧版照片面板，画面中是积雪小路，没有明信片边框" loading="lazy" decoding="async" /></p>
+<p><em>在手机尺寸的浏览器中运行旧版游戏，重现加入明信片之前的照片面板。</em></p>
+<h2>从<wbr>玩家<wbr>熟悉的<wbr>照片<wbr>做起</h2>
+<p>游戏原本就把拍照和展示照片的操作按钮分开处理。它按当前镜头绘制场景，然后把游戏画布导出成PNG。浏览器里的按钮、菜单和照片面板都在这张画布之外，所以它们会出现在屏幕上，却不会进入图片。即使小屏幕上同时显示了好几个按钮，照片里也只有游戏场景。</p>
+<p>我们用原来的照片作为明信片素材。第二张画布把场景绘制到奶油色边框里，在图片下方留出文字区域。场景会缩放到填满边框内的窗口，宽高比不同时居中裁剪。明信片宽1,200像素，下方可以写入玩家在游戏里的昵称、节日问候或倒计时，以及公园网址。在手机上，预览缩放到面板能容纳的大小，导出的图片则保留自己的尺寸。</p>
+<p><img src="/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp" alt="下雪的小镇当前的照片面板，显示公园场景、奶油色明信片边框和仅保存场景的选项" loading="lazy" decoding="async" /></p>
+<p><em>使用测试昵称进入本地公园后看到的当前明信片预览。边框和文字都是图片的一部分。</em></p>
+<p>把网址画进图片，即使别人转发时没带原来的消息，网址也能跟着文件走。网址以文字形式印在图片上，收到的人想访问，仍需另外打开。我们把文字放在场景下方，既有地方写字，也不会遮住中间的角色或积雪。不过，边框内的窗口仍可能裁掉场景边缘。有些照片里，玩家最想保留的恰好就是那一块。</p>
+<h2>先让<wbr>玩家<wbr>看到<wbr>自己会<wbr>保存<wbr>什么</h2>
+<p>新预览把明信片和仅保存场景的按钮放在一起。玩家可以先看清边框加了什么，再选要哪一种。选择仅保存场景后，同一个面板会打开没有边框的PNG预览。游戏会用当时的镜头再拍一次。要是这期间视角变了，新照片和明信片里的场景也可能不一样。</p>
+<p><img src="/assets/blog/keeping-the-scene-inside-a-shareable-postcard/plain.webp" alt="下雪的小镇当前的纯场景预览，有PNG下载按钮，没有明信片边框" loading="lazy" decoding="async" /></p>
+<p><em>选择仅保存场景之后的当前预览。明信片的文字和边框已去掉。</em></p>
+<p>两种预览使用同一套文件操作。浏览器支持分享文件时，游戏会提前准备好文件，以便在玩家点按的同时直接打开分享面板。浏览器不支持时，界面会提供PNG下载按钮，并提示也可以长按图片保存。点击下载后，提示只说已请求下载。浏览器可以启动这个流程，照片能进入相册之前，玩家可能还要再操作一次。</p>
+<p>共用一个预览面板，让这些操作得以保留。合成环节决定导出的文件里有哪些像素；面板负责展示结果，并提供浏览器可以使用的文件传递方式。想改边框，可以只调整合成环节。即使明信片换了布局，仅保存场景也能继续使用相同的文件处理流程。</p>
+<p>预览也让我们第一次能在别人实际看到的尺寸下检查边框。导出的画布上看起来大小正合适的文字，到了小屏幕上可能不太好读。大图可以单独打开，因此调整布局时，我们会同时检查预览和导出的图片。</p>
+<h2>按钮和<wbr>文件<wbr>都要<wbr>检查</h2>
+<p>为写这篇文章，我们在手机尺寸的浏览器里重新打开了旧版和当前版本。旧版按下拍照按钮，得到的是单独的场景。当前版本按同一个按钮会生成宽1,200像素的明信片，选择仅保存场景后，又会回到没有边框的预览。我们还点击了下载按钮，确认浏览器完成了文件下载。这些检查覆盖了游戏里的选择和浏览器下载流程。手机自带的分享面板以及接收文件的应用需要另外检查。</p>
+<p>文件的尺寸也能用来检查两者的区别。本地浏览器使用Pixel 7设备配置时，纯场景预览是618×1,258像素，明信片是1,200×1,890像素。这是本次运行测得的图片尺寸。手机预览的宽度由页面布局决定，显示出来的宽度可能比两张图片都小得多。</p>
+<p>如果你也在评审类似功能，可以先选两张自己真想留下的照片。一张需要补些背景信息，朋友才容易看懂；另一张最值得留的就是眼前的风景。从同一个入口打开它们，在手机大小的屏幕上看完预览，再分别保存文件。如果点按之前就能看出会导出什么，两种文件也各自适合对应的照片，边框在这个流程里就发挥了作用。</p>
+            </div>
+
+          <nav class="article-nav" aria-label="Article navigation">
+            <div class="article-nav-card is-empty" aria-hidden="true"></div>
+            <a class="article-nav-card" href="/zh-hans/blog/three-journeys-before-a-game-release/">
+                    <span class="mini-label" data-i18n="blog_article_nav_next">下一篇文章</span>
+                    <strong>游戏发布前要走完的三条流程</strong>
+                  </a>
+          </nav>
+          </section>
+
+          <aside class="article-aside">
+            <div class="article-aside-card">
+              <p class="section-eyebrow" data-i18n="blog_related_reads">相关阅读</p>
+              <ul class="article-recent-list">
+                
+                      <li>
+                        <a href="/zh-hans/blog/the-phone-sized-test-that-changed-two-words/">小手机上的测试，让我们改了两个词</a>
+                        <span>狭窄的 WebKit 画面截断了下雪的小镇的任务文字。我们重新打开两个版本，确认缩短文字后能多看见什么。</span>
+                      </li>
+                      <li>
+                        <a href="/zh-hans/blog/rehearsing-a-booth-before-it-opened/">为尚未开张的摊位彩排</a>
+                        <span>一个已批准的摊位要到半夜才会第一次出现。我们用游戏自己的排期在本地彩排了这次参观，给编程 agent 一个可以核对的具体场景。</span>
+                      </li>
+                      <li>
+                        <a href="/zh-hans/blog/the-threads-post-that-survived-a-timeout/">超时之后仍然发出去的那条 Threads</a>
+                        <span>下雪的小镇的公告已经发出，发布任务却在这时超时了。公开的帖子和它的第一条评论，给了我们足够的证据，可以从中断的地方接着做。</span>
+                      </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </main>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="应用" data-i18n-aria-label="hv2_nav_apps"><a href="/zh-hans/#apps" data-i18n="hv2_nav_apps">应用</a><a href="/zh-hans/projects/" data-i18n="nav_projects">产品</a><a href="/zh-hans/#news" data-i18n="hv2_nav_news">最新动态</a><a href="/zh-hans/team/" data-i18n="nav_team">团队</a><a href="/zh-hans/blog/" data-i18n="hv2_nav_blog">博客</a><a href="/zh-hans/contact/" data-i18n="hv2_nav_contact">联系我们</a><a href="/zh-hans/privacy/" data-i18n="hv2_footer_privacy">隐私政策</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">由首尔的两人团队制作</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
+      </div>
+    </footer>
+  </body>
+</html>

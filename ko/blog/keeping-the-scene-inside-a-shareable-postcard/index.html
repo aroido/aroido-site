@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ko-KR" data-static-meta="true" data-locale="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>(function(d,l){d.documentElement.classList.add("js");try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.documentElement.classList.add("rm")}catch(e){}if(l.pathname!=="/")return;var s=null;try{s=localStorage.getItem("aroido:language")}catch(e){}var p=(s?[s]:(navigator.languages||[navigator.language||""])).map(function(x){x=String(x).toLowerCase();return x.indexOf("ko")===0?"ko":x.indexOf("ja")===0?"ja":x.indexOf("zh")===0?"zh-hans":x.indexOf("en")===0?"en":""}).filter(Boolean)[0];if(p&&p!=="en")l.replace("/"+p+"/"+l.search+l.hash)})(document,location);</script>
+    <title>엽서에 담고 장면만 따로 남기기 | Aroido Blog</title>
+    <meta id="metaDescription" name="description" content="게임 사진에 엽서 테두리를 더하면서 장면만 저장하는 길도 남겨 뒀어요. 촬영부터 미리보기와 파일 받기까지 무엇이 달라졌는지 살펴봐요." />
+    <link rel="canonical" href="https://aroido.com/ko/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="en" href="https://aroido.com/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="ko" href="https://aroido.com/ko/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="ja" href="https://aroido.com/ja/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://aroido.com/zh-hans/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://aroido.com/zh-hant/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <link rel="alternate" hreflang="x-default" href="https://aroido.com/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aroido" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="엽서에 담고 장면만 따로 남기기 | Aroido Blog" />
+    <meta property="og:description" content="게임 사진에 엽서 테두리를 더하면서 장면만 저장하는 길도 남겨 뒀어요. 촬영부터 미리보기와 파일 받기까지 무엇이 달라졌는지 살펴봐요." />
+    <meta property="og:url" content="https://aroido.com/ko/blog/keeping-the-scene-inside-a-shareable-postcard/" />
+    <meta property="og:image" content="https://aroido.com/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="엽서에 담고 장면만 따로 남기기 | Aroido Blog" />
+    <meta name="twitter:description" content="게임 사진에 엽서 테두리를 더하면서 장면만 저장하는 길도 남겨 뒀어요. 촬영부터 미리보기와 파일 받기까지 무엇이 달라졌는지 살펴봐요." />
+    <meta name="twitter:image" content="https://aroido.com/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp" />
+    <meta name="theme-color" content="#171815" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/aroido-brand/flame-raster/aroido-flame-favicon-dark-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/aroido-brand/flame-raster/aroido-flame-apple-touch-icon-180.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "엽서에 담고 장면만 따로 남기기",
+  "description": "게임 사진에 엽서 테두리를 더하면서 장면만 저장하는 길도 남겨 뒀어요. 촬영부터 미리보기와 파일 받기까지 무엇이 달라졌는지 살펴봐요.",
+  "datePublished": "2026-12-30T01:05:10.000Z",
+  "dateModified": "2026-12-30T01:05:32.000Z",
+  "inLanguage": "ko-KR",
+  "mainEntityOfPage": "https://aroido.com/ko/blog/keeping-the-scene-inside-a-shareable-postcard/",
+  "url": "https://aroido.com/ko/blog/keeping-the-scene-inside-a-shareable-postcard/",
+  "keywords": [
+    "development",
+    "snow-village",
+    "sharing"
+  ],
+  "image": [
+    "https://aroido.com/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "url": "https://aroido.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aroido",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://aroido.com/assets/aroido-brand/flame-raster/aroido-flame-app-icon-dark-512.png"
+    }
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WWH8VEQSRM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      window.gtag = window.gtag || gtag;
+      gtag("js", new Date());
+      gtag("config", "G-WWH8VEQSRM");
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754887896850155" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/assets/home/v2/home.css" />
+    <link rel="stylesheet" href="/assets/home/v2/app.css" />
+    <link rel="stylesheet" href="/assets/home/v2/page.css" />
+    <script src="/assets/home/v2/app.js" defer></script>
+    <script src="/assets/home/v2/page.js" defer></script>
+  </head>
+  <body class="hv2 ap pg pg-blog">
+    <!-- Generated by scripts/build-blog.mjs. Do not edit directly. -->
+    <a class="skip" href="#main" data-i18n="hv2_nav_skip">본문으로 건너뛰기</a>
+    <header class="hd" id="hd">
+      <a class="brand" href="/ko/" aria-label="Aroido"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a>
+      <div class="idx"><a class="ap-pill pg-pill" href="#main"><span data-i18n="hv2_nav_blog">블로그</span></a></div>
+      <div class="hd-r">
+        <button class="hbtn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="code" aria-hidden="true" data-i18n="hv2_lang_code">KO</span><span class="sr" data-i18n="hv2_nav_lang">언어</span></button>
+        <a class="hbtn hide-m" href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a>
+        <button class="hbtn solid" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="grid4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-i18n="hv2_nav_all">전체 앱</span></button>
+      </div>
+      <div class="langpop" id="langPop" hidden><a class="lp" href="https://aroido.com/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="lp" href="https://aroido.com/ko/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="lp" href="https://aroido.com/ja/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="lp" href="https://aroido.com/zh-hans/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="lp" href="https://aroido.com/zh-hant/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div>
+    </header>
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="전체 앱" data-i18n-aria-label="hv2_nav_all">
+      <div class="menu-top"><a class="brand" href="/ko/"><img src="/assets/home/v2/img/flame.png" alt="" width="30" height="30"><b>Aroido</b></a><button class="hbtn" id="menuClose" type="button" data-i18n="hv2_nav_close">닫기</button></div>
+      <div class="menu-in">
+        <h2 data-i18n="hv2_groups_ios">iPhone 앱</h2>
+        <div class="mgrid"><a class="mapp" style="--i:0" href="/ko/projects/hobocode/"><img src="/assets/home/v2/img/icons/hobocode.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_hobocode_name">호보코드</b><small data-i18n="hv2_apps_hobocode_line">장소에 남긴 메모가 그곳에서 다시 떠요</small></span></a><a class="mapp" style="--i:1" href="/ko/projects/photo-arrival/"><img src="/assets/home/v2/img/icons/arrival.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_arrival_name">사진도착</b><small data-i18n="hv2_apps_arrival_line">보낸 사진이 위젯에 도착해요</small></span></a><a class="mapp" style="--i:2" href="/ko/projects/mongle/"><img src="/assets/home/v2/img/icons/mongle.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_mongle_name">몽글그림일기</b><small data-i18n="hv2_apps_mongle_line">사진 몇 장이 그림일기가 돼요</small></span></a><a class="mapp" style="--i:3" href="/ko/projects/ttokeotne/"><img src="/assets/home/v2/img/icons/ttokeotne.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_ttokeotne_name">또컸네</b><small data-i18n="hv2_apps_ttokeotne_line">사진첩 속 아이가 자라는 영상</small></span></a><a class="mapp" style="--i:4" href="/ko/projects/gallery3/"><img src="/assets/home/v2/img/icons/gallery3.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_gallery3_name">제3전시실</b><small data-i18n="hv2_apps_gallery3_line">못 버린 물건을 진열하는 내 삶 전시실</small></span></a></div>
+        <h2 data-i18n="hv2_groups_web">브라우저 게임</h2>
+        <div class="mgrid"><a class="mapp" style="--i:5" href="/ko/projects/kkochi-pocha/"><img src="/assets/home/v2/img/icons/kkochi.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_kkochi_name">꼬치 포차</b><small data-i18n="hv2_apps_kkochi_line">주문서대로 꽂고, 굽고, 내놓아요</small></span></a><a class="mapp" style="--i:6" href="/ko/projects/snow-village/"><img src="/assets/home/v2/img/icons/snow.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_snow_name">눈 오는 마을</b><small data-i18n="hv2_apps_snow_line">같이 걷는 크리스마스 마켓</small></span></a><a class="mapp" style="--i:7" href="/ko/projects/trend-atlas/"><span class="tile gyebo" aria-hidden="true">譜</span><span><b data-i18n="hv2_apps_gyebo_name">유행계보</b><small data-i18n="hv2_apps_gyebo_line">온라인 공간 900여 곳의 계보</small></span></a></div>
+        <h2 data-i18n="hv2_groups_mac">Mac 도구</h2>
+        <div class="mgrid"><a class="mapp" style="--i:8" href="/ko/projects/tokenmon/"><img src="/assets/home/v2/img/icons/tokenmon.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_tokenmon_name">Tokenmon</b><small data-i18n="hv2_apps_tokenmon_line">AI 코딩 사용량이 몬스터가 돼요</small></span></a><a class="mapp" style="--i:9" href="/ko/projects/layoutrecall/"><span class="tile layoutrecall" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"/><rect x="15" y="13" width="14" height="10" rx="2" stroke="#CDFF26"/><path d="M8 21h4M20 27h4"/></svg></span><span><b data-i18n="hv2_apps_layoutrecall_name">LayoutRecall</b><small data-i18n="hv2_apps_layoutrecall_line">흐트러진 모니터 배치를 되돌려요</small></span></a><a class="mapp" style="--i:10" href="/ko/projects/vibesmith/"><img src="/assets/home/v2/img/icons/vibesmith.jpg" alt="" width="52" height="52"><span><b data-i18n="hv2_apps_vibesmith_name">VibeSmith</b><small data-i18n="hv2_apps_vibesmith_line">저장소마다 달라진 AI 코딩 설정을 찾아요</small></span></a></div>
+        <h2>Aroido</h2>
+        <div class="mlinks"><a style="--i:11" href="/ko/#news" data-i18n="hv2_nav_news">새 소식</a><a style="--i:12" href="/ko/#studio" data-i18n="hv2_nav_studio">스튜디오</a><a style="--i:13" href="/ko/projects/" data-i18n="nav_projects">제품</a><a style="--i:14" href="/ko/team/" data-i18n="nav_team">팀</a><a style="--i:15" href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a style="--i:16" href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a></div>
+      </div>
+    </div>
+    <main id="main" class="pg-main">
+
+      <article class="article-shell">
+        <section class="article-hero">
+          <p class="kicker" data-i18n="blog_post_label">블로그 글</p>
+          <a class="inline-link article-back-link" href="/ko/blog/" data-i18n="blog_back_to_blog">블로그로 돌아가기</a>
+          <h1>엽서에 담고 장면만 따로 남기기</h1>
+          <p class="article-excerpt">게임 사진에 엽서 테두리를 더하면서 장면만 저장하는 길도 남겨 뒀어요. 촬영부터 미리보기와 파일 받기까지 무엇이 달라졌는지 살펴봐요.</p>
+          <div class="article-meta">
+            <span>2026년 12월 30일</span>
+            <span>읽는 시간 3분</span>
+          </div>
+          
+        </section>
+
+        <div class="article-layout">
+          <section class="article-body">
+            <div class="article-prose">
+<p><a href="https://snow.aroido.com/" rel="noreferrer" target="_blank">눈 오는 마을</a>에서 사진 버튼을 누르면 게임 카메라에 보이던 눈 덮인 공원이 그대로 미리보기에 나왔어요. 그 순간 카메라에 잡힌 눈사람이나 조명이 사진에 담겼고, 이미지를 곧바로 메시지에 첨부할 수 있었어요. 다만 게임 밖에서 보면 어디서 찍은 사진인지 알 만한 정보가 거의 없었어요. 처음 보는 친구는 보낸 사람에게 게임 이름이나 주소를 들어야 했어요.</p>
+<p>저희는 공원에 공유 기능을 추가하면서 사진에 엽서 테두리를 둘렀어요. 인사말과 게임 주소가 들어갈 자리가 생겨 파일만 봐도 출처를 알기 쉬워졌어요. 익숙한 사진 버튼이 내놓는 결과도 그만큼 달라졌어요. 겨울 산책 사진을 모으는 사람에게는 사진을 찍을 때마다 글과 테두리가 붙는 셈이었죠. 그래서 새 미리보기에서도 장면만 찍을 수 있게 했어요.</p>
+<p><img src="/assets/blog/keeping-the-scene-inside-a-shareable-postcard/before.webp" alt="엽서 테두리 없이 눈 덮인 길이 보이는 눈 오는 마을의 이전 사진 패널" loading="lazy" decoding="async" /></p>
+<p><em>엽서를 추가하기 전 게임 빌드를 휴대폰 크기의 브라우저에서 실행해 재현한 사진 패널이에요.</em></p>
+<h2>익숙한 사진을 출발점으로 삼았어요</h2>
+<p>게임은 사진을 찍는 일과 사진에 쓸 조작 버튼을 보여 주는 일을 이미 나눠 두고 있었어요. 현재 카메라로 장면을 그린 다음 게임 캔버스를 PNG로 내보냈어요. 브라우저 버튼과 메뉴, 사진 패널은 캔버스 밖에 있어서 화면에는 보이지만 이미지에는 들어가지 않았어요. 작은 화면에 버튼이 여러 개 떠 있어도 장면만 사진에 담을 수 있었어요.</p>
+<p>저희는 그 사진을 엽서의 재료로 썼어요. 두 번째 캔버스가 크림색 테두리 안에 장면을 그리고, 사진 아래에 글을 넣어요. 장면이 사진 영역을 채우도록 크기를 조절하고 가로세로 비율이 다르면 중심을 기준으로 잘라요. 엽서의 가로는 1,200픽셀이에요. 아래쪽에는 게임 닉네임, 계절 인사나 남은 날짜, 공원 주소가 들어갈 수 있어요. 휴대폰에서는 미리보기가 패널에 맞춰 줄어들고, 내보내는 파일은 원래 크기를 유지해요.</p>
+<p><img src="/assets/blog/keeping-the-scene-inside-a-shareable-postcard/postcard.webp" alt="공원 장면과 크림색 엽서 테두리, 장면만 저장하기 버튼이 보이는 현재 눈 오는 마을 사진 패널" loading="lazy" decoding="async" /></p>
+<p><em>테스트 닉네임으로 로컬 공원에 들어가 본 현재 엽서 미리보기예요. 테두리와 글도 이미지에 들어가요.</em></p>
+<p>정보를 이미지 안에 그려 넣으면 처음 함께 보낸 메시지가 빠진 채 파일만 전달돼도 주소가 남아요. 주소는 인쇄된 글자라 방문하려는 사람은 따로 열어야 해요. 글을 장면 아래에 두면 아바타나 한가운데 쌓인 눈을 덮지 않고도 자리를 확보할 수 있어요. 그래도 액자에 맞추는 과정에서 장면 가장자리가 잘릴 수 있어요. 어떤 사진에서는 바로 그 가장자리가 남기고 싶었던 부분이고요.</p>
+<h2>저장 전에 파일에 담길 내용을 보여 줬어요</h2>
+<p>새 미리보기에 엽서와 장면만 저장하기 버튼을 함께 배치했어요. 테두리가 무엇을 더하는지 보고 원하는 쪽을 선택할 수 있어요. 장면만 저장하기를 누르면 같은 패널에 테두리 없는 PNG 미리보기가 열려요. 이때 게임은 현재 카메라로 사진을 다시 찍어요. 그사이 시야가 바뀌었다면 새 사진은 엽서 속 장면과 다를 수 있어요.</p>
+<p><img src="/assets/blog/keeping-the-scene-inside-a-shareable-postcard/plain.webp" alt="엽서 테두리 없이 PNG 파일 받기 버튼이 보이는 현재 눈 오는 마을의 장면만 미리보기" loading="lazy" decoding="async" /></p>
+<p><em>장면만 저장하기를 고른 뒤의 현재 미리보기예요. 엽서의 글과 테두리가 사라졌어요.</em></p>
+<p>두 미리보기는 같은 파일 조작 버튼을 써요. 파일 공유를 지원하는 브라우저에서는 사진 파일을 미리 준비해 두고, 사용자가 버튼을 누르는 동작에서 바로 공유 창을 열어요. 파일 공유가 안 되는 브라우저에는 PNG 파일 받기 버튼을 보여 주고, 사진을 길게 눌러 저장할 수도 있다고 안내해요. 다운로드를 누르면 파일 받기를 요청했다고 알려 줘요. 브라우저는 그 절차를 시작할 수 있고, 사진 보관함에 넣기까지는 사용자가 한 번 더 조작해야 할 수도 있어요.</p>
+<p>미리보기 패널을 하나로 유지하니 이런 동작도 이어서 쓸 수 있었어요. 합성 단계는 내보낼 파일에 어떤 픽셀이 들어갈지 정해요. 패널은 결과를 보여 주고 브라우저가 파일을 전달할 방법을 안내해요. 테두리를 바꿀 때는 합성 단계만 손볼 수 있어요. 엽서 배치가 달라져도 장면만 저장하는 쪽은 같은 파일 처리 동작을 계속 써요.</p>
+<p>미리보기에서는 사람들이 실제로 보는 크기로 테두리를 처음 살펴볼 수 있어요. 내보낸 이미지에서 넉넉해 보이는 글도 작은 화면에서는 읽기 어려울 수 있어요. 큰 파일은 따로 열어 볼 수 있으니, 배치를 손볼 때는 두 화면을 함께 확인해요.</p>
+<h2>버튼과 함께 파일도 확인했어요</h2>
+<p>이 글을 쓰면서 이전 빌드와 현재 빌드를 휴대폰 크기의 브라우저에서 각각 열었어요. 이전에는 사진 버튼에서 장면만 나왔어요. 현재 빌드에서 같은 버튼을 누르자 가로 1,200픽셀짜리 엽서가 나왔고, 장면만 저장하기를 누르면 테두리 없는 미리보기로 돌아갔어요. 파일 받기 버튼을 눌러 브라우저 다운로드가 끝나는 것도 확인했어요. 여기까지 확인한 범위는 게임 안의 선택과 브라우저 파일 받기예요. 휴대폰의 기본 공유 창과 공유 대상 앱은 별도로 확인할 부분이에요.</p>
+<p>파일 크기를 봐도 두 형식의 차이를 확인할 수 있었어요. 로컬에서 Pixel 7 브라우저 프로필로 실행했을 때 장면만 미리보기는 618×1,258픽셀, 엽서는 1,200×1,890픽셀이었어요. 이번 실행에서 확인한 이미지 해상도예요. 휴대폰 미리보기 너비는 화면 배치에 따라 정해지므로 두 파일보다 훨씬 작을 수 있어요.</p>
+<p>비슷한 기능을 점검한다면 실제로 남기고 싶은 사진 두 장부터 골라 보세요. 친구가 이해하려면 설명이 조금 필요한 사진과, 보이는 장면 자체가 중요한 사진이에요. 같은 버튼에서 시작해 휴대폰 크기로 두 미리보기를 보고 파일을 각각 저장해 보세요. 누르기 전에 어떤 파일이 나올지 알 수 있고 두 파일이 각 사진에 잘 어울린다면, 그 테두리는 사진을 남기는 과정에 제 역할을 하는 거예요.</p>
+            </div>
+
+          <nav class="article-nav" aria-label="Article navigation">
+            <div class="article-nav-card is-empty" aria-hidden="true"></div>
+            <a class="article-nav-card" href="/ko/blog/three-journeys-before-a-game-release/">
+                    <span class="mini-label" data-i18n="blog_article_nav_next">다음 글</span>
+                    <strong>게임을 배포하기 전에 끝까지 플레이하는 세 가지 경로</strong>
+                  </a>
+          </nav>
+          </section>
+
+          <aside class="article-aside">
+            <div class="article-aside-card">
+              <p class="section-eyebrow" data-i18n="blog_related_reads">관련 글</p>
+              <ul class="article-recent-list">
+                
+                      <li>
+                        <a href="/ko/blog/the-phone-sized-test-that-changed-two-words/">작은 휴대폰에서 확인하고 두 단어를 바꿨어요</a>
+                        <span>좁은 WebKit 화면에서 눈 오는 마을의 과제 문구가 잘렸어요. 두 빌드를 다시 열어 문구를 줄인 효과를 확인했어요.</span>
+                      </li>
+                      <li>
+                        <a href="/ko/blog/rehearsing-a-booth-before-it-opened/">아직 열리지 않은 부스를 미리 리허설하기</a>
+                        <span>승인된 부스가 처음 걸리는 시각이 한밤중이었어요. 저희는 게임의 실제 일정으로 그 방문을 로컬에서 리허설했고, 코딩 에이전트에게는 검증할 구체적인 장면을 줬어요.</span>
+                      </li>
+                      <li>
+                        <a href="/ko/blog/the-threads-post-that-survived-a-timeout/">타임아웃에도 살아남은 Threads 게시물</a>
+                        <span>게시 작업이 타임아웃됐을 때 눈 오는 마을 공지는 이미 올라가 있었어요. 공개된 게시물과 첫 댓글이 근거가 돼서 멈춘 자리에서 다시 이어 갈 수 있었어요.</span>
+                      </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </main>
+    <footer class="ft">
+      <div class="wrap">
+        <div class="ft-top"><div><nav class="ft-links" aria-label="앱" data-i18n-aria-label="hv2_nav_apps"><a href="/ko/#apps" data-i18n="hv2_nav_apps">앱</a><a href="/ko/projects/" data-i18n="nav_projects">제품</a><a href="/ko/#news" data-i18n="hv2_nav_news">새 소식</a><a href="/ko/team/" data-i18n="nav_team">팀</a><a href="/ko/blog/" data-i18n="hv2_nav_blog">블로그</a><a href="/ko/contact/" data-i18n="hv2_nav_contact">문의</a><a href="/ko/privacy/" data-i18n="hv2_footer_privacy">개인정보 처리방침</a></nav><div class="ft-langs"><a class="fl-lang" href="https://aroido.com/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="en" lang="en-US" data-lang="en">English</a><a class="fl-lang" href="https://aroido.com/ko/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="ko" lang="ko-KR" data-lang="ko">한국어</a><a class="fl-lang" href="https://aroido.com/ja/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="ja" lang="ja-JP" data-lang="ja">日本語</a><a class="fl-lang" href="https://aroido.com/zh-hans/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a class="fl-lang" href="https://aroido.com/zh-hant/blog/keeping-the-scene-inside-a-shareable-postcard/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></div></div><p class="ft-made" data-i18n="hv2_footer_made">서울에서 두 사람이 만들어요</p></div>
+        <div class="ft-mark" id="ftMark" aria-hidden="true"><img src="/assets/home/v2/img/flame.png" alt="" width="96" height="96"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">o</span><span style="--i:3">i</span><span style="--i:4">d</span><span style="--i:5">o</span></div>
+        <div class="ft-bot"><span data-i18n="hv2_footer_rights">© 2026 Aroido</span><span>Seoul</span></div>
+      </div>
+    </footer>
+  </body>
+</html>
