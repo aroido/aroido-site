@@ -1038,6 +1038,8 @@ function renderSitemap(posts, archivePages, translations) {
     "ttokeotne/index.html",
     "ttokeotne/privacy/index.html",
     "arrival/privacy/index.html",
+    "gallery3/privacy/index.html",
+    "gallery3/support/index.html",
   ]
     .filter((sourcePath) => fs.existsSync(path.join(ROOT_DIR, sourcePath)))
     .map((sourcePath) => ({

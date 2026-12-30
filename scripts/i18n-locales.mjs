@@ -160,7 +160,7 @@ export function buildHreflangLinks(routePath) {
 }
 
 // Korean-only product pages that exist once at the root, with no per-locale copy.
-const SINGLE_LOCALE_PATHS = new Set(["/mongle/", "/ttokeotne/", "/ttokeotne/privacy/", "/arrival/privacy/"]);
+const SINGLE_LOCALE_PATHS = new Set(["/mongle/", "/ttokeotne/", "/ttokeotne/privacy/", "/arrival/privacy/", "/gallery3/privacy/", "/gallery3/support/"]);
 
 export function shouldLocalizeHref(href) {
   if (typeof href !== "string" || !href.startsWith("/")) {
