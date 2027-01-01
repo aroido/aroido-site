@@ -1,6 +1,6 @@
 ---
 title: "App Store 的第一張圖該放什麼？"
-date: 2026-12-30T10:05:10+09:00
+date: "2027-01-01T10:10:02+09:00"
 excerpt: "Hobocode 用同樣六張截圖排出兩種順序。前三張怎麼排，取決於訪客是為什麼來到商店頁面的。"
 slug: "what-goes-first-on-the-app-store"
 coverImage: "/assets/blog/what-goes-first-on-the-app-store/map.webp"

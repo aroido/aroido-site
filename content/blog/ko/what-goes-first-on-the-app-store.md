@@ -1,6 +1,6 @@
 ---
 title: "앱스토어에서 어떤 화면을 먼저 보여 줄까요?"
-date: 2026-12-30T10:05:10+09:00
+date: "2027-01-01T10:10:02+09:00"
 excerpt: "호보코드 스크린샷 여섯 장을 두 가지 순서로 배치했어요. 처음 세 장에는 방문자가 어떤 계기로 앱스토어에 왔는지가 담겨요."
 slug: "what-goes-first-on-the-app-store"
 coverImage: "/assets/blog/what-goes-first-on-the-app-store/map.webp"

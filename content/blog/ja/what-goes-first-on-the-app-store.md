@@ -1,6 +1,6 @@
 ---
 title: "App Storeで最初に見せるのはどの画面？"
-date: 2026-12-30T10:05:10+09:00
+date: "2027-01-01T10:10:02+09:00"
 excerpt: "Hobocodeの同じ6枚のスクリーンショットを、2通りの順番で並べました。最初の3枚には、訪れた人が何をきっかけにストアに来たのかが表れます。"
 slug: "what-goes-first-on-the-app-store"
 coverImage: "/assets/blog/what-goes-first-on-the-app-store/map.webp"

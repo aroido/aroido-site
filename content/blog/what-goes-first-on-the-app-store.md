@@ -1,6 +1,6 @@
 ---
 title: "What Goes First on the App Store?"
-date: 2026-12-30T10:05:10+09:00
+date: "2027-01-01T10:10:02+09:00"
 excerpt: "We used the same six Hobocode screenshots in two orders. The first three positions tell the story of how each visitor gets to the store."
 slug: "what-goes-first-on-the-app-store"
 coverImage: "/assets/blog/what-goes-first-on-the-app-store/map.webp"
